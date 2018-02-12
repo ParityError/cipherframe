@@ -1,27 +1,8 @@
-"""In-memory wrapped keystore.
-
-All entries are AEAD-wrapped under a master key. The master key never leaves
-this object."""
-
-from __future__ import annotations
-
-from .cipher import decrypt, encrypt
-
-
+    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 class KeyStore:
-    def __init__(self, master_key: bytes):
-        self._master = master_key
-        self._entries: dict[str, bytes] = {}
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    n = data[-1]
 
-    def store(self, alias: str, key: bytes) -> None:
-        self._entries[alias] = encrypt(self._master, key, alias.encode())
-
-    def fetch(self, alias: str) -> bytes:
-        wrapped = self._entries[alias]
-        return decrypt(self._master, wrapped, alias.encode())
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self.store(alias, new_key)
-
-    def aliases(self) -> list[str]:
-        return sorted(self._entries)
