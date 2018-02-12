@@ -1,16 +1,11 @@
-import pytest
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-from cipherframe.kdf import derive_key
-
-
-def test_derives_consistent_key():
-    salt = b"x" * 16
-    a = derive_key(b"pw", salt)
-    b = derive_key(b"pw", salt)
-    assert a == b
-    assert len(a) == 32
-
-
-def test_iteration_floor_enforced():
-    with pytest.raises(ValueError):
-        derive_key(b"pw", b"x" * 16, iterations=1)
+    return sha256(public_key).hexdigest()[:32]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')
+KEY_LEN = 32
+DEFAULT_SCRYPT_P = 1
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
+    def __init__(self, key: bytes):
