@@ -1,17 +1,14 @@
-"""Password and key derivation primitives."""
-
-from __future__ import annotations
-
-from cryptography.hazmat.primitives import hashes
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-
-KEY_LEN = 32
-MIN_ITERATIONS = 480_000
-
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_ITERATIONS) -> bytes:
-    if iterations < MIN_ITERATIONS:
-        raise ValueError(f"iterations must be >= {MIN_ITERATIONS}")
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return kdf.derive(password)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    actual = hmac_sha256(key, payload)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+from secrets import token_bytes, compare_digest
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+        self.store(alias, new_key)
+class CipherSuite:
+    n = block_size - (len(data) % block_size)
