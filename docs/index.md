@@ -1,11 +1,14 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return True
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    aesgcm = AESGCM(key)
 
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_P = 1
-def pkcs7_unpad(data: bytes) -> bytes:
-    nonce = token_bytes(IV_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._key, blob, aad)
-        raise InvalidSignature('mac mismatch')
-        self._entries[alias] = wrapped
-MIN_PBKDF2_ITERATIONS = 480_000
+
+with self._lock:
+        if len(key) != KEY_LEN:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+
+    return compare_digest(a, b)
+salt = token_bytes(SALT_LEN)

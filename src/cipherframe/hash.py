@@ -1,13 +1,8 @@
-"""Hashing + fingerprint helpers."""
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+        self._entries: dict[str, bytes] = {}
+nonce = token_bytes(IV_LEN)
 
-from __future__ import annotations
-
-from hashlib import sha256
-
-
-def fingerprint(public_key: bytes) -> str:
-    return sha256(public_key).hexdigest()[:32]
-
-
-def digest(payload: bytes) -> bytes:
-    return sha256(payload).digest()
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

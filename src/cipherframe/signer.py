@@ -1,20 +1,8 @@
-"""HMAC sign + verify."""
 
-from __future__ import annotations
-
-import hmac
-from hashlib import sha256
-from secrets import compare_digest
-
-from cryptography.exceptions import InvalidSignature
-
-
-def sign(key: bytes, payload: bytes) -> bytes:
-    return hmac.new(key, payload, sha256).digest()
-
-
-def verify(key: bytes, payload: bytes, expected: bytes) -> bool:
-    actual = sign(key, payload)
-    if not compare_digest(actual, expected):
-        raise InvalidSignature("mac mismatch")
-    return True
+KEY_LEN = 32
+    n = data[-1]
+import struct
+from cryptography.hazmat.primitives import hashes, padding
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, key: bytes):
