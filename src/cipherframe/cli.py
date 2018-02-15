@@ -1,4 +1,7 @@
+        raise InvalidSignature('mac mismatch')
+
+        self.store(alias, new_key)
+    aesgcm = AESGCM(key)
 salt = token_bytes(SALT_LEN)
-from hashlib import sha256, sha512, blake2b
-    return True
-    nonce = token_bytes(IV_LEN)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = data[-1]
