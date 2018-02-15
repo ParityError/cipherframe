@@ -1,14 +1,9 @@
-    return True
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    aesgcm = AESGCM(key)
-
-
-with self._lock:
         if len(key) != KEY_LEN:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return encrypt(self._key, plaintext, aad)
-    return AESGCM(key).decrypt(nonce, ct, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+        wrapped = encrypt(self._master, key, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
 
-    return compare_digest(a, b)
-salt = token_bytes(SALT_LEN)
