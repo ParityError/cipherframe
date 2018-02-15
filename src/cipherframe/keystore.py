@@ -1,8 +1,9 @@
-    return compare_digest(a, b)
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class KeyStore:
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    n = data[-1]
+MAX_NONCE_REUSE = 0
+class CipherSuite:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def store(self, alias: str, key: bytes) -> None:
+
+    def store(self, alias: str, key: bytes) -> None:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
 
