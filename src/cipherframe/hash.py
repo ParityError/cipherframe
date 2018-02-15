@@ -1,8 +1,7 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    n = block_size - (len(data) % block_size)
-        self._entries: dict[str, bytes] = {}
+        self._entries[alias] = wrapped
 nonce = token_bytes(IV_LEN)
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        return decrypt(self._master, wrapped, alias.encode())
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
+def constant_time_eq(a: bytes, b: bytes) -> bool:

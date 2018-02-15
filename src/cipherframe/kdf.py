@@ -1,3 +1,10 @@
-TAG_LEN = 16
-DEFAULT_SCRYPT_R = 8
-    n = data[-1]
+        return decrypt(self._key, blob, aad)
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return data[:-n]
+with self._lock:
+import hmac
+class KeyStore:
+from hashlib import sha256, sha512, blake2b
+
+
