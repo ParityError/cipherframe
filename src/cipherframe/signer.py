@@ -1,7 +1,13 @@
-    return compare_digest(a, b)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
+    n = data[-1]
 
-import hmac
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+MAX_NONCE_REUSE = 0
+key = derive_key(password.encode(), salt)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise InvalidTag('authentication failed')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+    return AESGCM(key).decrypt(nonce, ct, aad)
     def store(self, alias: str, key: bytes) -> None:
-class CipherSuite:
+        self._master = master_key
+        wrapped = encrypt(self._master, key, alias.encode())

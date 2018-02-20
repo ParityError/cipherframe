@@ -1,15 +1,10 @@
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = encrypt(self._master, key, alias.encode())
-        if len(key) != KEY_LEN:
+class KeyStore:
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-        self._key = key
-    return sha256(public_key).hexdigest()[:32]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+        self._master = master_key
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
     n = block_size - (len(data) % block_size)
-DEFAULT_SCRYPT_P = 1
-MIN_PBKDF2_ITERATIONS = 480_000
-TAG_LEN = 16
-        self.store(alias, new_key)
-
+KEY_LEN = 32
