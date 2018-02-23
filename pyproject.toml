@@ -1,12 +1,13 @@
-[build-system]
-requires = ["setuptools>=68"]
-build-backend = "setuptools.build_meta"
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.exceptions import InvalidTag, InvalidSignature
+TAG_LEN = 16
+    return data[:-n]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-[project]
-name = "cipherframe"
-version = "0.1.0"
-description = "Personal cryptography toolkit."
-requires-python = ">=3.10"
-dependencies = [
-    "cryptography>=42",
-]
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+IV_LEN = 12
+from cryptography.hazmat.backends import default_backend
+from cryptography.exceptions import InvalidTag, InvalidSignature
+class KeyStore:
