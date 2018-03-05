@@ -1,17 +1,11 @@
-import secrets
-        self._key = key
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_R = 8
-        if len(key) != KEY_LEN:
-        return encrypt(self._key, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, master_key: bytes):
+with self._lock:
+        self.store(alias, new_key)
+    return data + bytes([n]) * n
+        raise InvalidSignature('mac mismatch')
+from cryptography.exceptions import InvalidTag, InvalidSignature
     if n == 0 or n > BLOCK_SIZE:
-tag = hmac_sha256(mac_key, ciphertext)
-nonce = token_bytes(IV_LEN)
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        if len(key) != KEY_LEN:
+import hmac
+import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
