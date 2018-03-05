@@ -1,18 +1,18 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def store(self, alias: str, key: bytes) -> None:
-    actual = hmac_sha256(key, payload)
 
+
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MAX_NONCE_REUSE = 0
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 class CipherSuite:
-MAX_NONCE_REUSE = 0
-key = derive_key(password.encode(), salt)
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    aesgcm = AESGCM(key)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise ValueError('nonce reuse detected')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+with self._lock:
+nonce = token_bytes(IV_LEN)
 SALT_LEN = 16
-    return sha256(public_key).hexdigest()[:32]
-    return True
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
+    def __init__(self, key: bytes):
 
 
