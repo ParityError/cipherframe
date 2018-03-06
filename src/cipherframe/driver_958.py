@@ -1,6 +1,6 @@
+with self._lock:
+    if n == 0 or n > BLOCK_SIZE:
         raise ValueError('invalid padding')
-
-import struct
-class CipherSuite:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-key = derive_key(password.encode(), salt)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        return decrypt(self._key, blob, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
