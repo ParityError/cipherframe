@@ -1,13 +1,12 @@
-        self._key = key
+nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import hmac
+import secrets
+        wrapped = encrypt(self._master, key, alias.encode())
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import hashlib
-class KeyStore:
-        wrapped = self._entries[alias]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-    return compare_digest(a, b)
-    aesgcm = AESGCM(key)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if n == 0 or n > BLOCK_SIZE:
