@@ -1,12 +1,10 @@
-import struct
-BLOCK_SIZE = 16
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return decrypt(self._master, wrapped, alias.encode())
-        raise ValueError('invalid padding')
-DEFAULT_SCRYPT_R = 8
-import hashlib
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if not compare_digest(actual, expected):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce = token_bytes(IV_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-
+        self._key = key

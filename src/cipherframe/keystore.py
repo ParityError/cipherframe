@@ -1,11 +1,5 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, master_key: bytes):
-with self._lock:
-        self.store(alias, new_key)
-    return data + bytes([n]) * n
-        raise InvalidSignature('mac mismatch')
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    if n == 0 or n > BLOCK_SIZE:
-import hmac
-import hashlib
-DEFAULT_SCRYPT_N = 2 ** 15
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+    actual = hmac_sha256(key, payload)
+salt = token_bytes(SALT_LEN)
+    def __init__(self, key: bytes):

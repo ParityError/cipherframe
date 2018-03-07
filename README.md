@@ -1,18 +1,7 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-BLOCK_SIZE = 16
+DEFAULT_SCRYPT_R = 8
+        wrapped = self._entries[alias]
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-def fingerprint(public_key: bytes) -> str:
-
-    def store(self, alias: str, key: bytes) -> None:
-    if n == 0 or n > BLOCK_SIZE:
-
-nonce = token_bytes(IV_LEN)
-    aesgcm = AESGCM(key)
-    nonce = token_bytes(IV_LEN)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import struct
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

@@ -1,16 +1,5 @@
-raise ValueError('nonce reuse detected')
-
-    def fetch(self, alias: str) -> bytes:
-from hashlib import sha256, sha512, blake2b
-        self._entries: dict[str, bytes] = {}
-from hashlib import sha256, sha512, blake2b
-with self._lock:
-import struct
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-SALT_LEN = 16
 TAG_LEN = 16
-TAG_LEN = 16
-    n = data[-1]
-    def __init__(self, master_key: bytes):
-from secrets import token_bytes, compare_digest
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        raise InvalidSignature('mac mismatch')
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
