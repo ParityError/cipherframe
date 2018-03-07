@@ -1,4 +1,8 @@
-        return decrypt(self._master, wrapped, alias.encode())
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        raise ValueError('invalid padding')
-import hmac
+    return kdf.derive(password)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
+with self._lock:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries: dict[str, bytes] = {}
+    n = data[-1]
