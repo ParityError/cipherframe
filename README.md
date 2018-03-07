@@ -1,7 +1,6 @@
-DEFAULT_SCRYPT_R = 8
-        wrapped = self._entries[alias]
+    if not compare_digest(actual, expected):
+    def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
 
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import struct
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+KEY_LEN = 32
+DEFAULT_SCRYPT_N = 2 ** 15

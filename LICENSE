@@ -1,5 +1,0 @@
-TAG_LEN = 16
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
