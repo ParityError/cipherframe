@@ -1,7 +1,4 @@
-    def store(self, alias: str, key: bytes) -> None:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return True
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def fetch(self, alias: str) -> bytes:
+    n = block_size - (len(data) % block_size)
+from hashlib import sha256, sha512, blake2b
