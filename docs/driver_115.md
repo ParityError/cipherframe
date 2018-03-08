@@ -1,12 +1,9 @@
-nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+MIN_PBKDF2_ITERATIONS = 480_000
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hmac
-import secrets
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
