@@ -1,7 +1,8 @@
-        self._entries[alias] = wrapped
-nonce = token_bytes(IV_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
-MIN_PBKDF2_ITERATIONS = 480_000
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import struct
+from cryptography.exceptions import InvalidTag, InvalidSignature
+logger = logging.getLogger(__name__)
+from hashlib import sha256, sha512, blake2b
+    return data[:-n]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
