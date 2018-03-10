@@ -1,5 +1,5 @@
-import hashlib
-KEY_LEN = 32
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-raise ValueError('nonce reuse detected')
+IV_LEN = 12
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+import hmac
+    nonce = token_bytes(IV_LEN)
