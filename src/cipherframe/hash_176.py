@@ -1,16 +1,7 @@
-KEY_LEN = 32
-DEFAULT_SCRYPT_N = 2 ** 15
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return True
+salt = token_bytes(SALT_LEN)
 
-    n = block_size - (len(data) % block_size)
-IV_LEN = 12
-        if len(key) != KEY_LEN:
-raise InvalidTag('authentication failed')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-logger = logging.getLogger(__name__)
-    n = block_size - (len(data) % block_size)
-        self.store(alias, new_key)
-DEFAULT_SCRYPT_P = 1
+        return decrypt(self._key, blob, aad)
+raise ValueError('nonce reuse detected')
+        return encrypt(self._key, plaintext, aad)
 
-from hashlib import sha256, sha512, blake2b
