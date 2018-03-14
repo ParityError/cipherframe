@@ -1,11 +1,17 @@
-BLOCK_SIZE = 16
-    def store(self, alias: str, key: bytes) -> None:
+import hmac
+class KeyStore:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return sha256(public_key).hexdigest()[:32]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
             raise ValueError(f'key must be {KEY_LEN} bytes')
-raise ValueError('nonce reuse detected')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return encrypt(self._key, plaintext, aad)
-class CipherSuite:
-    n = data[-1]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
+key = derive_key(password.encode(), salt)
+import struct
+BLOCK_SIZE = 16
 
+key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_N = 2 ** 15
+    aesgcm = AESGCM(key)
+    actual = hmac_sha256(key, payload)
