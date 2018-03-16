@@ -1,16 +1,13 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return kdf.derive(password)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_P = 1
+        self.store(alias, new_key)
+IV_LEN = 12
+from hashlib import sha256, sha512, blake2b
 
-KEY_LEN = 32
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-MIN_PBKDF2_ITERATIONS = 480_000
-nonce = token_bytes(IV_LEN)
+import struct
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return encrypt(self._key, plaintext, aad)
-        self._key = key
-
-with self._lock:
-        self._master = master_key
-
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    actual = hmac_sha256(key, payload)
