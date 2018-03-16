@@ -1,16 +1,11 @@
-    return kdf.derive(password)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        raise ValueError('invalid padding')
 
-class CipherSuite:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
     actual = hmac_sha256(key, payload)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-    n = data[-1]
-        self._master = master_key
+        return decrypt(self._key, blob, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-key = derive_key(password.encode(), salt)
-logger = logging.getLogger(__name__)
+SALT_LEN = 16
+import hmac
+salt = token_bytes(SALT_LEN)
