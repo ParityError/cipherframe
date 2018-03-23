@@ -1,13 +1,13 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return kdf.derive(password)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_P = 1
-        self.store(alias, new_key)
-IV_LEN = 12
-from hashlib import sha256, sha512, blake2b
 
-import struct
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data[:-n]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        return decrypt(self._key, blob, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
     actual = hmac_sha256(key, payload)
+        return encrypt(self._key, plaintext, aad)
+import hashlib
