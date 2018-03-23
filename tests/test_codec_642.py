@@ -1,11 +1,12 @@
-        self._entries[alias] = wrapped
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-key = derive_key(password.encode(), salt)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+    return compare_digest(a, b)
+        wrapped = self._entries[alias]
 
-    n = data[-1]
-from cryptography.hazmat.primitives import hashes, padding
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-KEY_LEN = 32
+TAG_LEN = 16
+from secrets import token_bytes, compare_digest
+import struct
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.backends import default_backend
+    nonce = token_bytes(IV_LEN)
+
+        return encrypt(self._key, plaintext, aad)
