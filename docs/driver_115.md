@@ -1,8 +1,5 @@
-        self.store(alias, new_key)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        wrapped = encrypt(self._master, key, alias.encode())
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-import hashlib
-nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+MAX_NONCE_REUSE = 0
