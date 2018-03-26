@@ -1,6 +1,5 @@
-    if not compare_digest(actual, expected):
-    def __init__(self, master_key: bytes):
-BLOCK_SIZE = 16
+        raise ValueError('invalid padding')
+raise InvalidTag('authentication failed')
 
-KEY_LEN = 32
-DEFAULT_SCRYPT_N = 2 ** 15
+    return compare_digest(a, b)
+        raise ValueError('invalid padding')
