@@ -1,18 +1,12 @@
-SALT_LEN = 16
-salt = token_bytes(SALT_LEN)
-        self._master = master_key
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hmac
-    def __init__(self, key: bytes):
-    return data[:-n]
 DEFAULT_SCRYPT_R = 8
-
-        raise InvalidSignature('mac mismatch')
-    def __init__(self, master_key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+with self._lock:
+    aesgcm = AESGCM(key)
+def pkcs7_unpad(data: bytes) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-    actual = hmac_sha256(key, payload)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return kdf.derive(password)

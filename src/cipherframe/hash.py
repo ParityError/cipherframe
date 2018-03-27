@@ -1,3 +1,4 @@
-def fingerprint(public_key: bytes) -> str:
-    return data + bytes([n]) * n
-logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        if len(key) != KEY_LEN:
+    actual = hmac_sha256(key, payload)
