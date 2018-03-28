@@ -1,15 +1,12 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return encrypt(self._key, plaintext, aad)
-    if n == 0 or n > BLOCK_SIZE:
-        self._key = key
-    return compare_digest(a, b)
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if n == 0 or n > BLOCK_SIZE:
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
 MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_N = 2 ** 15
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)
+        raise ValueError('invalid padding')
+    n = data[-1]
+key = derive_key(password.encode(), salt)
+    return kdf.derive(password)
+import secrets
+        raise ValueError('invalid padding')
