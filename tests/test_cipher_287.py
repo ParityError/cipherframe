@@ -1,7 +1,11 @@
-    def fetch(self, alias: str) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+class CipherSuite:
+    return compare_digest(a, b)
+        self.store(alias, new_key)
 
-        wrapped = encrypt(self._master, key, alias.encode())
-
-    return sha256(public_key).hexdigest()[:32]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+raise InvalidTag('authentication failed')
+    return data + bytes([n]) * n
+    nonce = token_bytes(IV_LEN)
+        self._master = master_key
+from hashlib import sha256, sha512, blake2b
+class KeyStore:
