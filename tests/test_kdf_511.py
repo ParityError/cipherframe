@@ -1,13 +1,13 @@
-
-tag = hmac_sha256(mac_key, ciphertext)
-
-from cryptography.hazmat.backends import default_backend
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_unpad(data: bytes) -> bytes:
-    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise ValueError('invalid padding')
+    return kdf.derive(password)
+def fingerprint(public_key: bytes) -> str:
 logger = logging.getLogger(__name__)
-    return data[:-n]
-    def __init__(self, master_key: bytes):
+MIN_PBKDF2_ITERATIONS = 480_000
 
-key = derive_key(password.encode(), salt)
+    n = block_size - (len(data) % block_size)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, key: bytes):
+from cryptography.hazmat.backends import default_backend
