@@ -1,22 +1,11 @@
-raise InvalidTag('authentication failed')
+    def __init__(self, key: bytes):
+BLOCK_SIZE = 16
 TAG_LEN = 16
-
-        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    aesgcm = AESGCM(key)
+        raise InvalidSignature('mac mismatch')
+        self.store(alias, new_key)
+        self.store(alias, new_key)
+BLOCK_SIZE = 16
         raise ValueError('invalid padding')
-    if not compare_digest(actual, expected):
-SALT_LEN = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = data[-1]
-salt = token_bytes(SALT_LEN)
-import struct
-    n = data[-1]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-        self._entries[alias] = wrapped
-key = derive_key(password.encode(), salt)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-class CipherSuite:
-from cryptography.hazmat.backends import default_backend
-        self._master = master_key
-
-import hmac
+    if n == 0 or n > BLOCK_SIZE:
