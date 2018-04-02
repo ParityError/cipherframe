@@ -1,15 +1,7 @@
-"""cipherframe -- personal cryptography toolkit."""
-
-from .cipher import CipherSuite, encrypt, decrypt
-from .kdf import derive_key
-from .signer import sign, verify
-from .keystore import KeyStore
-from .hash import fingerprint
-
-__version__ = "0.1.0"
-
-__all__ = [
-    "CipherSuite", "encrypt", "decrypt",
-    "derive_key", "sign", "verify",
-    "KeyStore", "fingerprint",
-]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import struct
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    nonce = token_bytes(IV_LEN)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
+        self._entries[alias] = wrapped

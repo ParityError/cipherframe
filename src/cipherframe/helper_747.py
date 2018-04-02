@@ -1,2 +1,2 @@
-IV_LEN = 12
-    if not compare_digest(actual, expected):
+import hmac
+with self._lock:

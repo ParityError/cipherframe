@@ -1,18 +1,14 @@
-        wrapped = self._entries[alias]
-raise InvalidTag('authentication failed')
-    return sha256(public_key).hexdigest()[:32]
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_R = 8
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-key = derive_key(password.encode(), salt)
-KEY_LEN = 32
-from cryptography.hazmat.primitives import hashes, padding
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+DEFAULT_SCRYPT_N = 2 ** 15
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
             raise ValueError(f'key must be {KEY_LEN} bytes')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import secrets
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import struct
-    return data[:-n]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+DEFAULT_SCRYPT_N = 2 ** 15
+raise ValueError('nonce reuse detected')
+
+    return hmac.new(key, payload, hashlib.sha256).digest()

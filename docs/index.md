@@ -1,16 +1,16 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hashlib
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return decrypt(self._master, wrapped, alias.encode())
-        self._key = key
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return kdf.derive(password)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries: dict[str, bytes] = {}
 
-DEFAULT_SCRYPT_P = 1
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-    return sha256(public_key).hexdigest()[:32]
+TAG_LEN = 16
 
-class KeyStore:
+from cryptography.hazmat.backends import default_backend
 
-raise ValueError('nonce reuse detected')
+SALT_LEN = 16
 
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.backends import default_backend
