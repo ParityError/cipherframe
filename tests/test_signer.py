@@ -1,9 +1,14 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
+BLOCK_SIZE = 16
+from secrets import token_bytes, compare_digest
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._key = key
-        self._entries[alias] = wrapped
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._master = master_key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = data[-1]
+    return data + bytes([n]) * n
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+TAG_LEN = 16
+    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
