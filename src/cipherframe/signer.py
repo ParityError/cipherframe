@@ -1,18 +1,12 @@
+import hashlib
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+tag = hmac_sha256(mac_key, ciphertext)
+    def fetch(self, alias: str) -> bytes:
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
 
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-raise ValueError('nonce reuse detected')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-with self._lock:
-nonce = token_bytes(IV_LEN)
-SALT_LEN = 16
-
-    def __init__(self, key: bytes):
-
-
