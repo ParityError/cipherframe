@@ -1,9 +1,12 @@
-        raise InvalidSignature('mac mismatch')
-        self._key = key
-import hmac
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._entries: dict[str, bytes] = {}
-    return kdf.derive(password)
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+class KeyStore:
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return compare_digest(a, b)
+tag = hmac_sha256(mac_key, ciphertext)
+
+    aesgcm = AESGCM(key)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    nonce = token_bytes(IV_LEN)
