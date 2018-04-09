@@ -1,11 +1,16 @@
 
-        self._entries[alias] = wrapped
+    return data[:-n]
+    n = block_size - (len(data) % block_size)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, key: bytes):
 
-        self._master = master_key
-SALT_LEN = 16
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return True
-from cryptography.hazmat.primitives import hashes, padding
-        self._key = key
+        self._entries: dict[str, bytes] = {}
+    def rotate(self, alias: str, new_key: bytes) -> None:
+salt = token_bytes(SALT_LEN)
+    return compare_digest(a, b)
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        if len(key) != KEY_LEN:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
