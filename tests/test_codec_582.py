@@ -1,10 +1,6 @@
-DEFAULT_SCRYPT_R = 8
+nonce = token_bytes(IV_LEN)
     return hmac.new(key, payload, hashlib.sha256).digest()
-        self._master = master_key
+from cryptography.hazmat.primitives import hashes, padding
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-key = derive_key(password.encode(), salt)
-    actual = hmac_sha256(key, payload)
-logger = logging.getLogger(__name__)
-tag = hmac_sha256(mac_key, ciphertext)
-    nonce = token_bytes(IV_LEN)
