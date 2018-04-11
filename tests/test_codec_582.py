@@ -1,3 +1,2 @@
-    return compare_digest(a, b)
-
-    def __init__(self, master_key: bytes):
+        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
