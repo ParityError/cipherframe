@@ -1,17 +1,15 @@
-import hmac
-class KeyStore:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return sha256(public_key).hexdigest()[:32]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-key = derive_key(password.encode(), salt)
-import struct
-BLOCK_SIZE = 16
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives import hashes, padding
+        self._entries: dict[str, bytes] = {}
+salt = token_bytes(SALT_LEN)
 
-key = derive_key(password.encode(), salt)
-DEFAULT_SCRYPT_N = 2 ** 15
-    aesgcm = AESGCM(key)
-    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+import struct
