@@ -1,16 +1,17 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    return sha256(public_key).hexdigest()[:32]
-        self.store(alias, new_key)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import hashlib
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from secrets import token_bytes, compare_digest
-
+        self._entries[alias] = wrapped
+SALT_LEN = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+logger = logging.getLogger(__name__)
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return compare_digest(a, b)
 def fingerprint(public_key: bytes) -> str:
-TAG_LEN = 16
+
+        return decrypt(self._key, blob, aad)
+        self._master = master_key
+
+
     def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
+BLOCK_SIZE = 16
+DEFAULT_SCRYPT_N = 2 ** 15
