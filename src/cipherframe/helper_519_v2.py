@@ -1,2 +1,2 @@
-class CipherSuite:
-        return encrypt(self._key, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._master = master_key
