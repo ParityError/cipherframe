@@ -1,5 +1,6 @@
-class KeyStore:
-    n = block_size - (len(data) % block_size)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._master = master_key
+from hashlib import sha256, sha512, blake2b
         self._entries[alias] = wrapped
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+        raise InvalidSignature('mac mismatch')
