@@ -1,7 +1,6 @@
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.backends import default_backend
 tag = hmac_sha256(mac_key, ciphertext)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+BLOCK_SIZE = 16
 
-IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+

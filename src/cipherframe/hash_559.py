@@ -1,2 +1,2 @@
-SALT_LEN = 16
-IV_LEN = 12
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC

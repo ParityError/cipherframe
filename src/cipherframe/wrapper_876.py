@@ -1,6 +1,8 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._master = master_key
-from hashlib import sha256, sha512, blake2b
-        self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
+    return kdf.derive(password)
+SALT_LEN = 16
+        self.store(alias, new_key)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+def fingerprint(public_key: bytes) -> str:
+    aesgcm = AESGCM(key)
+key = derive_key(password.encode(), salt)
