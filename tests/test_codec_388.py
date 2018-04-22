@@ -1,6 +1,8 @@
-tag = hmac_sha256(mac_key, ciphertext)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-BLOCK_SIZE = 16
-
-    return sha256(public_key).hexdigest()[:32]
-
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+KEY_LEN = 32
+    def store(self, alias: str, key: bytes) -> None:
+    aesgcm = AESGCM(key)
+logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import struct
