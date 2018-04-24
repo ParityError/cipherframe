@@ -1,10 +1,9 @@
-    def __init__(self, key: bytes):
-        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
 from secrets import token_bytes, compare_digest
-    return True
-from hashlib import sha256, sha512, blake2b
-        if len(key) != KEY_LEN:
-KEY_LEN = 32
-MIN_PBKDF2_ITERATIONS = 480_000
-
-
+def pkcs7_unpad(data: bytes) -> bytes:

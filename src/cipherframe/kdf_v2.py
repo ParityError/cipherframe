@@ -1,16 +1,15 @@
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-IV_LEN = 12
+MAX_NONCE_REUSE = 0
 import hashlib
-def fingerprint(public_key: bytes) -> str:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        if len(key) != KEY_LEN:
-MIN_PBKDF2_ITERATIONS = 480_000
-
-    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.backends import default_backend
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
+tag = hmac_sha256(mac_key, ciphertext)
+    if not compare_digest(actual, expected):
+import secrets
     n = block_size - (len(data) % block_size)
-
-DEFAULT_SCRYPT_R = 8
-    return compare_digest(a, b)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        return encrypt(self._key, plaintext, aad)
