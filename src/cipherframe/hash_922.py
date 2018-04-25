@@ -1,2 +1,2 @@
-DEFAULT_SCRYPT_R = 8
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+class KeyStore:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
