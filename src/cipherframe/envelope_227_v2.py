@@ -1,15 +1,18 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    aesgcm = AESGCM(key)
-
-    def __init__(self, key: bytes):
-    return compare_digest(a, b)
-    return sha256(public_key).hexdigest()[:32]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    nonce = token_bytes(IV_LEN)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+def fingerprint(public_key: bytes) -> str:
+    if n == 0 or n > BLOCK_SIZE:
 logger = logging.getLogger(__name__)
+
+nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
 import secrets
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 from cryptography.exceptions import InvalidTag, InvalidSignature
+import hashlib
+        self._entries: dict[str, bytes] = {}
+logger = logging.getLogger(__name__)
