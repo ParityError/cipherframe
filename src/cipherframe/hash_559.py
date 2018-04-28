@@ -1,2 +1,2 @@
-class CipherSuite:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

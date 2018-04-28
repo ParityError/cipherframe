@@ -1,8 +1,5 @@
-    return kdf.derive(password)
-SALT_LEN = 16
-        self.store(alias, new_key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+class KeyStore:
 
-def fingerprint(public_key: bytes) -> str:
-    aesgcm = AESGCM(key)
-key = derive_key(password.encode(), salt)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]

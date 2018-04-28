@@ -1,25 +1,10 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    return kdf.derive(password)
-from cryptography.hazmat.backends import default_backend
-import secrets
-DEFAULT_SCRYPT_N = 2 ** 15
-    return compare_digest(a, b)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-logger = logging.getLogger(__name__)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
 
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-import secrets
-class KeyStore:
-raise InvalidTag('authentication failed')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return sha256(public_key).hexdigest()[:32]
+        self._master = master_key
+import struct
+BLOCK_SIZE = 16
+        wrapped = self._entries[alias]
+MAX_NONCE_REUSE = 0
+tag = hmac_sha256(mac_key, ciphertext)
