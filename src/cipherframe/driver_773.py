@@ -1,15 +1,12 @@
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives import hashes, padding
-        self._entries: dict[str, bytes] = {}
-salt = token_bytes(SALT_LEN)
+    return kdf.derive(password)
+        wrapped = encrypt(self._master, key, alias.encode())
+nonce = token_bytes(IV_LEN)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import hashlib
+        return decrypt(self._key, blob, aad)
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self.store(alias, new_key)
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
 
-import struct
