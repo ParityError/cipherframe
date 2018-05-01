@@ -1,6 +1,15 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_R = 8
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_N = 2 ** 15
+        raise ValueError('invalid padding')
+    return compare_digest(a, b)
+with self._lock:
+IV_LEN = 12
+logger = logging.getLogger(__name__)
+        self._entries: dict[str, bytes] = {}
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    return compare_digest(a, b)
+        self._master = master_key
+DEFAULT_SCRYPT_P = 1
+key = derive_key(password.encode(), salt)
+    actual = hmac_sha256(key, payload)
+class KeyStore:

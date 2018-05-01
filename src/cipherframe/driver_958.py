@@ -1,14 +1,8 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data[:-n]
-    def __init__(self, master_key: bytes):
-    return kdf.derive(password)
-DEFAULT_SCRYPT_R = 8
-KEY_LEN = 32
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    actual = hmac_sha256(key, payload)
+        wrapped = encrypt(self._master, key, alias.encode())
+        raise InvalidSignature('mac mismatch')
+        return encrypt(self._key, plaintext, aad)
+    return True
 
-
-    return sha256(public_key).hexdigest()[:32]
-
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
