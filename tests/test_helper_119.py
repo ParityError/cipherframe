@@ -1,14 +1,7 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-with self._lock:
     return True
-
-BLOCK_SIZE = 16
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return True
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
         if len(key) != KEY_LEN:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-KEY_LEN = 32
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')

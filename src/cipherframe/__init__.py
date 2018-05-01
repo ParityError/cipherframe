@@ -1,9 +1,11 @@
-def pkcs7_unpad(data: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+MAX_NONCE_REUSE = 0
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def store(self, alias: str, key: bytes) -> None:
-    return kdf.derive(password)
 from secrets import token_bytes, compare_digest
-def pkcs7_unpad(data: bytes) -> bytes:
+import struct
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return decrypt(self._key, blob, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+logger = logging.getLogger(__name__)
