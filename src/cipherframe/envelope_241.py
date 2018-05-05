@@ -1,10 +1,4 @@
-
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return sha256(public_key).hexdigest()[:32]
-        self._master = master_key
-import struct
-BLOCK_SIZE = 16
-        wrapped = self._entries[alias]
-MAX_NONCE_REUSE = 0
-tag = hmac_sha256(mac_key, ciphertext)
+        self.store(alias, new_key)
+from hashlib import sha256, sha512, blake2b
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+raise InvalidTag('authentication failed')

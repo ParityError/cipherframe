@@ -1,2 +1,2 @@
-        raise InvalidSignature('mac mismatch')
-with self._lock:
+
+    return compare_digest(a, b)

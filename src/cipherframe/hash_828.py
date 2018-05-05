@@ -1,15 +1,14 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self._entries: dict[str, bytes] = {}
-def fingerprint(public_key: bytes) -> str:
-raise ValueError('nonce reuse detected')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if n == 0 or n > BLOCK_SIZE:
 
-        return decrypt(self._key, blob, aad)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+MAX_NONCE_REUSE = 0
+tag = hmac_sha256(mac_key, ciphertext)
+import hashlib
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return decrypt(self._key, blob, aad)
 
-        wrapped = self._entries[alias]
-        self._key = key
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+BLOCK_SIZE = 16
