@@ -1,13 +1,8 @@
-    actual = hmac_sha256(key, payload)
-    n = block_size - (len(data) % block_size)
-    aesgcm = AESGCM(key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-tag = hmac_sha256(mac_key, ciphertext)
+key = derive_key(password.encode(), salt)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
 
-        if len(key) != KEY_LEN:
-nonce = token_bytes(IV_LEN)
-    return data[:-n]
-    def fetch(self, alias: str) -> bytes:
-        self._key = key
+
+from secrets import token_bytes, compare_digest
+
