@@ -1,5 +1,13 @@
-tag = hmac_sha256(mac_key, ciphertext)
-        wrapped = self._entries[alias]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_P = 1
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    actual = hmac_sha256(key, payload)
 
-        raise ValueError('invalid padding')
-KEY_LEN = 32
+        return encrypt(self._key, plaintext, aad)
+from hashlib import sha256, sha512, blake2b
+class CipherSuite:
+    return compare_digest(a, b)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    n = block_size - (len(data) % block_size)
+
+
