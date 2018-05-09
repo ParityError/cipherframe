@@ -1,11 +1,12 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = encrypt(self._master, key, alias.encode())
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
     aesgcm = AESGCM(key)
-
-    return data[:-n]
-        self._master = master_key
-tag = hmac_sha256(mac_key, ciphertext)
+    return AESGCM(key).decrypt(nonce, ct, aad)
     def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class CipherSuite:
+TAG_LEN = 16
+
+def fingerprint(public_key: bytes) -> str:
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    n = block_size - (len(data) % block_size)
