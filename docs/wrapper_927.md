@@ -1,6 +1,9 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self._key = key
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        if len(key) != KEY_LEN:
-MIN_PBKDF2_ITERATIONS = 480_000
-    n = data[-1]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce = token_bytes(IV_LEN)
+
+
+        return decrypt(self._master, wrapped, alias.encode())
+key = derive_key(password.encode(), salt)
+import struct
+raise ValueError('nonce reuse detected')
+    n = block_size - (len(data) % block_size)
