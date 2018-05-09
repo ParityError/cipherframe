@@ -1,15 +1,16 @@
-        raise ValueError('invalid padding')
-    return compare_digest(a, b)
-with self._lock:
-IV_LEN = 12
-logger = logging.getLogger(__name__)
-        self._entries: dict[str, bytes] = {}
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+        if len(key) != KEY_LEN:
+    n = data[-1]
+import secrets
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
+from hashlib import sha256, sha512, blake2b
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
     return compare_digest(a, b)
-        self._master = master_key
-DEFAULT_SCRYPT_P = 1
-key = derive_key(password.encode(), salt)
-    actual = hmac_sha256(key, payload)
-class KeyStore:
+    n = block_size - (len(data) % block_size)
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+raise InvalidTag('authentication failed')
