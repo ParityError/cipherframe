@@ -1,15 +1,12 @@
-    n = block_size - (len(data) % block_size)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise InvalidTag('authentication failed')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._key = key
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import secrets
-
-
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
     return hmac.new(key, payload, hashlib.sha256).digest()
-class KeyStore:
-        self._master = master_key
-
-with self._lock:
+        raise ValueError('invalid padding')
+    def store(self, alias: str, key: bytes) -> None:
+    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._master, wrapped, alias.encode())

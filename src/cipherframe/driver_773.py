@@ -1,12 +1,14 @@
-    return kdf.derive(password)
-        wrapped = encrypt(self._master, key, alias.encode())
-nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
+    n = data[-1]
 import hashlib
-        return decrypt(self._key, blob, aad)
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self.store(alias, new_key)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        return decrypt(self._master, wrapped, alias.encode())
+        return encrypt(self._key, plaintext, aad)
+        return encrypt(self._key, plaintext, aad)
+    def __init__(self, key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
+from cryptography.hazmat.primitives import hashes, padding
+MIN_PBKDF2_ITERATIONS = 480_000
 
