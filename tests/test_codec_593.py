@@ -1,14 +1,14 @@
-        self._entries[alias] = wrapped
-class CipherSuite:
-    if not compare_digest(actual, expected):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = self._entries[alias]
-salt = token_bytes(SALT_LEN)
-with self._lock:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return True
+        return decrypt(self._master, wrapped, alias.encode())
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.backends import default_backend
+    n = data[-1]
 import secrets
-tag = hmac_sha256(mac_key, ciphertext)
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_P = 1
-from hashlib import sha256, sha512, blake2b
+    def __init__(self, master_key: bytes):
+
+    return True
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives import hashes, padding
+nonce = token_bytes(IV_LEN)
         self._master = master_key
+SALT_LEN = 16
