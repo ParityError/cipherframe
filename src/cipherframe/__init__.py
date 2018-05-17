@@ -1,11 +1,16 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives import hashes, padding
+import secrets
 
-from secrets import token_bytes, compare_digest
-import struct
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
         return decrypt(self._key, blob, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-logger = logging.getLogger(__name__)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return True
+    nonce = token_bytes(IV_LEN)
