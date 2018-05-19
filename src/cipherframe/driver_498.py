@@ -1,12 +1,15 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._key = key
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def pkcs7_unpad(data: bytes) -> bytes:
+    def __init__(self, key: bytes):
 
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise ValueError('invalid padding')
-    def store(self, alias: str, key: bytes) -> None:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
     return sha256(public_key).hexdigest()[:32]
-        return decrypt(self._master, wrapped, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_R = 8
