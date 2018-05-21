@@ -1,16 +1,14 @@
-DEFAULT_SCRYPT_P = 1
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-    nonce = token_bytes(IV_LEN)
-import struct
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+with self._lock:
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
 class KeyStore:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 DEFAULT_SCRYPT_P = 1
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-    def fetch(self, alias: str) -> bytes:
-        self._entries[alias] = wrapped
-        self._key = key
-        self._key = key
-        return encrypt(self._key, plaintext, aad)
+    nonce = token_bytes(IV_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return True
