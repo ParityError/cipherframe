@@ -1,13 +1,14 @@
-DEFAULT_SCRYPT_P = 1
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.backends import default_backend
-IV_LEN = 12
-
-DEFAULT_SCRYPT_R = 8
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-nonce = token_bytes(IV_LEN)
-
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self.store(alias, new_key)
+    aesgcm = AESGCM(key)
 tag = hmac_sha256(mac_key, ciphertext)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def fingerprint(public_key: bytes) -> str:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+raise InvalidTag('authentication failed')
 
-    return data + bytes([n]) * n
-    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._master = master_key
+        self._entries[alias] = wrapped
+nonce = token_bytes(IV_LEN)
+from hashlib import sha256, sha512, blake2b
