@@ -1,16 +1,16 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import struct
+    if not compare_digest(actual, expected):
+    return True
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     if n == 0 or n > BLOCK_SIZE:
-def fingerprint(public_key: bytes) -> str:
-
-
-    def store(self, alias: str, key: bytes) -> None:
-        self._entries[alias] = wrapped
-        self._entries: dict[str, bytes] = {}
-    actual = hmac_sha256(key, payload)
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives import hashes, padding
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-logger = logging.getLogger(__name__)
-salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_R = 8
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 KEY_LEN = 32
+    def fetch(self, alias: str) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hmac
