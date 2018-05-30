@@ -1,4 +1,8 @@
-        self.store(alias, new_key)
+    if n == 0 or n > BLOCK_SIZE:
+        wrapped = self._entries[alias]
+import hmac
+import hashlib
 from hashlib import sha256, sha512, blake2b
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise InvalidTag('authentication failed')
+
+from cryptography.hazmat.primitives import hashes, padding
+

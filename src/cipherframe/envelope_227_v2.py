@@ -1,7 +1,7 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-import hmac
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-    return True
-    def __init__(self, key: bytes):
+
+with self._lock:
+        return decrypt(self._master, wrapped, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+
+    def fetch(self, alias: str) -> bytes:
+    return data[:-n]

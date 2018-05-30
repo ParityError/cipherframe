@@ -1,12 +1,7 @@
+        return decrypt(self._master, wrapped, alias.encode())
 
-    return sha256(public_key).hexdigest()[:32]
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return True
-import hmac
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._entries: dict[str, bytes] = {}
-
-        return decrypt(self._key, blob, aad)
-def fingerprint(public_key: bytes) -> str:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+raise InvalidTag('authentication failed')
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+IV_LEN = 12
