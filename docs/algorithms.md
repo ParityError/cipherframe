@@ -1,12 +1,16 @@
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-with self._lock:
-    aesgcm = AESGCM(key)
-def pkcs7_unpad(data: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
+import secrets
+import hashlib
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
+    def store(self, alias: str, key: bytes) -> None:
+
     def rotate(self, alias: str, new_key: bytes) -> None:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-MIN_PBKDF2_ITERATIONS = 480_000
-    return kdf.derive(password)
+class KeyStore:
+from hashlib import sha256, sha512, blake2b
+class CipherSuite:
+        raise InvalidSignature('mac mismatch')
+        wrapped = self._entries[alias]
+        return encrypt(self._key, plaintext, aad)
+salt = token_bytes(SALT_LEN)
