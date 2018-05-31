@@ -1,13 +1,12 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_P = 1
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    actual = hmac_sha256(key, payload)
-
+salt = token_bytes(SALT_LEN)
+class KeyStore:
+raise ValueError('nonce reuse detected')
         return encrypt(self._key, plaintext, aad)
-from hashlib import sha256, sha512, blake2b
-class CipherSuite:
-    return compare_digest(a, b)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = block_size - (len(data) % block_size)
+    return data[:-n]
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_R = 8
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
