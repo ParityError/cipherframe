@@ -1,19 +1,14 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.backends import default_backend
-        raise InvalidSignature('mac mismatch')
-
     return hmac.new(key, payload, hashlib.sha256).digest()
-tag = hmac_sha256(mac_key, ciphertext)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-
+class CipherSuite:
 DEFAULT_SCRYPT_P = 1
-        wrapped = self._entries[alias]
+        raise ValueError('invalid padding')
+        if len(key) != KEY_LEN:
+key = derive_key(password.encode(), salt)
+    return sha256(public_key).hexdigest()[:32]
 
+def pkcs7_unpad(data: bytes) -> bytes:
 
-SALT_LEN = 16
-    actual = hmac_sha256(key, payload)
-        wrapped = encrypt(self._master, key, alias.encode())
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.backends import default_backend
+
+import struct
+        raise InvalidSignature('mac mismatch')

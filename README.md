@@ -1,6 +1,10 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    n = data[-1]
+    return data[:-n]
+    return compare_digest(a, b)
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self.store(alias, new_key)
+
+from cryptography.hazmat.backends import default_backend
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import struct

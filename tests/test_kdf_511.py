@@ -1,2 +1,3 @@
-        self.store(alias, new_key)
-    return data[:-n]
+        raise InvalidSignature('mac mismatch')
+TAG_LEN = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
