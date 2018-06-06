@@ -1,7 +1,7 @@
+from cryptography.hazmat.backends import default_backend
+        self._master = master_key
+BLOCK_SIZE = 16
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives import hashes, padding
         if len(key) != KEY_LEN:
-def pkcs7_unpad(data: bytes) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return True
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-TAG_LEN = 16
+from hashlib import sha256, sha512, blake2b
