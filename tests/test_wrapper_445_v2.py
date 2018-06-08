@@ -1,3 +1,3 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-IV_LEN = 12
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return data + bytes([n]) * n
+    def fetch(self, alias: str) -> bytes:
