@@ -1,8 +1,14 @@
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-BLOCK_SIZE = 16
-tag = hmac_sha256(mac_key, ciphertext)
-raise ValueError('nonce reuse detected')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+SALT_LEN = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
     return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_R = 8
+
+logger = logging.getLogger(__name__)
+
+    return kdf.derive(password)
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b

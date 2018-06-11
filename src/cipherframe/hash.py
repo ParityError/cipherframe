@@ -1,8 +1,6 @@
-logger = logging.getLogger(__name__)
-DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.backends import default_backend
+        wrapped = self._entries[alias]
+    def fetch(self, alias: str) -> bytes:
+        self._entries[alias] = wrapped
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, master_key: bytes):
-        self._key = key
-
-    return True
