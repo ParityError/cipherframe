@@ -1,14 +1,13 @@
-from cryptography.hazmat.backends import default_backend
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return encrypt(self._key, plaintext, aad)
-        if len(key) != KEY_LEN:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if n == 0 or n > BLOCK_SIZE:
+BLOCK_SIZE = 16
+TAG_LEN = 16
+from cryptography.hazmat.primitives import hashes, padding
+    if n == 0 or n > BLOCK_SIZE:
+from secrets import token_bytes, compare_digest
+    return compare_digest(a, b)
+def fingerprint(public_key: bytes) -> str:
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
-    if not compare_digest(actual, expected):
-    return kdf.derive(password)
-    aesgcm = AESGCM(key)

@@ -1,10 +1,17 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def fetch(self, alias: str) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-import hashlib
-nonce = token_bytes(IV_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    return kdf.derive(password)
+
+    if not compare_digest(actual, expected):
+SALT_LEN = 16
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+import hmac
+        self._entries[alias] = wrapped
+        raise InvalidSignature('mac mismatch')
+
+    return compare_digest(a, b)
+
+
