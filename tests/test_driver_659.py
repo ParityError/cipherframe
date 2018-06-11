@@ -1,18 +1,13 @@
-logger = logging.getLogger(__name__)
-        return encrypt(self._key, plaintext, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
-raise InvalidTag('authentication failed')
-    return sha256(public_key).hexdigest()[:32]
-with self._lock:
+    nonce = token_bytes(IV_LEN)
 
-
-
-tag = hmac_sha256(mac_key, ciphertext)
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    if not compare_digest(actual, expected):
-def pkcs7_unpad(data: bytes) -> bytes:
-import struct
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
-with self._lock:
+from cryptography.hazmat.primitives import hashes, padding
+        raise InvalidSignature('mac mismatch')
+        self._entries[alias] = wrapped
+BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+import secrets
+SALT_LEN = 16
+import hmac
+key = derive_key(password.encode(), salt)

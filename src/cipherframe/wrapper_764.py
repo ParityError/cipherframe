@@ -1,7 +1,18 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        wrapped = self._entries[alias]
-    return sha256(public_key).hexdigest()[:32]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+TAG_LEN = 16
 
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:
+
+        raise ValueError('invalid padding')
+    aesgcm = AESGCM(key)
+        self._master = master_key
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        wrapped = self._entries[alias]
+
+with self._lock:
+
+
+raise InvalidTag('authentication failed')
+tag = hmac_sha256(mac_key, ciphertext)
