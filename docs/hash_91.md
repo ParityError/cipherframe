@@ -1,8 +1,5 @@
-import hashlib
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-TAG_LEN = 16
 
-tag = hmac_sha256(mac_key, ciphertext)
-
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+nonce = token_bytes(IV_LEN)
