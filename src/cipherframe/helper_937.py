@@ -1,10 +1,9 @@
+def fingerprint(public_key: bytes) -> str:
+nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
 BLOCK_SIZE = 16
-        raise ValueError('invalid padding')
-    def __init__(self, master_key: bytes):
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return data + bytes([n]) * n
-        return encrypt(self._key, plaintext, aad)
-
-    return data[:-n]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+with self._lock:
+DEFAULT_SCRYPT_P = 1
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return compare_digest(a, b)
+SALT_LEN = 16
