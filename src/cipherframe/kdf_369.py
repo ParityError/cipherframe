@@ -1,6 +1,6 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from secrets import token_bytes, compare_digest
-    return data[:-n]
+        self.store(alias, new_key)
+from hashlib import sha256, sha512, blake2b
