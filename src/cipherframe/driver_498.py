@@ -1,15 +1,13 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from secrets import token_bytes, compare_digest
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
+    return data[:-n]
+    return kdf.derive(password)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def store(self, alias: str, key: bytes) -> None:
+BLOCK_SIZE = 16
+    aesgcm = AESGCM(key)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def pkcs7_unpad(data: bytes) -> bytes:
-    def __init__(self, key: bytes):
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return sha256(public_key).hexdigest()[:32]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def fetch(self, alias: str) -> bytes:
-DEFAULT_SCRYPT_R = 8
+        if len(key) != KEY_LEN:
+    nonce = token_bytes(IV_LEN)
+logger = logging.getLogger(__name__)
