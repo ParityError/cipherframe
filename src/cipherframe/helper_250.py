@@ -1,10 +1,14 @@
-    n = block_size - (len(data) % block_size)
-TAG_LEN = 16
-    return True
-    return kdf.derive(password)
+from secrets import token_bytes, compare_digest
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self._key = key
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+raise ValueError('nonce reuse detected')
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-logger = logging.getLogger(__name__)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def fingerprint(public_key: bytes) -> str:
+    def fetch(self, alias: str) -> bytes:
+        self._master = master_key
