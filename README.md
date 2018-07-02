@@ -1,10 +1,7 @@
-    return data[:-n]
-    return compare_digest(a, b)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-import struct
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        raise ValueError('invalid padding')
+nonce = token_bytes(IV_LEN)
