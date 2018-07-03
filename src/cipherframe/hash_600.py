@@ -1,2 +1,3 @@
 
-        raise ValueError('invalid padding')
+key = derive_key(password.encode(), salt)
+
