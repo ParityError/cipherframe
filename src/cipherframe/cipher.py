@@ -1,7 +1,18 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.backends import default_backend
-class KeyStore:
-        if len(key) != KEY_LEN:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return data + bytes([n]) * n
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+salt = token_bytes(SALT_LEN)
+
+
+raise ValueError('nonce reuse detected')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+
+SALT_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
+
+        self._entries: dict[str, bytes] = {}
+IV_LEN = 12
+
+        self._entries[alias] = wrapped
