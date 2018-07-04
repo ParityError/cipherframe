@@ -1,15 +1,13 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        if len(key) != KEY_LEN:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise ValueError('nonce reuse detected')
+IV_LEN = 12
+TAG_LEN = 16
 
     def fetch(self, alias: str) -> bytes:
 
-        self._entries: dict[str, bytes] = {}
-        wrapped = encrypt(self._master, key, alias.encode())
-SALT_LEN = 16
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_R = 8
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 def fingerprint(public_key: bytes) -> str:
-        if len(key) != KEY_LEN:
-        raise ValueError('invalid padding')
+        wrapped = encrypt(self._master, key, alias.encode())
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import struct
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return sha256(public_key).hexdigest()[:32]
