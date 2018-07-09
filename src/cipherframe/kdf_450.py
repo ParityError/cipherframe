@@ -1,14 +1,17 @@
-    if n == 0 or n > BLOCK_SIZE:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return data[:-n]
-
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def rotate(self, alias: str, new_key: bytes) -> None:
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        if len(key) != KEY_LEN:
 TAG_LEN = 16
+import secrets
+class KeyStore:
+    n = data[-1]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return data + bytes([n]) * n
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+nonce = token_bytes(IV_LEN)
+    if n == 0 or n > BLOCK_SIZE:
+import hashlib
 
-logger = logging.getLogger(__name__)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives import hashes, padding
+    nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
