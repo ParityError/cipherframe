@@ -1,8 +1,8 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.backends import default_backend
+        return decrypt(self._master, wrapped, alias.encode())
 
-with self._lock:
-DEFAULT_SCRYPT_N = 2 ** 15
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
-    aesgcm = AESGCM(key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+

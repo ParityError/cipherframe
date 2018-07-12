@@ -1,6 +1,4 @@
-import hashlib
-        self._key = key
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._master, wrapped, alias.encode())
-import secrets
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+salt = token_bytes(SALT_LEN)
