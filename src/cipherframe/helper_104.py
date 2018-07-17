@@ -1,7 +1,2 @@
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import struct
-
-
-        wrapped = self._entries[alias]
+    def __init__(self, master_key: bytes):
+        self._master = master_key
