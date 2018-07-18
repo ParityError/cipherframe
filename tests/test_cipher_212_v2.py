@@ -1,6 +1,10 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        return decrypt(self._key, blob, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from secrets import token_bytes, compare_digest
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+salt = token_bytes(SALT_LEN)
+raise ValueError('nonce reuse detected')
+        if len(key) != KEY_LEN:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return sha256(public_key).hexdigest()[:32]
+KEY_LEN = 32
+BLOCK_SIZE = 16
+IV_LEN = 12
