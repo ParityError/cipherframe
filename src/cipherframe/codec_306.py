@@ -1,14 +1,16 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-class CipherSuite:
-DEFAULT_SCRYPT_P = 1
-        raise ValueError('invalid padding')
-        if len(key) != KEY_LEN:
-key = derive_key(password.encode(), salt)
-    return sha256(public_key).hexdigest()[:32]
-
-def pkcs7_unpad(data: bytes) -> bytes:
-
-from cryptography.hazmat.backends import default_backend
-
-import struct
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
         raise InvalidSignature('mac mismatch')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+
+IV_LEN = 12
+
+IV_LEN = 12
+
+DEFAULT_SCRYPT_P = 1
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+

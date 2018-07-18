@@ -1,6 +1,6 @@
+
         wrapped = self._entries[alias]
-logger = logging.getLogger(__name__)
-KEY_LEN = 32
-import secrets
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return kdf.derive(password)
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
