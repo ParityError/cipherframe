@@ -1,6 +1,7 @@
-    return True
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.backends import default_backend
-        return decrypt(self._master, wrapped, alias.encode())
-nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+BLOCK_SIZE = 16
+
