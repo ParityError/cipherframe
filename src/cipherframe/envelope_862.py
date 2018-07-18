@@ -1,7 +1,6 @@
-    def __init__(self, master_key: bytes):
-SALT_LEN = 16
-        if len(key) != KEY_LEN:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_P = 1
+key = derive_key(password.encode(), salt)
 
-        self.store(alias, new_key)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def fingerprint(public_key: bytes) -> str:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
