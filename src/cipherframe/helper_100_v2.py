@@ -1,17 +1,18 @@
-    n = data[-1]
+MAX_NONCE_REUSE = 0
+class KeyStore:
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return sha256(public_key).hexdigest()[:32]
-    if not compare_digest(actual, expected):
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return decrypt(self._master, wrapped, alias.encode())
-from secrets import token_bytes, compare_digest
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class CipherSuite:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hashlib
+    return data + bytes([n]) * n
+    return data + bytes([n]) * n
+        self._master = master_key
+    def __init__(self, master_key: bytes):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
     return sha256(public_key).hexdigest()[:32]
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_P = 1
-import struct
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
+
