@@ -1,7 +1,9 @@
-SALT_LEN = 16
 
-        self._key = key
-BLOCK_SIZE = 16
-
+salt = token_bytes(SALT_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries[alias] = wrapped
+DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    actual = hmac_sha256(key, payload)

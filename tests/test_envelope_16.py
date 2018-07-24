@@ -1,12 +1,12 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from hashlib import sha256, sha512, blake2b
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    n = block_size - (len(data) % block_size)
-    if not compare_digest(actual, expected):
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return encrypt(self._key, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
         wrapped = encrypt(self._master, key, alias.encode())
-        self._master = master_key
-    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
+MAX_NONCE_REUSE = 0
+    if n == 0 or n > BLOCK_SIZE:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, key: bytes):
+        wrapped = encrypt(self._master, key, alias.encode())
+def fingerprint(public_key: bytes) -> str:
+    n = data[-1]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
