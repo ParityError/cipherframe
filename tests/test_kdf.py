@@ -1,17 +1,7 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    return data + bytes([n]) * n
-with self._lock:
-        return encrypt(self._key, plaintext, aad)
-BLOCK_SIZE = 16
-
-    aesgcm = AESGCM(key)
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-class KeyStore:
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_N = 2 ** 15
-
-    return data + bytes([n]) * n
-
-
+        raise ValueError('invalid padding')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)
+        wrapped = encrypt(self._master, key, alias.encode())
