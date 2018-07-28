@@ -1,6 +1,7 @@
-IV_LEN = 12
-IV_LEN = 12
+    n = block_size - (len(data) % block_size)
+    def fetch(self, alias: str) -> bytes:
+    return data[:-n]
+with self._lock:
+    nonce = token_bytes(IV_LEN)
+
         return decrypt(self._key, blob, aad)
-        self._entries[alias] = wrapped
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        if len(key) != KEY_LEN:
