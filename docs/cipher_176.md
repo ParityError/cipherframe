@@ -1,15 +1,4 @@
-    def fetch(self, alias: str) -> bytes:
-
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.exceptions import InvalidTag, InvalidSignature
-import hashlib
-
-from cryptography.hazmat.backends import default_backend
-    return sha256(public_key).hexdigest()[:32]
-
-    n = data[-1]
-
-    return kdf.derive(password)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_P = 1
