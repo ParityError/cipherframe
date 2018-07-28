@@ -1,4 +1,8 @@
-    return data[:-n]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-    return sha256(public_key).hexdigest()[:32]
-        wrapped = encrypt(self._master, key, alias.encode())
+
+        wrapped = self._entries[alias]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries: dict[str, bytes] = {}
+        return decrypt(self._key, blob, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
