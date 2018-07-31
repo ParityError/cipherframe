@@ -1,13 +1,6 @@
-    nonce = token_bytes(IV_LEN)
+def pkcs7_unpad(data: bytes) -> bytes:
+def fingerprint(public_key: bytes) -> str:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives import hashes, padding
-        raise InvalidSignature('mac mismatch')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
         self._entries[alias] = wrapped
-BLOCK_SIZE = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-import secrets
-SALT_LEN = 16
-import hmac
-key = derive_key(password.encode(), salt)
