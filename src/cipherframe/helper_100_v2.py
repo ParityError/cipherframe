@@ -1,18 +1,15 @@
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries[alias] = wrapped
+    return data[:-n]
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+key = derive_key(password.encode(), salt)
 MAX_NONCE_REUSE = 0
-class KeyStore:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return data + bytes([n]) * n
-    return data + bytes([n]) * n
-        self._master = master_key
-    def __init__(self, master_key: bytes):
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-def pkcs7_unpad(data: bytes) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-    return kdf.derive(password)
-
+DEFAULT_SCRYPT_P = 1
+    n = data[-1]
+        raise ValueError('invalid padding')
+        self._key = key
+        wrapped = self._entries[alias]
