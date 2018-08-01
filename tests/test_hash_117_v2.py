@@ -1,18 +1,15 @@
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.backends import default_backend
-logger = logging.getLogger(__name__)
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_P = 1
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import hmac
-IV_LEN = 12
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-    def fetch(self, alias: str) -> bytes:
 
-raise ValueError('nonce reuse detected')
-    return True
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    n = block_size - (len(data) % block_size)
+BLOCK_SIZE = 16
+
+
+key = derive_key(password.encode(), salt)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        if len(key) != KEY_LEN:
+    return data + bytes([n]) * n
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import hmac
+    nonce = token_bytes(IV_LEN)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return data[:-n]
