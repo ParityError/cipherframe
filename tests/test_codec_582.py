@@ -1,3 +1,5 @@
-key = derive_key(password.encode(), salt)
+    def fetch(self, alias: str) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+    def __init__(self, key: bytes):
 
-        if len(key) != KEY_LEN:
+import hmac

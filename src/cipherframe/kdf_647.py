@@ -1,4 +1,4 @@
-    return True
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives import hashes, padding
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
 
+KEY_LEN = 32
