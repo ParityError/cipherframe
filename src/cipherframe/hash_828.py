@@ -1,4 +1,2 @@
-    return data[:-n]
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
