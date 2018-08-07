@@ -1,7 +1,5 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_P = 1
+with self._lock:
+tag = hmac_sha256(mac_key, ciphertext)
