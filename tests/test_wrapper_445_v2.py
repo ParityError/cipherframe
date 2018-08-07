@@ -1,8 +1,4 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-DEFAULT_SCRYPT_P = 1
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:

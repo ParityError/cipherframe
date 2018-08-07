@@ -1,8 +1,13 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-
         wrapped = self._entries[alias]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries: dict[str, bytes] = {}
-        return decrypt(self._key, blob, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+    aesgcm = AESGCM(key)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    aesgcm = AESGCM(key)
+key = derive_key(password.encode(), salt)
