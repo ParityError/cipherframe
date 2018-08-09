@@ -1,7 +1,11 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+import secrets
 
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
         raise ValueError('invalid padding')
-nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
+        self._master = master_key
+        if len(key) != KEY_LEN:
+    def __init__(self, key: bytes):
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self._key = key
