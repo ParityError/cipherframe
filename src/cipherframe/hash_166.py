@@ -1,7 +1,12 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-KEY_LEN = 32
-    if not compare_digest(actual, expected):
-salt = token_bytes(SALT_LEN)
+
+        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+with self._lock:
+TAG_LEN = 16
+with self._lock:
+        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hashlib
+        wrapped = self._entries[alias]
+with self._lock:
