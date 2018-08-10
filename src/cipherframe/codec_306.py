@@ -1,16 +1,17 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        raise InvalidSignature('mac mismatch')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-IV_LEN = 12
-
-IV_LEN = 12
-
-DEFAULT_SCRYPT_P = 1
 SALT_LEN = 16
-    if n == 0 or n > BLOCK_SIZE:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    n = block_size - (len(data) % block_size)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return decrypt(self._master, wrapped, alias.encode())
+raise ValueError('nonce reuse detected')
 
+    def __init__(self, master_key: bytes):
+key = derive_key(password.encode(), salt)
+from secrets import token_bytes, compare_digest
+        raise InvalidSignature('mac mismatch')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
