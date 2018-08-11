@@ -1,8 +1,12 @@
+from cryptography.hazmat.primitives import hashes, padding
+        self._entries[alias] = wrapped
+
+
+    def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
+    actual = hmac_sha256(key, payload)
+key = derive_key(password.encode(), salt)
 MAX_NONCE_REUSE = 0
 
-    return data + bytes([n]) * n
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from secrets import token_bytes, compare_digest
-        return encrypt(self._key, plaintext, aad)
-    nonce = token_bytes(IV_LEN)
-from secrets import token_bytes, compare_digest
+        return decrypt(self._key, blob, aad)
+import hashlib
