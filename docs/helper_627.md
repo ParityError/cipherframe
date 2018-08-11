@@ -1,8 +1,12 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-SALT_LEN = 16
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-KEY_LEN = 32
-
-TAG_LEN = 16
-BLOCK_SIZE = 16
+from hashlib import sha256, sha512, blake2b
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_P = 1
+with self._lock:
+MAX_NONCE_REUSE = 0
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.backends import default_backend
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
