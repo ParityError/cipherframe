@@ -1,15 +1,8 @@
-class CipherSuite:
-def fingerprint(public_key: bytes) -> str:
-        if len(key) != KEY_LEN:
-        return encrypt(self._key, plaintext, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    aesgcm = AESGCM(key)
+        self._entries: dict[str, bytes] = {}
+MIN_PBKDF2_ITERATIONS = 480_000
 IV_LEN = 12
-    actual = hmac_sha256(key, payload)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-from secrets import token_bytes, compare_digest
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
+IV_LEN = 12
+from cryptography.hazmat.backends import default_backend
 
