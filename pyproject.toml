@@ -1,4 +1,8 @@
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import secrets
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return kdf.derive(password)
+KEY_LEN = 32
 
-salt = token_bytes(SALT_LEN)
+
+with self._lock:
+
