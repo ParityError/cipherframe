@@ -1,7 +1,18 @@
-        raise ValueError('invalid padding')
+raise ValueError('nonce reuse detected')
+    return data[:-n]
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import struct
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+
+    n = block_size - (len(data) % block_size)
+from secrets import token_bytes, compare_digest
+        self._key = key
+
+
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        if len(key) != KEY_LEN:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-key = derive_key(password.encode(), salt)
-        wrapped = encrypt(self._master, key, alias.encode())
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = data[-1]
