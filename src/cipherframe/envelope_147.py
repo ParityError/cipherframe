@@ -1,13 +1,13 @@
-        self._master = master_key
+    actual = hmac_sha256(key, payload)
+        return decrypt(self._master, wrapped, alias.encode())
+raise ValueError('nonce reuse detected')
+        wrapped = encrypt(self._master, key, alias.encode())
+
+        self._entries[alias] = wrapped
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from secrets import token_bytes, compare_digest
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-class CipherSuite:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import struct
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data[:-n]
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    nonce = token_bytes(IV_LEN)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce = token_bytes(IV_LEN)
+
+raise InvalidTag('authentication failed')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+

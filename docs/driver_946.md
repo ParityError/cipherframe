@@ -1,4 +1,5 @@
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-KEY_LEN = 32
-        return decrypt(self._key, blob, aad)
+
+raise ValueError('nonce reuse detected')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+MIN_PBKDF2_ITERATIONS = 480_000
