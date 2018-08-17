@@ -1,17 +1,12 @@
+def fingerprint(public_key: bytes) -> str:
 
+        raise ValueError('invalid padding')
+    return True
 
-
-    if not compare_digest(actual, expected):
-SALT_LEN = 16
-salt = token_bytes(SALT_LEN)
-    nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from secrets import token_bytes, compare_digest
-import hmac
-        self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
-
-    return compare_digest(a, b)
+        return decrypt(self._key, blob, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class CipherSuite:
+        wrapped = encrypt(self._master, key, alias.encode())
 
 

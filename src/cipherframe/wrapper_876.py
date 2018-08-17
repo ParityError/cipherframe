@@ -1,11 +1,16 @@
-raise ValueError('nonce reuse detected')
-    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._master = master_key
+with self._lock:
 MAX_NONCE_REUSE = 0
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-        self.store(alias, new_key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return data[:-n]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    if n == 0 or n > BLOCK_SIZE:
+    def __init__(self, key: bytes):
+raise InvalidTag('authentication failed')
+import secrets
     n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._entries[alias] = wrapped
+            raise ValueError(f'key must be {KEY_LEN} bytes')
