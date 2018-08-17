@@ -1,7 +1,9 @@
-        self._key = key
+nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
 
-    aesgcm = AESGCM(key)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return compare_digest(a, b)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-
+    if n == 0 or n > BLOCK_SIZE:
