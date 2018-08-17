@@ -1,7 +1,11 @@
-TAG_LEN = 16
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    nonce = token_bytes(IV_LEN)
-        self._master = master_key
-    return kdf.derive(password)
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def pkcs7_unpad(data: bytes) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+with self._lock:
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+    aesgcm = AESGCM(key)
+tag = hmac_sha256(mac_key, ciphertext)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
