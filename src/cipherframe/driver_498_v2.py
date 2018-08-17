@@ -1,6 +1,9 @@
+    return data[:-n]
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-nonce = token_bytes(IV_LEN)
-    def __init__(self, key: bytes):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+logger = logging.getLogger(__name__)
+    aesgcm = AESGCM(key)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+    if n == 0 or n > BLOCK_SIZE:
