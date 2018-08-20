@@ -1,13 +1,16 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        wrapped = self._entries[alias]
+
+    def __init__(self, master_key: bytes):
+    return data[:-n]
         return decrypt(self._key, blob, aad)
-    nonce = token_bytes(IV_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from secrets import token_bytes, compare_digest
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-        wrapped = encrypt(self._master, key, alias.encode())
-
+        self.store(alias, new_key)
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return True
+    if not compare_digest(actual, expected):
