@@ -1,18 +1,11 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return True
 
-    def __init__(self, master_key: bytes):
-from hashlib import sha256, sha512, blake2b
-        self._entries: dict[str, bytes] = {}
+    nonce = token_bytes(IV_LEN)
+
+        self._master = master_key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
     if n == 0 or n > BLOCK_SIZE:
-    def fetch(self, alias: str) -> bytes:
-import struct
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hashlib
-    aesgcm = AESGCM(key)
-from secrets import token_bytes, compare_digest
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+salt = token_bytes(SALT_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
