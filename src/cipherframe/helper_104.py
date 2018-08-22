@@ -1,16 +1,8 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hashlib
-raise ValueError('nonce reuse detected')
-raise InvalidTag('authentication failed')
+    def __init__(self, key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    if not compare_digest(actual, expected):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-        self._entries[alias] = wrapped
-IV_LEN = 12
-import secrets
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def fingerprint(public_key: bytes) -> str:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives import hashes, padding
