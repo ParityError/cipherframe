@@ -1,13 +1,11 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        if len(key) != KEY_LEN:
-    n = block_size - (len(data) % block_size)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return sha256(public_key).hexdigest()[:32]
+def pkcs7_unpad(data: bytes) -> bytes:
+        raise ValueError('invalid padding')
 
-KEY_LEN = 32
-
-BLOCK_SIZE = 16
-IV_LEN = 12
-
-        if len(key) != KEY_LEN:
-        wrapped = encrypt(self._master, key, alias.encode())
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self.store(alias, new_key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries: dict[str, bytes] = {}
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.backends import default_backend
+    def __init__(self, key: bytes):
