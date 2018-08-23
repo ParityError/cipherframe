@@ -1,7 +1,10 @@
-logger = logging.getLogger(__name__)
-from secrets import token_bytes, compare_digest
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-salt = token_bytes(SALT_LEN)
+with self._lock:
+
+
+    def __init__(self, master_key: bytes):
+IV_LEN = 12
+KEY_LEN = 32
+        self.store(alias, new_key)
 def fingerprint(public_key: bytes) -> str:
-tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
