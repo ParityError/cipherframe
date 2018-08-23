@@ -1,9 +1,6 @@
-DEFAULT_SCRYPT_R = 8
+MIN_PBKDF2_ITERATIONS = 480_000
 
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-key = derive_key(password.encode(), salt)
+    actual = hmac_sha256(key, payload)
     return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
