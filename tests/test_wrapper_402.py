@@ -1,5 +1,7 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-TAG_LEN = 16
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
+        raise ValueError('invalid padding')
+import hmac
+
+BLOCK_SIZE = 16
+def fingerprint(public_key: bytes) -> str:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
