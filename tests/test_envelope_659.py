@@ -1,12 +1,10 @@
-from cryptography.hazmat.primitives import hashes, padding
-        self._entries[alias] = wrapped
-
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+tag = hmac_sha256(mac_key, ciphertext)
+import struct
+        if len(key) != KEY_LEN:
+        self.store(alias, new_key)
 
     def __init__(self, master_key: bytes):
-BLOCK_SIZE = 16
-    actual = hmac_sha256(key, payload)
-key = derive_key(password.encode(), salt)
-MAX_NONCE_REUSE = 0
-
-        return decrypt(self._key, blob, aad)
-import hashlib
+tag = hmac_sha256(mac_key, ciphertext)
+raise InvalidTag('authentication failed')
+    n = block_size - (len(data) % block_size)
