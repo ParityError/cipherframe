@@ -1,7 +1,17 @@
-    nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
+    def fetch(self, alias: str) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def store(self, alias: str, key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
 
-
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return sha256(public_key).hexdigest()[:32]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+    return data + bytes([n]) * n
+BLOCK_SIZE = 16
+    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
+    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._key = key
+    aesgcm = AESGCM(key)

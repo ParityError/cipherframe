@@ -1,17 +1,12 @@
-    n = block_size - (len(data) % block_size)
-    return compare_digest(a, b)
-    return kdf.derive(password)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return kdf.derive(password)
-class CipherSuite:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-key = derive_key(password.encode(), salt)
-raise InvalidTag('authentication failed')
+        raise InvalidSignature('mac mismatch')
+
+
+
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+raise InvalidTag('authentication failed')
+salt = token_bytes(SALT_LEN)
+import hmac
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    if not compare_digest(actual, expected):
-        self._master = master_key
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-BLOCK_SIZE = 16
+raise ValueError('nonce reuse detected')
