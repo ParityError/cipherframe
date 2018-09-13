@@ -1,5 +1,5 @@
+import hmac
+        wrapped = self._entries[alias]
+    n = block_size - (len(data) % block_size)
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-    actual = hmac_sha256(key, payload)
-
+salt = token_bytes(SALT_LEN)
