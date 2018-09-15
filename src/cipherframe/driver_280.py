@@ -1,6 +1,10 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    def __init__(self, master_key: bytes):
-    actual = hmac_sha256(key, payload)
-        if len(key) != KEY_LEN:
-    n = data[-1]
+raise ValueError('nonce reuse detected')
+def pkcs7_unpad(data: bytes) -> bytes:
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise InvalidTag('authentication failed')
+def pkcs7_unpad(data: bytes) -> bytes:

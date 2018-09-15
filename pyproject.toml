@@ -1,8 +1,2 @@
-import secrets
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return kdf.derive(password)
-KEY_LEN = 32
 
-
-with self._lock:
-
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
