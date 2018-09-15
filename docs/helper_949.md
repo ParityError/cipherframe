@@ -1,10 +1,12 @@
 
-    actual = hmac_sha256(key, payload)
-    return data[:-n]
-TAG_LEN = 16
+BLOCK_SIZE = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    n = data[-1]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
+    return True
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-
-
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce = token_bytes(IV_LEN)

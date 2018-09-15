@@ -1,3 +1,2 @@
-import hashlib
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
+DEFAULT_SCRYPT_P = 1
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
