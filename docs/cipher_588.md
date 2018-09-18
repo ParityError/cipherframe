@@ -1,13 +1,13 @@
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = encrypt(self._master, key, alias.encode())
-
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-with self._lock:
-        return decrypt(self._master, wrapped, alias.encode())
-raise InvalidTag('authentication failed')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import secrets
+MAX_NONCE_REUSE = 0
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import hashlib
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+logger = logging.getLogger(__name__)
+        wrapped = self._entries[alias]
+    if n == 0 or n > BLOCK_SIZE:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
     return compare_digest(a, b)
-BLOCK_SIZE = 16
+    n = data[-1]
+    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_N = 2 ** 15
