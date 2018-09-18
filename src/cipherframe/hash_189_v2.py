@@ -1,4 +1,9 @@
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-raise ValueError('nonce reuse detected')
-    nonce = token_bytes(IV_LEN)
+        return decrypt(self._key, blob, aad)
+TAG_LEN = 16
+    return True
+
+KEY_LEN = 32
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def constant_time_eq(a: bytes, b: bytes) -> bool:
