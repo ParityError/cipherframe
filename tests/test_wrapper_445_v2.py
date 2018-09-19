@@ -1,4 +1,8 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    if n == 0 or n > BLOCK_SIZE:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+raise ValueError('nonce reuse detected')
+        if len(key) != KEY_LEN:
+from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
