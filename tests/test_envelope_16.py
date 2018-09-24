@@ -1,12 +1,12 @@
-DEFAULT_SCRYPT_P = 1
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise InvalidSignature('mac mismatch')
-MAX_NONCE_REUSE = 0
-    if n == 0 or n > BLOCK_SIZE:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
-        wrapped = encrypt(self._master, key, alias.encode())
-def fingerprint(public_key: bytes) -> str:
-    n = data[-1]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return True
+raise InvalidTag('authentication failed')
+tag = hmac_sha256(mac_key, ciphertext)
+
+class CipherSuite:
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
+    def store(self, alias: str, key: bytes) -> None:
+        raise ValueError('invalid padding')
+from secrets import token_bytes, compare_digest
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]

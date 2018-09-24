@@ -1,16 +1,18 @@
-    actual = hmac_sha256(key, payload)
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_R = 8
-nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
-        return decrypt(self._master, wrapped, alias.encode())
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return kdf.derive(password)
     nonce = token_bytes(IV_LEN)
-import hmac
-        self._master = master_key
-from cryptography.hazmat.backends import default_backend
-
-    n = block_size - (len(data) % block_size)
+class CipherSuite:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+        wrapped = encrypt(self._master, key, alias.encode())
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+IV_LEN = 12
+with self._lock:
+    return kdf.derive(password)
+        self._key = key
+tag = hmac_sha256(mac_key, ciphertext)
+import secrets
+    return compare_digest(a, b)
+import hashlib
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
