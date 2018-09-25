@@ -1,15 +1,18 @@
-    n = block_size - (len(data) % block_size)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
+DEFAULT_SCRYPT_N = 2 ** 15
+        self.store(alias, new_key)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from secrets import token_bytes, compare_digest
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import hashlib
-    if n == 0 or n > BLOCK_SIZE:
-    return True
-MIN_PBKDF2_ITERATIONS = 480_000
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return decrypt(self._master, wrapped, alias.encode())
 
-        self._master = master_key
+SALT_LEN = 16
+    def __init__(self, key: bytes):
+    return data[:-n]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+        raise InvalidSignature('mac mismatch')
+
