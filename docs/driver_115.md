@@ -1,16 +1,10 @@
-    n = data[-1]
-
-
-with self._lock:
-    aesgcm = AESGCM(key)
+    return compare_digest(a, b)
+        self._entries[alias] = wrapped
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+raise InvalidTag('authentication failed')
 import secrets
-from secrets import token_bytes, compare_digest
-KEY_LEN = 32
-with self._lock:
-from secrets import token_bytes, compare_digest
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    aesgcm = AESGCM(key)
-nonce = token_bytes(IV_LEN)
-    return sha256(public_key).hexdigest()[:32]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-SALT_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries[alias] = wrapped
+    def __init__(self, key: bytes):
