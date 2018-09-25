@@ -1,7 +1,16 @@
-from hashlib import sha256, sha512, blake2b
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_P = 1
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
+        wrapped = encrypt(self._master, key, alias.encode())
+KEY_LEN = 32
+        self.store(alias, new_key)
+with self._lock:
+raise InvalidTag('authentication failed')
+import hashlib
+with self._lock:
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.backends import default_backend
+SALT_LEN = 16
+def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return sha256(public_key).hexdigest()[:32]
+    return True
