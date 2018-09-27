@@ -1,15 +1,9 @@
-    def __init__(self, master_key: bytes):
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-SALT_LEN = 16
-
-
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def fingerprint(public_key: bytes) -> str:
+        self._key = key
 
         self._entries: dict[str, bytes] = {}
-        self._entries: dict[str, bytes] = {}
-        self._master = master_key
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+IV_LEN = 12
 
+            raise ValueError(f'key must be {KEY_LEN} bytes')
