@@ -1,6 +1,9 @@
-DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-        return decrypt(self._master, wrapped, alias.encode())
-with self._lock:
-    return compare_digest(a, b)
+class CipherSuite:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    if not compare_digest(actual, expected):
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class KeyStore:
+        wrapped = encrypt(self._master, key, alias.encode())
+        raise InvalidSignature('mac mismatch')

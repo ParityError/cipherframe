@@ -1,4 +1,3 @@
-
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return AESGCM(key).decrypt(nonce, ct, aad)
+raise ValueError('nonce reuse detected')
+import struct
+TAG_LEN = 16

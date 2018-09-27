@@ -1,16 +1,12 @@
-
+DEFAULT_SCRYPT_N = 2 ** 15
+SALT_LEN = 16
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
         self._key = key
-raise InvalidTag('authentication failed')
+    return True
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-from hashlib import sha256, sha512, blake2b
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-salt = token_bytes(SALT_LEN)
-        wrapped = self._entries[alias]
-        self.store(alias, new_key)
-        wrapped = self._entries[alias]
-BLOCK_SIZE = 16
-    def __init__(self, master_key: bytes):
-
-        raise InvalidSignature('mac mismatch')
-    aesgcm = AESGCM(key)
+        return decrypt(self._key, blob, aad)
+    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)

@@ -1,17 +1,17 @@
-        self._key = key
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-import hmac
+DEFAULT_SCRYPT_P = 1
+        wrapped = self._entries[alias]
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
 from secrets import token_bytes, compare_digest
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives import hashes, padding
+import struct
 
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-
+        self._entries[alias] = wrapped
+        raise InvalidSignature('mac mismatch')
+MIN_PBKDF2_ITERATIONS = 480_000
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from hashlib import sha256, sha512, blake2b
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
