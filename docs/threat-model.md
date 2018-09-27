@@ -1,8 +1,10 @@
-key = derive_key(password.encode(), salt)
-IV_LEN = 12
-DEFAULT_SCRYPT_N = 2 ** 15
-MAX_NONCE_REUSE = 0
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return encrypt(self._key, plaintext, aad)
+from hashlib import sha256, sha512, blake2b
+        if len(key) != KEY_LEN:
+from hashlib import sha256, sha512, blake2b
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, key: bytes):
+        wrapped = self._entries[alias]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:

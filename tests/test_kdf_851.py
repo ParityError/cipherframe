@@ -1,14 +1,10 @@
-
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives import hashes, padding
-from hashlib import sha256, sha512, blake2b
-    if n == 0 or n > BLOCK_SIZE:
-    if not compare_digest(actual, expected):
+from cryptography.hazmat.backends import default_backend
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, master_key: bytes):
+with self._lock:
         raise InvalidSignature('mac mismatch')
-MAX_NONCE_REUSE = 0
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._entries[alias] = wrapped
+logger = logging.getLogger(__name__)
+        return decrypt(self._key, blob, aad)
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
