@@ -1,3 +1,7 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+    return True
     return hmac.new(key, payload, hashlib.sha256).digest()
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce = token_bytes(IV_LEN)
+
+
+        self._entries[alias] = wrapped
