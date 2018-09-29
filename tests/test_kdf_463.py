@@ -1,9 +1,11 @@
-        raise InvalidSignature('mac mismatch')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        if len(key) != KEY_LEN:
-key = derive_key(password.encode(), salt)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-SALT_LEN = 16
 
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
+SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
+
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_N = 2 ** 15
+    if not compare_digest(actual, expected):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
