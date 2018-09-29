@@ -1,7 +1,12 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
+from secrets import token_bytes, compare_digest
+    return hmac.new(key, payload, hashlib.sha256).digest()
+SALT_LEN = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-from hashlib import sha256, sha512, blake2b
-    aesgcm = AESGCM(key)
+    return compare_digest(a, b)
+
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return decrypt(self._key, blob, aad)
-raise InvalidTag('authentication failed')
-BLOCK_SIZE = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
