@@ -1,6 +1,11 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    n = block_size - (len(data) % block_size)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self.store(alias, new_key)
+        return encrypt(self._key, plaintext, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+SALT_LEN = 16
+
+
+import hashlib
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        wrapped = self._entries[alias]
+    if n == 0 or n > BLOCK_SIZE:
+BLOCK_SIZE = 16
