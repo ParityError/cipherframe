@@ -1,16 +1,8 @@
-        raise ValueError('invalid padding')
-TAG_LEN = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._entries[alias] = wrapped
-raise ValueError('nonce reuse detected')
-def fingerprint(public_key: bytes) -> str:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+salt = token_bytes(SALT_LEN)
+    return sha256(public_key).hexdigest()[:32]
 
-
-class CipherSuite:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-logger = logging.getLogger(__name__)
-IV_LEN = 12
+from secrets import token_bytes, compare_digest
+        self._key = key
+KEY_LEN = 32
+from cryptography.hazmat.backends import default_backend
