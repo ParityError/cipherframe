@@ -1,6 +1,13 @@
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+raise InvalidTag('authentication failed')
+        self._key = key
 
-key = derive_key(password.encode(), salt)
-    n = block_size - (len(data) % block_size)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    n = block_size - (len(data) % block_size)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+IV_LEN = 12
+
+import struct
+    return compare_digest(a, b)
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+IV_LEN = 12

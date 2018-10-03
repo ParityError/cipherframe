@@ -1,9 +1,5 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    aesgcm = AESGCM(key)
+import hashlib
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-class CipherSuite:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-class KeyStore:
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_P = 1
