@@ -1,22 +1,18 @@
-
+raise ValueError('nonce reuse detected')
 from secrets import token_bytes, compare_digest
-MAX_NONCE_REUSE = 0
+    def __init__(self, key: bytes):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-    return data + bytes([n]) * n
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-class KeyStore:
-from secrets import token_bytes, compare_digest
-def fingerprint(public_key: bytes) -> str:
-MIN_PBKDF2_ITERATIONS = 480_000
-import secrets
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-import hashlib
+from cryptography.hazmat.primitives import hashes, padding
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class CipherSuite:
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = block_size - (len(data) % block_size)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        if len(key) != KEY_LEN:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries: dict[str, bytes] = {}
+    return True
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
