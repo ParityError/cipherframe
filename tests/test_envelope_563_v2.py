@@ -1,15 +1,14 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        return decrypt(self._key, blob, aad)
 
+        self._key = key
 
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, master_key: bytes):
+class KeyStore:
+class KeyStore:
+DEFAULT_SCRYPT_N = 2 ** 15
+    if n == 0 or n > BLOCK_SIZE:
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-    def fetch(self, alias: str) -> bytes:
-
-    return kdf.derive(password)
-    actual = hmac_sha256(key, payload)
-def fingerprint(public_key: bytes) -> str:
+raise InvalidTag('authentication failed')
 

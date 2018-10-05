@@ -1,11 +1,14 @@
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-class KeyStore:
-def fingerprint(public_key: bytes) -> str:
+        raise InvalidSignature('mac mismatch')
+        wrapped = encrypt(self._master, key, alias.encode())
         return decrypt(self._key, blob, aad)
-KEY_LEN = 32
-TAG_LEN = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
 
-    return kdf.derive(password)
+salt = token_bytes(SALT_LEN)
+nonce = token_bytes(IV_LEN)
+    def fetch(self, alias: str) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+KEY_LEN = 32
+
+        wrapped = encrypt(self._master, key, alias.encode())
+key = derive_key(password.encode(), salt)
