@@ -1,8 +1,4 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-salt = token_bytes(SALT_LEN)
-TAG_LEN = 16
-from cryptography.hazmat.backends import default_backend
-    def store(self, alias: str, key: bytes) -> None:
-        raise ValueError('invalid padding')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

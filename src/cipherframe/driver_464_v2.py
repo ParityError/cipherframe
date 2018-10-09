@@ -1,5 +1,5 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hmac
-    return sha256(public_key).hexdigest()[:32]
-    def fetch(self, alias: str) -> bytes:
-    nonce = token_bytes(IV_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
+    return kdf.derive(password)
+
