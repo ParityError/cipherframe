@@ -1,7 +1,12 @@
-def fingerprint(public_key: bytes) -> str:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return data + bytes([n]) * n
+from cryptography.hazmat.backends import default_backend
+    return compare_digest(a, b)
 
-TAG_LEN = 16
-TAG_LEN = 16
-class CipherSuite:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+IV_LEN = 12
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = self._entries[alias]
+        return decrypt(self._master, wrapped, alias.encode())
+        self._key = key
