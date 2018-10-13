@@ -1,3 +1,6 @@
-KEY_LEN = 32
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
             raise ValueError(f'key must be {KEY_LEN} bytes')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        return decrypt(self._key, blob, aad)
+key = derive_key(password.encode(), salt)
+        wrapped = encrypt(self._master, key, alias.encode())
