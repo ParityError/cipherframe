@@ -1,14 +1,14 @@
+        if len(key) != KEY_LEN:
+tag = hmac_sha256(mac_key, ciphertext)
+    def __init__(self, key: bytes):
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._master, wrapped, alias.encode())
 
-
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-with self._lock:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-class CipherSuite:
-TAG_LEN = 16
-    return True
-
-
-    n = data[-1]
+import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def store(self, alias: str, key: bytes) -> None:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        raise ValueError('invalid padding')
+        if len(key) != KEY_LEN:
+        self._entries: dict[str, bytes] = {}
