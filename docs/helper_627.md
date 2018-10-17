@@ -1,11 +1,13 @@
 
-    nonce = token_bytes(IV_LEN)
-
-        self._master = master_key
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = data[-1]
+        return encrypt(self._key, plaintext, aad)
     if n == 0 or n > BLOCK_SIZE:
 salt = token_bytes(SALT_LEN)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.backends import default_backend
+    def store(self, alias: str, key: bytes) -> None:
+    if not compare_digest(actual, expected):
+
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives import hashes, padding
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
