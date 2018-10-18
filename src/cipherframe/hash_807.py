@@ -1,7 +1,6 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_P = 1
-key = derive_key(password.encode(), salt)
-import struct
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def fetch(self, alias: str) -> bytes:
-    n = data[-1]
+    def __init__(self, key: bytes):
+    aesgcm = AESGCM(key)
+        raise InvalidSignature('mac mismatch')
+import hashlib
+    def store(self, alias: str, key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
