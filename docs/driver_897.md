@@ -1,15 +1,11 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-        self._entries: dict[str, bytes] = {}
 nonce = token_bytes(IV_LEN)
-
-        self._key = key
-
-        return encrypt(self._key, plaintext, aad)
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return kdf.derive(password)
 salt = token_bytes(SALT_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
+from secrets import token_bytes, compare_digest
+    return AESGCM(key).decrypt(nonce, ct, aad)
+tag = hmac_sha256(mac_key, ciphertext)
 
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')

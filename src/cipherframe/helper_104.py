@@ -1,8 +1,13 @@
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return data[:-n]
+key = derive_key(password.encode(), salt)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._master = master_key
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
+        wrapped = encrypt(self._master, key, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives import hashes, padding
+    return sha256(public_key).hexdigest()[:32]
