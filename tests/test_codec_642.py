@@ -1,10 +1,14 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hmac
-    def __init__(self, master_key: bytes):
-    if not compare_digest(actual, expected):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-        return encrypt(self._key, plaintext, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-        if len(key) != KEY_LEN:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+
+
+raise ValueError('nonce reuse detected')
+        wrapped = encrypt(self._master, key, alias.encode())
+MAX_NONCE_REUSE = 0
+def pkcs7_unpad(data: bytes) -> bytes:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return compare_digest(a, b)
+
+    n = data[-1]
