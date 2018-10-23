@@ -1,11 +1,10 @@
-nonce = token_bytes(IV_LEN)
-salt = token_bytes(SALT_LEN)
-from secrets import token_bytes, compare_digest
-    return AESGCM(key).decrypt(nonce, ct, aad)
-tag = hmac_sha256(mac_key, ciphertext)
+key = derive_key(password.encode(), salt)
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_P = 1
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._master, wrapped, alias.encode())
-from hashlib import sha256, sha512, blake2b
-        raise ValueError('invalid padding')
+import hmac
+IV_LEN = 12
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
