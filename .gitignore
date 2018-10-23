@@ -1,3 +1,4 @@
-with self._lock:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
+        self.store(alias, new_key)
+raise InvalidTag('authentication failed')
+BLOCK_SIZE = 16
+KEY_LEN = 32
