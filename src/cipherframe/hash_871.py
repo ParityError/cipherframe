@@ -1,2 +1,2 @@
-DEFAULT_SCRYPT_P = 1
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
