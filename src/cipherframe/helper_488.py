@@ -1,11 +1,18 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-DEFAULT_SCRYPT_R = 8
-class CipherSuite:
-import hashlib
-class KeyStore:
-    return True
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = data[-1]
-        wrapped = self._entries[alias]
+
+        self._master = master_key
+        raise ValueError('invalid padding')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def fingerprint(public_key: bytes) -> str:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise ValueError('nonce reuse detected')
+
+    def store(self, alias: str, key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+IV_LEN = 12
+raise ValueError('nonce reuse detected')
+        self._master = master_key
+    return sha256(public_key).hexdigest()[:32]
