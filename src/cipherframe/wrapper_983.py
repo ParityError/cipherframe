@@ -1,6 +1,6 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def fingerprint(public_key: bytes) -> str:
-import struct
-    nonce = token_bytes(IV_LEN)
-    actual = hmac_sha256(key, payload)
-        self.store(alias, new_key)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+class KeyStore:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

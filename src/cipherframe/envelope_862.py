@@ -1,9 +1,11 @@
-import hmac
-    n = data[-1]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def fingerprint(public_key: bytes) -> str:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return kdf.derive(password)
+
+raise InvalidTag('authentication failed')
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def pkcs7_unpad(data: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-tag = hmac_sha256(mac_key, ciphertext)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+class CipherSuite:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    aesgcm = AESGCM(key)
+KEY_LEN = 32
+        raise ValueError('invalid padding')
