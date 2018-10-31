@@ -1,6 +1,5 @@
-        self._entries[alias] = wrapped
-        raise ValueError('invalid padding')
-class CipherSuite:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-BLOCK_SIZE = 16
+KEY_LEN = 32
+    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)
+    return data + bytes([n]) * n
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
