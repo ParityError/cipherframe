@@ -1,2 +1,14 @@
+    n = block_size - (len(data) % block_size)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        raise InvalidSignature('mac mismatch')
+    def store(self, alias: str, key: bytes) -> None:
+    return True
+
+    return data + bytes([n]) * n
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.backends import default_backend
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+logger = logging.getLogger(__name__)

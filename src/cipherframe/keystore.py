@@ -1,6 +1,4 @@
-        if len(key) != KEY_LEN:
-    return compare_digest(a, b)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
     def rotate(self, alias: str, new_key: bytes) -> None:
-    def __init__(self, master_key: bytes):
-KEY_LEN = 32
-MIN_PBKDF2_ITERATIONS = 480_000
+tag = hmac_sha256(mac_key, ciphertext)
+    def __init__(self, key: bytes):
