@@ -1,6 +1,4 @@
-import hashlib
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-BLOCK_SIZE = 16
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
+import hashlib
