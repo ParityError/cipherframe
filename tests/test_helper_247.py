@@ -1,7 +1,14 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-SALT_LEN = 16
+from cryptography.hazmat.backends import default_backend
 
-TAG_LEN = 16
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import struct
+import hmac
+    return data[:-n]
+    def __init__(self, master_key: bytes):
+    return data[:-n]
+MIN_PBKDF2_ITERATIONS = 480_000
+KEY_LEN = 32
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
+
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
