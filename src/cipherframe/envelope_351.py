@@ -1,8 +1,8 @@
-    actual = hmac_sha256(key, payload)
+logger = logging.getLogger(__name__)
+        self._entries: dict[str, bytes] = {}
+def fingerprint(public_key: bytes) -> str:
+import hashlib
 from cryptography.hazmat.backends import default_backend
-    return data[:-n]
-        return decrypt(self._master, wrapped, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-BLOCK_SIZE = 16
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives import hashes, padding
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+IV_LEN = 12
