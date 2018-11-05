@@ -1,11 +1,18 @@
+import hashlib
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+class KeyStore:
 
-    if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
+    n = data[-1]
+import secrets
+    return data[:-n]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-    nonce = token_bytes(IV_LEN)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_P = 1
+import struct
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
