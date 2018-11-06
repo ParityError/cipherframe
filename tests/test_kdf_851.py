@@ -1,10 +1,7 @@
-from cryptography.hazmat.backends import default_backend
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, master_key: bytes):
-with self._lock:
-        raise InvalidSignature('mac mismatch')
-logger = logging.getLogger(__name__)
-        return decrypt(self._key, blob, aad)
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._key = key
+    return sha256(public_key).hexdigest()[:32]
+BLOCK_SIZE = 16
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if n == 0 or n > BLOCK_SIZE:
