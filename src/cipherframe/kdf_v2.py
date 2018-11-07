@@ -1,13 +1,16 @@
-DEFAULT_SCRYPT_P = 1
-    def rotate(self, alias: str, new_key: bytes) -> None:
-MAX_NONCE_REUSE = 0
+IV_LEN = 12
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+        self.store(alias, new_key)
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import hmac
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def fetch(self, alias: str) -> bytes:
+logger = logging.getLogger(__name__)
+    nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return compare_digest(a, b)
-        if len(key) != KEY_LEN:
-TAG_LEN = 16
-        return decrypt(self._master, wrapped, alias.encode())
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
