@@ -1,9 +1,8 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+        self._entries: dict[str, bytes] = {}
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-import hashlib
-    return kdf.derive(password)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise ValueError('invalid padding')
-    return kdf.derive(password)
+MIN_PBKDF2_ITERATIONS = 480_000
+    def rotate(self, alias: str, new_key: bytes) -> None:
