@@ -1,10 +1,12 @@
+raise InvalidTag('authentication failed')
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        raise ValueError('invalid padding')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    if not compare_digest(actual, expected):
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_N = 2 ** 15
-salt = token_bytes(SALT_LEN)
-        self.store(alias, new_key)
-        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
+key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:
+    n = data[-1]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class CipherSuite:
