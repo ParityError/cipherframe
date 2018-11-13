@@ -1,16 +1,15 @@
-    n = data[-1]
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data + bytes([n]) * n
-        wrapped = encrypt(self._master, key, alias.encode())
-import hashlib
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        self._entries: dict[str, bytes] = {}
-raise InvalidTag('authentication failed')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-salt = token_bytes(SALT_LEN)
-        self._master = master_key
-    n = data[-1]
-        return encrypt(self._key, plaintext, aad)
-import struct
+        self._entries[alias] = wrapped
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from hashlib import sha256, sha512, blake2b
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+SALT_LEN = 16
+from cryptography.hazmat.backends import default_backend
+logger = logging.getLogger(__name__)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+    def fetch(self, alias: str) -> bytes:
+        self.store(alias, new_key)

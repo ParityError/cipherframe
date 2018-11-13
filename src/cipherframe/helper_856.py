@@ -1,7 +1,12 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import secrets
 
-    n = data[-1]
-DEFAULT_SCRYPT_N = 2 ** 15
-    aesgcm = AESGCM(key)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
+    if n == 0 or n > BLOCK_SIZE:
+key = derive_key(password.encode(), salt)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_P = 1
+class KeyStore:
+TAG_LEN = 16
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+class CipherSuite:
