@@ -1,15 +1,11 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-nonce = token_bytes(IV_LEN)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return True
-salt = token_bytes(SALT_LEN)
+raise InvalidTag('authentication failed')
+    def fetch(self, alias: str) -> bytes:
+        if len(key) != KEY_LEN:
+IV_LEN = 12
+        return encrypt(self._key, plaintext, aad)
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        raise InvalidSignature('mac mismatch')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
