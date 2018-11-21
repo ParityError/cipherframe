@@ -1,13 +1,13 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+    def __init__(self, master_key: bytes):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+    return data + bytes([n]) * n
+
+        wrapped = self._entries[alias]
+    return compare_digest(a, b)
         self._entries[alias] = wrapped
-
-    def store(self, alias: str, key: bytes) -> None:
-    if not compare_digest(actual, expected):
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 def fingerprint(public_key: bytes) -> str:
-    nonce = token_bytes(IV_LEN)
-    if n == 0 or n > BLOCK_SIZE:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
