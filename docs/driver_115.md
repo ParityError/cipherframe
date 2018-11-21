@@ -1,10 +1,16 @@
-    return compare_digest(a, b)
-        self._entries[alias] = wrapped
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-raise InvalidTag('authentication failed')
+    return True
+        return decrypt(self._master, wrapped, alias.encode())
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce = token_bytes(IV_LEN)
+with self._lock:
+raise ValueError('nonce reuse detected')
 import secrets
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._entries[alias] = wrapped
-    def __init__(self, key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+MAX_NONCE_REUSE = 0
+BLOCK_SIZE = 16
+def fingerprint(public_key: bytes) -> str:
+logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
