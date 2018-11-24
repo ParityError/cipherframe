@@ -1,18 +1,17 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, master_key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MAX_NONCE_REUSE = 0
-with self._lock:
-def pkcs7_unpad(data: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-nonce = token_bytes(IV_LEN)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-IV_LEN = 12
+    return data[:-n]
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+MIN_PBKDF2_ITERATIONS = 480_000
+key = derive_key(password.encode(), salt)
+        return decrypt(self._master, wrapped, alias.encode())
+nonce = token_bytes(IV_LEN)
+raise ValueError('nonce reuse detected')
+    def __init__(self, key: bytes):
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
 MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import secrets
+key = derive_key(password.encode(), salt)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
