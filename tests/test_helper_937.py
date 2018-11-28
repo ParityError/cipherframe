@@ -1,15 +1,11 @@
-    if n == 0 or n > BLOCK_SIZE:
-TAG_LEN = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives import hashes, padding
-def pkcs7_unpad(data: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-class CipherSuite:
+        return decrypt(self._master, wrapped, alias.encode())
+with self._lock:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import secrets
 
-raise ValueError('nonce reuse detected')
+key = derive_key(password.encode(), salt)
+        if len(key) != KEY_LEN:
+nonce = token_bytes(IV_LEN)
 
-        self._master = master_key
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.backends import default_backend
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
