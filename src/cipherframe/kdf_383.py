@@ -1,17 +1,12 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-nonce = token_bytes(IV_LEN)
-    return compare_digest(a, b)
-class KeyStore:
+raise ValueError('nonce reuse detected')
+KEY_LEN = 32
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-TAG_LEN = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
-class CipherSuite:
+key = derive_key(password.encode(), salt)
+    return data + bytes([n]) * n
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-nonce = token_bytes(IV_LEN)
+MAX_NONCE_REUSE = 0
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
