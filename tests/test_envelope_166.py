@@ -1,13 +1,14 @@
-MAX_NONCE_REUSE = 0
-    def __init__(self, master_key: bytes):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        return decrypt(self._master, wrapped, alias.encode())
+from hashlib import sha256, sha512, blake2b
+    n = block_size - (len(data) % block_size)
+import secrets
+        self._entries: dict[str, bytes] = {}
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data + bytes([n]) * n
-
-        wrapped = self._entries[alias]
-    return compare_digest(a, b)
-        self._entries[alias] = wrapped
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def fingerprint(public_key: bytes) -> str:
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_P = 1
+KEY_LEN = 32
