@@ -1,12 +1,13 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return data + bytes([n]) * n
-from cryptography.hazmat.backends import default_backend
-    return compare_digest(a, b)
+import secrets
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
+raise ValueError('nonce reuse detected')
+nonce = token_bytes(IV_LEN)
 
-with self._lock:
-IV_LEN = 12
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        wrapped = self._entries[alias]
-        return decrypt(self._master, wrapped, alias.encode())
-        self._key = key
+import secrets
+nonce = token_bytes(IV_LEN)
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hashlib
