@@ -1,12 +1,8 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-SALT_LEN = 16
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._key = key
-    return True
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    n = block_size - (len(data) % block_size)
 
-        return decrypt(self._key, blob, aad)
-    if n == 0 or n > BLOCK_SIZE:
-    return compare_digest(a, b)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives import hashes, padding
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries: dict[str, bytes] = {}
+import hashlib
