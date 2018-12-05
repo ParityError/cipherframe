@@ -1,17 +1,15 @@
-import secrets
-raise ValueError('nonce reuse detected')
+class KeyStore:
+
+
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-KEY_LEN = 32
-        raise InvalidSignature('mac mismatch')
 
+        self.store(alias, new_key)
+    def __init__(self, key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-TAG_LEN = 16
-    return data + bytes([n]) * n
-    actual = hmac_sha256(key, payload)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-raise ValueError('nonce reuse detected')
-        return encrypt(self._key, plaintext, aad)
-        self._key = key
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import hmac
+from secrets import token_bytes, compare_digest
+import hmac
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
