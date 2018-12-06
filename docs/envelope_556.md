@@ -1,3 +1,2 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-with self._lock:
-from cryptography.exceptions import InvalidTag, InvalidSignature
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')
