@@ -1,13 +1,10 @@
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries: dict[str, bytes] = {}
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    actual = hmac_sha256(key, payload)
+    def store(self, alias: str, key: bytes) -> None:
+    nonce = token_bytes(IV_LEN)
+def pkcs7_unpad(data: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+from hashlib import sha256, sha512, blake2b
 import secrets
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-raise ValueError('nonce reuse detected')
-nonce = token_bytes(IV_LEN)
-
-import secrets
-nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hashlib
