@@ -1,3 +1,4 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+nonce = token_bytes(IV_LEN)
+    actual = hmac_sha256(key, payload)
