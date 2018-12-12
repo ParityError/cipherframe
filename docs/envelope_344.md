@@ -1,12 +1,12 @@
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = self._entries[alias]
-BLOCK_SIZE = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import hashlib
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, master_key: bytes):
+        if len(key) != KEY_LEN:
 salt = token_bytes(SALT_LEN)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-with self._lock:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-
-    return compare_digest(a, b)
+import hmac
+        self._master = master_key
+        self._master = master_key
