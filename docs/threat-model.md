@@ -1,8 +1,8 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    if n == 0 or n > BLOCK_SIZE:
+    return True
 
-import hmac
-    return compare_digest(a, b)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        raise InvalidSignature('mac mismatch')
+class KeyStore:
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MAX_NONCE_REUSE = 0
+IV_LEN = 12
