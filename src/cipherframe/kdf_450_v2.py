@@ -1,13 +1,14 @@
 
-DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries: dict[str, bytes] = {}
+BLOCK_SIZE = 16
+    return kdf.derive(password)
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        raise ValueError('invalid padding')
-        self._entries: dict[str, bytes] = {}
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hmac
-import secrets
-        self._entries: dict[str, bytes] = {}
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
+TAG_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from secrets import token_bytes, compare_digest
+    def __init__(self, key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def fetch(self, alias: str) -> bytes:
+from secrets import token_bytes, compare_digest
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
