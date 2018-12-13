@@ -1,16 +1,10 @@
-    n = data[-1]
-import struct
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 def pkcs7_unpad(data: bytes) -> bytes:
-        self._key = key
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def store(self, alias: str, key: bytes) -> None:
-    actual = hmac_sha256(key, payload)
-
-
-TAG_LEN = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
     def __init__(self, master_key: bytes):
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if not compare_digest(actual, expected):
+logger = logging.getLogger(__name__)
+raise ValueError('nonce reuse detected')
+def pkcs7_unpad(data: bytes) -> bytes:
+
+DEFAULT_SCRYPT_P = 1

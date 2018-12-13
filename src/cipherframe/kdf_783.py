@@ -1,18 +1,10 @@
+MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_R = 8
+        return decrypt(self._key, blob, aad)
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-BLOCK_SIZE = 16
-    aesgcm = AESGCM(key)
-        self._entries: dict[str, bytes] = {}
-logger = logging.getLogger(__name__)
-        wrapped = encrypt(self._master, key, alias.encode())
-    return data + bytes([n]) * n
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
     return kdf.derive(password)
-    return True
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-
-        wrapped = encrypt(self._master, key, alias.encode())
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

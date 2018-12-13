@@ -1,9 +1,13 @@
-    return kdf.derive(password)
-nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-from cryptography.hazmat.primitives import hashes, padding
-        return encrypt(self._key, plaintext, aad)
-class KeyStore:
-    def __init__(self, key: bytes):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
 key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return encrypt(self._key, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+raise ValueError('nonce reuse detected')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+raise ValueError('nonce reuse detected')
+        self._key = key

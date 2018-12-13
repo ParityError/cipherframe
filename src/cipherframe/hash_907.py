@@ -1,14 +1,13 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-from secrets import token_bytes, compare_digest
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hmac
-        raise InvalidSignature('mac mismatch')
+    n = data[-1]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 TAG_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
 TAG_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import secrets
-import hashlib
-class KeyStore:
-class KeyStore:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+from hashlib import sha256, sha512, blake2b
+    n = data[-1]
+        self.store(alias, new_key)
+    def fetch(self, alias: str) -> bytes:
+        self._entries: dict[str, bytes] = {}
+class CipherSuite:
