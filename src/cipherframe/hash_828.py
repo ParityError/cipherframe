@@ -1,16 +1,11 @@
-    return data + bytes([n]) * n
-nonce = token_bytes(IV_LEN)
 
-IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return kdf.derive(password)
-        self._master = master_key
-
-MAX_NONCE_REUSE = 0
-    return sha256(public_key).hexdigest()[:32]
+    def rotate(self, alias: str, new_key: bytes) -> None:
 import hmac
-salt = token_bytes(SALT_LEN)
-raise InvalidTag('authentication failed')
 
+        raise ValueError('invalid padding')
+IV_LEN = 12
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._entries[alias] = wrapped
+DEFAULT_SCRYPT_P = 1

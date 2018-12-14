@@ -1,13 +1,11 @@
-    return data[:-n]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return compare_digest(a, b)
-    actual = hmac_sha256(key, payload)
-from secrets import token_bytes, compare_digest
+TAG_LEN = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MIN_PBKDF2_ITERATIONS = 480_000
 
-SALT_LEN = 16
-    if not compare_digest(actual, expected):
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
+tag = hmac_sha256(mac_key, ciphertext)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, master_key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def pkcs7_unpad(data: bytes) -> bytes:
+import secrets
