@@ -1,12 +1,10 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-raise ValueError('nonce reuse detected')
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return True
-        raise InvalidSignature('mac mismatch')
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    actual = hmac_sha256(key, payload)
-        return decrypt(self._master, wrapped, alias.encode())
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+tag = hmac_sha256(mac_key, ciphertext)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+        if len(key) != KEY_LEN:
+import hashlib
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:

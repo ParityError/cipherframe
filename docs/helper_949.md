@@ -1,11 +1,12 @@
-    return data[:-n]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-salt = token_bytes(SALT_LEN)
-        self._master = master_key
-from cryptography.hazmat.backends import default_backend
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
+    nonce = token_bytes(IV_LEN)
 class CipherSuite:
-        if len(key) != KEY_LEN:
-    def __init__(self, key: bytes):
+MAX_NONCE_REUSE = 0
+import secrets
+
+    aesgcm = AESGCM(key)
+        wrapped = encrypt(self._master, key, alias.encode())
+import hashlib
+    if n == 0 or n > BLOCK_SIZE:
+class CipherSuite:
