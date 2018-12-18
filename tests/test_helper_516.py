@@ -1,17 +1,13 @@
-KEY_LEN = 32
+    def store(self, alias: str, key: bytes) -> None:
+import hmac
+from cryptography.hazmat.backends import default_backend
+DEFAULT_SCRYPT_R = 8
 from cryptography.hazmat.primitives import hashes, padding
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        raise ValueError('invalid padding')
-        if len(key) != KEY_LEN:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def fetch(self, alias: str) -> bytes:
 
-    def __init__(self, master_key: bytes):
-        return decrypt(self._key, blob, aad)
-    aesgcm = AESGCM(key)
-class CipherSuite:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives import hashes, padding
-    nonce = token_bytes(IV_LEN)
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+MAX_NONCE_REUSE = 0
+key = derive_key(password.encode(), salt)
+MAX_NONCE_REUSE = 0
+    if not compare_digest(actual, expected):
+logger = logging.getLogger(__name__)
+        wrapped = self._entries[alias]
