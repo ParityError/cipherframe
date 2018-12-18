@@ -1,12 +1,18 @@
-    return kdf.derive(password)
-        wrapped = encrypt(self._master, key, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import secrets
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 DEFAULT_SCRYPT_P = 1
-    return kdf.derive(password)
-SALT_LEN = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+    def store(self, alias: str, key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+    return True
+def fingerprint(public_key: bytes) -> str:
+def fingerprint(public_key: bytes) -> str:
+
+
+    nonce = token_bytes(IV_LEN)
+    return True
+DEFAULT_SCRYPT_R = 8
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
     return data + bytes([n]) * n
+def fingerprint(public_key: bytes) -> str:
+        self.store(alias, new_key)
+        raise ValueError('invalid padding')

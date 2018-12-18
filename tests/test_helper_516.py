@@ -1,24 +1,17 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        return encrypt(self._key, plaintext, aad)
-    def __init__(self, key: bytes):
-        return decrypt(self._master, wrapped, alias.encode())
-    n = data[-1]
-import secrets
-        self._entries[alias] = wrapped
+KEY_LEN = 32
+from cryptography.hazmat.primitives import hashes, padding
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        raise ValueError('invalid padding')
+        if len(key) != KEY_LEN:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-    return compare_digest(a, b)
-    n = data[-1]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return data[:-n]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-SALT_LEN = 16
-IV_LEN = 12
+    def __init__(self, master_key: bytes):
+        return decrypt(self._key, blob, aad)
+    aesgcm = AESGCM(key)
+class CipherSuite:
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives import hashes, padding
+    nonce = token_bytes(IV_LEN)
 
-        self.store(alias, new_key)
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-import secrets
-
-
-tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
