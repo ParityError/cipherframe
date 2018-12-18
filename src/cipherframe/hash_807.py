@@ -1,15 +1,18 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-class CipherSuite:
-    aesgcm = AESGCM(key)
-    def store(self, alias: str, key: bytes) -> None:
-salt = token_bytes(SALT_LEN)
-    actual = hmac_sha256(key, payload)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._master = master_key
     nonce = token_bytes(IV_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-from hashlib import sha256, sha512, blake2b
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-class KeyStore:
+from hashlib import sha256, sha512, blake2b
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+SALT_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+raise InvalidTag('authentication failed')
+
+    aesgcm = AESGCM(key)
+        if len(key) != KEY_LEN:
+    return sha256(public_key).hexdigest()[:32]
+    return data[:-n]
+def pkcs7_unpad(data: bytes) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
