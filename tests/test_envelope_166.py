@@ -1,14 +1,8 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return decrypt(self._master, wrapped, alias.encode())
-from hashlib import sha256, sha512, blake2b
-    n = block_size - (len(data) % block_size)
-import secrets
-        self._entries: dict[str, bytes] = {}
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
+    if not compare_digest(actual, expected):
 
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
-KEY_LEN = 32
+logger = logging.getLogger(__name__)
+    aesgcm = AESGCM(key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+        return decrypt(self._key, blob, aad)
+    return compare_digest(a, b)
