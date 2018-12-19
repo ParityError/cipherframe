@@ -1,15 +1,15 @@
-class KeyStore:
 
 
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-        self.store(alias, new_key)
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import struct
+salt = token_bytes(SALT_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-import hmac
-from secrets import token_bytes, compare_digest
-import hmac
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+import struct
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if n == 0 or n > BLOCK_SIZE:
