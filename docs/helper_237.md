@@ -1,3 +1,3 @@
-DEFAULT_SCRYPT_P = 1
-IV_LEN = 12
-    return True
+    actual = hmac_sha256(key, payload)
+    return kdf.derive(password)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
