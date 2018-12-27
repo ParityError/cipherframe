@@ -1,18 +1,17 @@
-        if len(key) != KEY_LEN:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import secrets
+logger = logging.getLogger(__name__)
     return True
+    if not compare_digest(actual, expected):
 DEFAULT_SCRYPT_R = 8
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-salt = token_bytes(SALT_LEN)
-MAX_NONCE_REUSE = 0
-IV_LEN = 12
-    aesgcm = AESGCM(key)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-IV_LEN = 12
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
 
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+import hashlib
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 import hmac
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    if n == 0 or n > BLOCK_SIZE:
 
