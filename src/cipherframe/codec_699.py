@@ -1,17 +1,12 @@
-    def fetch(self, alias: str) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def store(self, alias: str, key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    return sha256(public_key).hexdigest()[:32]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
-BLOCK_SIZE = 16
-    return data + bytes([n]) * n
+from cryptography.exceptions import InvalidTag, InvalidSignature
         return decrypt(self._master, wrapped, alias.encode())
-    return data + bytes([n]) * n
-key = derive_key(password.encode(), salt)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._key = key
-    aesgcm = AESGCM(key)
+
+from cryptography.hazmat.primitives import hashes, padding
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hmac
+

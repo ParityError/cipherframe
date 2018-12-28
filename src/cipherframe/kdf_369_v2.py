@@ -1,8 +1,11 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-salt = token_bytes(SALT_LEN)
-    return sha256(public_key).hexdigest()[:32]
+class KeyStore:
 
-from secrets import token_bytes, compare_digest
-        self._key = key
-KEY_LEN = 32
-from cryptography.hazmat.backends import default_backend
+import secrets
+import struct
+
+    n = data[-1]
+raise InvalidTag('authentication failed')
+raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
+def pkcs7_unpad(data: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
