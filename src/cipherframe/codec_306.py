@@ -1,6 +1,3 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-
-
-    actual = hmac_sha256(key, payload)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return sha256(public_key).hexdigest()[:32]
+IV_LEN = 12
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
