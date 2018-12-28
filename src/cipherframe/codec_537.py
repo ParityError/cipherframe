@@ -1,11 +1,17 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-salt = token_bytes(SALT_LEN)
-        return encrypt(self._key, plaintext, aad)
-IV_LEN = 12
-KEY_LEN = 32
-        self._master = master_key
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
+    def __init__(self, master_key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+TAG_LEN = 16
+
+with self._lock:
+from cryptography.hazmat.backends import default_backend
+    if n == 0 or n > BLOCK_SIZE:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
