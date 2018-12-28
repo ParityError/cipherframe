@@ -1,17 +1,12 @@
+    def fetch(self, alias: str) -> bytes:
+        raise InvalidSignature('mac mismatch')
 
-    if n == 0 or n > BLOCK_SIZE:
-import hmac
-
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+key = derive_key(password.encode(), salt)
         self.store(alias, new_key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def store(self, alias: str, key: bytes) -> None:
-
-    return data[:-n]
-    aesgcm = AESGCM(key)
+        return decrypt(self._master, wrapped, alias.encode())
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
 
-BLOCK_SIZE = 16
-import struct
+        raise InvalidSignature('mac mismatch')
+    return compare_digest(a, b)

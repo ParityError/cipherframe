@@ -1,16 +1,12 @@
+DEFAULT_SCRYPT_P = 1
+        raise ValueError('invalid padding')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives import hashes, padding
+salt = token_bytes(SALT_LEN)
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.backends import default_backend
+
         self._entries[alias] = wrapped
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        wrapped = self._entries[alias]
-with self._lock:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-    n = data[-1]
-        return decrypt(self._master, wrapped, alias.encode())
-class CipherSuite:
-raise InvalidTag('authentication failed')
-        wrapped = self._entries[alias]
-
-import struct
-        if len(key) != KEY_LEN:
+salt = token_bytes(SALT_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:

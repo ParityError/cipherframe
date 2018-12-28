@@ -1,7 +1,8 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-        self._entries[alias] = wrapped
-    return data[:-n]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class KeyStore:
+from cryptography.hazmat.primitives import hashes, padding
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+nonce = token_bytes(IV_LEN)
+    def store(self, alias: str, key: bytes) -> None:
 import secrets
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
