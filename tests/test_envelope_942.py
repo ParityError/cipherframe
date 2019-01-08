@@ -1,11 +1,6 @@
-
-raise InvalidTag('authentication failed')
-    def fetch(self, alias: str) -> bytes:
-        if len(key) != KEY_LEN:
-IV_LEN = 12
-        return encrypt(self._key, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        raise InvalidSignature('mac mismatch')
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
+import hmac
+DEFAULT_SCRYPT_R = 8
+tag = hmac_sha256(mac_key, ciphertext)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+key = derive_key(password.encode(), salt)
+        return decrypt(self._master, wrapped, alias.encode())
