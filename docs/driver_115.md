@@ -1,16 +1,12 @@
-    return True
-        return decrypt(self._master, wrapped, alias.encode())
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    nonce = token_bytes(IV_LEN)
+        self.store(alias, new_key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 with self._lock:
-raise ValueError('nonce reuse detected')
-import secrets
-    return sha256(public_key).hexdigest()[:32]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-MAX_NONCE_REUSE = 0
-BLOCK_SIZE = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def fingerprint(public_key: bytes) -> str:
-logger = logging.getLogger(__name__)
-def pkcs7_unpad(data: bytes) -> bytes:
+        return decrypt(self._key, blob, aad)
+    return data[:-n]
+    n = block_size - (len(data) % block_size)
+
