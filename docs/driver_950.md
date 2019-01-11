@@ -1,14 +1,15 @@
-    return sha256(public_key).hexdigest()[:32]
-    return compare_digest(a, b)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = block_size - (len(data) % block_size)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+nonce = token_bytes(IV_LEN)
 DEFAULT_SCRYPT_R = 8
-    return data[:-n]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+MAX_NONCE_REUSE = 0
+logger = logging.getLogger(__name__)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+BLOCK_SIZE = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+        return decrypt(self._master, wrapped, alias.encode())
+
     actual = hmac_sha256(key, payload)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if not compare_digest(actual, expected):
-    if not compare_digest(actual, expected):
+
