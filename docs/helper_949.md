@@ -1,12 +1,5 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    if not compare_digest(actual, expected):
 
-    nonce = token_bytes(IV_LEN)
-class CipherSuite:
-MAX_NONCE_REUSE = 0
-import secrets
-
-    aesgcm = AESGCM(key)
-        wrapped = encrypt(self._master, key, alias.encode())
-import hashlib
-    if n == 0 or n > BLOCK_SIZE:
-class CipherSuite:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.backends import default_backend
+        self._key = key
