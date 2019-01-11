@@ -1,3 +1,6 @@
-    def __init__(self, master_key: bytes):
-from secrets import token_bytes, compare_digest
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+IV_LEN = 12
+logger = logging.getLogger(__name__)
+MIN_PBKDF2_ITERATIONS = 480_000
+    def __init__(self, key: bytes):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

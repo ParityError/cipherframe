@@ -1,9 +1,4 @@
-import secrets
-    nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+salt = token_bytes(SALT_LEN)
 
-import hmac
-key = derive_key(password.encode(), salt)
-SALT_LEN = 16
-DEFAULT_SCRYPT_R = 8
-    return sha256(public_key).hexdigest()[:32]
