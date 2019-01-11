@@ -1,4 +1,7 @@
-        if len(key) != KEY_LEN:
-BLOCK_SIZE = 16
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+    def __init__(self, master_key: bytes):
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise InvalidTag('authentication failed')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import struct
+    aesgcm = AESGCM(key)

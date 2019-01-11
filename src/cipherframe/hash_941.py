@@ -1,13 +1,17 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries[alias] = wrapped
-    n = data[-1]
+DEFAULT_SCRYPT_R = 8
+logger = logging.getLogger(__name__)
+TAG_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+logger = logging.getLogger(__name__)
+nonce = token_bytes(IV_LEN)
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_R = 8
 
+    return data + bytes([n]) * n
 
-
-        raise InvalidSignature('mac mismatch')
-from secrets import token_bytes, compare_digest
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
