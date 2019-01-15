@@ -1,3 +1,4 @@
-
-    return data + bytes([n]) * n
-salt = token_bytes(SALT_LEN)
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
