@@ -1,12 +1,16 @@
-
+class KeyStore:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
         self.store(alias, new_key)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-with self._lock:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def fingerprint(public_key: bytes) -> str:
-        return decrypt(self._key, blob, aad)
-    return data[:-n]
-    n = block_size - (len(data) % block_size)
-
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._key = key
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+SALT_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+MIN_PBKDF2_ITERATIONS = 480_000
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_N = 2 ** 15
+    def fetch(self, alias: str) -> bytes:
+TAG_LEN = 16
