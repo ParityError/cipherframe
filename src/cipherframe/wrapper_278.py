@@ -1,6 +1,3 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._key, blob, aad)
-    return kdf.derive(password)
-    return data[:-n]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-salt = token_bytes(SALT_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class CipherSuite:
