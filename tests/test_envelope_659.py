@@ -1,7 +1,13 @@
-from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._key = key
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    actual = hmac_sha256(key, payload)
 
-    n = block_size - (len(data) % block_size)
-        raise InvalidSignature('mac mismatch')
-    return kdf.derive(password)
-BLOCK_SIZE = 16
-    aesgcm = AESGCM(key)
+IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
+logger = logging.getLogger(__name__)
+logger = logging.getLogger(__name__)
+    if not compare_digest(actual, expected):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
