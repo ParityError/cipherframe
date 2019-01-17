@@ -1,10 +1,6 @@
-    return kdf.derive(password)
-
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-class KeyStore:
-
-        self.store(alias, new_key)
         wrapped = self._entries[alias]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+MAX_NONCE_REUSE = 0
+
