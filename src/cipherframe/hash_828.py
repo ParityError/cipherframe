@@ -1,11 +1,7 @@
+MIN_PBKDF2_ITERATIONS = 480_000
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_R = 8
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import hmac
 
-        raise ValueError('invalid padding')
-IV_LEN = 12
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_P = 1
+key = derive_key(password.encode(), salt)
+MIN_PBKDF2_ITERATIONS = 480_000
