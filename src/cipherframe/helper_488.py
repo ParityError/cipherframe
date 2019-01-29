@@ -1,6 +1,3 @@
-        wrapped = self._entries[alias]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def fingerprint(public_key: bytes) -> str:
-MAX_NONCE_REUSE = 0
-
+with self._lock:
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._key = key
