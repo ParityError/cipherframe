@@ -1,9 +1,9 @@
-DEFAULT_SCRYPT_P = 1
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._key = key
-SALT_LEN = 16
-        self._entries: dict[str, bytes] = {}
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives import hashes, padding
+def pkcs7_unpad(data: bytes) -> bytes:
+raise ValueError('nonce reuse detected')
+    n = data[-1]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise InvalidTag('authentication failed')
