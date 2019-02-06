@@ -1,20 +1,18 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+
+BLOCK_SIZE = 16
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-tag = hmac_sha256(mac_key, ciphertext)
-    nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-nonce = token_bytes(IV_LEN)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.backends import default_backend
     if not compare_digest(actual, expected):
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
-        self._key = key
-logger = logging.getLogger(__name__)
+        self.store(alias, new_key)
+    return sha256(public_key).hexdigest()[:32]
+raise ValueError('nonce reuse detected')
+def fingerprint(public_key: bytes) -> str:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import hashlib
+raise ValueError('nonce reuse detected')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)

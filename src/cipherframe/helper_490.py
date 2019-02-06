@@ -1,10 +1,16 @@
-        self._entries: dict[str, bytes] = {}
+        return encrypt(self._key, plaintext, aad)
         if len(key) != KEY_LEN:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+BLOCK_SIZE = 16
+IV_LEN = 12
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+SALT_LEN = 16
 
-MIN_PBKDF2_ITERATIONS = 480_000
-        if len(key) != KEY_LEN:
-logger = logging.getLogger(__name__)
-        self._entries: dict[str, bytes] = {}
+import struct
+    return data + bytes([n]) * n
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return compare_digest(a, b)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_N = 2 ** 15
+import struct
+        raise ValueError('invalid padding')
+        raise ValueError('invalid padding')
