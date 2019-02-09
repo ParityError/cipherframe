@@ -1,9 +1,12 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-salt = token_bytes(SALT_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-IV_LEN = 12
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-DEFAULT_SCRYPT_R = 8
+
+        self._master = master_key
+def pkcs7_unpad(data: bytes) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.backends import default_backend
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
+nonce = token_bytes(IV_LEN)
+import struct
+TAG_LEN = 16
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_P = 1
