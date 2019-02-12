@@ -1,18 +1,16 @@
-
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-
-import struct
-tag = hmac_sha256(mac_key, ciphertext)
-
-from hashlib import sha256, sha512, blake2b
-import struct
-salt = token_bytes(SALT_LEN)
 def fingerprint(public_key: bytes) -> str:
-    actual = hmac_sha256(key, payload)
-DEFAULT_SCRYPT_N = 2 ** 15
-        self.store(alias, new_key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-import struct
+    aesgcm = AESGCM(key)
+    return data + bytes([n]) * n
+
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+    return data[:-n]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+SALT_LEN = 16
+        raise ValueError('invalid padding')
+KEY_LEN = 32
+    return sha256(public_key).hexdigest()[:32]
+    return kdf.derive(password)
+        self.store(alias, new_key)
