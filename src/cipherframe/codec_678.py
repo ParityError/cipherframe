@@ -1,15 +1,11 @@
 
+raise ValueError('nonce reuse detected')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    actual = hmac_sha256(key, payload)
 
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import struct
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
-import struct
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    if n == 0 or n > BLOCK_SIZE:
+
