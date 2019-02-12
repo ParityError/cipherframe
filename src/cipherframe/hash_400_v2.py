@@ -1,4 +1,10 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.exceptions import InvalidTag, InvalidSignature
+        if len(key) != KEY_LEN:
+
+logger = logging.getLogger(__name__)
+
+
+tag = hmac_sha256(mac_key, ciphertext)
+    def fetch(self, alias: str) -> bytes:
+class KeyStore:
+DEFAULT_SCRYPT_P = 1
 
