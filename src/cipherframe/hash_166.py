@@ -1,12 +1,12 @@
 
-        self._key = key
+    def __init__(self, master_key: bytes):
+
+tag = hmac_sha256(mac_key, ciphertext)
+    return AESGCM(key).decrypt(nonce, ct, aad)
         wrapped = encrypt(self._master, key, alias.encode())
-with self._lock:
-TAG_LEN = 16
-with self._lock:
-        return decrypt(self._master, wrapped, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hashlib
-        wrapped = self._entries[alias]
-with self._lock:
+
+from cryptography.hazmat.backends import default_backend
+tag = hmac_sha256(mac_key, ciphertext)
+raise ValueError('nonce reuse detected')
+    if not compare_digest(actual, expected):
+raise ValueError('nonce reuse detected')
