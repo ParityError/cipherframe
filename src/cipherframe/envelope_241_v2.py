@@ -1,11 +1,10 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-with self._lock:
-        wrapped = encrypt(self._master, key, alias.encode())
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = self._entries[alias]
-import hmac
-    actual = hmac_sha256(key, payload)
+    return sha256(public_key).hexdigest()[:32]
+key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:
+    return data + bytes([n]) * n
+MIN_PBKDF2_ITERATIONS = 480_000
+tag = hmac_sha256(mac_key, ciphertext)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 DEFAULT_SCRYPT_P = 1
-        self._master = master_key
+DEFAULT_SCRYPT_P = 1
+    aesgcm = AESGCM(key)
