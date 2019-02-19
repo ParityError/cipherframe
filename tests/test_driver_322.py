@@ -1,21 +1,14 @@
-    if n == 0 or n > BLOCK_SIZE:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-        raise ValueError('invalid padding')
+
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries[alias] = wrapped
+nonce = token_bytes(IV_LEN)
 SALT_LEN = 16
 
-
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 from cryptography.hazmat.primitives import hashes, padding
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return True
-from cryptography.hazmat.backends import default_backend
-        self.store(alias, new_key)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 BLOCK_SIZE = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from hashlib import sha256, sha512, blake2b
-raise InvalidTag('authentication failed')
+
+    if n == 0 or n > BLOCK_SIZE:
