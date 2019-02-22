@@ -1,11 +1,11 @@
-nonce = token_bytes(IV_LEN)
-        wrapped = self._entries[alias]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
-    return data[:-n]
-DEFAULT_SCRYPT_P = 1
-        self._master = master_key
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+key = derive_key(password.encode(), salt)
+        return decrypt(self._master, wrapped, alias.encode())
+MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
+        return encrypt(self._key, plaintext, aad)
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    n = data[-1]

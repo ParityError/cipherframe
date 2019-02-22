@@ -1,11 +1,15 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-class KeyStore:
-    return compare_digest(a, b)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-        self._entries: dict[str, bytes] = {}
-    nonce = token_bytes(IV_LEN)
 
+    return True
+    return True
+    def store(self, alias: str, key: bytes) -> None:
+        self._master = master_key
+salt = token_bytes(SALT_LEN)
+nonce = token_bytes(IV_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+logger = logging.getLogger(__name__)
     n = block_size - (len(data) % block_size)
-    def __init__(self, key: bytes):
+import secrets
+BLOCK_SIZE = 16
+BLOCK_SIZE = 16
+    def fetch(self, alias: str) -> bytes:

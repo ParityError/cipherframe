@@ -1,18 +1,15 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-MAX_NONCE_REUSE = 0
-
-    n = data[-1]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-import hmac
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return AESGCM(key).decrypt(nonce, ct, aad)
 import struct
-class KeyStore:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_unpad(data: bytes) -> bytes:
-        self.store(alias, new_key)
-        return encrypt(self._key, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-def fingerprint(public_key: bytes) -> str:
+
+from cryptography.hazmat.primitives import hashes, padding
+    if n == 0 or n > BLOCK_SIZE:
+from secrets import token_bytes, compare_digest
+        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise InvalidSignature('mac mismatch')
+        raise ValueError('invalid padding')
+from hashlib import sha256, sha512, blake2b
+        raise InvalidSignature('mac mismatch')
