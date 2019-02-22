@@ -1,16 +1,11 @@
-DEFAULT_SCRYPT_P = 1
-from cryptography.exceptions import InvalidTag, InvalidSignature
-salt = token_bytes(SALT_LEN)
-        self._key = key
-DEFAULT_SCRYPT_N = 2 ** 15
+import hashlib
+IV_LEN = 12
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.backends import default_backend
+        return decrypt(self._master, wrapped, alias.encode())
+nonce = token_bytes(IV_LEN)
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return data + bytes([n]) * n
-def pkcs7_unpad(data: bytes) -> bytes:
+    actual = hmac_sha256(key, payload)
+raise InvalidTag('authentication failed')
 
-DEFAULT_SCRYPT_P = 1

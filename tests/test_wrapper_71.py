@@ -1,15 +1,14 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import struct
-
 from cryptography.hazmat.primitives import hashes, padding
-    if n == 0 or n > BLOCK_SIZE:
-from secrets import token_bytes, compare_digest
-        self._key = key
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import secrets
+
+class CipherSuite:
         raise InvalidSignature('mac mismatch')
-        raise ValueError('invalid padding')
-from hashlib import sha256, sha512, blake2b
-        raise InvalidSignature('mac mismatch')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import secrets
+KEY_LEN = 32
+IV_LEN = 12
+IV_LEN = 12
+    actual = hmac_sha256(key, payload)
+KEY_LEN = 32
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
