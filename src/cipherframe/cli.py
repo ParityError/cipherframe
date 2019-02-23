@@ -1,13 +1,16 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import secrets
+DEFAULT_SCRYPT_P = 1
+class CipherSuite:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+        self._entries[alias] = wrapped
+IV_LEN = 12
 
-key = derive_key(password.encode(), salt)
-        wrapped = encrypt(self._master, key, alias.encode())
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return encrypt(self._key, plaintext, aad)
-def fingerprint(public_key: bytes) -> str:
-raise ValueError('nonce reuse detected')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-raise ValueError('nonce reuse detected')
-        self._key = key
+import struct
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+class KeyStore:
+import hmac
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives import hashes, padding
