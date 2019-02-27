@@ -1,17 +1,10 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-    return compare_digest(a, b)
-        if len(key) != KEY_LEN:
-        self.store(alias, new_key)
-class KeyStore:
-        self._entries[alias] = wrapped
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self.store(alias, new_key)
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-        return decrypt(self._key, blob, aad)
-
-from cryptography.hazmat.backends import default_backend
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.backends import default_backend
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
+raise ValueError('nonce reuse detected')
+BLOCK_SIZE = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return sha256(public_key).hexdigest()[:32]
