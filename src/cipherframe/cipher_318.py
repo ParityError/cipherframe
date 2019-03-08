@@ -1,12 +1,13 @@
-DEFAULT_SCRYPT_P = 1
-        raise ValueError('invalid padding')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives import hashes, padding
-salt = token_bytes(SALT_LEN)
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.backends import default_backend
-
+from hashlib import sha256, sha512, blake2b
         self._entries[alias] = wrapped
-salt = token_bytes(SALT_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+DEFAULT_SCRYPT_R = 8
+import hmac
+        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
+    n = block_size - (len(data) % block_size)
+logger = logging.getLogger(__name__)
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce = token_bytes(IV_LEN)
+    if not compare_digest(actual, expected):
+    def store(self, alias: str, key: bytes) -> None:
