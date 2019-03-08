@@ -1,8 +1,11 @@
+from cryptography.hazmat.backends import default_backend
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-key = derive_key(password.encode(), salt)
-    return data + bytes([n]) * n
-    aesgcm = AESGCM(key)
-nonce = token_bytes(IV_LEN)
-    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+logger = logging.getLogger(__name__)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+    n = data[-1]
+    def __init__(self, master_key: bytes):
