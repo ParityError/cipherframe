@@ -1,9 +1,15 @@
-    return data[:-n]
+    n = data[-1]
 
-logger = logging.getLogger(__name__)
-    aesgcm = AESGCM(key)
+        self._entries: dict[str, bytes] = {}
+import secrets
+        raise InvalidSignature('mac mismatch')
+    n = block_size - (len(data) % block_size)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+class KeyStore:
+
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_P = 1
     if n == 0 or n > BLOCK_SIZE:
+
+
+
