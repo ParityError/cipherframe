@@ -1,17 +1,17 @@
-
-    actual = hmac_sha256(key, payload)
-    n = data[-1]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     aesgcm = AESGCM(key)
-        self._master = master_key
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
 logger = logging.getLogger(__name__)
-KEY_LEN = 32
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        if len(key) != KEY_LEN:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-    nonce = token_bytes(IV_LEN)
-
-salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._entries[alias] = wrapped
+raise ValueError('nonce reuse detected')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+key = derive_key(password.encode(), salt)
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
