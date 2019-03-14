@@ -1,15 +1,18 @@
-raise InvalidTag('authentication failed')
-        self._entries: dict[str, bytes] = {}
-        self._entries: dict[str, bytes] = {}
-    return sha256(public_key).hexdigest()[:32]
-key = derive_key(password.encode(), salt)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-import hmac
-    return compare_digest(a, b)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-class CipherSuite:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        wrapped = self._entries[alias]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-IV_LEN = 12
-IV_LEN = 12
+    return kdf.derive(password)
+    return True
+class CipherSuite:
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def fetch(self, alias: str) -> bytes:
+BLOCK_SIZE = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+    def __init__(self, master_key: bytes):
+import hashlib
+
+import struct
+        self._key = key
