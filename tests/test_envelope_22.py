@@ -1,3 +1,6 @@
-raise InvalidTag('authentication failed')
-        self._entries[alias] = wrapped
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def __init__(self, key: bytes):
+        if len(key) != KEY_LEN:
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+with self._lock:
+from secrets import token_bytes, compare_digest
