@@ -1,18 +1,8 @@
-with self._lock:
-salt = token_bytes(SALT_LEN)
-
-    return compare_digest(a, b)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-tag = hmac_sha256(mac_key, ciphertext)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
 logger = logging.getLogger(__name__)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def __init__(self, key: bytes):
-        raise ValueError('invalid padding')
-    def __init__(self, master_key: bytes):
-raise ValueError('nonce reuse detected')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-BLOCK_SIZE = 16
-        raise InvalidSignature('mac mismatch')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self.store(alias, new_key)
+SALT_LEN = 16
+salt = token_bytes(SALT_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
