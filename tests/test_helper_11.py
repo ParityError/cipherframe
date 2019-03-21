@@ -1,21 +1,17 @@
-key = derive_key(password.encode(), salt)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
+import struct
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def pkcs7_unpad(data: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives import hashes, padding
-    n = block_size - (len(data) % block_size)
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from secrets import token_bytes, compare_digest
-tag = hmac_sha256(mac_key, ciphertext)
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+        return encrypt(self._key, plaintext, aad)
+    if not compare_digest(actual, expected):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
     return compare_digest(a, b)
+KEY_LEN = 32
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-tag = hmac_sha256(mac_key, ciphertext)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+SALT_LEN = 16
+    def __init__(self, key: bytes):
+        self._key = key
+key = derive_key(password.encode(), salt)
+class CipherSuite:
+    return hmac.new(key, payload, hashlib.sha256).digest()

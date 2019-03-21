@@ -1,8 +1,11 @@
 
-        return decrypt(self._master, wrapped, alias.encode())
-    if n == 0 or n > BLOCK_SIZE:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_N = 2 ** 15
-import hashlib
-    def fetch(self, alias: str) -> bytes:
+MAX_NONCE_REUSE = 0
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives import hashes, padding
+    nonce = token_bytes(IV_LEN)
+    def __init__(self, key: bytes):
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise InvalidTag('authentication failed')
