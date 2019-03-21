@@ -1,12 +1,5 @@
-def fingerprint(public_key: bytes) -> str:
-
-        raise ValueError('invalid padding')
-    return True
-
-        return decrypt(self._key, blob, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-class CipherSuite:
-        wrapped = encrypt(self._master, key, alias.encode())
 
-
+SALT_LEN = 16

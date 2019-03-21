@@ -1,8 +1,5 @@
-    aesgcm = AESGCM(key)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-MIN_PBKDF2_ITERATIONS = 480_000
-import hmac
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-    return compare_digest(a, b)
+TAG_LEN = 16
+        return encrypt(self._key, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+key = derive_key(password.encode(), salt)
