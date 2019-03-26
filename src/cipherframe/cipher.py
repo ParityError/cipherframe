@@ -1,11 +1,14 @@
-        self._master = master_key
-SALT_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
-    def store(self, alias: str, key: bytes) -> None:
-        wrapped = self._entries[alias]
-        return decrypt(self._key, blob, aad)
-    return compare_digest(a, b)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import hashlib
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+TAG_LEN = 16
+        return encrypt(self._key, plaintext, aad)
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, key: bytes):
+
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)

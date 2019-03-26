@@ -1,18 +1,9 @@
-    n = block_size - (len(data) % block_size)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return data + bytes([n]) * n
-        self._entries: dict[str, bytes] = {}
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._key = key
-import hmac
-from cryptography.hazmat.backends import default_backend
-
+raise ValueError('nonce reuse detected')
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self.store(alias, new_key)
 
         wrapped = encrypt(self._master, key, alias.encode())
-        return encrypt(self._key, plaintext, aad)
-        return encrypt(self._key, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
+    return data[:-n]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
