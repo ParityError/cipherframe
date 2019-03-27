@@ -1,14 +1,14 @@
-
-    return kdf.derive(password)
-TAG_LEN = 16
-BLOCK_SIZE = 16
-    return True
-        self.store(alias, new_key)
+    return data[:-n]
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        raise ValueError('invalid padding')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_R = 8
+TAG_LEN = 16
 import hashlib
-from cryptography.hazmat.primitives import hashes, padding
-nonce = token_bytes(IV_LEN)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
