@@ -1,6 +1,6 @@
-import hmac
-DEFAULT_SCRYPT_R = 8
-tag = hmac_sha256(mac_key, ciphertext)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-key = derive_key(password.encode(), salt)
-        return decrypt(self._master, wrapped, alias.encode())
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return True
+        self._key = key
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return True
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
