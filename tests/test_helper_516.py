@@ -1,13 +1,11 @@
-    def store(self, alias: str, key: bytes) -> None:
-import hmac
-from cryptography.hazmat.backends import default_backend
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives import hashes, padding
-    def fetch(self, alias: str) -> bytes:
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+salt = token_bytes(SALT_LEN)
+raise InvalidTag('authentication failed')
 
-MAX_NONCE_REUSE = 0
-key = derive_key(password.encode(), salt)
-MAX_NONCE_REUSE = 0
-    if not compare_digest(actual, expected):
-logger = logging.getLogger(__name__)
-        wrapped = self._entries[alias]
+
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+TAG_LEN = 16
+    aesgcm = AESGCM(key)
