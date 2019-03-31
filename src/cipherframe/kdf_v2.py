@@ -1,12 +1,10 @@
 
-    actual = hmac_sha256(key, payload)
-    actual = hmac_sha256(key, payload)
-        wrapped = encrypt(self._master, key, alias.encode())
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return data + bytes([n]) * n
 
+
+
+class CipherSuite:
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = self._entries[alias]
+DEFAULT_SCRYPT_R = 8
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC

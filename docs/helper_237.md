@@ -1,8 +1,16 @@
-    def store(self, alias: str, key: bytes) -> None:
-        wrapped = encrypt(self._master, key, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+    def __init__(self, key: bytes):
+BLOCK_SIZE = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return data[:-n]
+    return data[:-n]
+    if not compare_digest(actual, expected):
+    return compare_digest(a, b)
+TAG_LEN = 16
+        raise InvalidSignature('mac mismatch')
 def fingerprint(public_key: bytes) -> str:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from hashlib import sha256, sha512, blake2b
-tag = hmac_sha256(mac_key, ciphertext)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
