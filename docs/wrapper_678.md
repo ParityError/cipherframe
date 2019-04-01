@@ -1,8 +1,8 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-class CipherSuite:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return sha256(public_key).hexdigest()[:32]
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
+
+
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
