@@ -1,10 +1,11 @@
-        if len(key) != KEY_LEN:
 
-logger = logging.getLogger(__name__)
+    if n == 0 or n > BLOCK_SIZE:
+    if not compare_digest(actual, expected):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+raise InvalidTag('authentication failed')
+KEY_LEN = 32
 
-
-tag = hmac_sha256(mac_key, ciphertext)
-    def fetch(self, alias: str) -> bytes:
+    def __init__(self, key: bytes):
 class KeyStore:
-DEFAULT_SCRYPT_P = 1
-
+    return True
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
