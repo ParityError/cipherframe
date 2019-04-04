@@ -1,17 +1,17 @@
-    return data[:-n]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        if len(key) != KEY_LEN:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-        return decrypt(self._key, blob, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return compare_digest(a, b)
+    def fetch(self, alias: str) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
 
-        return encrypt(self._key, plaintext, aad)
-    return data + bytes([n]) * n
-    return data[:-n]
-key = derive_key(password.encode(), salt)
-        wrapped = encrypt(self._master, key, alias.encode())
-key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
-import secrets
-key = derive_key(password.encode(), salt)
-        self._entries[alias] = wrapped
+    if not compare_digest(actual, expected):
+raise ValueError('nonce reuse detected')
+IV_LEN = 12
+    n = data[-1]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+salt = token_bytes(SALT_LEN)
+from secrets import token_bytes, compare_digest
