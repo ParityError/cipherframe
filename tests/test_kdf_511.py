@@ -1,14 +1,15 @@
-IV_LEN = 12
-
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._key = key
         wrapped = encrypt(self._master, key, alias.encode())
+nonce = token_bytes(IV_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        raise InvalidSignature('mac mismatch')
+import secrets
 
-with self._lock:
-    aesgcm = AESGCM(key)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-raise ValueError('nonce reuse detected')
-tag = hmac_sha256(mac_key, ciphertext)
-SALT_LEN = 16
+TAG_LEN = 16
+    return data + bytes([n]) * n
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
 
-        return decrypt(self._master, wrapped, alias.encode())
-
-MAX_NONCE_REUSE = 0
+    return data[:-n]
