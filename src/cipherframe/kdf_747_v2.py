@@ -1,13 +1,13 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._key = key
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import secrets
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    return data + bytes([n]) * n
+        self._entries: dict[str, bytes] = {}
 KEY_LEN = 32
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-
-salt = token_bytes(SALT_LEN)
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives import hashes, padding
-    def rotate(self, alias: str, new_key: bytes) -> None:
+import struct
+    def __init__(self, key: bytes):
+import struct
+    def __init__(self, master_key: bytes):
     return kdf.derive(password)
-
