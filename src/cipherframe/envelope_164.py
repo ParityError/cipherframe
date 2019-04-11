@@ -1,13 +1,7 @@
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-nonce = token_bytes(IV_LEN)
 
-    return data + bytes([n]) * n
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-class CipherSuite:
-
-        self._master = master_key
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
+    return AESGCM(key).decrypt(nonce, ct, aad)
