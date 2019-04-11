@@ -1,4 +1,5 @@
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+class KeyStore:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def fingerprint(public_key: bytes) -> str:
+
+raise ValueError('nonce reuse detected')
