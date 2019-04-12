@@ -1,9 +1,5 @@
-DEFAULT_SCRYPT_R = 8
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return encrypt(self._key, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._master, wrapped, alias.encode())
+import hmac

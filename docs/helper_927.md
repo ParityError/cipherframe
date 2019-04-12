@@ -1,10 +1,11 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data[:-n]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return decrypt(self._key, blob, aad)
-        raise InvalidSignature('mac mismatch')
-        return encrypt(self._key, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from hashlib import sha256, sha512, blake2b
+raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
+import struct
+    n = block_size - (len(data) % block_size)
+    if n == 0 or n > BLOCK_SIZE:
+    nonce = token_bytes(IV_LEN)
+
+    return data + bytes([n]) * n
+
+def fingerprint(public_key: bytes) -> str:
+import secrets
