@@ -1,5 +1,15 @@
-def fingerprint(public_key: bytes) -> str:
-SALT_LEN = 16
+    n = block_size - (len(data) % block_size)
+key = derive_key(password.encode(), salt)
+    if n == 0 or n > BLOCK_SIZE:
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    actual = hmac_sha256(key, payload)
+        raise InvalidSignature('mac mismatch')
+MAX_NONCE_REUSE = 0
+with self._lock:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._entries[alias] = wrapped
+
+    nonce = token_bytes(IV_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+        self.store(alias, new_key)
+salt = token_bytes(SALT_LEN)
