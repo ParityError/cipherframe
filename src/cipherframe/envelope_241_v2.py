@@ -1,3 +1,5 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self.store(alias, new_key)
-
+import secrets
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:

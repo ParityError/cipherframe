@@ -1,12 +1,17 @@
-import hmac
+    actual = hmac_sha256(key, payload)
+MAX_NONCE_REUSE = 0
 
-def pkcs7_unpad(data: bytes) -> bytes:
-logger = logging.getLogger(__name__)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives import hashes, padding
+raise InvalidTag('authentication failed')
+    return data + bytes([n]) * n
+    n = block_size - (len(data) % block_size)
+        return decrypt(self._key, blob, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+SALT_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
         self._entries: dict[str, bytes] = {}
-        self.store(alias, new_key)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+    aesgcm = AESGCM(key)
+with self._lock:
