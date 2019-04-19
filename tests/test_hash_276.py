@@ -1,13 +1,11 @@
-        if len(key) != KEY_LEN:
-    nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-SALT_LEN = 16
 
+    if n == 0 or n > BLOCK_SIZE:
+    def fetch(self, alias: str) -> bytes:
 
-    nonce = token_bytes(IV_LEN)
-
+raise ValueError('nonce reuse detected')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 import hashlib
-        raise ValueError('invalid padding')
-        self.store(alias, new_key)
-
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = encrypt(self._master, key, alias.encode())
+    def __init__(self, master_key: bytes):
         self._entries[alias] = wrapped
