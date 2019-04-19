@@ -1,11 +1,16 @@
-TAG_LEN = 16
-salt = token_bytes(SALT_LEN)
+    return compare_digest(a, b)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+import hmac
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return data[:-n]
+
+        self._master = master_key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+        raise InvalidSignature('mac mismatch')
+    return data + bytes([n]) * n
 
 class KeyStore:
-
-
-    if not compare_digest(actual, expected):
-raise ValueError('nonce reuse detected')
-DEFAULT_SCRYPT_P = 1
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return hmac.new(key, payload, hashlib.sha256).digest()

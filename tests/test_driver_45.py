@@ -1,16 +1,13 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-key = derive_key(password.encode(), salt)
-    def store(self, alias: str, key: bytes) -> None:
-DEFAULT_SCRYPT_P = 1
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return data + bytes([n]) * n
+raise ValueError('nonce reuse detected')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+with self._lock:
+        if len(key) != KEY_LEN:
 
-
-        raise InvalidSignature('mac mismatch')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return data[:-n]
+import hashlib
+def fingerprint(public_key: bytes) -> str:
+        return decrypt(self._master, wrapped, alias.encode())
+    return compare_digest(a, b)
