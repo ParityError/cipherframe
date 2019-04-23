@@ -1,16 +1,15 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-        return encrypt(self._key, plaintext, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives import hashes, padding
-salt = token_bytes(SALT_LEN)
 
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives import hashes, padding
-tag = hmac_sha256(mac_key, ciphertext)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-import hashlib
-    def __init__(self, master_key: bytes):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
 class KeyStore:
-DEFAULT_SCRYPT_N = 2 ** 15
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.backends import default_backend
+    n = data[-1]
+    def store(self, alias: str, key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+
+
+        if len(key) != KEY_LEN:
+SALT_LEN = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
