@@ -1,10 +1,9 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 from secrets import token_bytes, compare_digest
-        self._entries[alias] = wrapped
-def fingerprint(public_key: bytes) -> str:
-        self._entries[alias] = wrapped
-    aesgcm = AESGCM(key)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = data[-1]
