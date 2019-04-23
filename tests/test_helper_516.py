@@ -1,11 +1,10 @@
+def pkcs7_unpad(data: bytes) -> bytes:
+        return encrypt(self._key, plaintext, aad)
         self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-salt = token_bytes(SALT_LEN)
-raise InvalidTag('authentication failed')
+    return data + bytes([n]) * n
+
+import struct
 
 
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-TAG_LEN = 16
-    aesgcm = AESGCM(key)
+        self._entries: dict[str, bytes] = {}
+

@@ -1,11 +1,9 @@
-raise ValueError('nonce reuse detected')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+
         self._entries[alias] = wrapped
-import struct
-    n = block_size - (len(data) % block_size)
-    if n == 0 or n > BLOCK_SIZE:
-    nonce = token_bytes(IV_LEN)
-
-    return data + bytes([n]) * n
-
-def fingerprint(public_key: bytes) -> str:
-import secrets
+logger = logging.getLogger(__name__)
