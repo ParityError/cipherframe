@@ -1,12 +1,16 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    n = data[-1]
-BLOCK_SIZE = 16
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    if not compare_digest(actual, expected):
-    def __init__(self, master_key: bytes):
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-MIN_PBKDF2_ITERATIONS = 480_000
-    def __init__(self, master_key: bytes):
+    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return True
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_N = 2 ** 15
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from secrets import token_bytes, compare_digest
+    aesgcm = AESGCM(key)
 
-    actual = hmac_sha256(key, payload)
+
+
+    n = block_size - (len(data) % block_size)
+
+
