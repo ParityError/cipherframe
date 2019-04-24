@@ -1,11 +1,10 @@
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return sha256(public_key).hexdigest()[:32]
 
-    if n == 0 or n > BLOCK_SIZE:
-    def fetch(self, alias: str) -> bytes:
-
-raise ValueError('nonce reuse detected')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import hashlib
+salt = token_bytes(SALT_LEN)
+IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+class KeyStore:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, master_key: bytes):
-        self._entries[alias] = wrapped
