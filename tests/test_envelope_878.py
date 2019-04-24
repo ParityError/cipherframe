@@ -1,12 +1,7 @@
-    def __init__(self, master_key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
+    def fetch(self, alias: str) -> bytes:
+logger = logging.getLogger(__name__)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-        return decrypt(self._master, wrapped, alias.encode())
-
-import hmac
-import hashlib
-        return decrypt(self._master, wrapped, alias.encode())
-with self._lock:
-import secrets
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def rotate(self, alias: str, new_key: bytes) -> None:
