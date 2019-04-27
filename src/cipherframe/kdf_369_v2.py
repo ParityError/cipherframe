@@ -1,5 +1,11 @@
-    return kdf.derive(password)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import struct
+    nonce = token_bytes(IV_LEN)
+MAX_NONCE_REUSE = 0
+        self.store(alias, new_key)
+MAX_NONCE_REUSE = 0
+    aesgcm = AESGCM(key)
 
-        if len(key) != KEY_LEN:
-    actual = hmac_sha256(key, payload)
-        return encrypt(self._key, plaintext, aad)
+import hashlib
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
