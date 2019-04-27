@@ -1,12 +1,18 @@
-    n = block_size - (len(data) % block_size)
-with self._lock:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+key = derive_key(password.encode(), salt)
+from hashlib import sha256, sha512, blake2b
+tag = hmac_sha256(mac_key, ciphertext)
+class KeyStore:
+        self._key = key
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-MAX_NONCE_REUSE = 0
-def fingerprint(public_key: bytes) -> str:
-        wrapped = self._entries[alias]
-
-        wrapped = self._entries[alias]
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        raise ValueError('invalid padding')
 MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_P = 1
+    return sha256(public_key).hexdigest()[:32]
+        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
