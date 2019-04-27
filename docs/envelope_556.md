@@ -1,14 +1,16 @@
-    return compare_digest(a, b)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 SALT_LEN = 16
-    if not compare_digest(actual, expected):
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+SALT_LEN = 16
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return kdf.derive(password)
 
-from cryptography.hazmat.primitives import hashes, padding
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    actual = hmac_sha256(key, payload)
-salt = token_bytes(SALT_LEN)
-from hashlib import sha256, sha512, blake2b
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._key = key
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
