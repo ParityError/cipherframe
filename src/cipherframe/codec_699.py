@@ -1,12 +1,12 @@
-        raise ValueError('invalid padding')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._master, wrapped, alias.encode())
-
-from cryptography.hazmat.primitives import hashes, padding
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hmac
+IV_LEN = 12
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        raise ValueError('invalid padding')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._master = master_key
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    actual = hmac_sha256(key, payload)
+    def store(self, alias: str, key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
