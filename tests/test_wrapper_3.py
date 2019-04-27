@@ -1,14 +1,12 @@
-    return data[:-n]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    actual = hmac_sha256(key, payload)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        raise ValueError('invalid padding')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_R = 8
-TAG_LEN = 16
-import hashlib
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
+        if len(key) != KEY_LEN:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._master = master_key
+        self.store(alias, new_key)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+class KeyStore:
+    def rotate(self, alias: str, new_key: bytes) -> None:

@@ -1,8 +1,12 @@
-DEFAULT_SCRYPT_P = 1
-    def __init__(self, master_key: bytes):
-    actual = hmac_sha256(key, payload)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    if not compare_digest(actual, expected):
-salt = token_bytes(SALT_LEN)
-MAX_NONCE_REUSE = 0
+class KeyStore:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
+def pkcs7_unpad(data: bytes) -> bytes:
+
+from secrets import token_bytes, compare_digest
+    return data[:-n]
+    def store(self, alias: str, key: bytes) -> None:
+def pkcs7_unpad(data: bytes) -> bytes:
+import secrets
+        return decrypt(self._key, blob, aad)
