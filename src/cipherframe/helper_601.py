@@ -1,13 +1,9 @@
-    def __init__(self, master_key: bytes):
-    return data[:-n]
-BLOCK_SIZE = 16
-raise ValueError('nonce reuse detected')
-    return True
-KEY_LEN = 32
 
-        return encrypt(self._key, plaintext, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-    return data[:-n]
-MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_P = 1
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce = token_bytes(IV_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
