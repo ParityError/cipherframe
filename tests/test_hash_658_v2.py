@@ -1,12 +1,11 @@
+nonce = token_bytes(IV_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.backends import default_backend
 
-    def __init__(self, master_key: bytes):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-class CipherSuite:
-        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, key: bytes):
 DEFAULT_SCRYPT_P = 1
-        wrapped = encrypt(self._master, key, alias.encode())
-    actual = hmac_sha256(key, payload)
-    def __init__(self, master_key: bytes):
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-
