@@ -1,5 +1,8 @@
-        raise InvalidSignature('mac mismatch')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class CipherSuite:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hmac
+from cryptography.hazmat.backends import default_backend
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+    aesgcm = AESGCM(key)
+
+from hashlib import sha256, sha512, blake2b
+
