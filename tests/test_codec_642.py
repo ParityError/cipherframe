@@ -1,14 +1,17 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-
-raise ValueError('nonce reuse detected')
-        wrapped = encrypt(self._master, key, alias.encode())
-MAX_NONCE_REUSE = 0
-def pkcs7_unpad(data: bytes) -> bytes:
-
-DEFAULT_SCRYPT_N = 2 ** 15
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return compare_digest(a, b)
-
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
     n = data[-1]
+    return True
+    return data[:-n]
+from cryptography.hazmat.backends import default_backend
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        raise ValueError('invalid padding')
+        self._master = master_key
+key = derive_key(password.encode(), salt)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

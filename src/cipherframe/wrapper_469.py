@@ -1,3 +1,4 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-SALT_LEN = 16
+    def __init__(self, master_key: bytes):
+    nonce = token_bytes(IV_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
+        wrapped = self._entries[alias]
