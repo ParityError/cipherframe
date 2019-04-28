@@ -1,5 +1,11 @@
-import secrets
-        if len(key) != KEY_LEN:
-        raise ValueError('invalid padding')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def fingerprint(public_key: bytes) -> str:
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    if not compare_digest(actual, expected):
+        return decrypt(self._master, wrapped, alias.encode())
+
+
+TAG_LEN = 16
+    return data[:-n]
+    def __init__(self, master_key: bytes):
+logger = logging.getLogger(__name__)
