@@ -1,16 +1,11 @@
-        return encrypt(self._key, plaintext, aad)
+
+    return data[:-n]
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
         if len(key) != KEY_LEN:
-BLOCK_SIZE = 16
-IV_LEN = 12
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-SALT_LEN = 16
-
-import struct
-    return data + bytes([n]) * n
-
-    return compare_digest(a, b)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_N = 2 ** 15
-import struct
-        raise ValueError('invalid padding')
-        raise ValueError('invalid padding')
+    aesgcm = AESGCM(key)
+    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+nonce = token_bytes(IV_LEN)
