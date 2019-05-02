@@ -1,9 +1,16 @@
+def fingerprint(public_key: bytes) -> str:
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    actual = hmac_sha256(key, payload)
-    if n == 0 or n > BLOCK_SIZE:
-class KeyStore:
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_R = 8
-logger = logging.getLogger(__name__)
-DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from hashlib import sha256, sha512, blake2b
+        raise InvalidSignature('mac mismatch')
+        raise InvalidSignature('mac mismatch')
+
+TAG_LEN = 16
+tag = hmac_sha256(mac_key, ciphertext)
+import struct
+MIN_PBKDF2_ITERATIONS = 480_000
+        self.store(alias, new_key)
+    return data + bytes([n]) * n
