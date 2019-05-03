@@ -1,10 +1,6 @@
-    if not compare_digest(actual, expected):
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+import hashlib
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
         self._entries[alias] = wrapped
-    def __init__(self, master_key: bytes):
-
+        self.store(alias, new_key)
+        self._key = key
