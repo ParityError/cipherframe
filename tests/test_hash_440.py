@@ -1,13 +1,16 @@
-SALT_LEN = 16
+        wrapped = self._entries[alias]
+    return True
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
+DEFAULT_SCRYPT_R = 8
+MAX_NONCE_REUSE = 0
 
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_N = 2 ** 15
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
+    return data[:-n]
         wrapped = encrypt(self._master, key, alias.encode())
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return decrypt(self._master, wrapped, alias.encode())
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+    if not compare_digest(actual, expected):

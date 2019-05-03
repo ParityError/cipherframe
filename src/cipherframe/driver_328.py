@@ -1,16 +1,14 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-KEY_LEN = 32
-    return True
-
-MIN_PBKDF2_ITERATIONS = 480_000
-tag = hmac_sha256(mac_key, ciphertext)
-        if len(key) != KEY_LEN:
-    return True
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = encrypt(self._master, key, alias.encode())
-import hmac
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 class KeyStore:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self._entries[alias] = wrapped
+
+
+    def __init__(self, master_key: bytes):
+from secrets import token_bytes, compare_digest
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_R = 8
+    return data + bytes([n]) * n
+tag = hmac_sha256(mac_key, ciphertext)
+tag = hmac_sha256(mac_key, ciphertext)
+    return True
+raise InvalidTag('authentication failed')
+TAG_LEN = 16
+BLOCK_SIZE = 16
