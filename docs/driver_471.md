@@ -1,14 +1,7 @@
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-logger = logging.getLogger(__name__)
-        self.store(alias, new_key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return True
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def pkcs7_unpad(data: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self._master = master_key
+from cryptography.hazmat.backends import default_backend
 
-        raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, master_key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
