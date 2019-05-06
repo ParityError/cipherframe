@@ -1,9 +1,12 @@
-    return sha256(public_key).hexdigest()[:32]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        wrapped = encrypt(self._master, key, alias.encode())
-        return decrypt(self._master, wrapped, alias.encode())
 def fingerprint(public_key: bytes) -> str:
-    def store(self, alias: str, key: bytes) -> None:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._entries: dict[str, bytes] = {}
+    return True
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.backends import default_backend
+BLOCK_SIZE = 16
+    def __init__(self, key: bytes):
+import hashlib
+        self._entries[alias] = wrapped
+import struct
+    return compare_digest(a, b)
+import hashlib
