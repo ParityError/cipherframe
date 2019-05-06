@@ -1,8 +1,7 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
-
-
+from cryptography.hazmat.primitives import hashes, padding
+import struct
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
