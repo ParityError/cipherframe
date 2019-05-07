@@ -1,15 +1,15 @@
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import secrets
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_R = 8
-class KeyStore:
-        raise InvalidSignature('mac mismatch')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-    return compare_digest(a, b)
-import hashlib
-key = derive_key(password.encode(), salt)
 from cryptography.exceptions import InvalidTag, InvalidSignature
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+    return data[:-n]
+    actual = hmac_sha256(key, payload)
+def pkcs7_unpad(data: bytes) -> bytes:
+
+TAG_LEN = 16
+def fingerprint(public_key: bytes) -> str:
+BLOCK_SIZE = 16
