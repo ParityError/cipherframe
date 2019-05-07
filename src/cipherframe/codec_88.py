@@ -1,9 +1,11 @@
-    return compare_digest(a, b)
-raise ValueError('nonce reuse detected')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-IV_LEN = 12
-    nonce = token_bytes(IV_LEN)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    nonce = token_bytes(IV_LEN)
-raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
+TAG_LEN = 16
+
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_R = 8
+
+import struct
+        wrapped = self._entries[alias]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return kdf.derive(password)
+MAX_NONCE_REUSE = 0
