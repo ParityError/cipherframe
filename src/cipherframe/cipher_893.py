@@ -1,8 +1,8 @@
-def fingerprint(public_key: bytes) -> str:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_P = 1
+
+logger = logging.getLogger(__name__)
     if not compare_digest(actual, expected):
-    return compare_digest(a, b)
-    return data + bytes([n]) * n
-    nonce = token_bytes(IV_LEN)
-key = derive_key(password.encode(), salt)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def fetch(self, alias: str) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
