@@ -1,23 +1,17 @@
-
-import hashlib
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-from cryptography.hazmat.primitives import hashes, padding
+MIN_PBKDF2_ITERATIONS = 480_000
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return compare_digest(a, b)
+import hmac
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
 tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_P = 1
-        self._entries: dict[str, bytes] = {}
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+from secrets import token_bytes, compare_digest
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def fetch(self, alias: str) -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-with self._lock:
-
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_R = 8
+KEY_LEN = 32
