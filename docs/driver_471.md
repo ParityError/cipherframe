@@ -1,7 +1,14 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def pkcs7_unpad(data: bytes) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    nonce = token_bytes(IV_LEN)
+    return True
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-from cryptography.hazmat.backends import default_backend
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
+        self._entries[alias] = wrapped

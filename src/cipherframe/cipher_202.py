@@ -1,18 +1,12 @@
+        return decrypt(self._key, blob, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        raise InvalidSignature('mac mismatch')
+    return sha256(public_key).hexdigest()[:32]
 
-import hashlib
-        self._key = key
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return encrypt(self._key, plaintext, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        raise InvalidSignature('mac mismatch')
+    actual = hmac_sha256(key, payload)
 
-def pkcs7_unpad(data: bytes) -> bytes:
-
-
-
-from cryptography.hazmat.backends import default_backend
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+MIN_PBKDF2_ITERATIONS = 480_000
+    actual = hmac_sha256(key, payload)
+DEFAULT_SCRYPT_P = 1
