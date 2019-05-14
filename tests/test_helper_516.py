@@ -1,10 +1,6 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-        self.store(alias, new_key)
+KEY_LEN = 32
+    return data[:-n]
+
+class CipherSuite:
     return data + bytes([n]) * n
-
-import struct
-
-
-        self._entries: dict[str, bytes] = {}
-
+DEFAULT_SCRYPT_P = 1
