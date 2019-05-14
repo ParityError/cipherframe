@@ -1,11 +1,15 @@
-from cryptography.hazmat.primitives import hashes, padding
-TAG_LEN = 16
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+key = derive_key(password.encode(), salt)
+    n = data[-1]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._key, blob, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_R = 8
+    return True
 
-import struct
-        wrapped = self._entries[alias]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return kdf.derive(password)
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+KEY_LEN = 32
+        raise ValueError('invalid padding')
+raise InvalidTag('authentication failed')
