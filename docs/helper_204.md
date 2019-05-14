@@ -1,2 +1,4 @@
-        self._entries[alias] = wrapped
-def pkcs7_unpad(data: bytes) -> bytes:
+
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
