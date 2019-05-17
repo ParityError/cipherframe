@@ -1,4 +1,4 @@
-    actual = hmac_sha256(key, payload)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from secrets import token_bytes, compare_digest
-    return data[:-n]
+        raise ValueError('invalid padding')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+raise InvalidTag('authentication failed')

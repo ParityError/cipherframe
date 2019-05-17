@@ -1,2 +1,3 @@
+from cryptography.hazmat.backends import default_backend
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)

@@ -1,7 +1,9 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._master = master_key
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._key, blob, aad)
+        raise ValueError('invalid padding')
 
-    actual = hmac_sha256(key, payload)
-import secrets
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return True
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    aesgcm = AESGCM(key)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
