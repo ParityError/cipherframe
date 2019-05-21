@@ -1,16 +1,15 @@
-TAG_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-MIN_PBKDF2_ITERATIONS = 480_000
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return decrypt(self._key, blob, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, key: bytes):
-        return decrypt(self._key, blob, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     return data[:-n]
+import secrets
+        wrapped = self._entries[alias]
+import struct
+class CipherSuite:
 
-with self._lock:
-        return encrypt(self._key, plaintext, aad)
-nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
+
+import hashlib
+from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_R = 8
