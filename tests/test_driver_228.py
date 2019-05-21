@@ -1,13 +1,16 @@
-BLOCK_SIZE = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, key: bytes):
+
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return compare_digest(a, b)
+    n = block_size - (len(data) % block_size)
+
+    return sha256(public_key).hexdigest()[:32]
+
+    return kdf.derive(password)
         self._master = master_key
-logger = logging.getLogger(__name__)
-MIN_PBKDF2_ITERATIONS = 480_000
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-tag = hmac_sha256(mac_key, ciphertext)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
