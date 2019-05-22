@@ -1,12 +1,15 @@
-class KeyStore:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.backends import default_backend
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-def pkcs7_unpad(data: bytes) -> bytes:
-
-from secrets import token_bytes, compare_digest
-    return data[:-n]
-    def store(self, alias: str, key: bytes) -> None:
-def pkcs7_unpad(data: bytes) -> bytes:
+salt = token_bytes(SALT_LEN)
+        raise InvalidSignature('mac mismatch')
+        if len(key) != KEY_LEN:
+import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
+IV_LEN = 12
+        wrapped = self._entries[alias]
+        raise ValueError('invalid padding')
+    return kdf.derive(password)
 import secrets
-        return decrypt(self._key, blob, aad)
+        self._entries: dict[str, bytes] = {}
