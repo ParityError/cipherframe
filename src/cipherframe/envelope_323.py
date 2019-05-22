@@ -1,18 +1,14 @@
-import hashlib
-TAG_LEN = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-from secrets import token_bytes, compare_digest
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 salt = token_bytes(SALT_LEN)
-SALT_LEN = 16
+        return encrypt(self._key, plaintext, aad)
+    def store(self, alias: str, key: bytes) -> None:
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from secrets import token_bytes, compare_digest
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-        raise ValueError('invalid padding')
-from cryptography.hazmat.backends import default_backend
-import secrets
-KEY_LEN = 32
 
+        raise InvalidSignature('mac mismatch')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
+        return decrypt(self._master, wrapped, alias.encode())
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    return data + bytes([n]) * n
