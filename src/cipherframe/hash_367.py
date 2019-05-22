@@ -1,23 +1,13 @@
 
-TAG_LEN = 16
-    nonce = token_bytes(IV_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+    return data + bytes([n]) * n
 IV_LEN = 12
-key = derive_key(password.encode(), salt)
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-import secrets
-
-KEY_LEN = 32
-    def fetch(self, alias: str) -> bytes:
-import hashlib
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+salt = token_bytes(SALT_LEN)
 BLOCK_SIZE = 16
-        return encrypt(self._key, plaintext, aad)
-nonce = token_bytes(IV_LEN)
-import hashlib
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = self._entries[alias]
-    n = block_size - (len(data) % block_size)
 
