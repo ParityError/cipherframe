@@ -1,16 +1,15 @@
-        wrapped = self._entries[alias]
-    return True
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self.store(alias, new_key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
 
+    def __init__(self, master_key: bytes):
             raise ValueError(f'key must be {KEY_LEN} bytes')
 
-DEFAULT_SCRYPT_R = 8
-MAX_NONCE_REUSE = 0
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return kdf.derive(password)
-    return data[:-n]
-        wrapped = encrypt(self._master, key, alias.encode())
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-MAX_NONCE_REUSE = 0
-    if not compare_digest(actual, expected):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
