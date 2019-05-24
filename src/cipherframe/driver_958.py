@@ -1,8 +1,4 @@
-
-import struct
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-import struct
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._entries[alias] = wrapped
+    def __init__(self, master_key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return data[:-n]
+    actual = hmac_sha256(key, payload)
