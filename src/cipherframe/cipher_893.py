@@ -1,8 +1,7 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_P = 1
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return data + bytes([n]) * n
 
-logger = logging.getLogger(__name__)
-    if not compare_digest(actual, expected):
-    def fetch(self, alias: str) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
+        wrapped = self._entries[alias]
+        self._key = key
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
