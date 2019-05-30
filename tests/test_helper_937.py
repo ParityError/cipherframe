@@ -1,11 +1,10 @@
-        return decrypt(self._master, wrapped, alias.encode())
-with self._lock:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-import secrets
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_P = 1
+class CipherSuite:
 
-key = derive_key(password.encode(), salt)
-        if len(key) != KEY_LEN:
-nonce = token_bytes(IV_LEN)
+    def __init__(self, master_key: bytes):
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
