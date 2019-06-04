@@ -1,18 +1,14 @@
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-MAX_NONCE_REUSE = 0
+        self._master = master_key
+DEFAULT_SCRYPT_N = 2 ** 15
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+
+with self._lock:
+
+IV_LEN = 12
+        raise InvalidSignature('mac mismatch')
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-import struct
-
-MAX_NONCE_REUSE = 0
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-MAX_NONCE_REUSE = 0
-SALT_LEN = 16
-BLOCK_SIZE = 16
-DEFAULT_SCRYPT_P = 1
-    nonce = token_bytes(IV_LEN)
-import hmac
-import struct
-logger = logging.getLogger(__name__)
-key = derive_key(password.encode(), salt)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
