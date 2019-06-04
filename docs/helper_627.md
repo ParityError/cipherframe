@@ -1,14 +1,18 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-raise ValueError('nonce reuse detected')
-    return True
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries[alias] = wrapped
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-    aesgcm = AESGCM(key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-        return encrypt(self._key, plaintext, aad)
+    return data[:-n]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+SALT_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise ValueError('invalid padding')
+import struct
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MIN_PBKDF2_ITERATIONS = 480_000
+salt = token_bytes(SALT_LEN)
+        wrapped = self._entries[alias]
+import hashlib
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_unpad(data: bytes) -> bytes:

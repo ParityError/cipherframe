@@ -1,12 +1,7 @@
-        if len(key) != KEY_LEN:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives import hashes, padding
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._master = master_key
-        self.store(alias, new_key)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-class KeyStore:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def fingerprint(public_key: bytes) -> str:
+salt = token_bytes(SALT_LEN)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
