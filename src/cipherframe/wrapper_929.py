@@ -1,17 +1,11 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+import secrets
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import struct
-    def __init__(self, key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
+
     def fetch(self, alias: str) -> bytes:
-from secrets import token_bytes, compare_digest
-
-    def store(self, alias: str, key: bytes) -> None:
-    actual = hmac_sha256(key, payload)
-        wrapped = encrypt(self._master, key, alias.encode())
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return data + bytes([n]) * n
-    return sha256(public_key).hexdigest()[:32]
-
-        return decrypt(self._master, wrapped, alias.encode())
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+raise ValueError('nonce reuse detected')
+    def fetch(self, alias: str) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
