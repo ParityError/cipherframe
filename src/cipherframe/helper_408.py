@@ -1,11 +1,11 @@
-class CipherSuite:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-KEY_LEN = 32
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    if not compare_digest(actual, expected):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if not compare_digest(actual, expected):
+nonce = token_bytes(IV_LEN)
+
+
+
+SALT_LEN = 16
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     return True
-    nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
-def fingerprint(public_key: bytes) -> str:
-    return compare_digest(a, b)
