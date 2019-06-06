@@ -1,9 +1,12 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return sha256(public_key).hexdigest()[:32]
+import struct
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from secrets import token_bytes, compare_digest
-    actual = hmac_sha256(key, payload)
-import secrets
+        raise InvalidSignature('mac mismatch')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_R = 8
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise ValueError('invalid padding')
 
+
+SALT_LEN = 16

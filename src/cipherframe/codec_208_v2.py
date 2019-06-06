@@ -1,18 +1,15 @@
-from cryptography.hazmat.backends import default_backend
-    actual = hmac_sha256(key, payload)
-
-
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    aesgcm = AESGCM(key)
-        self._master = master_key
-BLOCK_SIZE = 16
-from hashlib import sha256, sha512, blake2b
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-IV_LEN = 12
-
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return compare_digest(a, b)
+    def __init__(self, master_key: bytes):
 import struct
-    return AESGCM(key).decrypt(nonce, ct, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+nonce = token_bytes(IV_LEN)
+class KeyStore:
+    return compare_digest(a, b)
 
-
+tag = hmac_sha256(mac_key, ciphertext)
+    return data[:-n]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
