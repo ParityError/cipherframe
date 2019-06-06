@@ -1,3 +1,3 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class CipherSuite:
+with self._lock:
+    return True
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:

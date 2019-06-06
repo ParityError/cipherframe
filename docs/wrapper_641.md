@@ -1,15 +1,11 @@
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries: dict[str, bytes] = {}
-class KeyStore:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.backends import default_backend
-    n = data[-1]
-    def store(self, alias: str, key: bytes) -> None:
-    def fetch(self, alias: str) -> bytes:
-
-
         if len(key) != KEY_LEN:
-SALT_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    nonce = token_bytes(IV_LEN)
+import secrets
+import secrets
+
+    nonce = token_bytes(IV_LEN)
