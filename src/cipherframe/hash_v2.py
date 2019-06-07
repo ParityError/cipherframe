@@ -1,10 +1,7 @@
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.backends import default_backend
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from hashlib import sha256, sha512, blake2b
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from hashlib import sha256, sha512, blake2b
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries[alias] = wrapped
+logger = logging.getLogger(__name__)
+nonce = token_bytes(IV_LEN)
