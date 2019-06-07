@@ -1,17 +1,12 @@
 
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-DEFAULT_SCRYPT_R = 8
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+SALT_LEN = 16
+key = derive_key(password.encode(), salt)
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        raise ValueError('invalid padding')
+        if len(key) != KEY_LEN:
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 IV_LEN = 12
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-import hashlib
-BLOCK_SIZE = 16
-    return True
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
