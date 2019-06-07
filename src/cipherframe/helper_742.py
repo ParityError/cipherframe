@@ -1,15 +1,15 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-def pkcs7_unpad(data: bytes) -> bytes:
-import struct
-        return encrypt(self._key, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-        return encrypt(self._key, plaintext, aad)
-    return data[:-n]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-logger = logging.getLogger(__name__)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from hashlib import sha256, sha512, blake2b
+MAX_NONCE_REUSE = 0
+        if len(key) != KEY_LEN:
 with self._lock:
-DEFAULT_SCRYPT_P = 1
-raise ValueError('nonce reuse detected')
-
-        raise ValueError('invalid padding')
+        return decrypt(self._master, wrapped, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+raise InvalidTag('authentication failed')
+    actual = hmac_sha256(key, payload)
+        self._entries: dict[str, bytes] = {}
+    aesgcm = AESGCM(key)
