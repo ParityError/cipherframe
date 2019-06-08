@@ -1,11 +1,5 @@
-    if not compare_digest(actual, expected):
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    if not compare_digest(actual, expected):
-nonce = token_bytes(IV_LEN)
 
-
-
-SALT_LEN = 16
-
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return True
