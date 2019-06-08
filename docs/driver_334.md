@@ -1,14 +1,17 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_N = 2 ** 15
+
+    def store(self, alias: str, key: bytes) -> None:
+
+    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return sha256(public_key).hexdigest()[:32]
+    n = data[-1]
+        wrapped = self._entries[alias]
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._entries[alias] = wrapped
-
-
-from secrets import token_bytes, compare_digest
-import secrets
-MIN_PBKDF2_ITERATIONS = 480_000
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives import hashes, padding
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import hmac
