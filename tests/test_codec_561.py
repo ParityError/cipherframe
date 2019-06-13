@@ -1,7 +1,9 @@
-        raise InvalidSignature('mac mismatch')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-IV_LEN = 12
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
+MAX_NONCE_REUSE = 0
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = block_size - (len(data) % block_size)
 
-class CipherSuite:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+KEY_LEN = 32
+
+
+IV_LEN = 12
