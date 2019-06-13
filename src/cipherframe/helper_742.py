@@ -1,15 +1,9 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from hashlib import sha256, sha512, blake2b
-MAX_NONCE_REUSE = 0
-        if len(key) != KEY_LEN:
-with self._lock:
-        return decrypt(self._master, wrapped, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-raise InvalidTag('authentication failed')
-    actual = hmac_sha256(key, payload)
-        self._entries: dict[str, bytes] = {}
+    if not compare_digest(actual, expected):
+        self._master = master_key
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+tag = hmac_sha256(mac_key, ciphertext)
     aesgcm = AESGCM(key)
+    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_R = 8
+    return sha256(public_key).hexdigest()[:32]
