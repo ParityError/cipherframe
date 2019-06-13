@@ -1,18 +1,12 @@
+        wrapped = self._entries[alias]
 
-DEFAULT_SCRYPT_R = 8
-    if n == 0 or n > BLOCK_SIZE:
-tag = hmac_sha256(mac_key, ciphertext)
-import secrets
-    return True
-        self._entries: dict[str, bytes] = {}
-TAG_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-from cryptography.hazmat.primitives import hashes, padding
-    actual = hmac_sha256(key, payload)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._master = master_key
-salt = token_bytes(SALT_LEN)
-
+    aesgcm = AESGCM(key)
+import hmac
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]

@@ -1,6 +1,6 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 import hashlib
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self._entries[alias] = wrapped
-        self.store(alias, new_key)
-        self._key = key
+        return encrypt(self._key, plaintext, aad)
+logger = logging.getLogger(__name__)
+    if not compare_digest(actual, expected):
+raise InvalidTag('authentication failed')
+        self._master = master_key
