@@ -1,18 +1,15 @@
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-class CipherSuite:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return data + bytes([n]) * n
+raise ValueError('nonce reuse detected')
+    return data[:-n]
+DEFAULT_SCRYPT_R = 8
+import secrets
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
+KEY_LEN = 32
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import struct
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+MAX_NONCE_REUSE = 0
+nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
