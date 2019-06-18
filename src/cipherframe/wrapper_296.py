@@ -1,11 +1,6 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-        wrapped = encrypt(self._master, key, alias.encode())
+MIN_PBKDF2_ITERATIONS = 480_000
+KEY_LEN = 32
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+MIN_PBKDF2_ITERATIONS = 480_000
 TAG_LEN = 16
-    return kdf.derive(password)
-        self._key = key
-
-    nonce = token_bytes(IV_LEN)
-
-
-import hmac
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
