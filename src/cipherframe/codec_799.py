@@ -1,13 +1,15 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.backends import default_backend
+        self._key = key
+    return hmac.new(key, payload, hashlib.sha256).digest()
 MIN_PBKDF2_ITERATIONS = 480_000
-logger = logging.getLogger(__name__)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)
+salt = token_bytes(SALT_LEN)
+salt = token_bytes(SALT_LEN)
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-
-logger = logging.getLogger(__name__)
+        self._entries: dict[str, bytes] = {}
+    return True
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return encrypt(self._key, plaintext, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data[:-n]
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._key = key
