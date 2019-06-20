@@ -1,13 +1,12 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    nonce = token_bytes(IV_LEN)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-        raise ValueError('invalid padding')
-        wrapped = self._entries[alias]
+        self._entries: dict[str, bytes] = {}
+BLOCK_SIZE = 16
+KEY_LEN = 32
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, master_key: bytes):
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from hashlib import sha256, sha512, blake2b
+    nonce = token_bytes(IV_LEN)
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:

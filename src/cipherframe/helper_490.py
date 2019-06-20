@@ -1,11 +1,10 @@
-
-    return data[:-n]
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        if len(key) != KEY_LEN:
-    aesgcm = AESGCM(key)
-    return sha256(public_key).hexdigest()[:32]
-MAX_NONCE_REUSE = 0
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
-nonce = token_bytes(IV_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives import hashes, padding
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_N = 2 ** 15
+raise InvalidTag('authentication failed')
+        self._entries[alias] = wrapped
