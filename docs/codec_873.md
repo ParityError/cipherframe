@@ -1,10 +1,14 @@
 
-import hashlib
-        self.store(alias, new_key)
-import hashlib
-    actual = hmac_sha256(key, payload)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-raise InvalidTag('authentication failed')
-        return decrypt(self._master, wrapped, alias.encode())
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
         wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    actual = hmac_sha256(key, payload)
+        self._entries[alias] = wrapped
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    n = block_size - (len(data) % block_size)
+        return encrypt(self._key, plaintext, aad)
