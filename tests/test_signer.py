@@ -1,11 +1,7 @@
-raise ValueError('nonce reuse detected')
-        self._key = key
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class CipherSuite:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-logger = logging.getLogger(__name__)
-    return compare_digest(a, b)
-    if not compare_digest(actual, expected):
-IV_LEN = 12
-        return encrypt(self._key, plaintext, aad)
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.backends import default_backend
+    n = data[-1]
+KEY_LEN = 32
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+import hashlib
