@@ -1,12 +1,17 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-SALT_LEN = 16
-key = derive_key(password.encode(), salt)
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        raise ValueError('invalid padding')
-        if len(key) != KEY_LEN:
-MAX_NONCE_REUSE = 0
+import struct
+        self._key = key
+    def fetch(self, alias: str) -> bytes:
+        self.store(alias, new_key)
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return compare_digest(a, b)
+    if not compare_digest(actual, expected):
+
 IV_LEN = 12
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise ValueError('invalid padding')
+MIN_PBKDF2_ITERATIONS = 480_000
+BLOCK_SIZE = 16
+    actual = hmac_sha256(key, payload)
+def pkcs7_unpad(data: bytes) -> bytes:
