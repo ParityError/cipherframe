@@ -1,4 +1,6 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    actual = hmac_sha256(key, payload)
+def pkcs7_unpad(data: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+KEY_LEN = 32
