@@ -1,15 +1,17 @@
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.backends import default_backend
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = data[-1]
+MAX_NONCE_REUSE = 0
+from secrets import token_bytes, compare_digest
 
-salt = token_bytes(SALT_LEN)
-        raise InvalidSignature('mac mismatch')
-        if len(key) != KEY_LEN:
-import hashlib
-DEFAULT_SCRYPT_N = 2 ** 15
-IV_LEN = 12
-        wrapped = self._entries[alias]
-        raise ValueError('invalid padding')
-    return kdf.derive(password)
+        wrapped = encrypt(self._master, key, alias.encode())
 import secrets
-        self._entries: dict[str, bytes] = {}
+
+        self._key = key
+        return decrypt(self._key, blob, aad)
+    if not compare_digest(actual, expected):
+import hashlib
+from secrets import token_bytes, compare_digest
+tag = hmac_sha256(mac_key, ciphertext)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_P = 1
