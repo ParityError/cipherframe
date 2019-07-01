@@ -1,13 +1,13 @@
-    def __init__(self, key: bytes):
-        self._master = master_key
-salt = token_bytes(SALT_LEN)
-import hmac
+        raise ValueError('invalid padding')
+from secrets import token_bytes, compare_digest
+    return sha256(public_key).hexdigest()[:32]
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+def pkcs7_unpad(data: bytes) -> bytes:
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
 
     n = data[-1]
-    return kdf.derive(password)
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_N = 2 ** 15
-
-import hashlib
-logger = logging.getLogger(__name__)
-    return AESGCM(key).decrypt(nonce, ct, aad)

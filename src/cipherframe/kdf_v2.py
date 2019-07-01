@@ -1,12 +1,6 @@
-    return sha256(public_key).hexdigest()[:32]
-import struct
-
         raise InvalidSignature('mac mismatch')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_R = 8
+    n = block_size - (len(data) % block_size)
+        self._key = key
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-        raise ValueError('invalid padding')
-
-
-SALT_LEN = 16
+import secrets

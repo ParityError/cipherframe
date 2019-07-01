@@ -1,7 +1,5 @@
-tag = hmac_sha256(mac_key, ciphertext)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-
-        wrapped = self._entries[alias]
+def fingerprint(public_key: bytes) -> str:
 

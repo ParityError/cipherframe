@@ -1,14 +1,17 @@
-class KeyStore:
+import secrets
 
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        return encrypt(self._key, plaintext, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return data[:-n]
+        self._entries: dict[str, bytes] = {}
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+        return encrypt(self._key, plaintext, aad)
+with self._lock:
+KEY_LEN = 32
+        if len(key) != KEY_LEN:
+    if n == 0 or n > BLOCK_SIZE:
+    actual = hmac_sha256(key, payload)
 
-    def __init__(self, master_key: bytes):
-from secrets import token_bytes, compare_digest
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_R = 8
-    return data + bytes([n]) * n
-tag = hmac_sha256(mac_key, ciphertext)
-tag = hmac_sha256(mac_key, ciphertext)
-    return True
-raise InvalidTag('authentication failed')
-TAG_LEN = 16
-BLOCK_SIZE = 16
+import secrets
