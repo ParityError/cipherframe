@@ -1,12 +1,14 @@
-    aesgcm = AESGCM(key)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-TAG_LEN = 16
+import hmac
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._entries[alias] = wrapped
+tag = hmac_sha256(mac_key, ciphertext)
+    def __init__(self, key: bytes):
+key = derive_key(password.encode(), salt)
         return encrypt(self._key, plaintext, aad)
-    return compare_digest(a, b)
-        self.store(alias, new_key)
-    return True
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-
+    aesgcm = AESGCM(key)
+    if n == 0 or n > BLOCK_SIZE:
+class CipherSuite:
