@@ -1,12 +1,10 @@
-from secrets import token_bytes, compare_digest
-    n = block_size - (len(data) % block_size)
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import struct
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import struct
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-        if len(key) != KEY_LEN:
+    return kdf.derive(password)
+        self.store(alias, new_key)
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data + bytes([n]) * n
+with self._lock:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self.store(alias, new_key)
