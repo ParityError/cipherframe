@@ -1,17 +1,12 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-from cryptography.hazmat.primitives import hashes, padding
 
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_N = 2 ** 15
     return hmac.new(key, payload, hashlib.sha256).digest()
+    n = data[-1]
 
-    aesgcm = AESGCM(key)
-from hashlib import sha256, sha512, blake2b
+IV_LEN = 12
+        wrapped = self._entries[alias]
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
+    actual = hmac_sha256(key, payload)
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_R = 8
+def fingerprint(public_key: bytes) -> str:
