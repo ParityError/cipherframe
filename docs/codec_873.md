@@ -1,14 +1,7 @@
+        self._master = master_key
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-    actual = hmac_sha256(key, payload)
-        self._entries[alias] = wrapped
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = block_size - (len(data) % block_size)
-        return encrypt(self._key, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+logger = logging.getLogger(__name__)
+TAG_LEN = 16

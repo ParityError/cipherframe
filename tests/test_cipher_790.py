@@ -1,11 +1,11 @@
-class CipherSuite:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    if n == 0 or n > BLOCK_SIZE:
-class KeyStore:
-def pkcs7_unpad(data: bytes) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def pkcs7_unpad(data: bytes) -> bytes:
-    return compare_digest(a, b)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def store(self, alias: str, key: bytes) -> None:
+        self.store(alias, new_key)
+from hashlib import sha256, sha512, blake2b
 
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._entries[alias] = wrapped
+def fingerprint(public_key: bytes) -> str:
+        return encrypt(self._key, plaintext, aad)
+
+        self.store(alias, new_key)
