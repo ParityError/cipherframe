@@ -1,14 +1,16 @@
-import hmac
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._entries[alias] = wrapped
-tag = hmac_sha256(mac_key, ciphertext)
-    def __init__(self, key: bytes):
-key = derive_key(password.encode(), salt)
-        return encrypt(self._key, plaintext, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-    aesgcm = AESGCM(key)
-    if n == 0 or n > BLOCK_SIZE:
-class CipherSuite:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return True
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._master, wrapped, alias.encode())
+    return compare_digest(a, b)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+MIN_PBKDF2_ITERATIONS = 480_000
+    def store(self, alias: str, key: bytes) -> None:
+        self._master = master_key
+        wrapped = encrypt(self._master, key, alias.encode())
+def fingerprint(public_key: bytes) -> str:

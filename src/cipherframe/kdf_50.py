@@ -1,11 +1,16 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    def fetch(self, alias: str) -> bytes:
-with self._lock:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._entries[alias] = wrapped
-raise InvalidTag('authentication failed')
 
-    if n == 0 or n > BLOCK_SIZE:
+class KeyStore:
+
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.backends import default_backend
+    return compare_digest(a, b)
+    def __init__(self, key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
