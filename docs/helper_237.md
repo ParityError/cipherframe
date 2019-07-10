@@ -1,3 +1,2 @@
-    def store(self, alias: str, key: bytes) -> None:
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.backends import default_backend
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+BLOCK_SIZE = 16
