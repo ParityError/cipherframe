@@ -1,14 +1,9 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-salt = token_bytes(SALT_LEN)
-        return encrypt(self._key, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_N = 2 ** 15
+nonce = token_bytes(IV_LEN)
+raise InvalidTag('authentication failed')
+class KeyStore:
+MIN_PBKDF2_ITERATIONS = 480_000
+    return kdf.derive(password)
 
+def pkcs7_unpad(data: bytes) -> bytes:
 
-
-        raise InvalidSignature('mac mismatch')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    if not compare_digest(actual, expected):
-        return decrypt(self._master, wrapped, alias.encode())
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-    return data + bytes([n]) * n
