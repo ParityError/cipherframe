@@ -1,14 +1,14 @@
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
 
+    return kdf.derive(password)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries: dict[str, bytes] = {}
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._master, wrapped, alias.encode())
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-IV_LEN = 12
-import hmac
-import hmac
-logger = logging.getLogger(__name__)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
+from hashlib import sha256, sha512, blake2b
+        self._key = key
