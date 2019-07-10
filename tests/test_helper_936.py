@@ -1,12 +1,12 @@
 
-class CipherSuite:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
 nonce = token_bytes(IV_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return decrypt(self._key, blob, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
 
-TAG_LEN = 16
-import secrets
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, master_key: bytes):
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_P = 1
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+SALT_LEN = 16
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+raise ValueError('nonce reuse detected')

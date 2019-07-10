@@ -1,2 +1,3 @@
-    return kdf.derive(password)
-    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import hmac
