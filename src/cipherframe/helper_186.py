@@ -1,25 +1,11 @@
-    return data[:-n]
-        return encrypt(self._key, plaintext, aad)
-logger = logging.getLogger(__name__)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        raise InvalidSignature('mac mismatch')
-        return decrypt(self._master, wrapped, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def fetch(self, alias: str) -> bytes:
+IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+    def store(self, alias: str, key: bytes) -> None:
+    if n == 0 or n > BLOCK_SIZE:
 
-
-from hashlib import sha256, sha512, blake2b
-    def __init__(self, key: bytes):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
-MIN_PBKDF2_ITERATIONS = 480_000
-tag = hmac_sha256(mac_key, ciphertext)
-    if not compare_digest(actual, expected):
-MAX_NONCE_REUSE = 0
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._key = key
+TAG_LEN = 16
