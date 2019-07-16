@@ -1,18 +1,11 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        wrapped = self._entries[alias]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    return kdf.derive(password)
-    return True
 class CipherSuite:
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def fetch(self, alias: str) -> bytes:
+    return data[:-n]
+    return kdf.derive(password)
+    return sha256(public_key).hexdigest()[:32]
 BLOCK_SIZE = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+raise InvalidTag('authentication failed')
 
-    def __init__(self, master_key: bytes):
-import hashlib
 
-import struct
-        self._key = key
+key = derive_key(password.encode(), salt)
