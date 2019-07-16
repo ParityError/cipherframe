@@ -1,4 +1,4 @@
-        if len(key) != KEY_LEN:
-        return decrypt(self._master, wrapped, alias.encode())
-
-nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+    if not compare_digest(actual, expected):
