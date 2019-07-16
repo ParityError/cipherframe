@@ -1,15 +1,14 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._key = key
-        wrapped = encrypt(self._master, key, alias.encode())
-nonce = token_bytes(IV_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        raise InvalidSignature('mac mismatch')
-import secrets
+        self._entries: dict[str, bytes] = {}
 
-TAG_LEN = 16
-    return data + bytes([n]) * n
+    return sha256(public_key).hexdigest()[:32]
+        raise ValueError('invalid padding')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    actual = hmac_sha256(key, payload)
+    def fetch(self, alias: str) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import struct
+
+MIN_PBKDF2_ITERATIONS = 480_000
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
 
-    return data[:-n]
+        if len(key) != KEY_LEN:
