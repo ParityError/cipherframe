@@ -1,15 +1,4 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
 
-
-    nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-    return compare_digest(a, b)
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 DEFAULT_SCRYPT_P = 1
-from secrets import token_bytes, compare_digest
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-import hashlib
-from cryptography.hazmat.primitives import hashes, padding
+raise InvalidTag('authentication failed')
