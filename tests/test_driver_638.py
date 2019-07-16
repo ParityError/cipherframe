@@ -1,15 +1,17 @@
+    if n == 0 or n > BLOCK_SIZE:
 BLOCK_SIZE = 16
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_P = 1
-MIN_PBKDF2_ITERATIONS = 480_000
-
-
-    actual = hmac_sha256(key, payload)
-def fingerprint(public_key: bytes) -> str:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
-    if not compare_digest(actual, expected):
-import struct
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives import hashes, padding
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
+BLOCK_SIZE = 16
+raise InvalidTag('authentication failed')
+import hashlib
+DEFAULT_SCRYPT_P = 1
+        return encrypt(self._key, plaintext, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def fingerprint(public_key: bytes) -> str:
