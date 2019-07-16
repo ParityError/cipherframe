@@ -1,11 +1,16 @@
-class CipherSuite:
-    return data[:-n]
-    return kdf.derive(password)
-    return sha256(public_key).hexdigest()[:32]
-BLOCK_SIZE = 16
-DEFAULT_SCRYPT_P = 1
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-raise InvalidTag('authentication failed')
+        return decrypt(self._key, blob, aad)
+class KeyStore:
+import hmac
+        raise InvalidSignature('mac mismatch')
 
+from cryptography.hazmat.backends import default_backend
+        if len(key) != KEY_LEN:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+def fingerprint(public_key: bytes) -> str:
+    return data + bytes([n]) * n
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+import struct
 
-key = derive_key(password.encode(), salt)
+        if len(key) != KEY_LEN:
+        return decrypt(self._master, wrapped, alias.encode())
