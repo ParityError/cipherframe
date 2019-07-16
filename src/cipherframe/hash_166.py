@@ -1,17 +1,12 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import hmac
-from cryptography.hazmat.backends import default_backend
-    return kdf.derive(password)
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._master = master_key
-raise ValueError('nonce reuse detected')
-
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return encrypt(self._key, plaintext, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return True
 
-from cryptography.hazmat.primitives import hashes, padding
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-import secrets
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
+with self._lock:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        wrapped = self._entries[alias]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
