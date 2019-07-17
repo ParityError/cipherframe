@@ -1,13 +1,6 @@
 import struct
-logger = logging.getLogger(__name__)
-    if n == 0 or n > BLOCK_SIZE:
-        if len(key) != KEY_LEN:
-    return data[:-n]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+        self._entries[alias] = wrapped
 class CipherSuite:
-from secrets import token_bytes, compare_digest
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return True
-
-
+        self.store(alias, new_key)
+    return AESGCM(key).decrypt(nonce, ct, aad)
