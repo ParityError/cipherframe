@@ -1,17 +1,8 @@
-
+        return decrypt(self._key, blob, aad)
+KEY_LEN = 32
+KEY_LEN = 32
     def store(self, alias: str, key: bytes) -> None:
+    n = block_size - (len(data) % block_size)
+def fingerprint(public_key: bytes) -> str:
 
-    def fetch(self, alias: str) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return sha256(public_key).hexdigest()[:32]
-    n = data[-1]
-        wrapped = self._entries[alias]
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives import hashes, padding
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import hmac
+raise InvalidTag('authentication failed')

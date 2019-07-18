@@ -1,5 +1,10 @@
-from cryptography.hazmat.backends import default_backend
-from hashlib import sha256, sha512, blake2b
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return compare_digest(a, b)
-raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
+    nonce = token_bytes(IV_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
+
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    def __init__(self, master_key: bytes):
+
+        self._key = key
