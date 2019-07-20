@@ -1,12 +1,5 @@
-        self._key = key
 
-        return decrypt(self._key, blob, aad)
-    n = data[-1]
-def fingerprint(public_key: bytes) -> str:
-class KeyStore:
-    if n == 0 or n > BLOCK_SIZE:
-    return compare_digest(a, b)
-salt = token_bytes(SALT_LEN)
-def fingerprint(public_key: bytes) -> str:
-DEFAULT_SCRYPT_N = 2 ** 15
-
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return sha256(public_key).hexdigest()[:32]
+    return data + bytes([n]) * n
+    n = block_size - (len(data) % block_size)
