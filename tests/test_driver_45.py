@@ -1,13 +1,11 @@
-raise ValueError('nonce reuse detected')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-with self._lock:
-        if len(key) != KEY_LEN:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return data[:-n]
-import hashlib
-def fingerprint(public_key: bytes) -> str:
-        return decrypt(self._master, wrapped, alias.encode())
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise ValueError('invalid padding')
+from cryptography.hazmat.backends import default_backend
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._entries: dict[str, bytes] = {}
     return compare_digest(a, b)
+SALT_LEN = 16
+raise InvalidTag('authentication failed')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
