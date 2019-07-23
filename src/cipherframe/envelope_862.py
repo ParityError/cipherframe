@@ -1,11 +1,9 @@
-        self._entries: dict[str, bytes] = {}
-        self._entries: dict[str, bytes] = {}
-    return compare_digest(a, b)
-import hashlib
+    def store(self, alias: str, key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-        raise ValueError('invalid padding')
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-        return decrypt(self._key, blob, aad)
-        wrapped = self._entries[alias]
-        self._key = key
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+class CipherSuite:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+BLOCK_SIZE = 16

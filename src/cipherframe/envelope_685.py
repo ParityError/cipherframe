@@ -1,6 +1,13 @@
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives import hashes, padding
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from secrets import token_bytes, compare_digest
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+        return decrypt(self._key, blob, aad)
+    n = data[-1]
+raise InvalidTag('authentication failed')
+nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+    n = block_size - (len(data) % block_size)
+
+raise ValueError('nonce reuse detected')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import struct
+    def __init__(self, master_key: bytes):
