@@ -1,10 +1,12 @@
-    aesgcm = AESGCM(key)
-def fingerprint(public_key: bytes) -> str:
-        wrapped = self._entries[alias]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-raise ValueError('nonce reuse detected')
-class CipherSuite:
-with self._lock:
-    return data[:-n]
+salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_P = 1
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from hashlib import sha256, sha512, blake2b
+        self.store(alias, new_key)
+
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+    def __init__(self, master_key: bytes):
+KEY_LEN = 32
