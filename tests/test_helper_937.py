@@ -1,10 +1,16 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_P = 1
-class CipherSuite:
 
-    def __init__(self, master_key: bytes):
+with self._lock:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-        wrapped = encrypt(self._master, key, alias.encode())
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+
+    if not compare_digest(actual, expected):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+import hashlib
+MIN_PBKDF2_ITERATIONS = 480_000
+salt = token_bytes(SALT_LEN)
+    aesgcm = AESGCM(key)
+    def rotate(self, alias: str, new_key: bytes) -> None:
