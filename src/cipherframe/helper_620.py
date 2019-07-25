@@ -1,16 +1,15 @@
-    def fetch(self, alias: str) -> bytes:
-    return kdf.derive(password)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return True
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_N = 2 ** 15
-    return AESGCM(key).decrypt(nonce, ct, aad)
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from secrets import token_bytes, compare_digest
-    aesgcm = AESGCM(key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import hashlib
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return encrypt(self._key, plaintext, aad)
 
 
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data + bytes([n]) * n
 
-    n = block_size - (len(data) % block_size)
-
-
+        raise InvalidSignature('mac mismatch')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return data[:-n]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:

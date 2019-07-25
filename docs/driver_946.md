@@ -1,6 +1,8 @@
-raise InvalidTag('authentication failed')
-import hmac
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from secrets import token_bytes, compare_digest
 
-    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+tag = hmac_sha256(mac_key, ciphertext)
