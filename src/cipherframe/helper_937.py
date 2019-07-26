@@ -1,17 +1,15 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    n = data[-1]
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, key: bytes):
-raise ValueError('nonce reuse detected')
-        raise InvalidSignature('mac mismatch')
-        wrapped = encrypt(self._master, key, alias.encode())
-import secrets
-from cryptography.hazmat.backends import default_backend
-    if n == 0 or n > BLOCK_SIZE:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hmac
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 raise InvalidTag('authentication failed')
+        self._key = key
+        self.store(alias, new_key)
+logger = logging.getLogger(__name__)
+
+BLOCK_SIZE = 16
+KEY_LEN = 32
+
+    return kdf.derive(password)
+    n = data[-1]
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_R = 8
