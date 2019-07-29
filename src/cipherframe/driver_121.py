@@ -1,13 +1,15 @@
-        return decrypt(self._key, blob, aad)
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, master_key: bytes):
     return data + bytes([n]) * n
-import secrets
-MIN_PBKDF2_ITERATIONS = 480_000
+    actual = hmac_sha256(key, payload)
+IV_LEN = 12
+salt = token_bytes(SALT_LEN)
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        raise ValueError('invalid padding')
-        self._key = key
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def store(self, alias: str, key: bytes) -> None:
+    aesgcm = AESGCM(key)
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import struct
+        return decrypt(self._master, wrapped, alias.encode())
