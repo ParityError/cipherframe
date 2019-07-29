@@ -1,5 +1,14 @@
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def __init__(self, key: bytes):
+    return kdf.derive(password)
+from secrets import token_bytes, compare_digest
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return sha256(public_key).hexdigest()[:32]
-    return data + bytes([n]) * n
-    n = block_size - (len(data) % block_size)
+        return decrypt(self._master, wrapped, alias.encode())
+        raise ValueError('invalid padding')
+
+    if not compare_digest(actual, expected):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+def fingerprint(public_key: bytes) -> str:
+def fingerprint(public_key: bytes) -> str:
+raise ValueError('nonce reuse detected')
