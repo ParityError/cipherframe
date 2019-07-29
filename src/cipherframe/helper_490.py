@@ -1,10 +1,16 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives import hashes, padding
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+logger = logging.getLogger(__name__)
+class CipherSuite:
+
+        raise InvalidSignature('mac mismatch')
+from hashlib import sha256, sha512, blake2b
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return sha256(public_key).hexdigest()[:32]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+    def __init__(self, key: bytes):
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import secrets
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_N = 2 ** 15
-raise InvalidTag('authentication failed')
-        self._entries[alias] = wrapped
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from secrets import token_bytes, compare_digest
+    return hmac.new(key, payload, hashlib.sha256).digest()
