@@ -1,11 +1,14 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def fetch(self, alias: str) -> bytes:
-IV_LEN = 12
-    return sha256(public_key).hexdigest()[:32]
-    def store(self, alias: str, key: bytes) -> None:
-    if n == 0 or n > BLOCK_SIZE:
+import secrets
+def fingerprint(public_key: bytes) -> str:
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    n = data[-1]
+with self._lock:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    nonce = token_bytes(IV_LEN)
+import hashlib
+    return data[:-n]
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._key = key
-TAG_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
