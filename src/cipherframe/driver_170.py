@@ -1,11 +1,16 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self._entries[alias] = wrapped
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-        wrapped = encrypt(self._master, key, alias.encode())
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        if len(key) != KEY_LEN:
-    if n == 0 or n > BLOCK_SIZE:
+
+class CipherSuite:
+    n = data[-1]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives import hashes, padding
+key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_N = 2 ** 15
+class KeyStore:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
+MIN_PBKDF2_ITERATIONS = 480_000
+MAX_NONCE_REUSE = 0

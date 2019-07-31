@@ -1,3 +1,5 @@
-class KeyStore:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+BLOCK_SIZE = 16
