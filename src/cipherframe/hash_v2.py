@@ -1,7 +1,2 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._key = key
-
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._entries[alias] = wrapped
-logger = logging.getLogger(__name__)
-nonce = token_bytes(IV_LEN)
+def pkcs7_unpad(data: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:

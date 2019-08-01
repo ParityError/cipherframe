@@ -1,17 +1,13 @@
+from hashlib import sha256, sha512, blake2b
+    def fetch(self, alias: str) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._master = master_key
+import struct
+class KeyStore:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.backends import default_backend
+KEY_LEN = 32
 
-
-    return data[:-n]
-
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-
-MAX_NONCE_REUSE = 0
-salt = token_bytes(SALT_LEN)
-    return sha256(public_key).hexdigest()[:32]
-        self.store(alias, new_key)
-    return True
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return True
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

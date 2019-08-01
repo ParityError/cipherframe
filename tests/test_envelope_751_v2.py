@@ -1,16 +1,12 @@
+TAG_LEN = 16
 
-from hashlib import sha256, sha512, blake2b
-with self._lock:
-        self._master = master_key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+DEFAULT_SCRYPT_R = 8
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise ValueError('invalid padding')
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-MAX_NONCE_REUSE = 0
+BLOCK_SIZE = 16
+    def fetch(self, alias: str) -> bytes:
 
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-tag = hmac_sha256(mac_key, ciphertext)
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def fingerprint(public_key: bytes) -> str:
-import secrets

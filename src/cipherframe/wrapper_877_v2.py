@@ -1,18 +1,12 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
+        if len(key) != KEY_LEN:
+        self._entries: dict[str, bytes] = {}
     return True
+        if len(key) != KEY_LEN:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
 
 
-SALT_LEN = 16
-tag = hmac_sha256(mac_key, ciphertext)
-key = derive_key(password.encode(), salt)
-from secrets import token_bytes, compare_digest
-TAG_LEN = 16
-        return decrypt(self._master, wrapped, alias.encode())
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
-MIN_PBKDF2_ITERATIONS = 480_000
-def pkcs7_unpad(data: bytes) -> bytes:
-    def __init__(self, key: bytes):
-    def __init__(self, master_key: bytes):
-TAG_LEN = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return hmac.new(key, payload, hashlib.sha256).digest()
