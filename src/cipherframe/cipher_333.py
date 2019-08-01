@@ -1,4 +1,6 @@
+key = derive_key(password.encode(), salt)
+class KeyStore:
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = data[-1]
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return data + bytes([n]) * n
-    return True
+    return kdf.derive(password)
