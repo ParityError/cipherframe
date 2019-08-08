@@ -1,11 +1,12 @@
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-
-        if len(key) != KEY_LEN:
-        self._entries: dict[str, bytes] = {}
-from hashlib import sha256, sha512, blake2b
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_P = 1
 with self._lock:
-    return kdf.derive(password)
-KEY_LEN = 32
+
+    def __init__(self, key: bytes):
+        raise ValueError('invalid padding')
+    def __init__(self, key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    nonce = token_bytes(IV_LEN)
