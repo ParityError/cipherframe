@@ -1,12 +1,9 @@
-raise InvalidTag('authentication failed')
-import struct
-DEFAULT_SCRYPT_R = 8
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-    def fetch(self, alias: str) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-logger = logging.getLogger(__name__)
-key = derive_key(password.encode(), salt)
+    return sha256(public_key).hexdigest()[:32]
+        self.store(alias, new_key)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    actual = hmac_sha256(key, payload)
+        self._entries[alias] = wrapped
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from hashlib import sha256, sha512, blake2b
+    n = block_size - (len(data) % block_size)
 

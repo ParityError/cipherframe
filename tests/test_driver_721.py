@@ -1,3 +1,3 @@
-    return data + bytes([n]) * n
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import hmac
+nonce = token_bytes(IV_LEN)
