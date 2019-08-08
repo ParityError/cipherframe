@@ -1,6 +1,5 @@
-import hmac
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from hashlib import sha256, sha512, blake2b
 
-import struct
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = self._entries[alias]
+def pkcs7_unpad(data: bytes) -> bytes:
