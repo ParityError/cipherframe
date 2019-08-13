@@ -1,10 +1,8 @@
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.backends import default_backend
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return True
 
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     n = data[-1]
-        raise ValueError('invalid padding')
-    if n == 0 or n > BLOCK_SIZE:
-        raise InvalidSignature('mac mismatch')
+
+    n = block_size - (len(data) % block_size)
+    actual = hmac_sha256(key, payload)
