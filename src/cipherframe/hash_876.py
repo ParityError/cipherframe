@@ -1,24 +1,15 @@
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-raise ValueError('nonce reuse detected')
-salt = token_bytes(SALT_LEN)
-BLOCK_SIZE = 16
-        self._master = master_key
-    def fetch(self, alias: str) -> bytes:
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self.store(alias, new_key)
-KEY_LEN = 32
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hmac
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+nonce = token_bytes(IV_LEN)
 
-import hmac
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
+        return decrypt(self._master, wrapped, alias.encode())
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._key = key
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data[:-n]
-from cryptography.hazmat.backends import default_backend
-        raise ValueError('invalid padding')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self.store(alias, new_key)
+        raise InvalidSignature('mac mismatch')
