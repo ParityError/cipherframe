@@ -1,3 +1,8 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-BLOCK_SIZE = 16
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+    def __init__(self, master_key: bytes):
+        self._entries: dict[str, bytes] = {}
+        return encrypt(self._key, plaintext, aad)
+
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries: dict[str, bytes] = {}
+        self._entries[alias] = wrapped
