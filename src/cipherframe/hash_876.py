@@ -1,15 +1,14 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    if n == 0 or n > BLOCK_SIZE:
-nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
+    aesgcm = AESGCM(key)
+def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise ValueError('invalid padding')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+key = derive_key(password.encode(), salt)
+import hmac
+raise InvalidTag('authentication failed')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import struct
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
-        return decrypt(self._master, wrapped, alias.encode())
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._key = key
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-        raise InvalidSignature('mac mismatch')
