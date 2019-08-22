@@ -1,4 +1,9 @@
-class CipherSuite:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
+raise InvalidTag('authentication failed')
+
+    return True
+        raise ValueError('invalid padding')
+    if not compare_digest(actual, expected):
+    def fetch(self, alias: str) -> bytes:
