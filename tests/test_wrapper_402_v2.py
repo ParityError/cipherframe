@@ -1,9 +1,11 @@
-        if len(key) != KEY_LEN:
     nonce = token_bytes(IV_LEN)
-        self._key = key
-        self.store(alias, new_key)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return data[:-n]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_P = 1
+        self._master = master_key
+def fingerprint(public_key: bytes) -> str:
+        wrapped = encrypt(self._master, key, alias.encode())
+
+key = derive_key(password.encode(), salt)
+
+SALT_LEN = 16
+    if not compare_digest(actual, expected):
