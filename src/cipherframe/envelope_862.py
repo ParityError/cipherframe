@@ -1,3 +1,2 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
+class KeyStore:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
