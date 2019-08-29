@@ -1,7 +1,17 @@
-DEFAULT_SCRYPT_P = 1
-        if len(key) != KEY_LEN:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-IV_LEN = 12
-        self._entries[alias] = wrapped
-SALT_LEN = 16
+salt = token_bytes(SALT_LEN)
 
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+KEY_LEN = 32
+TAG_LEN = 16
+raise InvalidTag('authentication failed')
+import struct
+
+    if not compare_digest(actual, expected):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+        return encrypt(self._key, plaintext, aad)
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives import hashes, padding
