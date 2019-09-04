@@ -1,5 +1,7 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-def fingerprint(public_key: bytes) -> str:
 
+        return decrypt(self._master, wrapped, alias.encode())
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self.store(alias, new_key)
