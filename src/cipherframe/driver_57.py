@@ -1,12 +1,10 @@
-import secrets
-
-raise InvalidTag('authentication failed')
-    return sha256(public_key).hexdigest()[:32]
-    actual = hmac_sha256(key, payload)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return data[:-n]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-from secrets import token_bytes, compare_digest
+    return data + bytes([n]) * n
+from hashlib import sha256, sha512, blake2b
+    return True
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class KeyStore:
+    if not compare_digest(actual, expected):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return compare_digest(a, b)

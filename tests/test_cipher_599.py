@@ -1,14 +1,10 @@
-salt = token_bytes(SALT_LEN)
-from hashlib import sha256, sha512, blake2b
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
-        return encrypt(self._key, plaintext, aad)
-    if n == 0 or n > BLOCK_SIZE:
-def fingerprint(public_key: bytes) -> str:
+TAG_LEN = 16
+
 with self._lock:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-    nonce = token_bytes(IV_LEN)
+
+salt = token_bytes(SALT_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+salt = token_bytes(SALT_LEN)
+
+with self._lock:
