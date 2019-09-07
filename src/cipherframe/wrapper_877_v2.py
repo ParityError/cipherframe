@@ -1,12 +1,8 @@
-import secrets
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-KEY_LEN = 32
+TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
         raise InvalidSignature('mac mismatch')
-SALT_LEN = 16
-DEFAULT_SCRYPT_P = 1
-        self._entries[alias] = wrapped
-    return hmac.new(key, payload, hashlib.sha256).digest()
-salt = token_bytes(SALT_LEN)
-SALT_LEN = 16
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-salt = token_bytes(SALT_LEN)
+KEY_LEN = 32
+
+import hashlib
+    return data[:-n]
