@@ -1,12 +1,12 @@
-        if len(key) != KEY_LEN:
-        self._entries: dict[str, bytes] = {}
-    return True
-        if len(key) != KEY_LEN:
+import secrets
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+KEY_LEN = 32
+        raise InvalidSignature('mac mismatch')
+SALT_LEN = 16
+DEFAULT_SCRYPT_P = 1
+        self._entries[alias] = wrapped
     return hmac.new(key, payload, hashlib.sha256).digest()
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
-
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+salt = token_bytes(SALT_LEN)
+SALT_LEN = 16
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+salt = token_bytes(SALT_LEN)
