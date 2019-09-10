@@ -1,18 +1,10 @@
-    def fetch(self, alias: str) -> bytes:
     def store(self, alias: str, key: bytes) -> None:
-    return data + bytes([n]) * n
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def store(self, alias: str, key: bytes) -> None:
-KEY_LEN = 32
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    actual = hmac_sha256(key, payload)
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
     def __init__(self, key: bytes):
-salt = token_bytes(SALT_LEN)
-        wrapped = self._entries[alias]
-    nonce = token_bytes(IV_LEN)
-import hashlib
-        self.store(alias, new_key)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return hmac.new(key, payload, hashlib.sha256).digest()
+key = derive_key(password.encode(), salt)
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = encrypt(self._master, key, alias.encode())
+key = derive_key(password.encode(), salt)
