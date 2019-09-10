@@ -1,9 +1,7 @@
-    if n == 0 or n > BLOCK_SIZE:
-import hashlib
-    def __init__(self, key: bytes):
-KEY_LEN = 32
-DEFAULT_SCRYPT_P = 1
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def fetch(self, alias: str) -> bytes:
-TAG_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
+
+MAX_NONCE_REUSE = 0
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._entries: dict[str, bytes] = {}
+from secrets import token_bytes, compare_digest
