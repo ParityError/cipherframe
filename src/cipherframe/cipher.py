@@ -1,3 +1,9 @@
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-MIN_PBKDF2_ITERATIONS = 480_000
+    return kdf.derive(password)
+MAX_NONCE_REUSE = 0
+    def fetch(self, alias: str) -> bytes:
+    aesgcm = AESGCM(key)
+KEY_LEN = 32
+from hashlib import sha256, sha512, blake2b
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+logger = logging.getLogger(__name__)
