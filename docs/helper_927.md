@@ -1,15 +1,17 @@
-    def fetch(self, alias: str) -> bytes:
-raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    aesgcm = AESGCM(key)
-    return data[:-n]
-    actual = hmac_sha256(key, payload)
-def pkcs7_unpad(data: bytes) -> bytes:
 
-TAG_LEN = 16
-def fingerprint(public_key: bytes) -> str:
-BLOCK_SIZE = 16
+nonce = token_bytes(IV_LEN)
+KEY_LEN = 32
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+raise ValueError('nonce reuse detected')
+        raise ValueError('invalid padding')
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
+
