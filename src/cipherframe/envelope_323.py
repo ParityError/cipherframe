@@ -1,9 +1,5 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-nonce = token_bytes(IV_LEN)
-raise InvalidTag('authentication failed')
-class KeyStore:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return kdf.derive(password)
-
-def pkcs7_unpad(data: bytes) -> bytes:
-
+    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
