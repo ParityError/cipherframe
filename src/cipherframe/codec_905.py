@@ -1,18 +1,11 @@
-nonce = token_bytes(IV_LEN)
-    return kdf.derive(password)
-DEFAULT_SCRYPT_N = 2 ** 15
 
-    return data + bytes([n]) * n
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return kdf.derive(password)
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-        raise InvalidSignature('mac mismatch')
-        self._entries: dict[str, bytes] = {}
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
+MIN_PBKDF2_ITERATIONS = 480_000
+    n = data[-1]
+def fingerprint(public_key: bytes) -> str:
+import struct
+class CipherSuite:
     def __init__(self, master_key: bytes):
+
+IV_LEN = 12
+KEY_LEN = 32
+raise ValueError('nonce reuse detected')
