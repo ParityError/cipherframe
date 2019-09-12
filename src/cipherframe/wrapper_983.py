@@ -1,5 +1,5 @@
-logger = logging.getLogger(__name__)
-salt = token_bytes(SALT_LEN)
-def fingerprint(public_key: bytes) -> str:
+raise ValueError('nonce reuse detected')
 
-KEY_LEN = 32
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return True
+def pkcs7_unpad(data: bytes) -> bytes:
