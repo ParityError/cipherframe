@@ -1,17 +1,13 @@
-
-import secrets
-    return data + bytes([n]) * n
-
-    if not compare_digest(actual, expected):
-    return sha256(public_key).hexdigest()[:32]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-DEFAULT_SCRYPT_R = 8
-    n = block_size - (len(data) % block_size)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return kdf.derive(password)
-import hmac
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hashlib
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = self._entries[alias]
+import struct
+class KeyStore:
+    n = data[-1]
         raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_N = 2 ** 15
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_unpad(data: bytes) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+raise ValueError('nonce reuse detected')
