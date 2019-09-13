@@ -1,17 +1,18 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_R = 8
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class KeyStore:
+        return decrypt(self._master, wrapped, alias.encode())
 
-import struct
-        self._key = key
-    def fetch(self, alias: str) -> bytes:
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import hashlib
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+SALT_LEN = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
     return compare_digest(a, b)
-    if not compare_digest(actual, expected):
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self.store(alias, new_key)
 
-IV_LEN = 12
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        raise ValueError('invalid padding')
-MIN_PBKDF2_ITERATIONS = 480_000
-BLOCK_SIZE = 16
-    actual = hmac_sha256(key, payload)
-def pkcs7_unpad(data: bytes) -> bytes:
+logger = logging.getLogger(__name__)
