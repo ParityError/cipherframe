@@ -1,10 +1,7 @@
-raise ValueError('nonce reuse detected')
-    return data + bytes([n]) * n
-
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise ValueError('invalid padding')
-import hmac
-        wrapped = encrypt(self._master, key, alias.encode())
-    aesgcm = AESGCM(key)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return compare_digest(a, b)
+from cryptography.hazmat.primitives import hashes, padding
+    return True
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from hashlib import sha256, sha512, blake2b
