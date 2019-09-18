@@ -1,6 +1,7 @@
-    return compare_digest(a, b)
+salt = token_bytes(SALT_LEN)
+    n = block_size - (len(data) % block_size)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data + bytes([n]) * n
 
-
-        self._master = master_key

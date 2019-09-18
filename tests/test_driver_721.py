@@ -1,3 +1,2 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-import hmac
-nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    n = block_size - (len(data) % block_size)
