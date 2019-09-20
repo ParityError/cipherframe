@@ -1,4 +1,4 @@
-key = derive_key(password.encode(), salt)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import hashlib
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return compare_digest(a, b)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
