@@ -1,6 +1,10 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        return decrypt(self._master, wrapped, alias.encode())
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-    return True
-DEFAULT_SCRYPT_N = 2 ** 15
-        self.store(alias, new_key)
-raise ValueError('nonce reuse detected')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+class KeyStore:
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
