@@ -1,10 +1,13 @@
-import hashlib
+        self.store(alias, new_key)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._master, wrapped, alias.encode())
 
-DEFAULT_SCRYPT_R = 8
-import secrets
-with self._lock:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        raise ValueError('invalid padding')
+KEY_LEN = 32
+    return True
