@@ -1,13 +1,11 @@
-        self._master = master_key
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.backends import default_backend
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hashlib
 
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-
-    if not compare_digest(actual, expected):
-def pkcs7_unpad(data: bytes) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-
-DEFAULT_SCRYPT_P = 1
-        self._key = key
-    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+class KeyStore:
+    return kdf.derive(password)
+with self._lock:
+import hmac
