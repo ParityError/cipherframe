@@ -1,7 +1,11 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+        wrapped = self._entries[alias]
+DEFAULT_SCRYPT_N = 2 ** 15
 
-tag = hmac_sha256(mac_key, ciphertext)
-    return kdf.derive(password)
-MAX_NONCE_REUSE = 0
-nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data[:-n]
+    actual = hmac_sha256(key, payload)
+
