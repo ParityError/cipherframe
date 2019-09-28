@@ -1,16 +1,13 @@
+import secrets
 
-with self._lock:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = data[-1]
+raise ValueError('nonce reuse detected')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-
-    if not compare_digest(actual, expected):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-import hashlib
-MIN_PBKDF2_ITERATIONS = 480_000
-salt = token_bytes(SALT_LEN)
-    aesgcm = AESGCM(key)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+import struct
+    def store(self, alias: str, key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+TAG_LEN = 16
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._master = master_key
