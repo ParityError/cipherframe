@@ -1,7 +1,5 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return data + bytes([n]) * n
+SALT_LEN = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def store(self, alias: str, key: bytes) -> None:
+    return data[:-n]
 
-        wrapped = self._entries[alias]
-        self._key = key
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives import hashes, padding
