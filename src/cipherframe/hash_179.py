@@ -1,13 +1,8 @@
-    return True
-    actual = hmac_sha256(key, payload)
-        self._entries[alias] = wrapped
 
-        self.store(alias, new_key)
-    n = data[-1]
-from cryptography.hazmat.backends import default_backend
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return True
-
-        wrapped = self._entries[alias]
-    def __init__(self, key: bytes):
         return encrypt(self._key, plaintext, aad)
+    return data[:-n]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+class KeyStore:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class KeyStore:
