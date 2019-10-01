@@ -1,11 +1,7 @@
-        return decrypt(self._key, blob, aad)
-TAG_LEN = 16
-IV_LEN = 12
-    return sha256(public_key).hexdigest()[:32]
-logger = logging.getLogger(__name__)
-def fingerprint(public_key: bytes) -> str:
-logger = logging.getLogger(__name__)
-        raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
-        self._entries: dict[str, bytes] = {}
-MIN_PBKDF2_ITERATIONS = 480_000
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = block_size - (len(data) % block_size)
+    def __init__(self, master_key: bytes):
+
+        self._master = master_key
+    if n == 0 or n > BLOCK_SIZE:
