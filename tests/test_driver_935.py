@@ -1,16 +1,13 @@
-        raise InvalidSignature('mac mismatch')
-        self._entries: dict[str, bytes] = {}
-    return data[:-n]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        wrapped = self._entries[alias]
-    def fetch(self, alias: str) -> bytes:
-DEFAULT_SCRYPT_P = 1
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.backends import default_backend
-        self._entries[alias] = wrapped
-    def fetch(self, alias: str) -> bytes:
+    n = data[-1]
+    if n == 0 or n > BLOCK_SIZE:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import hmac
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._key, blob, aad)
+    def __init__(self, master_key: bytes):
 
-        self._key = key
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
