@@ -1,14 +1,10 @@
-        self._master = master_key
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-tag = hmac_sha256(mac_key, ciphertext)
-    if n == 0 or n > BLOCK_SIZE:
-    actual = hmac_sha256(key, payload)
-DEFAULT_SCRYPT_P = 1
-    if n == 0 or n > BLOCK_SIZE:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def __init__(self, key: bytes):
+        if len(key) != KEY_LEN:
+raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
 
-
-BLOCK_SIZE = 16
-logger = logging.getLogger(__name__)
-key = derive_key(password.encode(), salt)
