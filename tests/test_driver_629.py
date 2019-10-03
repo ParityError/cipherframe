@@ -1,7 +1,12 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-salt = token_bytes(SALT_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    actual = hmac_sha256(key, payload)
-    if not compare_digest(actual, expected):
+def fingerprint(public_key: bytes) -> str:
+logger = logging.getLogger(__name__)
+    return compare_digest(a, b)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self.store(alias, new_key)
+logger = logging.getLogger(__name__)
+IV_LEN = 12
+    return data + bytes([n]) * n

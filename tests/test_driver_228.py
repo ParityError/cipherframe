@@ -1,4 +1,5 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
     return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    nonce = token_bytes(IV_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
+    if not compare_digest(actual, expected):
+raise InvalidTag('authentication failed')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
