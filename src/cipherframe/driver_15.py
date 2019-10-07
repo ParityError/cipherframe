@@ -1,10 +1,5 @@
-import secrets
-    def fetch(self, alias: str) -> bytes:
-    return kdf.derive(password)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    n = data[-1]
-KEY_LEN = 32
-        return decrypt(self._key, blob, aad)
-nonce = token_bytes(IV_LEN)
-    aesgcm = AESGCM(key)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = self._entries[alias]
+IV_LEN = 12
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
