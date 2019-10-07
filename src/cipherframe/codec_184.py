@@ -1,15 +1,12 @@
-class KeyStore:
-raise InvalidTag('authentication failed')
-        self._master = master_key
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return data[:-n]
-        self._master = master_key
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    if not compare_digest(actual, expected):
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+        raise InvalidSignature('mac mismatch')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+IV_LEN = 12
 import struct
-        self._master = master_key
-from cryptography.hazmat.backends import default_backend
+        raise ValueError('invalid padding')
+        self._entries: dict[str, bytes] = {}
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
