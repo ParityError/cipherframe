@@ -1,13 +1,15 @@
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = self._entries[alias]
-import struct
+        self.store(alias, new_key)
+
+DEFAULT_SCRYPT_R = 8
+    return sha256(public_key).hexdigest()[:32]
+
 class KeyStore:
-    n = data[-1]
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_N = 2 ** 15
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_unpad(data: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
+    def __init__(self, master_key: bytes):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+import hmac
 def fingerprint(public_key: bytes) -> str:
-raise ValueError('nonce reuse detected')
+class KeyStore:
+
+from hashlib import sha256, sha512, blake2b
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
