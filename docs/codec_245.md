@@ -1,5 +1,6 @@
-
-    actual = hmac_sha256(key, payload)
-        return encrypt(self._key, plaintext, aad)
-        self._master = master_key
-        wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
+    return data + bytes([n]) * n
+    def store(self, alias: str, key: bytes) -> None:
+SALT_LEN = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
