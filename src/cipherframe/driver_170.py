@@ -1,16 +1,16 @@
-
-
+tag = hmac_sha256(mac_key, ciphertext)
 class CipherSuite:
-    n = data[-1]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives import hashes, padding
+KEY_LEN = 32
+    def __init__(self, key: bytes):
 key = derive_key(password.encode(), salt)
-DEFAULT_SCRYPT_N = 2 ** 15
-class KeyStore:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def fetch(self, alias: str) -> bytes:
-raise InvalidTag('authentication failed')
-MIN_PBKDF2_ITERATIONS = 480_000
-MAX_NONCE_REUSE = 0
+    return sha256(public_key).hexdigest()[:32]
+
+IV_LEN = 12
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+SALT_LEN = 16
+    if not compare_digest(actual, expected):
+        wrapped = encrypt(self._master, key, alias.encode())
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)

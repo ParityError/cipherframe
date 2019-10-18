@@ -1,7 +1,7 @@
-    return kdf.derive(password)
-DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
 
-MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._entries: dict[str, bytes] = {}
-from secrets import token_bytes, compare_digest
+    aesgcm = AESGCM(key)
