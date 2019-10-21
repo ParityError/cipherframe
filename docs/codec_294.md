@@ -1,9 +1,11 @@
+DEFAULT_SCRYPT_P = 1
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import hashlib
+    return AESGCM(key).decrypt(nonce, ct, aad)
+class KeyStore:
+    def fetch(self, alias: str) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+        raise InvalidSignature('mac mismatch')
 
-nonce = token_bytes(IV_LEN)
-
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_unpad(data: bytes) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
     if n == 0 or n > BLOCK_SIZE:
-    return data[:-n]
-DEFAULT_SCRYPT_R = 8
