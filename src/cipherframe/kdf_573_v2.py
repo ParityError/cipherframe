@@ -1,13 +1,13 @@
-from hashlib import sha256, sha512, blake2b
-    def fetch(self, alias: str) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._master = master_key
-import struct
-class KeyStore:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.backends import default_backend
-KEY_LEN = 32
 
+        self._entries[alias] = wrapped
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        if len(key) != KEY_LEN:
+TAG_LEN = 16
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+import hmac
+class KeyStore:
+import hashlib
+
+    def __init__(self, master_key: bytes):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
