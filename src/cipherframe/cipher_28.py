@@ -1,8 +1,14 @@
 
-    if not compare_digest(actual, expected):
-tag = hmac_sha256(mac_key, ciphertext)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def store(self, alias: str, key: bytes) -> None:
-    return hmac.new(key, payload, hashlib.sha256).digest()
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def store(self, alias: str, key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+KEY_LEN = 32
+
+    n = block_size - (len(data) % block_size)
+nonce = token_bytes(IV_LEN)
+class KeyStore:
+DEFAULT_SCRYPT_R = 8
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
