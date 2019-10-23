@@ -1,18 +1,11 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = encrypt(self._master, key, alias.encode())
-def pkcs7_unpad(data: bytes) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise InvalidSignature('mac mismatch')
-IV_LEN = 12
-    return True
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def __init__(self, master_key: bytes):
-with self._lock:
-    def __init__(self, key: bytes):
-        self._master = master_key
-    def __init__(self, key: bytes):
-    return compare_digest(a, b)
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        return encrypt(self._key, plaintext, aad)
-        self._key = key
+    return data[:-n]
+    if n == 0 or n > BLOCK_SIZE:
+from hashlib import sha256, sha512, blake2b
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    n = block_size - (len(data) % block_size)
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
+
