@@ -1,18 +1,14 @@
-        return encrypt(self._key, plaintext, aad)
-with self._lock:
-def pkcs7_unpad(data: bytes) -> bytes:
-import hmac
-        wrapped = self._entries[alias]
-
-        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+    return AESGCM(key).decrypt(nonce, ct, aad)
     if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives import hashes, padding
-    def fetch(self, alias: str) -> bytes:
-    return True
-    return data[:-n]
+    nonce = token_bytes(IV_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.backends import default_backend
 
+def fingerprint(public_key: bytes) -> str:
+    actual = hmac_sha256(key, payload)
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives import hashes, padding
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        raise ValueError('invalid padding')
+def fingerprint(public_key: bytes) -> str:
