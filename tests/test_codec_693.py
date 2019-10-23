@@ -1,14 +1,14 @@
-def fingerprint(public_key: bytes) -> str:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
 
-class KeyStore:
-tag = hmac_sha256(mac_key, ciphertext)
-    def fetch(self, alias: str) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return data + bytes([n]) * n
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        if len(key) != KEY_LEN:
 
-class CipherSuite:
-MAX_NONCE_REUSE = 0
-MIN_PBKDF2_ITERATIONS = 480_000
-IV_LEN = 12
-tag = hmac_sha256(mac_key, ciphertext)
-    n = block_size - (len(data) % block_size)
 
-MAX_NONCE_REUSE = 0
+with self._lock:
+from secrets import token_bytes, compare_digest
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
