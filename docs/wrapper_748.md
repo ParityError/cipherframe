@@ -1,14 +1,11 @@
-
-logger = logging.getLogger(__name__)
+import struct
+        self._key = key
 from secrets import token_bytes, compare_digest
-raise ValueError('nonce reuse detected')
-    return data + bytes([n]) * n
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+with self._lock:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
     return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return decrypt(self._key, blob, aad)
-        self.store(alias, new_key)
-nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return decrypt(self._master, wrapped, alias.encode())
-def fingerprint(public_key: bytes) -> str:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')

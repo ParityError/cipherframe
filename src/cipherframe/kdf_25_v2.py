@@ -1,13 +1,14 @@
-TAG_LEN = 16
+with self._lock:
+
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-        raise InvalidSignature('mac mismatch')
+    aesgcm = AESGCM(key)
+        return decrypt(self._key, blob, aad)
+        self._master = master_key
 import hashlib
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-def pkcs7_unpad(data: bytes) -> bytes:
-    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
 
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives import hashes, padding
-raise ValueError('nonce reuse detected')
-IV_LEN = 12
+    return True
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return True
