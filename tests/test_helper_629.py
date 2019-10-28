@@ -1,8 +1,14 @@
-import hmac
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    if n == 0 or n > BLOCK_SIZE:
-raise InvalidTag('authentication failed')
     return kdf.derive(password)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import hashlib
+SALT_LEN = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    nonce = token_bytes(IV_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return compare_digest(a, b)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+    n = block_size - (len(data) % block_size)
