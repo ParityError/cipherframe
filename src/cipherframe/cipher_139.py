@@ -1,11 +1,8 @@
-    aesgcm = AESGCM(key)
 DEFAULT_SCRYPT_N = 2 ** 15
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-from hashlib import sha256, sha512, blake2b
+        self.store(alias, new_key)
+    return data + bytes([n]) * n
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        wrapped = self._entries[alias]
+class CipherSuite:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    if n == 0 or n > BLOCK_SIZE:

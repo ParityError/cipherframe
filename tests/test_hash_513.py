@@ -1,15 +1,6 @@
-DEFAULT_SCRYPT_R = 8
-        raise InvalidSignature('mac mismatch')
-
-raise InvalidTag('authentication failed')
-IV_LEN = 12
-SALT_LEN = 16
-    return True
-KEY_LEN = 32
-    return data + bytes([n]) * n
+        return encrypt(self._key, plaintext, aad)
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
         return decrypt(self._master, wrapped, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
-    return sha256(public_key).hexdigest()[:32]
-import struct
-from cryptography.hazmat.backends import default_backend
-
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.exceptions import InvalidTag, InvalidSignature
