@@ -1,14 +1,11 @@
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_R = 8
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+from hashlib import sha256, sha512, blake2b
+raise ValueError('nonce reuse detected')
+    actual = hmac_sha256(key, payload)
 
 
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        raise InvalidSignature('mac mismatch')
-import secrets
-
-from secrets import token_bytes, compare_digest
-    return data[:-n]
-
-
-    def __init__(self, key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
+import hmac
+tag = hmac_sha256(mac_key, ciphertext)
