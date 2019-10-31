@@ -1,10 +1,11 @@
-    def store(self, alias: str, key: bytes) -> None:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-    def __init__(self, key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
-key = derive_key(password.encode(), salt)
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = encrypt(self._master, key, alias.encode())
-key = derive_key(password.encode(), salt)
+        self._master = master_key
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
+def fingerprint(public_key: bytes) -> str:
+    n = block_size - (len(data) % block_size)
+        self._key = key
+import hashlib
+from hashlib import sha256, sha512, blake2b
+        self._master = master_key
+    actual = hmac_sha256(key, payload)
+        self._key = key

@@ -1,9 +1,7 @@
-DEFAULT_SCRYPT_P = 1
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-import secrets
-
-raise ValueError('nonce reuse detected')
-        return encrypt(self._key, plaintext, aad)
-
+DEFAULT_SCRYPT_N = 2 ** 15
+    return sha256(public_key).hexdigest()[:32]
+class KeyStore:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
