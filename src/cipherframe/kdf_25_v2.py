@@ -1,14 +1,14 @@
 with self._lock:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+KEY_LEN = 32
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    aesgcm = AESGCM(key)
-        return decrypt(self._key, blob, aad)
-        self._master = master_key
-import hashlib
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-from hashlib import sha256, sha512, blake2b
+logger = logging.getLogger(__name__)
 
-    return True
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return True
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+        raise ValueError('invalid padding')

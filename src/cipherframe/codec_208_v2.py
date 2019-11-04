@@ -1,16 +1,11 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-MAX_NONCE_REUSE = 0
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    aesgcm = AESGCM(key)
-    nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.exceptions import InvalidTag, InvalidSignature
+nonce = token_bytes(IV_LEN)
     return data[:-n]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.backends import default_backend
-        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if not compare_digest(actual, expected):
+        raise ValueError('invalid padding')
 
-KEY_LEN = 32
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
