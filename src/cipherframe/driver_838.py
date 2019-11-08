@@ -1,17 +1,15 @@
-salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    actual = hmac_sha256(key, payload)
+    return True
+        return decrypt(self._key, blob, aad)
+        self._entries: dict[str, bytes] = {}
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+with self._lock:
+IV_LEN = 12
 
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-KEY_LEN = 32
-TAG_LEN = 16
-raise InvalidTag('authentication failed')
-import struct
-
-    if not compare_digest(actual, expected):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
-        return encrypt(self._key, plaintext, aad)
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+with self._lock:
+        self._entries[alias] = wrapped
