@@ -1,7 +1,11 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    return sha256(public_key).hexdigest()[:32]
-class KeyStore:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 from cryptography.hazmat.primitives import hashes, padding
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_R = 8
+
+
+from hashlib import sha256, sha512, blake2b
+    n = block_size - (len(data) % block_size)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+        wrapped = self._entries[alias]
