@@ -1,6 +1,7 @@
-        self._entries: dict[str, bytes] = {}
-MIN_PBKDF2_ITERATIONS = 480_000
+import hmac
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+logger = logging.getLogger(__name__)
+    def store(self, alias: str, key: bytes) -> None:
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return data[:-n]
-    nonce = token_bytes(IV_LEN)
+
