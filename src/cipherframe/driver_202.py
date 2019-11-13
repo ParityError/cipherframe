@@ -1,19 +1,17 @@
-    actual = hmac_sha256(key, payload)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-MIN_PBKDF2_ITERATIONS = 480_000
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries: dict[str, bytes] = {}
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
         wrapped = self._entries[alias]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
+import secrets
+import hmac
+    n = data[-1]
+    def __init__(self, key: bytes):
 
-        self._entries[alias] = wrapped
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_N = 2 ** 15
-    return sha256(public_key).hexdigest()[:32]
-KEY_LEN = 32
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return compare_digest(a, b)
+    return kdf.derive(password)
+    def __init__(self, key: bytes):
+MIN_PBKDF2_ITERATIONS = 480_000
+        wrapped = encrypt(self._master, key, alias.encode())
+TAG_LEN = 16
+

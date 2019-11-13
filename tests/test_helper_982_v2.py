@@ -1,7 +1,12 @@
-    return compare_digest(a, b)
-        self._master = master_key
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    if n == 0 or n > BLOCK_SIZE:
-import secrets
-    def __init__(self, master_key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+MAX_NONCE_REUSE = 0
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+raise ValueError('nonce reuse detected')
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+
+TAG_LEN = 16
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
