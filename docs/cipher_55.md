@@ -1,10 +1,12 @@
-    return kdf.derive(password)
+key = derive_key(password.encode(), salt)
+
+        self._master = master_key
         self.store(alias, new_key)
-DEFAULT_SCRYPT_N = 2 ** 15
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return data + bytes([n]) * n
-with self._lock:
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+nonce = token_bytes(IV_LEN)
+from hashlib import sha256, sha512, blake2b
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+        self._key = key
+    return sha256(public_key).hexdigest()[:32]
