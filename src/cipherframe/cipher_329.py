@@ -1,15 +1,10 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    n = block_size - (len(data) % block_size)
-        wrapped = self._entries[alias]
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._master = master_key
-
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        if len(key) != KEY_LEN:
-IV_LEN = 12
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        wrapped = encrypt(self._master, key, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
 tag = hmac_sha256(mac_key, ciphertext)
-BLOCK_SIZE = 16
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return data + bytes([n]) * n
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

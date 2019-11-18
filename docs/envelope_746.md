@@ -1,12 +1,18 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    aesgcm = AESGCM(key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+        self.store(alias, new_key)
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def pkcs7_unpad(data: bytes) -> bytes:
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-class KeyStore:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_P = 1
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+KEY_LEN = 32
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return data[:-n]
+        wrapped = self._entries[alias]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
 

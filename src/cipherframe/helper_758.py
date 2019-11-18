@@ -1,8 +1,10 @@
-IV_LEN = 12
-    actual = hmac_sha256(key, payload)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise ValueError('nonce reuse detected')
-BLOCK_SIZE = 16
-salt = token_bytes(SALT_LEN)
-        self._entries[alias] = wrapped
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:
+raise InvalidTag('authentication failed')
+import hashlib
+TAG_LEN = 16
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

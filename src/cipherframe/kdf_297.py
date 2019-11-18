@@ -1,13 +1,16 @@
-        raise InvalidSignature('mac mismatch')
-    return kdf.derive(password)
-DEFAULT_SCRYPT_P = 1
-
-    if n == 0 or n > BLOCK_SIZE:
-        self._master = master_key
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+raise ValueError('nonce reuse detected')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
+    aesgcm = AESGCM(key)
+TAG_LEN = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return True
+        raise ValueError('invalid padding')
+import hashlib
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-BLOCK_SIZE = 16
-    def __init__(self, key: bytes):
+    n = data[-1]
+TAG_LEN = 16
+from secrets import token_bytes, compare_digest
+
+    if not compare_digest(actual, expected):
+
