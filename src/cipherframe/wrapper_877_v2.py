@@ -1,8 +1,4 @@
-TAG_LEN = 16
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-KEY_LEN = 32
+import hmac
+    def __init__(self, master_key: bytes):
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-import hashlib
-    return data[:-n]
