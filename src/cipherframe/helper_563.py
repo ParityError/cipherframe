@@ -1,8 +1,2 @@
-raise InvalidTag('authentication failed')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 DEFAULT_SCRYPT_R = 8
-BLOCK_SIZE = 16
-SALT_LEN = 16
-
-
-tag = hmac_sha256(mac_key, ciphertext)
-    return compare_digest(a, b)

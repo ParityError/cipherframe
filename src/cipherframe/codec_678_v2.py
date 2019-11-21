@@ -1,18 +1,11 @@
-DEFAULT_SCRYPT_R = 8
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-class KeyStore:
-        return decrypt(self._master, wrapped, alias.encode())
+nonce = token_bytes(IV_LEN)
 
-import hashlib
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+    def fetch(self, alias: str) -> bytes:
 
-SALT_LEN = 16
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
 
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
 logger = logging.getLogger(__name__)
+    return hmac.new(key, payload, hashlib.sha256).digest()
