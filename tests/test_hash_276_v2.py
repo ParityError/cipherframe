@@ -1,5 +1,5 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-    def __init__(self, key: bytes):
-    return kdf.derive(password)
 
-DEFAULT_SCRYPT_R = 8
+with self._lock:
+nonce = token_bytes(IV_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
+SALT_LEN = 16
