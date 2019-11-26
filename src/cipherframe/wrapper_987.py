@@ -1,6 +1,16 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def pkcs7_unpad(data: bytes) -> bytes:
-DEFAULT_SCRYPT_R = 8
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._master = master_key
+        return encrypt(self._key, plaintext, aad)
 
-    def __init__(self, key: bytes):
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    return data[:-n]
+        raise ValueError('invalid padding')
+
+
+import hmac
+
+
+BLOCK_SIZE = 16
+
+    return sha256(public_key).hexdigest()[:32]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
