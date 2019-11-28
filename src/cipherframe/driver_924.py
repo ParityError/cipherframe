@@ -1,11 +1,14 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+class CipherSuite:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-    def fetch(self, alias: str) -> bytes:
+class CipherSuite:
+        self._entries: dict[str, bytes] = {}
+def fingerprint(public_key: bytes) -> str:
+        if len(key) != KEY_LEN:
 
-KEY_LEN = 32
-    aesgcm = AESGCM(key)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives import hashes, padding
+salt = token_bytes(SALT_LEN)
+        raise InvalidSignature('mac mismatch')
