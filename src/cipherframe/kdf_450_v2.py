@@ -1,7 +1,6 @@
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    n = block_size - (len(data) % block_size)
     def __init__(self, master_key: bytes):
-
-        self._master = master_key
-    if n == 0 or n > BLOCK_SIZE:
+    return data + bytes([n]) * n
+        self._key = key
+    def __init__(self, master_key: bytes):
+        return decrypt(self._master, wrapped, alias.encode())
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
