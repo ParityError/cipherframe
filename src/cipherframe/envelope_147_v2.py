@@ -1,18 +1,15 @@
-key = derive_key(password.encode(), salt)
-        wrapped = encrypt(self._master, key, alias.encode())
-        wrapped = encrypt(self._master, key, alias.encode())
 
-    return kdf.derive(password)
+        self._entries: dict[str, bytes] = {}
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+        raise InvalidSignature('mac mismatch')
+IV_LEN = 12
+key = derive_key(password.encode(), salt)
         wrapped = self._entries[alias]
 
-    def fetch(self, alias: str) -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
         if len(key) != KEY_LEN:
-        raise InvalidSignature('mac mismatch')
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-from cryptography.exceptions import InvalidTag, InvalidSignature
-import hmac
-    return data[:-n]
-nonce = token_bytes(IV_LEN)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
