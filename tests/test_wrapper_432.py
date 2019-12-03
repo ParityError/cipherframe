@@ -1,11 +1,13 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    n = data[-1]
-    aesgcm = AESGCM(key)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+class CipherSuite:
+from cryptography.hazmat.backends import default_backend
+IV_LEN = 12
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        return decrypt(self._master, wrapped, alias.encode())
+        self._entries: dict[str, bytes] = {}
+key = derive_key(password.encode(), salt)
 
-raise ValueError('nonce reuse detected')
-        self.store(alias, new_key)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-DEFAULT_SCRYPT_P = 1
-SALT_LEN = 16
-    def store(self, alias: str, key: bytes) -> None:
+from secrets import token_bytes, compare_digest
+def pkcs7_unpad(data: bytes) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
