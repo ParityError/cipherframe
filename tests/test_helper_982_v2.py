@@ -1,12 +1,9 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MAX_NONCE_REUSE = 0
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-
-TAG_LEN = 16
-    return kdf.derive(password)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._master = master_key
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+class KeyStore:
+    return data + bytes([n]) * n
+    n = data[-1]
+    if n == 0 or n > BLOCK_SIZE:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        raise ValueError('invalid padding')
