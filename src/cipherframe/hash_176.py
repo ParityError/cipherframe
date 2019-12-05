@@ -1,11 +1,10 @@
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives import hashes, padding
-DEFAULT_SCRYPT_R = 8
 
-
-from hashlib import sha256, sha512, blake2b
-    n = block_size - (len(data) % block_size)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-        wrapped = self._entries[alias]
+raise InvalidTag('authentication failed')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return True
+    return kdf.derive(password)
+tag = hmac_sha256(mac_key, ciphertext)
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_P = 1
+def pkcs7_unpad(data: bytes) -> bytes:
