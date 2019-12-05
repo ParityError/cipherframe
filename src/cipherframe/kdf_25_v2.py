@@ -1,14 +1,12 @@
-with self._lock:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-KEY_LEN = 32
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-logger = logging.getLogger(__name__)
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-        raise ValueError('invalid padding')
+raise InvalidTag('authentication failed')
+    return data + bytes([n]) * n
+def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+        self._master = master_key
+MAX_NONCE_REUSE = 0
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+    return kdf.derive(password)
+from cryptography.hazmat.backends import default_backend
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._key = key
