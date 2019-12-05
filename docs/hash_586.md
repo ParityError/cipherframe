@@ -1,12 +1,13 @@
-SALT_LEN = 16
-    return data + bytes([n]) * n
-raise ValueError('nonce reuse detected')
-from hashlib import sha256, sha512, blake2b
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-from hashlib import sha256, sha512, blake2b
+        self._master = master_key
+    if not compare_digest(actual, expected):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+salt = token_bytes(SALT_LEN)
 def fingerprint(public_key: bytes) -> str:
-import struct
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        wrapped = self._entries[alias]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

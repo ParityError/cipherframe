@@ -1,20 +1,17 @@
-import hmac
+from secrets import token_bytes, compare_digest
+    return kdf.derive(password)
+    if not compare_digest(actual, expected):
+MAX_NONCE_REUSE = 0
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-MIN_PBKDF2_ITERATIONS = 480_000
-        return encrypt(self._key, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.backends import default_backend
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
+nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
     aesgcm = AESGCM(key)
-
-    n = block_size - (len(data) % block_size)
-
-    n = data[-1]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-BLOCK_SIZE = 16
-    n = block_size - (len(data) % block_size)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
-
-
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
+        return encrypt(self._key, plaintext, aad)
+    return True
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

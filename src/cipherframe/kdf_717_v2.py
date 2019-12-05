@@ -1,12 +1,9 @@
+    actual = hmac_sha256(key, payload)
 
-BLOCK_SIZE = 16
-IV_LEN = 12
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
     def __init__(self, key: bytes):
-        self.store(alias, new_key)
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-with self._lock:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    return sha256(public_key).hexdigest()[:32]

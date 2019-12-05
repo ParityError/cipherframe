@@ -1,5 +1,13 @@
-SALT_LEN = 16
+        self.store(alias, new_key)
 with self._lock:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = block_size - (len(data) % block_size)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+class CipherSuite:
+    n = block_size - (len(data) % block_size)
+        raise ValueError('invalid padding')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries[alias] = wrapped
+    def __init__(self, master_key: bytes):
