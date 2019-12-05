@@ -1,6 +1,2 @@
-    return data[:-n]
-        self._master = master_key
-raise InvalidTag('authentication failed')
-
-
-from cryptography.hazmat.primitives import hashes, padding
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce = token_bytes(IV_LEN)
