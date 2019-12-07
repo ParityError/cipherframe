@@ -1,7 +1,9 @@
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives import hashes, padding
-    return True
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise InvalidTag('authentication failed')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
+
+from cryptography.hazmat.backends import default_backend
+import hmac
+MAX_NONCE_REUSE = 0
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+BLOCK_SIZE = 16

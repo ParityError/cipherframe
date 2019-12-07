@@ -1,12 +1,17 @@
-
+SALT_LEN = 16
+KEY_LEN = 32
 nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-def pkcs7_unpad(data: bytes) -> bytes:
+        self._key = key
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
             raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
-    if not compare_digest(actual, expected):
-    actual = hmac_sha256(key, payload)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        raise InvalidSignature('mac mismatch')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def store(self, alias: str, key: bytes) -> None:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class KeyStore:
+def pkcs7_unpad(data: bytes) -> bytes:
+

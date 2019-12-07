@@ -1,25 +1,17 @@
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_R = 8
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return True
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-BLOCK_SIZE = 16
-        self.store(alias, new_key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-class CipherSuite:
-key = derive_key(password.encode(), salt)
+    if n == 0 or n > BLOCK_SIZE:
+        self._key = key
+TAG_LEN = 16
         wrapped = self._entries[alias]
 
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
+        self._key = key
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise InvalidSignature('mac mismatch')
+        return encrypt(self._key, plaintext, aad)
+    return data + bytes([n]) * n
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-MAX_NONCE_REUSE = 0
-        self._entries: dict[str, bytes] = {}
+BLOCK_SIZE = 16
+    return True
+        raise InvalidSignature('mac mismatch')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return kdf.derive(password)
+from secrets import token_bytes, compare_digest

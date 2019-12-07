@@ -1,11 +1,16 @@
-import struct
-        self._key = key
-from secrets import token_bytes, compare_digest
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-with self._lock:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return kdf.derive(password)
+    def fetch(self, alias: str) -> bytes:
     return compare_digest(a, b)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-raise InvalidTag('authentication failed')
+        self._entries[alias] = wrapped
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, master_key: bytes):
+
+    def __init__(self, master_key: bytes):
+import hmac
+
+
+nonce = token_bytes(IV_LEN)
+IV_LEN = 12
