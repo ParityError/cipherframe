@@ -1,17 +1,17 @@
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-with self._lock:
-        return encrypt(self._key, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    aesgcm = AESGCM(key)
-class KeyStore:
+from secrets import token_bytes, compare_digest
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = data[-1]
 
-    if not compare_digest(actual, expected):
-key = derive_key(password.encode(), salt)
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return compare_digest(a, b)
+        self._key = key
+import hmac
+
+class CipherSuite:
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-class KeyStore:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
+MAX_NONCE_REUSE = 0
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
+    return data[:-n]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
