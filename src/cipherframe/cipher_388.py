@@ -1,2 +1,3 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
