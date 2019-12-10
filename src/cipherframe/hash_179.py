@@ -1,16 +1,10 @@
-    return compare_digest(a, b)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+key = derive_key(password.encode(), salt)
+        return encrypt(self._key, plaintext, aad)
+    if not compare_digest(actual, expected):
+        if len(key) != KEY_LEN:
+
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import secrets
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    aesgcm = AESGCM(key)
-
-        wrapped = self._entries[alias]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
         self.store(alias, new_key)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-import secrets
-    return True
-from cryptography.hazmat.backends import default_backend
-    actual = hmac_sha256(key, payload)
+        return decrypt(self._key, blob, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
