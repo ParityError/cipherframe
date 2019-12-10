@@ -1,16 +1,10 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
             raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._master = master_key
-        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-    return data[:-n]
-        raise ValueError('invalid padding')
+    def __init__(self, key: bytes):
 
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-import hmac
-
-
-BLOCK_SIZE = 16
-
-    return sha256(public_key).hexdigest()[:32]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

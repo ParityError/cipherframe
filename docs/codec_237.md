@@ -1,11 +1,12 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return data + bytes([n]) * n
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if n == 0 or n > BLOCK_SIZE:
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-salt = token_bytes(SALT_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:
         raise InvalidSignature('mac mismatch')
-    actual = hmac_sha256(key, payload)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_R = 8
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from hashlib import sha256, sha512, blake2b
+
+
+    def store(self, alias: str, key: bytes) -> None:
+KEY_LEN = 32
+class KeyStore:
