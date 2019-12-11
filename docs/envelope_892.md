@@ -1,9 +1,11 @@
-    return sha256(public_key).hexdigest()[:32]
-        self.store(alias, new_key)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    actual = hmac_sha256(key, payload)
-        self._entries[alias] = wrapped
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from hashlib import sha256, sha512, blake2b
-    n = block_size - (len(data) % block_size)
+        return encrypt(self._key, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
+DEFAULT_SCRYPT_R = 8
+        self._key = key
+
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+salt = token_bytes(SALT_LEN)
+import hashlib
