@@ -1,15 +1,10 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-
-
-    return data + bytes([n]) * n
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_N = 2 ** 15
-    n = data[-1]
-MAX_NONCE_REUSE = 0
-
-DEFAULT_SCRYPT_N = 2 ** 15
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
         return decrypt(self._key, blob, aad)
-        return decrypt(self._key, blob, aad)
+logger = logging.getLogger(__name__)
+        self._key = key
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._entries: dict[str, bytes] = {}

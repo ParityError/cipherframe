@@ -1,15 +1,10 @@
-        self._entries[alias] = wrapped
-    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
 
+        wrapped = self._entries[alias]
+from cryptography.hazmat.backends import default_backend
+
+    return sha256(public_key).hexdigest()[:32]
+logger = logging.getLogger(__name__)
         wrapped = encrypt(self._master, key, alias.encode())
-
-DEFAULT_SCRYPT_R = 8
-import struct
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise InvalidSignature('mac mismatch')
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-        return decrypt(self._master, wrapped, alias.encode())
-with self._lock:
+    return data + bytes([n]) * n
+    n = data[-1]
