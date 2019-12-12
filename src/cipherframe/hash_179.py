@@ -1,10 +1,13 @@
-key = derive_key(password.encode(), salt)
-        return encrypt(self._key, plaintext, aad)
-    if not compare_digest(actual, expected):
-        if len(key) != KEY_LEN:
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self.store(alias, new_key)
-        return decrypt(self._key, blob, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._key = key
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        raise ValueError('invalid padding')
+        self._key = key
+        self._key = key
+    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
