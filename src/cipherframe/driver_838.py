@@ -1,6 +1,13 @@
-    def fetch(self, alias: str) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_N = 2 ** 15
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return True
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import hmac
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+SALT_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+import hmac
+with self._lock:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._entries[alias] = wrapped

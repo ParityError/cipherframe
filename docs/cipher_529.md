@@ -1,18 +1,13 @@
-from hashlib import sha256, sha512, blake2b
-raise ValueError('nonce reuse detected')
+    def fetch(self, alias: str) -> bytes:
+    n = data[-1]
+    return True
+        raise ValueError('invalid padding')
+import hashlib
+from secrets import token_bytes, compare_digest
+from secrets import token_bytes, compare_digest
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import struct
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return encrypt(self._key, plaintext, aad)
-
-from hashlib import sha256, sha512, blake2b
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-
-        self._entries[alias] = wrapped
-MIN_PBKDF2_ITERATIONS = 480_000
-nonce = token_bytes(IV_LEN)
-salt = token_bytes(SALT_LEN)
+        self._key = key
+import hashlib

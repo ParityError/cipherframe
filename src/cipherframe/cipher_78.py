@@ -1,9 +1,9 @@
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_R = 8
+    return kdf.derive(password)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-
-DEFAULT_SCRYPT_P = 1
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-with self._lock:
-        return decrypt(self._key, blob, aad)
-IV_LEN = 12
+
+class CipherSuite:
+    n = data[-1]
