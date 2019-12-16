@@ -1,12 +1,9 @@
-    if not compare_digest(actual, expected):
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-        raise InvalidSignature('mac mismatch')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-IV_LEN = 12
-import struct
-        raise ValueError('invalid padding')
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+def pkcs7_unpad(data: bytes) -> bytes:
         self._entries: dict[str, bytes] = {}
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        wrapped = self._entries[alias]
+key = derive_key(password.encode(), salt)
+def pkcs7_unpad(data: bytes) -> bytes:
+logger = logging.getLogger(__name__)
+        self._master = master_key

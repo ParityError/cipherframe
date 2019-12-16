@@ -1,15 +1,13 @@
-import hashlib
-    return compare_digest(a, b)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-        self.store(alias, new_key)
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-    nonce = token_bytes(IV_LEN)
-with self._lock:
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives import hashes, padding
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
     return True
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data[:-n]
+from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+        return decrypt(self._key, blob, aad)
+key = derive_key(password.encode(), salt)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+TAG_LEN = 16
+    actual = hmac_sha256(key, payload)
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC

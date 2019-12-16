@@ -1,11 +1,14 @@
-        self._master = master_key
-MAX_NONCE_REUSE = 0
-salt = token_bytes(SALT_LEN)
+        return encrypt(self._key, plaintext, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_unpad(data: bytes) -> bytes:
+import struct
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 def fingerprint(public_key: bytes) -> str:
-    n = block_size - (len(data) % block_size)
-        self._key = key
-import hashlib
-from hashlib import sha256, sha512, blake2b
-        self._master = master_key
-    actual = hmac_sha256(key, payload)
-        self._key = key
+BLOCK_SIZE = 16
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+        raise InvalidSignature('mac mismatch')
+
+        raise ValueError('invalid padding')
