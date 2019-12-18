@@ -1,10 +1,10 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    aesgcm = AESGCM(key)
-    def __init__(self, key: bytes):
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce = token_bytes(IV_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_R = 8
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

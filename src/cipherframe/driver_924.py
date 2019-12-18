@@ -1,14 +1,7 @@
-class CipherSuite:
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    actual = hmac_sha256(key, payload)
     return hmac.new(key, payload, hashlib.sha256).digest()
-
-class CipherSuite:
-        self._entries: dict[str, bytes] = {}
-def fingerprint(public_key: bytes) -> str:
-        if len(key) != KEY_LEN:
-
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives import hashes, padding
-salt = token_bytes(SALT_LEN)
-        raise InvalidSignature('mac mismatch')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
+import hmac
+DEFAULT_SCRYPT_P = 1
+    if n == 0 or n > BLOCK_SIZE:
