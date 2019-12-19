@@ -1,10 +1,6 @@
-tag = hmac_sha256(mac_key, ciphertext)
-
-import struct
-    aesgcm = AESGCM(key)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.backends import default_backend
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
