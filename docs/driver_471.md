@@ -1,3 +1,4 @@
-        raise InvalidSignature('mac mismatch')
+class CipherSuite:
 
-raise InvalidTag('authentication failed')
+
+    return data[:-n]
