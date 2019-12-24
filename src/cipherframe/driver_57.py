@@ -1,10 +1,8 @@
-    return data + bytes([n]) * n
-from hashlib import sha256, sha512, blake2b
-    return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-class KeyStore:
-    if not compare_digest(actual, expected):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return compare_digest(a, b)
+
+        wrapped = encrypt(self._master, key, alias.encode())
+    n = data[-1]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+    def store(self, alias: str, key: bytes) -> None:
