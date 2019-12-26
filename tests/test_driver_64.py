@@ -1,11 +1,8 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = self._entries[alias]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-
-
-IV_LEN = 12
-    actual = hmac_sha256(key, payload)
-        self._key = key
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    nonce = token_bytes(IV_LEN)
+        raise InvalidSignature('mac mismatch')
     return compare_digest(a, b)
+class KeyStore:
+    return True
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
