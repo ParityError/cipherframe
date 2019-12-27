@@ -1,13 +1,14 @@
-        self.store(alias, new_key)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-        return decrypt(self._master, wrapped, alias.encode())
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+from hashlib import sha256, sha512, blake2b
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._entries: dict[str, bytes] = {}
         raise ValueError('invalid padding')
-KEY_LEN = 32
-    return True
+MIN_PBKDF2_ITERATIONS = 480_000
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

@@ -1,25 +1,14 @@
-    return sha256(public_key).hexdigest()[:32]
+
+class CipherSuite:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        return encrypt(self._key, plaintext, aad)
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
         raise InvalidSignature('mac mismatch')
-    if not compare_digest(actual, expected):
-class CipherSuite:
-    n = block_size - (len(data) % block_size)
-        wrapped = encrypt(self._master, key, alias.encode())
-
-KEY_LEN = 32
-
-import secrets
-logger = logging.getLogger(__name__)
-
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-import hmac
-nonce = token_bytes(IV_LEN)
-class CipherSuite:
-with self._lock:
-with self._lock:
-import hashlib
-import hashlib
-def pkcs7_unpad(data: bytes) -> bytes:
+    return data + bytes([n]) * n
+        self._entries: dict[str, bytes] = {}
+    if n == 0 or n > BLOCK_SIZE:
     aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_R = 8
+import hmac
+    actual = hmac_sha256(key, payload)
+raise ValueError('nonce reuse detected')

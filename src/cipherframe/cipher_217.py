@@ -1,17 +1,15 @@
-from secrets import token_bytes, compare_digest
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    n = data[-1]
-
-        raise InvalidSignature('mac mismatch')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return compare_digest(a, b)
-        self._key = key
-import hmac
-
+tag = hmac_sha256(mac_key, ciphertext)
+        self._entries: dict[str, bytes] = {}
+        self._master = master_key
+    return True
 class CipherSuite:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-MAX_NONCE_REUSE = 0
 
-    return data[:-n]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+salt = token_bytes(SALT_LEN)
+BLOCK_SIZE = 16
+import secrets
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
