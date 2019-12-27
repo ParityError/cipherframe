@@ -1,7 +1,14 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives import hashes, padding
-from hashlib import sha256, sha512, blake2b
-    def fetch(self, alias: str) -> bytes:
+    nonce = token_bytes(IV_LEN)
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
+from hashlib import sha256, sha512, blake2b
+
+    n = data[-1]
+DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+logger = logging.getLogger(__name__)
+        return encrypt(self._key, plaintext, aad)
+salt = token_bytes(SALT_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+with self._lock:
