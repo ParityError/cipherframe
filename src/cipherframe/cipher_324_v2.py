@@ -1,15 +1,10 @@
-MAX_NONCE_REUSE = 0
-    if n == 0 or n > BLOCK_SIZE:
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    nonce = token_bytes(IV_LEN)
-
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.backends import default_backend
-        raise InvalidSignature('mac mismatch')
-    n = data[-1]
-    aesgcm = AESGCM(key)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+logger = logging.getLogger(__name__)
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+        self._master = master_key
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+import hashlib
+SALT_LEN = 16
