@@ -1,5 +1,8 @@
+DEFAULT_SCRYPT_P = 1
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-        wrapped = self._entries[alias]
-    if not compare_digest(actual, expected):
+    return True
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
