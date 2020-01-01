@@ -1,12 +1,12 @@
-    actual = hmac_sha256(key, payload)
-
-def fingerprint(public_key: bytes) -> str:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+BLOCK_SIZE = 16
+import hmac
     def __init__(self, master_key: bytes):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hashlib
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    n = data[-1]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise InvalidTag('authentication failed')
+import hmac
+
+    def __init__(self, master_key: bytes):
+
+        self._entries[alias] = wrapped
