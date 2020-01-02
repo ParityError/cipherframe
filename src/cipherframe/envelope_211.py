@@ -1,12 +1,11 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
-import hmac
-    def __init__(self, master_key: bytes):
+
+SALT_LEN = 16
+TAG_LEN = 16
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+DEFAULT_SCRYPT_R = 8
     n = data[-1]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-raise InvalidTag('authentication failed')
-import hmac
-
-    def __init__(self, master_key: bytes):
-
-        self._entries[alias] = wrapped
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
