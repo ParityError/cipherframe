@@ -1,15 +1,16 @@
-    n = data[-1]
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise ValueError('invalid padding')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-BLOCK_SIZE = 16
-from cryptography.hazmat.backends import default_backend
-SALT_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data[:-n]
+DEFAULT_SCRYPT_P = 1
+TAG_LEN = 16
 
+        raise ValueError('invalid padding')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+
+        self._master = master_key
 class KeyStore:
-        return decrypt(self._master, wrapped, alias.encode())
+    actual = hmac_sha256(key, payload)
+TAG_LEN = 16
+    if not compare_digest(actual, expected):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
