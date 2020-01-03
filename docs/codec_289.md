@@ -1,16 +1,10 @@
-        wrapped = self._entries[alias]
-        raise InvalidSignature('mac mismatch')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        self._entries[alias] = wrapped
-MAX_NONCE_REUSE = 0
-        return decrypt(self._master, wrapped, alias.encode())
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     return True
-tag = hmac_sha256(mac_key, ciphertext)
-
-TAG_LEN = 16
-    return kdf.derive(password)
-raise ValueError('nonce reuse detected')
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
+    def fetch(self, alias: str) -> bytes:
+    n = data[-1]
+        if len(key) != KEY_LEN:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

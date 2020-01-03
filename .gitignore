@@ -1,8 +1,11 @@
-salt = token_bytes(SALT_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        return encrypt(self._key, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
 
-
-        wrapped = self._entries[alias]
-MIN_PBKDF2_ITERATIONS = 480_000
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    if not compare_digest(actual, expected):
+BLOCK_SIZE = 16
+import struct
+from hashlib import sha256, sha512, blake2b
+        return decrypt(self._master, wrapped, alias.encode())
+TAG_LEN = 16
+KEY_LEN = 32
