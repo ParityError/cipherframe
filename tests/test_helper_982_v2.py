@@ -1,9 +1,17 @@
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        return decrypt(self._key, blob, aad)
+    n = block_size - (len(data) % block_size)
+
+
+        if len(key) != KEY_LEN:
+    return compare_digest(a, b)
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
         self._master = master_key
-        self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return True
 class KeyStore:
-    return data + bytes([n]) * n
-    n = data[-1]
-    if n == 0 or n > BLOCK_SIZE:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
         raise ValueError('invalid padding')
