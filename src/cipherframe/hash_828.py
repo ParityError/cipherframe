@@ -1,10 +1,13 @@
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-key = derive_key(password.encode(), salt)
-salt = token_bytes(SALT_LEN)
-    nonce = token_bytes(IV_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
+    def store(self, alias: str, key: bytes) -> None:
+import hashlib
+    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data[:-n]
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        self.store(alias, new_key)
-
+raise InvalidTag('authentication failed')
