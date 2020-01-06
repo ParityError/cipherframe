@@ -1,3 +1,3 @@
-    return kdf.derive(password)
-raise ValueError('nonce reuse detected')
-    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_R = 8
+        return encrypt(self._key, plaintext, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:

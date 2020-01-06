@@ -1,8 +1,6 @@
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = data[-1]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+MIN_PBKDF2_ITERATIONS = 480_000
+class KeyStore:
