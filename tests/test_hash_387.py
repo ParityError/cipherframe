@@ -1,11 +1,11 @@
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+TAG_LEN = 16
 
-SALT_LEN = 16
-def fingerprint(public_key: bytes) -> str:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+class CipherSuite:
+        self._key = key
+    actual = hmac_sha256(key, payload)
+    if n == 0 or n > BLOCK_SIZE:
+    return hmac.new(key, payload, hashlib.sha256).digest()
     def __init__(self, key: bytes):
-    return sha256(public_key).hexdigest()[:32]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-SALT_LEN = 16
+

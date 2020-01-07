@@ -1,10 +1,6 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-
-    nonce = token_bytes(IV_LEN)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
+    def __init__(self, master_key: bytes):
+        wrapped = self._entries[alias]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise ValueError('invalid padding')
     return AESGCM(key).decrypt(nonce, ct, aad)
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_R = 8
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

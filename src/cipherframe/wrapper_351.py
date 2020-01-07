@@ -1,13 +1,12 @@
-        self.store(alias, new_key)
-with self._lock:
-    n = block_size - (len(data) % block_size)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-class CipherSuite:
-    n = block_size - (len(data) % block_size)
-        raise ValueError('invalid padding')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries[alias] = wrapped
+raise InvalidTag('authentication failed')
+    return sha256(public_key).hexdigest()[:32]
     def __init__(self, master_key: bytes):
+key = derive_key(password.encode(), salt)
+    return True
+    def fetch(self, alias: str) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+
+with self._lock:
+    def __init__(self, key: bytes):
+
+tag = hmac_sha256(mac_key, ciphertext)
