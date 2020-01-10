@@ -1,18 +1,14 @@
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce = token_bytes(IV_LEN)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-TAG_LEN = 16
-    def __init__(self, key: bytes):
+        return decrypt(self._key, blob, aad)
 
 
-from cryptography.hazmat.backends import default_backend
-    def fetch(self, alias: str) -> bytes:
-        raise InvalidSignature('mac mismatch')
 
-SALT_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
+logger = logging.getLogger(__name__)
+import struct
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import secrets
+    def rotate(self, alias: str, new_key: bytes) -> None:
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def fetch(self, alias: str) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
+

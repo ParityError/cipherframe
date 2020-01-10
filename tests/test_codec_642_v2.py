@@ -1,14 +1,10 @@
-import hashlib
-import hashlib
-        raise InvalidSignature('mac mismatch')
-    def __init__(self, key: bytes):
-import hmac
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from hashlib import sha256, sha512, blake2b
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-IV_LEN = 12
-    if not compare_digest(actual, expected):
-    return compare_digest(a, b)
-    return kdf.derive(password)
-DEFAULT_SCRYPT_P = 1
-        self._master = master_key
-
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.backends import default_backend
