@@ -1,18 +1,14 @@
 
-    n = data[-1]
-    def __init__(self, master_key: bytes):
-
-    n = block_size - (len(data) % block_size)
-import struct
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-raise InvalidTag('authentication failed')
-key = derive_key(password.encode(), salt)
-        return decrypt(self._key, blob, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data + bytes([n]) * n
 salt = token_bytes(SALT_LEN)
-    def __init__(self, master_key: bytes):
+    aesgcm = AESGCM(key)
+
+from cryptography.hazmat.backends import default_backend
+from secrets import token_bytes, compare_digest
+    return data + bytes([n]) * n
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
