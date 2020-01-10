@@ -1,7 +1,7 @@
+from cryptography.hazmat.primitives import hashes, padding
     actual = hmac_sha256(key, payload)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-import hmac
-DEFAULT_SCRYPT_P = 1
-    if n == 0 or n > BLOCK_SIZE:
+class CipherSuite:
+nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self.store(alias, new_key)
+        raise InvalidSignature('mac mismatch')
