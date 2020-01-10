@@ -1,14 +1,9 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
+IV_LEN = 12
+    actual = hmac_sha256(key, payload)
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-raise ValueError('nonce reuse detected')
-from hashlib import sha256, sha512, blake2b
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self._entries: dict[str, bytes] = {}
-        raise ValueError('invalid padding')
-MIN_PBKDF2_ITERATIONS = 480_000
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class CipherSuite:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_R = 8

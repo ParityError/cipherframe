@@ -1,13 +1,10 @@
-    n = data[-1]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.backends import default_backend
-    aesgcm = AESGCM(key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-    def __init__(self, key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    aesgcm = AESGCM(key)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+    return sha256(public_key).hexdigest()[:32]
 
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return True
+
+
+    return True
+    if n == 0 or n > BLOCK_SIZE:

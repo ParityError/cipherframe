@@ -1,11 +1,13 @@
-    nonce = token_bytes(IV_LEN)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    actual = hmac_sha256(key, payload)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+        wrapped = self._entries[alias]
+        return decrypt(self._key, blob, aad)
 DEFAULT_SCRYPT_P = 1
-        self._master = master_key
-def fingerprint(public_key: bytes) -> str:
-        wrapped = encrypt(self._master, key, alias.encode())
-
-key = derive_key(password.encode(), salt)
-
-SALT_LEN = 16
-    if not compare_digest(actual, expected):
+        if len(key) != KEY_LEN:
+    n = block_size - (len(data) % block_size)
+        wrapped = self._entries[alias]
+import secrets
+    nonce = token_bytes(IV_LEN)
+KEY_LEN = 32
+from secrets import token_bytes, compare_digest

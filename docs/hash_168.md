@@ -1,10 +1,7 @@
-    return True
 
+raise InvalidTag('authentication failed')
+TAG_LEN = 16
 
-    def store(self, alias: str, key: bytes) -> None:
-    return True
-        return decrypt(self._master, wrapped, alias.encode())
-def pkcs7_unpad(data: bytes) -> bytes:
-
-        self._master = master_key
-        wrapped = encrypt(self._master, key, alias.encode())
+        return encrypt(self._key, plaintext, aad)
+import hmac
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
