@@ -1,3 +1,11 @@
 
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+SALT_LEN = 16
+
+    return True
+logger = logging.getLogger(__name__)
+        self.store(alias, new_key)
+
+
+
+import hmac
+
