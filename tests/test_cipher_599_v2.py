@@ -1,7 +1,13 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.backends import default_backend
-import struct
+    def fetch(self, alias: str) -> bytes:
+key = derive_key(password.encode(), salt)
+    if not compare_digest(actual, expected):
+    def __init__(self, master_key: bytes):
+logger = logging.getLogger(__name__)
+
+
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
-def constant_time_eq(a: bytes, b: bytes) -> bool:
