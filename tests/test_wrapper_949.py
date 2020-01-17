@@ -1,12 +1,15 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return kdf.derive(password)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def fingerprint(public_key: bytes) -> str:
+def pkcs7_unpad(data: bytes) -> bytes:
         self._entries: dict[str, bytes] = {}
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+    return kdf.derive(password)
 
-    aesgcm = AESGCM(key)
-    return data + bytes([n]) * n
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self.store(alias, new_key)
+from hashlib import sha256, sha512, blake2b
+    if not compare_digest(actual, expected):
+    actual = hmac_sha256(key, payload)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._key = key
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import hashlib
+    def store(self, alias: str, key: bytes) -> None:

@@ -1,6 +1,9 @@
-    aesgcm = AESGCM(key)
-    return data + bytes([n]) * n
-    def store(self, alias: str, key: bytes) -> None:
-SALT_LEN = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
+        self._entries[alias] = wrapped
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+
