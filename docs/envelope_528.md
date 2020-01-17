@@ -1,9 +1,12 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-key = derive_key(password.encode(), salt)
-        return encrypt(self._key, plaintext, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    if n == 0 or n > BLOCK_SIZE:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-MIN_PBKDF2_ITERATIONS = 480_000
+TAG_LEN = 16
 
+with self._lock:
+    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._entries[alias] = wrapped
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
