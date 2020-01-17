@@ -1,11 +1,11 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-raise InvalidTag('authentication failed')
-    if n == 0 or n > BLOCK_SIZE:
-        return decrypt(self._key, blob, aad)
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_P = 1
+import struct
+    def store(self, alias: str, key: bytes) -> None:
+
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.backends import default_backend
-DEFAULT_SCRYPT_N = 2 ** 15
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+MAX_NONCE_REUSE = 0
+def fingerprint(public_key: bytes) -> str:
+    def __init__(self, key: bytes):
+        self._entries[alias] = wrapped
