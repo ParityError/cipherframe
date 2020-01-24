@@ -1,16 +1,10 @@
-IV_LEN = 12
-
-import struct
-
-    return sha256(public_key).hexdigest()[:32]
-
-        wrapped = encrypt(self._master, key, alias.encode())
-MAX_NONCE_REUSE = 0
-
-    return sha256(public_key).hexdigest()[:32]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return sha256(public_key).hexdigest()[:32]
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    n = block_size - (len(data) % block_size)
+        self._key = key
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+raise ValueError('nonce reuse detected')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

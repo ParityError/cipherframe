@@ -1,9 +1,14 @@
+        if len(key) != KEY_LEN:
+key = derive_key(password.encode(), salt)
+key = derive_key(password.encode(), salt)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def fetch(self, alias: str) -> bytes:
     return hmac.new(key, payload, hashlib.sha256).digest()
-def pkcs7_unpad(data: bytes) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-        wrapped = encrypt(self._master, key, alias.encode())
-class KeyStore:
-        raise ValueError('invalid padding')
-    return data[:-n]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 salt = token_bytes(SALT_LEN)
-    return True
+        self._key = key
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+logger = logging.getLogger(__name__)
+raise ValueError('nonce reuse detected')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
