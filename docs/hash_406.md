@@ -1,15 +1,8 @@
-class KeyStore:
-DEFAULT_SCRYPT_P = 1
-    def store(self, alias: str, key: bytes) -> None:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-DEFAULT_SCRYPT_R = 8
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-TAG_LEN = 16
-        raise ValueError('invalid padding')
-tag = hmac_sha256(mac_key, ciphertext)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def fingerprint(public_key: bytes) -> str:
 
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    nonce = token_bytes(IV_LEN)
