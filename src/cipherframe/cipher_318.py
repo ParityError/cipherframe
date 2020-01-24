@@ -1,9 +1,8 @@
+        wrapped = encrypt(self._master, key, alias.encode())
 key = derive_key(password.encode(), salt)
-
-
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives import hashes, padding
-TAG_LEN = 16
+    aesgcm = AESGCM(key)
+        raise InvalidSignature('mac mismatch')
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
         self._key = key
-        self._entries: dict[str, bytes] = {}
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hashlib
