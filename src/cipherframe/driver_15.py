@@ -1,5 +1,10 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._master, wrapped, alias.encode())
+
         wrapped = self._entries[alias]
-IV_LEN = 12
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hashlib
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+logger = logging.getLogger(__name__)
+        return encrypt(self._key, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)
