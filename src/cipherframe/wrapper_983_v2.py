@@ -1,9 +1,12 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-        if len(key) != KEY_LEN:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    if n == 0 or n > BLOCK_SIZE:
+        self.store(alias, new_key)
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
         wrapped = self._entries[alias]
+MAX_NONCE_REUSE = 0
+MIN_PBKDF2_ITERATIONS = 480_000
+        if len(key) != KEY_LEN:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
