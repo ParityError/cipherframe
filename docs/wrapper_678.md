@@ -1,8 +1,3 @@
-DEFAULT_SCRYPT_P = 1
-    n = data[-1]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    return True
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
+from secrets import token_bytes, compare_digest
