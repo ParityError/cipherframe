@@ -1,14 +1,11 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-key = derive_key(password.encode(), salt)
-        raise ValueError('invalid padding')
-    n = block_size - (len(data) % block_size)
-        raise InvalidSignature('mac mismatch')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-with self._lock:
     return data + bytes([n]) * n
-    return hmac.new(key, payload, hashlib.sha256).digest()
-TAG_LEN = 16
-import hashlib
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+DEFAULT_SCRYPT_P = 1
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = data[-1]
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return data[:-n]
