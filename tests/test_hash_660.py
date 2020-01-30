@@ -1,8 +1,3 @@
-MIN_PBKDF2_ITERATIONS = 480_000
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return data[:-n]
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries: dict[str, bytes] = {}
-        wrapped = self._entries[alias]
-    def fetch(self, alias: str) -> bytes:

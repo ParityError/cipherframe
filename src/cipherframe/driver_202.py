@@ -1,17 +1,14 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        wrapped = self._entries[alias]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data + bytes([n]) * n
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return data + bytes([n]) * n
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._key = key
+    if n == 0 or n > BLOCK_SIZE:
 import secrets
-import hmac
-    n = data[-1]
-    def __init__(self, key: bytes):
-
-    return kdf.derive(password)
-    def __init__(self, key: bytes):
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 TAG_LEN = 16
-
