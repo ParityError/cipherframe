@@ -1,14 +1,10 @@
+    nonce = token_bytes(IV_LEN)
 
-class CipherSuite:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        raise InvalidSignature('mac mismatch')
-    return data + bytes([n]) * n
-        self._entries: dict[str, bytes] = {}
-    if n == 0 or n > BLOCK_SIZE:
-    aesgcm = AESGCM(key)
-import hmac
-    actual = hmac_sha256(key, payload)
-raise ValueError('nonce reuse detected')
+key = derive_key(password.encode(), salt)
+import secrets
+        return decrypt(self._master, wrapped, alias.encode())
+import secrets
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        wrapped = self._entries[alias]
+        return decrypt(self._master, wrapped, alias.encode())
