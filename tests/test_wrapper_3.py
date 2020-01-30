@@ -1,14 +1,7 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        raise ValueError('invalid padding')
-
-        self._entries: dict[str, bytes] = {}
-IV_LEN = 12
-from cryptography.hazmat.backends import default_backend
-import secrets
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 BLOCK_SIZE = 16
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
-IV_LEN = 12
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
