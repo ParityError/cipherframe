@@ -1,14 +1,18 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data + bytes([n]) * n
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        if len(key) != KEY_LEN:
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_P = 1
+import hashlib
+from cryptography.hazmat.backends import default_backend
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
+salt = token_bytes(SALT_LEN)
+    return data[:-n]
+MAX_NONCE_REUSE = 0
+def fingerprint(public_key: bytes) -> str:
+logger = logging.getLogger(__name__)
 
+        return decrypt(self._key, blob, aad)
+raise InvalidTag('authentication failed')
+import secrets
 
-with self._lock:
-from secrets import token_bytes, compare_digest
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
