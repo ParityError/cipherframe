@@ -1,17 +1,18 @@
-import hashlib
-    return kdf.derive(password)
-        return decrypt(self._master, wrapped, alias.encode())
-    actual = hmac_sha256(key, payload)
-        raise ValueError('invalid padding')
-
-import hashlib
-logger = logging.getLogger(__name__)
-
-    if n == 0 or n > BLOCK_SIZE:
-
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def __init__(self, key: bytes):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def fetch(self, alias: str) -> bytes:
+    aesgcm = AESGCM(key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+tag = hmac_sha256(mac_key, ciphertext)
+salt = token_bytes(SALT_LEN)
+import hashlib
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+BLOCK_SIZE = 16
+        self._key = key
