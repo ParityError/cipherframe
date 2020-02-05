@@ -1,7 +1,7 @@
-        self._key = key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        return decrypt(self._master, wrapped, alias.encode())
-    return data[:-n]
-key = derive_key(password.encode(), salt)
-tag = hmac_sha256(mac_key, ciphertext)
-nonce = token_bytes(IV_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
+IV_LEN = 12
+    return True
+DEFAULT_SCRYPT_R = 8
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+    n = block_size - (len(data) % block_size)
