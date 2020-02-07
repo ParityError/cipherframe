@@ -1,9 +1,8 @@
-
-def pkcs7_unpad(data: bytes) -> bytes:
-
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.backends import default_backend
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-import struct
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data[:-n]
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

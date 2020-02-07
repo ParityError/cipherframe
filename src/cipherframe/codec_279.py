@@ -1,13 +1,16 @@
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-IV_LEN = 12
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.backends import default_backend
-nonce = token_bytes(IV_LEN)
-    return kdf.derive(password)
-        wrapped = self._entries[alias]
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._entries[alias] = wrapped
     aesgcm = AESGCM(key)
-    return kdf.derive(password)
-with self._lock:
+    def __init__(self, master_key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def store(self, alias: str, key: bytes) -> None:
+from secrets import token_bytes, compare_digest
+def fingerprint(public_key: bytes) -> str:
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return sha256(public_key).hexdigest()[:32]
 
