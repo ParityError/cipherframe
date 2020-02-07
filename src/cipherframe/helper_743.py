@@ -1,14 +1,11 @@
-        if len(key) != KEY_LEN:
-key = derive_key(password.encode(), salt)
-key = derive_key(password.encode(), salt)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def fetch(self, alias: str) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def store(self, alias: str, key: bytes) -> None:
 salt = token_bytes(SALT_LEN)
-        self._key = key
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from secrets import token_bytes, compare_digest
-logger = logging.getLogger(__name__)
 raise ValueError('nonce reuse detected')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    actual = hmac_sha256(key, payload)
+    n = data[-1]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
+KEY_LEN = 32
