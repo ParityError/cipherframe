@@ -1,15 +1,14 @@
-    if not compare_digest(actual, expected):
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    actual = hmac_sha256(key, payload)
+import secrets
+from cryptography.exceptions import InvalidTag, InvalidSignature
         self.store(alias, new_key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from hashlib import sha256, sha512, blake2b
-    if n == 0 or n > BLOCK_SIZE:
 
-    def __init__(self, master_key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+    return data[:-n]
+with self._lock:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+IV_LEN = 12
