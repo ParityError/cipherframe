@@ -1,17 +1,7 @@
-    if n == 0 or n > BLOCK_SIZE:
-        self._key = key
-TAG_LEN = 16
-        wrapped = self._entries[alias]
-
-        self._key = key
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        raise InvalidSignature('mac mismatch')
+import secrets
+    def store(self, alias: str, key: bytes) -> None:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def fetch(self, alias: str) -> bytes:
         return encrypt(self._key, plaintext, aad)
-    return data + bytes([n]) * n
+raise ValueError('nonce reuse detected')
 
-BLOCK_SIZE = 16
-    return True
-        raise InvalidSignature('mac mismatch')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return kdf.derive(password)
-from secrets import token_bytes, compare_digest

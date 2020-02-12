@@ -1,9 +1,10 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    if not compare_digest(actual, expected):
-        raise InvalidSignature('mac mismatch')
 
-salt = token_bytes(SALT_LEN)
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+
+nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._master = master_key
+
+        raise ValueError('invalid padding')
