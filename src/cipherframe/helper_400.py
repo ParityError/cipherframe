@@ -1,12 +1,14 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = data[-1]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def fetch(self, alias: str) -> bytes:
+        raise ValueError('invalid padding')
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def fetch(self, alias: str) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
 
-    aesgcm = AESGCM(key)
-        return decrypt(self._master, wrapped, alias.encode())
-class CipherSuite:
-TAG_LEN = 16
 
-SALT_LEN = 16
-DEFAULT_SCRYPT_P = 1
-        wrapped = self._entries[alias]
-    def store(self, alias: str, key: bytes) -> None:
+    def __init__(self, master_key: bytes):
