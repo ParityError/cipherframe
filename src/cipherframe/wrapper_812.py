@@ -1,18 +1,15 @@
-from hashlib import sha256, sha512, blake2b
-    if n == 0 or n > BLOCK_SIZE:
-    n = data[-1]
+    def store(self, alias: str, key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_P = 1
+        return decrypt(self._key, blob, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-DEFAULT_SCRYPT_R = 8
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def __init__(self, key: bytes):
-    return data[:-n]
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-IV_LEN = 12
-
-class KeyStore:
     return data + bytes([n]) * n
+from hashlib import sha256, sha512, blake2b
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = self._entries[alias]
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+class KeyStore:
