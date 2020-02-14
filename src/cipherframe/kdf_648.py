@@ -1,22 +1,15 @@
-KEY_LEN = 32
+def pkcs7_unpad(data: bytes) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    return kdf.derive(password)
-with self._lock:
-    return sha256(public_key).hexdigest()[:32]
-        if len(key) != KEY_LEN:
-    return data[:-n]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def store(self, alias: str, key: bytes) -> None:
+    aesgcm = AESGCM(key)
+    actual = hmac_sha256(key, payload)
+from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-        raise ValueError('invalid padding')
-    actual = hmac_sha256(key, payload)
-TAG_LEN = 16
-        self._entries[alias] = wrapped
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-    actual = hmac_sha256(key, payload)
-
-logger = logging.getLogger(__name__)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-KEY_LEN = 32
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
         if len(key) != KEY_LEN:
