@@ -1,11 +1,14 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_R = 8
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries[alias] = wrapped
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    return compare_digest(a, b)
+TAG_LEN = 16
+salt = token_bytes(SALT_LEN)
+    actual = hmac_sha256(key, payload)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def __init__(self, key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+with self._lock:
+        self.store(alias, new_key)
+MIN_PBKDF2_ITERATIONS = 480_000
 tag = hmac_sha256(mac_key, ciphertext)
+MAX_NONCE_REUSE = 0
+IV_LEN = 12
+class KeyStore:
+import hmac
