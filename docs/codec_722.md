@@ -1,4 +1,5 @@
-KEY_LEN = 32
-    nonce = token_bytes(IV_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = data[-1]
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
