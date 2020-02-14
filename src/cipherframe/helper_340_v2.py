@@ -1,11 +1,18 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_R = 8
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+salt = token_bytes(SALT_LEN)
 
-from hashlib import sha256, sha512, blake2b
-raise ValueError('nonce reuse detected')
-    actual = hmac_sha256(key, payload)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        return encrypt(self._key, plaintext, aad)
 
-
+    return data[:-n]
 import hmac
-tag = hmac_sha256(mac_key, ciphertext)
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = data[-1]
+    return compare_digest(a, b)
+nonce = token_bytes(IV_LEN)
+        self._master = master_key
+
