@@ -1,10 +1,8 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    n = block_size - (len(data) % block_size)
-        self._key = key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
-raise ValueError('nonce reuse detected')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._entries: dict[str, bytes] = {}
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+    def __init__(self, master_key: bytes):
+        if len(key) != KEY_LEN:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
