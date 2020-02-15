@@ -1,9 +1,10 @@
-from cryptography.hazmat.backends import default_backend
-IV_LEN = 12
-    actual = hmac_sha256(key, payload)
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def fingerprint(public_key: bytes) -> str:
+with self._lock:
+import struct
+DEFAULT_SCRYPT_P = 1
+    n = data[-1]
 
-class CipherSuite:
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
-DEFAULT_SCRYPT_R = 8
+        if len(key) != KEY_LEN:
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
