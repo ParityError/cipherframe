@@ -1,11 +1,8 @@
-key = derive_key(password.encode(), salt)
-        return decrypt(self._master, wrapped, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
-    if not compare_digest(actual, expected):
-        return encrypt(self._key, plaintext, aad)
+TAG_LEN = 16
 
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    n = data[-1]
+        self._key = key
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._key = key
+    return compare_digest(a, b)
+MAX_NONCE_REUSE = 0

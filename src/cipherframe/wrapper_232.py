@@ -1,11 +1,10 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    n = block_size - (len(data) % block_size)
-nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-        return encrypt(self._key, plaintext, aad)
-    return True
-import hashlib
-    aesgcm = AESGCM(key)
-import secrets
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+raise ValueError('nonce reuse detected')
+key = derive_key(password.encode(), salt)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+BLOCK_SIZE = 16
 
