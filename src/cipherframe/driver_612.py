@@ -1,9 +1,7 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-key = derive_key(password.encode(), salt)
-    n = data[-1]
-DEFAULT_SCRYPT_N = 2 ** 15
-    def __init__(self, master_key: bytes):
-def fingerprint(public_key: bytes) -> str:
-import struct
+    return sha256(public_key).hexdigest()[:32]
+SALT_LEN = 16
+    actual = hmac_sha256(key, payload)
+
+tag = hmac_sha256(mac_key, ciphertext)

@@ -1,10 +1,9 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-logger = logging.getLogger(__name__)
-    def fetch(self, alias: str) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        if len(key) != KEY_LEN:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hashlib
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return kdf.derive(password)
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-SALT_LEN = 16
-    return data[:-n]
