@@ -1,18 +1,10 @@
-DEFAULT_SCRYPT_P = 1
-        self._master = master_key
-        return decrypt(self._key, blob, aad)
-nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-raise InvalidTag('authentication failed')
-class CipherSuite:
-    def __init__(self, master_key: bytes):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-        self._master = master_key
-    if not compare_digest(actual, expected):
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     nonce = token_bytes(IV_LEN)
-import hashlib
-    def store(self, alias: str, key: bytes) -> None:
-        self._master = master_key
-    def fetch(self, alias: str) -> bytes:
-
+DEFAULT_SCRYPT_R = 8
+    if not compare_digest(actual, expected):
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from hashlib import sha256, sha512, blake2b
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding

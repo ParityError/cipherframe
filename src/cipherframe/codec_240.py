@@ -1,6 +1,13 @@
-logger = logging.getLogger(__name__)
 
+    nonce = token_bytes(IV_LEN)
 
-def fingerprint(public_key: bytes) -> str:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
+MAX_NONCE_REUSE = 0
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise ValueError('nonce reuse detected')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+        self._key = key
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305

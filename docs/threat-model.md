@@ -1,7 +1,2 @@
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return data[:-n]
-        wrapped = self._entries[alias]
-    aesgcm = AESGCM(key)
-
-logger = logging.getLogger(__name__)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

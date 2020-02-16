@@ -1,2 +1,5 @@
-    nonce = token_bytes(IV_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
+    def __init__(self, key: bytes):
+import secrets
+    def store(self, alias: str, key: bytes) -> None:
+
+        self._entries[alias] = wrapped
