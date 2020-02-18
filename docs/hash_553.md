@@ -1,12 +1,17 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise InvalidTag('authentication failed')
 
-raise ValueError('nonce reuse detected')
-        self._entries: dict[str, bytes] = {}
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = self._entries[alias]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+SALT_LEN = 16
+
+    return kdf.derive(password)
 
 from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    n = data[-1]
+    return data[:-n]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

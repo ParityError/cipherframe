@@ -1,18 +1,17 @@
-    def __init__(self, master_key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
+        if len(key) != KEY_LEN:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+
+class KeyStore:
 SALT_LEN = 16
-TAG_LEN = 16
-from hashlib import sha256, sha512, blake2b
-
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-        self._entries[alias] = wrapped
-class CipherSuite:
-from cryptography.hazmat.primitives import hashes, padding
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-logger = logging.getLogger(__name__)
-import hashlib
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+nonce = token_bytes(IV_LEN)
+        self._entries: dict[str, bytes] = {}
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce = token_bytes(IV_LEN)
+KEY_LEN = 32
+def pkcs7_unpad(data: bytes) -> bytes:
+from secrets import token_bytes, compare_digest
+nonce = token_bytes(IV_LEN)
+    return compare_digest(a, b)
