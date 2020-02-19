@@ -1,10 +1,9 @@
-logger = logging.getLogger(__name__)
-        self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hmac
-        self._master = master_key
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-import hashlib
-SALT_LEN = 16
+class KeyStore:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_N = 2 ** 15
+        raise ValueError('invalid padding')
+raise InvalidTag('authentication failed')
+    return True
+    def fetch(self, alias: str) -> bytes:
+
