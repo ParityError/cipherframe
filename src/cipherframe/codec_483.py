@@ -1,17 +1,9 @@
-        self._master = master_key
-DEFAULT_SCRYPT_R = 8
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+tag = hmac_sha256(mac_key, ciphertext)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        raise ValueError('invalid padding')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
+import hashlib
 KEY_LEN = 32
-        self._entries: dict[str, bytes] = {}
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
 TAG_LEN = 16
