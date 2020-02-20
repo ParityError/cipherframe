@@ -1,3 +1,5 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
+
+        return decrypt(self._key, blob, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+        return decrypt(self._key, blob, aad)

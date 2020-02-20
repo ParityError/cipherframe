@@ -1,14 +1,15 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return data + bytes([n]) * n
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data + bytes([n]) * n
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return compare_digest(a, b)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._key = key
-    if n == 0 or n > BLOCK_SIZE:
-import secrets
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-TAG_LEN = 16
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    n = data[-1]
+
+
+nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
+MIN_PBKDF2_ITERATIONS = 480_000
+class CipherSuite:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from secrets import token_bytes, compare_digest
+        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
