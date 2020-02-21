@@ -1,6 +1,15 @@
-        return encrypt(self._key, plaintext, aad)
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+TAG_LEN = 16
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class CipherSuite:
+
+class KeyStore:
         return decrypt(self._master, wrapped, alias.encode())
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise InvalidSignature('mac mismatch')
+        self._entries: dict[str, bytes] = {}
+    def __init__(self, master_key: bytes):
+
+
+        self._key = key
+    return data[:-n]
