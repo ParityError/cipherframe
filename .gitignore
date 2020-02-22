@@ -1,11 +1,7 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-BLOCK_SIZE = 16
-import struct
-from hashlib import sha256, sha512, blake2b
-        return decrypt(self._master, wrapped, alias.encode())
-TAG_LEN = 16
-KEY_LEN = 32
+        raise ValueError('invalid padding')
+    return compare_digest(a, b)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
