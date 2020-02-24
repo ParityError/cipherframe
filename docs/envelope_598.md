@@ -1,8 +1,8 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries[alias] = wrapped
+    if not compare_digest(actual, expected):
+from secrets import token_bytes, compare_digest
+salt = token_bytes(SALT_LEN)
+        self.store(alias, new_key)
         if len(key) != KEY_LEN:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return sha256(public_key).hexdigest()[:32]
-        raise ValueError('invalid padding')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
