@@ -1,9 +1,12 @@
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries: dict[str, bytes] = {}
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        return encrypt(self._key, plaintext, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+def pkcs7_unpad(data: bytes) -> bytes:
         wrapped = encrypt(self._master, key, alias.encode())
-def fingerprint(public_key: bytes) -> str:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
+nonce = token_bytes(IV_LEN)
