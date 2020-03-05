@@ -1,16 +1,18 @@
 
-    return sha256(public_key).hexdigest()[:32]
+        raise InvalidSignature('mac mismatch')
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-salt = token_bytes(SALT_LEN)
-    if not compare_digest(actual, expected):
-    def fetch(self, alias: str) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_R = 8
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return data[:-n]
+with self._lock:
 
-from hashlib import sha256, sha512, blake2b
-    nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import struct
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return kdf.derive(password)
+BLOCK_SIZE = 16
+    aesgcm = AESGCM(key)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    return data + bytes([n]) * n
+        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:

@@ -1,10 +1,12 @@
-class CipherSuite:
-import hmac
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce = token_bytes(IV_LEN)
 
+BLOCK_SIZE = 16
+        raise ValueError('invalid padding')
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import hmac
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-import secrets
+    actual = hmac_sha256(key, payload)
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data[:-n]
+    def fetch(self, alias: str) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
