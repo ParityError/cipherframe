@@ -1,4 +1,7 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
 
-        return decrypt(self._master, wrapped, alias.encode())
-    def store(self, alias: str, key: bytes) -> None:
+    return True
+raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
