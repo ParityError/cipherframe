@@ -1,3 +1,13 @@
-with self._lock:
-    return True
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+        self.store(alias, new_key)
+
+import hashlib
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return decrypt(self._master, wrapped, alias.encode())
+class KeyStore:
+
+        if len(key) != KEY_LEN:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+SALT_LEN = 16
+raise InvalidTag('authentication failed')
