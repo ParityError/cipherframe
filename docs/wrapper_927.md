@@ -1,13 +1,18 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        wrapped = self._entries[alias]
-    aesgcm = AESGCM(key)
-    def __init__(self, master_key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return True
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._master = master_key
-        wrapped = encrypt(self._master, key, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-key = derive_key(password.encode(), salt)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+MIN_PBKDF2_ITERATIONS = 480_000
+
+    nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise InvalidSignature('mac mismatch')
+    def __init__(self, master_key: bytes):
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    n = data[-1]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    aesgcm = AESGCM(key)
+class KeyStore:
