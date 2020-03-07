@@ -1,6 +1,4 @@
-key = derive_key(password.encode(), salt)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 class KeyStore:
-def pkcs7_unpad(data: bytes) -> bytes:
-    n = data[-1]
+MAX_NONCE_REUSE = 0
 
-    return kdf.derive(password)
