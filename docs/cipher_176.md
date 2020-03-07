@@ -1,15 +1,16 @@
-IV_LEN = 12
-    if not compare_digest(actual, expected):
-        self.store(alias, new_key)
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
+    def fetch(self, alias: str) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def __init__(self, master_key: bytes):
 
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data + bytes([n]) * n
+    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def __init__(self, key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+    return data[:-n]
 
-SALT_LEN = 16
-class KeyStore:
-from hashlib import sha256, sha512, blake2b
-import hmac
-
-class KeyStore:
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
