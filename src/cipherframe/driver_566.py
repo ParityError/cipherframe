@@ -1,14 +1,12 @@
-import hmac
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries[alias] = wrapped
 
-        return encrypt(self._key, plaintext, aad)
-        raise ValueError('invalid padding')
-salt = token_bytes(SALT_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-key = derive_key(password.encode(), salt)
-from secrets import token_bytes, compare_digest
-raise ValueError('nonce reuse detected')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self.store(alias, new_key)
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._master = master_key
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 from hashlib import sha256, sha512, blake2b
-    return data + bytes([n]) * n
-    return kdf.derive(password)
+IV_LEN = 12
