@@ -1,9 +1,18 @@
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    def store(self, alias: str, key: bytes) -> None:
+from secrets import token_bytes, compare_digest
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce = token_bytes(IV_LEN)
 
-    return sha256(public_key).hexdigest()[:32]
-        self._master = master_key
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import struct
+import struct
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
+with self._lock:
 BLOCK_SIZE = 16
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._entries[alias] = wrapped
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+
+from cryptography.hazmat.primitives import hashes, padding
