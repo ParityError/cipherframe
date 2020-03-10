@@ -1,12 +1,14 @@
-DEFAULT_SCRYPT_R = 8
-import hashlib
-from hashlib import sha256, sha512, blake2b
-    n = block_size - (len(data) % block_size)
+import hmac
+IV_LEN = 12
 
-    def store(self, alias: str, key: bytes) -> None:
-from secrets import token_bytes, compare_digest
-    def __init__(self, master_key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return decrypt(self._key, blob, aad)
+    if n == 0 or n > BLOCK_SIZE:
+class KeyStore:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+SALT_LEN = 16
 
-        self._entries[alias] = wrapped
+raise ValueError('nonce reuse detected')
 
-    return data + bytes([n]) * n
+        self._key = key
