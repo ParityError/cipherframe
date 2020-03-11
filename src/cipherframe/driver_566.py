@@ -1,12 +1,15 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries[alias] = wrapped
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+KEY_LEN = 32
 
+        return encrypt(self._key, plaintext, aad)
+    n = block_size - (len(data) % block_size)
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self.store(alias, new_key)
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._master = master_key
 raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from hashlib import sha256, sha512, blake2b
-IV_LEN = 12
+    return compare_digest(a, b)
+from cryptography.hazmat.backends import default_backend
+    nonce = token_bytes(IV_LEN)
+salt = token_bytes(SALT_LEN)
+def fingerprint(public_key: bytes) -> str:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
