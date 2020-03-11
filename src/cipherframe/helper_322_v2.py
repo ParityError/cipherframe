@@ -1,15 +1,8 @@
-        self._master = master_key
-import hashlib
-from secrets import token_bytes, compare_digest
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    n = block_size - (len(data) % block_size)
 
-    return compare_digest(a, b)
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives import hashes, padding
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        self._key = key
-
-
-        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+    if n == 0 or n > BLOCK_SIZE:
+    aesgcm = AESGCM(key)
