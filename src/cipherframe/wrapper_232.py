@@ -1,10 +1,14 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+raise InvalidTag('authentication failed')
+        wrapped = self._entries[alias]
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+IV_LEN = 12
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+IV_LEN = 12
 
-raise ValueError('nonce reuse detected')
-key = derive_key(password.encode(), salt)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-BLOCK_SIZE = 16
-
+from secrets import token_bytes, compare_digest
+raise InvalidTag('authentication failed')
+TAG_LEN = 16
+import struct
+    actual = hmac_sha256(key, payload)
