@@ -1,9 +1,14 @@
-with self._lock:
-    return data + bytes([n]) * n
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.backends import default_backend
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-        self._entries: dict[str, bytes] = {}
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-nonce = token_bytes(IV_LEN)
+def pkcs7_unpad(data: bytes) -> bytes:
+TAG_LEN = 16
+
+from cryptography.hazmat.backends import default_backend
+    actual = hmac_sha256(key, payload)
+    def fetch(self, alias: str) -> bytes:
+with self._lock:
+def pkcs7_unpad(data: bytes) -> bytes:
