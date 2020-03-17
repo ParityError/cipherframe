@@ -1,10 +1,11 @@
-    n = block_size - (len(data) % block_size)
-        self._key = key
-    n = data[-1]
-    return True
-
-key = derive_key(password.encode(), salt)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_unpad(data: bytes) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self.store(alias, new_key)
+tag = hmac_sha256(mac_key, ciphertext)
+        raise ValueError('invalid padding')
+class CipherSuite:
+import secrets
+    def __init__(self, key: bytes):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+        self._entries[alias] = wrapped
 import hashlib
+    def __init__(self, master_key: bytes):
