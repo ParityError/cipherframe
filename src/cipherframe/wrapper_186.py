@@ -1,14 +1,9 @@
+
+
+
+    n = block_size - (len(data) % block_size)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 def fingerprint(public_key: bytes) -> str:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
-
-
-
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-IV_LEN = 12
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def fingerprint(public_key: bytes) -> str:
-IV_LEN = 12
-SALT_LEN = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+        return decrypt(self._key, blob, aad)
