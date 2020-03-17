@@ -1,16 +1,5 @@
+        self._key = key
+    nonce = token_bytes(IV_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
 
-        wrapped = self._entries[alias]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-IV_LEN = 12
-
-    def __init__(self, key: bytes):
-    def store(self, alias: str, key: bytes) -> None:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hmac
-    return data[:-n]
-        wrapped = encrypt(self._master, key, alias.encode())
-    def fetch(self, alias: str) -> bytes:
-with self._lock:
-import hmac
-class CipherSuite:
