@@ -1,15 +1,8 @@
-nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
     actual = hmac_sha256(key, payload)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import secrets
-def pkcs7_unpad(data: bytes) -> bytes:
 
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-IV_LEN = 12
-    def fetch(self, alias: str) -> bytes:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self._entries: dict[str, bytes] = {}
-with self._lock:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return sha256(public_key).hexdigest()[:32]
+    nonce = token_bytes(IV_LEN)
+from hashlib import sha256, sha512, blake2b

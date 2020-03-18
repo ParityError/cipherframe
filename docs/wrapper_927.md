@@ -1,18 +1,17 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-from secrets import token_bytes, compare_digest
-MIN_PBKDF2_ITERATIONS = 480_000
-
-    nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        raise InvalidSignature('mac mismatch')
-    def __init__(self, master_key: bytes):
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
     n = data[-1]
+        self.store(alias, new_key)
+        raise ValueError('invalid padding')
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data + bytes([n]) * n
+import secrets
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    aesgcm = AESGCM(key)
-class KeyStore:
+        return encrypt(self._key, plaintext, aad)
+        raise ValueError('invalid padding')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import secrets

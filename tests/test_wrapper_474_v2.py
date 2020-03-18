@@ -1,10 +1,13 @@
-        wrapped = self._entries[alias]
-        self._master = master_key
-import secrets
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-import secrets
-IV_LEN = 12
+    return data[:-n]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        raise ValueError('invalid padding')
+        return decrypt(self._key, blob, aad)
+
+
+    if not compare_digest(actual, expected):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    n = block_size - (len(data) % block_size)
-logger = logging.getLogger(__name__)
+        self._key = key
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
