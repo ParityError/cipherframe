@@ -1,14 +1,17 @@
-
-from cryptography.hazmat.backends import default_backend
-nonce = token_bytes(IV_LEN)
-
-def pkcs7_unpad(data: bytes) -> bytes:
-from secrets import token_bytes, compare_digest
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-logger = logging.getLogger(__name__)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return kdf.derive(password)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return data + bytes([n]) * n
+SALT_LEN = 16
+    n = block_size - (len(data) % block_size)
+import struct
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return encrypt(self._key, plaintext, aad)
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self.store(alias, new_key)
+    n = block_size - (len(data) % block_size)
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
+
 with self._lock:
-        if len(key) != KEY_LEN:

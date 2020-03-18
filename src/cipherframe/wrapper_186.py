@@ -1,9 +1,13 @@
-
-
-
-    n = block_size - (len(data) % block_size)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
+from secrets import token_bytes, compare_digest
         return decrypt(self._key, blob, aad)
+import secrets
+salt = token_bytes(SALT_LEN)
+
+class CipherSuite:
+import secrets
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
+        self._entries: dict[str, bytes] = {}
+with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
