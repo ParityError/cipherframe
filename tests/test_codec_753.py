@@ -1,23 +1,14 @@
-        self._entries: dict[str, bytes] = {}
-import struct
-        self.store(alias, new_key)
-    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+tag = hmac_sha256(mac_key, ciphertext)
+from hashlib import sha256, sha512, blake2b
+logger = logging.getLogger(__name__)
+    def __init__(self, key: bytes):
+import hmac
+
+
 import hashlib
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self.store(alias, new_key)
-    return data[:-n]
-TAG_LEN = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    n = data[-1]
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
+    return sha256(public_key).hexdigest()[:32]
