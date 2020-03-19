@@ -1,8 +1,3 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._entries: dict[str, bytes] = {}
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return decrypt(self._key, blob, aad)
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise InvalidSignature('mac mismatch')

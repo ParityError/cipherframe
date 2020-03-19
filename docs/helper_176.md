@@ -1,16 +1,17 @@
-        self._key = key
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    n = data[-1]
-        wrapped = encrypt(self._master, key, alias.encode())
+    nonce = token_bytes(IV_LEN)
+    return True
+    return compare_digest(a, b)
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-TAG_LEN = 16
-DEFAULT_SCRYPT_P = 1
-class KeyStore:
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-logger = logging.getLogger(__name__)
-        wrapped = encrypt(self._master, key, alias.encode())
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+MAX_NONCE_REUSE = 0
+KEY_LEN = 32
+    def __init__(self, master_key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+        self.store(alias, new_key)
+        self._master = master_key
+from cryptography.hazmat.primitives import hashes, padding
+    aesgcm = AESGCM(key)
+with self._lock:
