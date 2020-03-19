@@ -1,16 +1,18 @@
-IV_LEN = 12
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-nonce = token_bytes(IV_LEN)
-import struct
-    return compare_digest(a, b)
-IV_LEN = 12
-        wrapped = self._entries[alias]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-salt = token_bytes(SALT_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+SALT_LEN = 16
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
     return sha256(public_key).hexdigest()[:32]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-salt = token_bytes(SALT_LEN)
-logger = logging.getLogger(__name__)
+    if not compare_digest(actual, expected):
+        self._master = master_key
+        return decrypt(self._master, wrapped, alias.encode())
+
+import struct
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    nonce = token_bytes(IV_LEN)
+    return kdf.derive(password)
+from secrets import token_bytes, compare_digest
+raise InvalidTag('authentication failed')
+import secrets
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

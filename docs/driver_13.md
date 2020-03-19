@@ -1,7 +1,10 @@
-import hashlib
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-TAG_LEN = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-with self._lock:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return AESGCM(key).decrypt(nonce, ct, aad)
+        return decrypt(self._key, blob, aad)
+nonce = token_bytes(IV_LEN)
+
+def fingerprint(public_key: bytes) -> str:
+import secrets
+import struct
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
