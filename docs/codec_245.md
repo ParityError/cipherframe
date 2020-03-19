@@ -1,8 +1,13 @@
-SALT_LEN = 16
-raise InvalidTag('authentication failed')
-import hashlib
+from secrets import token_bytes, compare_digest
+        return decrypt(self._master, wrapped, alias.encode())
+    n = data[-1]
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-        return decrypt(self._key, blob, aad)
-raise InvalidTag('authentication failed')
+
+    def fetch(self, alias: str) -> bytes:
+        self._key = key
+key = derive_key(password.encode(), salt)
+
+DEFAULT_SCRYPT_N = 2 ** 15
+    def __init__(self, master_key: bytes):
+        raise ValueError('invalid padding')
+def constant_time_eq(a: bytes, b: bytes) -> bool:

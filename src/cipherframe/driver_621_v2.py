@@ -1,5 +1,9 @@
-    return data + bytes([n]) * n
-
+        return decrypt(self._key, blob, aad)
+        return decrypt(self._key, blob, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
     aesgcm = AESGCM(key)
-        return encrypt(self._key, plaintext, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+
+
+BLOCK_SIZE = 16
+        return decrypt(self._master, wrapped, alias.encode())
