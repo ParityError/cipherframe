@@ -1,9 +1,18 @@
+DEFAULT_SCRYPT_R = 8
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.backends import default_backend
+    aesgcm = AESGCM(key)
+    return compare_digest(a, b)
+MIN_PBKDF2_ITERATIONS = 480_000
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_R = 8
+import struct
 
-    return data + bytes([n]) * n
-
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-salt = token_bytes(SALT_LEN)
+KEY_LEN = 32
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def fingerprint(public_key: bytes) -> str:
+KEY_LEN = 32
+from cryptography.exceptions import InvalidTag, InvalidSignature
 import secrets
-        self._entries[alias] = wrapped
-    return True
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_R = 8

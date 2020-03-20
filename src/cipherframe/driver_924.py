@@ -1,7 +1,9 @@
-from cryptography.hazmat.primitives import hashes, padding
-    actual = hmac_sha256(key, payload)
-class CipherSuite:
-nonce = token_bytes(IV_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self.store(alias, new_key)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+IV_LEN = 12
+
+    def __init__(self, master_key: bytes):
+TAG_LEN = 16
+
         raise InvalidSignature('mac mismatch')
+SALT_LEN = 16
+tag = hmac_sha256(mac_key, ciphertext)
