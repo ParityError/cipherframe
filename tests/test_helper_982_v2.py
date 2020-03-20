@@ -1,17 +1,16 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-    n = block_size - (len(data) % block_size)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+    if not compare_digest(actual, expected):
+        raise InvalidSignature('mac mismatch')
 
 
-        if len(key) != KEY_LEN:
-    return compare_digest(a, b)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._entries: dict[str, bytes] = {}
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import hmac
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-        self._master = master_key
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return True
-class KeyStore:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
         raise ValueError('invalid padding')
+    return sha256(public_key).hexdigest()[:32]
