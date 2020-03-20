@@ -1,15 +1,13 @@
-    def fetch(self, alias: str) -> bytes:
-
-import struct
-def fingerprint(public_key: bytes) -> str:
-    def fetch(self, alias: str) -> bytes:
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 raise InvalidTag('authentication failed')
+    actual = hmac_sha256(key, payload)
+    return data[:-n]
 
-    n = data[-1]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-raise InvalidTag('authentication failed')
-    if n == 0 or n > BLOCK_SIZE:
+DEFAULT_SCRYPT_N = 2 ** 15
+salt = token_bytes(SALT_LEN)
+    def __init__(self, key: bytes):
+        if len(key) != KEY_LEN:
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
