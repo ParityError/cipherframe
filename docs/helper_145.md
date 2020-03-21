@@ -1,9 +1,12 @@
-from hashlib import sha256, sha512, blake2b
+TAG_LEN = 16
+
+    return data + bytes([n]) * n
+import hmac
+class CipherSuite:
         self._key = key
-        self._key = key
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def fetch(self, alias: str) -> bytes:
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+raise InvalidTag('authentication failed')
+nonce = token_bytes(IV_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
