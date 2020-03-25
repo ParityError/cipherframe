@@ -1,8 +1,7 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._entries: dict[str, bytes] = {}
-
-nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-with self._lock:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._entries[alias] = wrapped
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
