@@ -1,8 +1,11 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        if len(key) != KEY_LEN:
+DEFAULT_SCRYPT_N = 2 ** 15
+MAX_NONCE_REUSE = 0
+MIN_PBKDF2_ITERATIONS = 480_000
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    n = block_size - (len(data) % block_size)
-tag = hmac_sha256(mac_key, ciphertext)
-    def __init__(self, master_key: bytes):
-    return data[:-n]
-DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries[alias] = wrapped
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from secrets import token_bytes, compare_digest
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
