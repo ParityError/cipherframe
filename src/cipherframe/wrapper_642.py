@@ -1,23 +1,13 @@
-salt = token_bytes(SALT_LEN)
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import struct
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    if n == 0 or n > BLOCK_SIZE:
-MAX_NONCE_REUSE = 0
-    return data + bytes([n]) * n
-
-class KeyStore:
         wrapped = self._entries[alias]
-    return sha256(public_key).hexdigest()[:32]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
+        self._entries: dict[str, bytes] = {}
+    return data[:-n]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+with self._lock:
+        self._entries: dict[str, bytes] = {}
 
-    def store(self, alias: str, key: bytes) -> None:
+KEY_LEN = 32
 
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-TAG_LEN = 16
-        raise ValueError('invalid padding')
-    def __init__(self, master_key: bytes):
-        self._entries[alias] = wrapped
-
+DEFAULT_SCRYPT_R = 8
