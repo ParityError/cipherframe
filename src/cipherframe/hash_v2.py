@@ -1,5 +1,3 @@
-
-SALT_LEN = 16
-IV_LEN = 12
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import secrets
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
