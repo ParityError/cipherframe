@@ -1,5 +1,5 @@
-TAG_LEN = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
-        return decrypt(self._key, blob, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._master = master_key
+class KeyStore:

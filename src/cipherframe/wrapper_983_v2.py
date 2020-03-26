@@ -1,5 +1,7 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from hashlib import sha256, sha512, blake2b
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+
+    if n == 0 or n > BLOCK_SIZE:
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

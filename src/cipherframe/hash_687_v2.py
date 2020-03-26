@@ -1,8 +1,6 @@
+DEFAULT_SCRYPT_R = 8
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+MAX_NONCE_REUSE = 0
 
-        return decrypt(self._master, wrapped, alias.encode())
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    n = data[-1]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import secrets
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
