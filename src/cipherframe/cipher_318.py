@@ -1,8 +1,8 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-key = derive_key(password.encode(), salt)
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self._key = key
-import hashlib
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    if not compare_digest(actual, expected):
+        wrapped = self._entries[alias]
+    def fetch(self, alias: str) -> bytes:

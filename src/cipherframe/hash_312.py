@@ -1,13 +1,16 @@
-KEY_LEN = 32
-import secrets
-raise InvalidTag('authentication failed')
-BLOCK_SIZE = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from hashlib import sha256, sha512, blake2b
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def pkcs7_unpad(data: bytes) -> bytes:
+with self._lock:
+key = derive_key(password.encode(), salt)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-        self._key = key
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = encrypt(self._master, key, alias.encode())
+
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 

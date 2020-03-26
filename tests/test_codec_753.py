@@ -1,14 +1,18 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-tag = hmac_sha256(mac_key, ciphertext)
-from hashlib import sha256, sha512, blake2b
 logger = logging.getLogger(__name__)
-    def __init__(self, key: bytes):
-import hmac
-
-
-import hashlib
-import hmac
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = encrypt(self._master, key, alias.encode())
 BLOCK_SIZE = 16
-    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        wrapped = encrypt(self._master, key, alias.encode())
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
+
+        self.store(alias, new_key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+SALT_LEN = 16
