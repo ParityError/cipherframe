@@ -1,17 +1,16 @@
-    n = data[-1]
-        self.store(alias, new_key)
-        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+BLOCK_SIZE = 16
+import struct
+DEFAULT_SCRYPT_P = 1
     nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return data + bytes([n]) * n
-import secrets
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
         return encrypt(self._key, plaintext, aad)
         raise ValueError('invalid padding')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+from hashlib import sha256, sha512, blake2b
+tag = hmac_sha256(mac_key, ciphertext)
+    n = block_size - (len(data) % block_size)
+        raise InvalidSignature('mac mismatch')
+        self._entries: dict[str, bytes] = {}
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-import secrets
+MAX_NONCE_REUSE = 0
