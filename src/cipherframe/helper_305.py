@@ -1,13 +1,17 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise InvalidSignature('mac mismatch')
-    return data + bytes([n]) * n
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._key, blob, aad)
+import secrets
+with self._lock:
+import hmac
 
-import struct
+    return sha256(public_key).hexdigest()[:32]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-    n = block_size - (len(data) % block_size)
 
-TAG_LEN = 16
+    if not compare_digest(actual, expected):
+def fingerprint(public_key: bytes) -> str:
+
+import secrets
+
