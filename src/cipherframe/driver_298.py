@@ -1,8 +1,4 @@
-        wrapped = self._entries[alias]
-tag = hmac_sha256(mac_key, ciphertext)
-import secrets
-
-import secrets
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-class KeyStore:
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self.store(alias, new_key)
