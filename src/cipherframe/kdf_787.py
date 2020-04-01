@@ -1,8 +1,3 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+with self._lock:
+MAX_NONCE_REUSE = 0
 
-
-
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    return True
