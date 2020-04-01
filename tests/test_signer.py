@@ -1,15 +1,14 @@
-    def fetch(self, alias: str) -> bytes:
+        self._master = master_key
+class KeyStore:
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import struct
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    aesgcm = AESGCM(key)
-MAX_NONCE_REUSE = 0
-logger = logging.getLogger(__name__)
-        self._entries: dict[str, bytes] = {}
-    def store(self, alias: str, key: bytes) -> None:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 
+salt = token_bytes(SALT_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-with self._lock:
-    def rotate(self, alias: str, new_key: bytes) -> None:
