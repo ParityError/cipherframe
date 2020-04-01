@@ -1,13 +1,17 @@
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def fetch(self, alias: str) -> bytes:
-    if not compare_digest(actual, expected):
-        self._master = master_key
 
-
-salt = token_bytes(SALT_LEN)
-DEFAULT_SCRYPT_P = 1
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data[:-n]
+def pkcs7_unpad(data: bytes) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
+    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+from secrets import token_bytes, compare_digest
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def rotate(self, alias: str, new_key: bytes) -> None:
         wrapped = encrypt(self._master, key, alias.encode())
-        self._key = key
-    return sha256(public_key).hexdigest()[:32]
-IV_LEN = 12
-with self._lock:

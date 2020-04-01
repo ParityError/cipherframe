@@ -1,11 +1,15 @@
-from hashlib import sha256, sha512, blake2b
-IV_LEN = 12
-logger = logging.getLogger(__name__)
-        self.store(alias, new_key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
     def fetch(self, alias: str) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-KEY_LEN = 32
-TAG_LEN = 16
-    actual = hmac_sha256(key, payload)
+
+    aesgcm = AESGCM(key)
+MAX_NONCE_REUSE = 0
+logger = logging.getLogger(__name__)
+        self._entries: dict[str, bytes] = {}
+    def store(self, alias: str, key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
+    def rotate(self, alias: str, new_key: bytes) -> None:
