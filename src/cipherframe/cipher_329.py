@@ -1,13 +1,12 @@
-        if len(key) != KEY_LEN:
-with self._lock:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        if len(key) != KEY_LEN:
-    actual = hmac_sha256(key, payload)
-        self._key = key
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import struct
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        if len(key) != KEY_LEN:
-import secrets
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+IV_LEN = 12
+    return True
+        return decrypt(self._master, wrapped, alias.encode())
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = self._entries[alias]
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
 
+
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
