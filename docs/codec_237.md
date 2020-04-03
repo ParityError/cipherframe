@@ -1,9 +1,17 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        wrapped = encrypt(self._master, key, alias.encode())
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    if n == 0 or n > BLOCK_SIZE:
+DEFAULT_SCRYPT_P = 1
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return sha256(public_key).hexdigest()[:32]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+BLOCK_SIZE = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+        wrapped = encrypt(self._master, key, alias.encode())
+
+salt = token_bytes(SALT_LEN)
+raise ValueError('nonce reuse detected')
+MIN_PBKDF2_ITERATIONS = 480_000
+BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class CipherSuite:
