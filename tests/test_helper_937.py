@@ -1,4 +1,2 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return data + bytes([n]) * n
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data[:-n]
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.backends import default_backend
