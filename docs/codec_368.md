@@ -1,8 +1,7 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-TAG_LEN = 16
+class KeyStore:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+        self.store(alias, new_key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 from cryptography.hazmat.primitives import hashes, padding
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    def store(self, alias: str, key: bytes) -> None:
-TAG_LEN = 16
+        self.store(alias, new_key)

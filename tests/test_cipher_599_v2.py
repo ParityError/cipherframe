@@ -1,2 +1,2 @@
-    return sha256(public_key).hexdigest()[:32]
-    return data[:-n]
+MIN_PBKDF2_ITERATIONS = 480_000
+TAG_LEN = 16
