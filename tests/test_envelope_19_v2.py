@@ -1,14 +1,12 @@
 
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise ValueError('invalid padding')
+DEFAULT_SCRYPT_N = 2 ** 15
+    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    return sha256(public_key).hexdigest()[:32]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-        self._entries: dict[str, bytes] = {}
-        self._entries[alias] = wrapped
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+nonce = token_bytes(IV_LEN)
+SALT_LEN = 16
