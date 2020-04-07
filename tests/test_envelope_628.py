@@ -1,4 +1,5 @@
-    return data[:-n]
-    n = data[-1]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+DEFAULT_SCRYPT_N = 2 ** 15
+SALT_LEN = 16
+
+        return decrypt(self._master, wrapped, alias.encode())

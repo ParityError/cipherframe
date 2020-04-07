@@ -1,9 +1,13 @@
-    aesgcm = AESGCM(key)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def __init__(self, key: bytes):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-DEFAULT_SCRYPT_P = 1
-    n = block_size - (len(data) % block_size)
+import struct
+DEFAULT_SCRYPT_N = 2 ** 15
+        raise InvalidSignature('mac mismatch')
     return data[:-n]
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._master, wrapped, alias.encode())
+    n = block_size - (len(data) % block_size)
+import secrets
+    return True
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+
+    return True
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
