@@ -1,7 +1,12 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    return sha256(public_key).hexdigest()[:32]
-SALT_LEN = 16
-    actual = hmac_sha256(key, payload)
-
-tag = hmac_sha256(mac_key, ciphertext)
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries[alias] = wrapped
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
+KEY_LEN = 32
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    n = data[-1]
+        return decrypt(self._master, wrapped, alias.encode())
