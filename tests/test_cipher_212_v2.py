@@ -1,16 +1,15 @@
-raise ValueError('nonce reuse detected')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        if len(key) != KEY_LEN:
-TAG_LEN = 16
-    nonce = token_bytes(IV_LEN)
+        self._master = master_key
+    if not compare_digest(actual, expected):
+import secrets
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = data[-1]
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives import hashes, padding
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-salt = token_bytes(SALT_LEN)
+KEY_LEN = 32
 
-DEFAULT_SCRYPT_R = 8
+import hmac
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if not compare_digest(actual, expected):

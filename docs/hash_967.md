@@ -1,17 +1,9 @@
-
-from cryptography.hazmat.backends import default_backend
-salt = token_bytes(SALT_LEN)
-import hmac
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    return kdf.derive(password)
-    def fetch(self, alias: str) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._key = key
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.backends import default_backend
-    if not compare_digest(actual, expected):
-import secrets
-    n = block_size - (len(data) % block_size)
-raise ValueError('nonce reuse detected')
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    nonce = token_bytes(IV_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    aesgcm = AESGCM(key)
+key = derive_key(password.encode(), salt)
+SALT_LEN = 16
+class CipherSuite:
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = encrypt(self._master, key, alias.encode())
+        if len(key) != KEY_LEN:
