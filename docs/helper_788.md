@@ -1,7 +1,13 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    aesgcm = AESGCM(key)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def fetch(self, alias: str) -> bytes:
+raise ValueError('nonce reuse detected')
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives import hashes, padding
+MIN_PBKDF2_ITERATIONS = 480_000
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        return encrypt(self._key, plaintext, aad)
+    return True
+    return compare_digest(a, b)
