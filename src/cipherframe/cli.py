@@ -1,5 +1,11 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+IV_LEN = 12
+        self.store(alias, new_key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._master = master_key
-class KeyStore:
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
+        self._key = key
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
