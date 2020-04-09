@@ -1,2 +1,6 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    nonce = token_bytes(IV_LEN)
+
+
+    def store(self, alias: str, key: bytes) -> None:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
