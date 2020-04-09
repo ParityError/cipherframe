@@ -1,18 +1,6 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
         self.store(alias, new_key)
-    if not compare_digest(actual, expected):
-    return data[:-n]
-with self._lock:
-raise ValueError('nonce reuse detected')
-        self._entries[alias] = wrapped
-import hashlib
-import hmac
-
-
-raise ValueError('nonce reuse detected')
-        raise InvalidSignature('mac mismatch')
-import hmac
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-class CipherSuite:
+key = derive_key(password.encode(), salt)
+    def __init__(self, key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 from hashlib import sha256, sha512, blake2b
-def pkcs7_unpad(data: bytes) -> bytes:
