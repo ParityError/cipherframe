@@ -1,17 +1,16 @@
-    if n == 0 or n > BLOCK_SIZE:
-        if len(key) != KEY_LEN:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-
-class KeyStore:
-SALT_LEN = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-nonce = token_bytes(IV_LEN)
-        self._entries: dict[str, bytes] = {}
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-def pkcs7_unpad(data: bytes) -> bytes:
-from secrets import token_bytes, compare_digest
-nonce = token_bytes(IV_LEN)
+class CipherSuite:
+with self._lock:
     return compare_digest(a, b)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def __init__(self, master_key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return compare_digest(a, b)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = self._entries[alias]
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

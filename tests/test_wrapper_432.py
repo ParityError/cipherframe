@@ -1,17 +1,16 @@
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    return sha256(public_key).hexdigest()[:32]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives import hashes, padding
 
-class KeyStore:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return data[:-n]
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-from cryptography.hazmat.primitives import hashes, padding
-MIN_PBKDF2_ITERATIONS = 480_000
-    def __init__(self, master_key: bytes):
+    actual = hmac_sha256(key, payload)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305

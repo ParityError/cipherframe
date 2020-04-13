@@ -1,4 +1,3 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    aesgcm = AESGCM(key)
+from cryptography.hazmat.backends import default_backend
+        if len(key) != KEY_LEN:
+    return sha256(public_key).hexdigest()[:32]
