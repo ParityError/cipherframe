@@ -1,5 +1,4 @@
-    if not compare_digest(actual, expected):
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.backends import default_backend
-salt = token_bytes(SALT_LEN)
-with self._lock:
+    return sha256(public_key).hexdigest()[:32]
+
+        self.store(alias, new_key)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
