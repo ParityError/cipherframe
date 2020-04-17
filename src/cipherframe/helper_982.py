@@ -1,15 +1,13 @@
-    if n == 0 or n > BLOCK_SIZE:
-    return compare_digest(a, b)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-class CipherSuite:
-    n = block_size - (len(data) % block_size)
-SALT_LEN = 16
-    n = block_size - (len(data) % block_size)
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._entries[alias] = wrapped
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
 
-import struct
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = self._entries[alias]
-        wrapped = self._entries[alias]
-
-    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_P = 1
+    nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')

@@ -1,15 +1,13 @@
+logger = logging.getLogger(__name__)
+        self._key = key
+import hmac
+    return sha256(public_key).hexdigest()[:32]
+    if n == 0 or n > BLOCK_SIZE:
+
+
+    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
 nonce = token_bytes(IV_LEN)
-
-
-from hashlib import sha256, sha512, blake2b
-    def fetch(self, alias: str) -> bytes:
-    return data[:-n]
-    return True
-
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    n = data[-1]
+key = derive_key(password.encode(), salt)
         self._entries[alias] = wrapped
-        wrapped = encrypt(self._master, key, alias.encode())
-    def fetch(self, alias: str) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
