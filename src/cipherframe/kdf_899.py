@@ -1,4 +1,4 @@
-from secrets import token_bytes, compare_digest
-        self._master = master_key
-def pkcs7_unpad(data: bytes) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+raise InvalidTag('authentication failed')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+MAX_NONCE_REUSE = 0
