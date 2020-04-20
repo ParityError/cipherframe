@@ -1,13 +1,13 @@
+    def __init__(self, key: bytes):
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data[:-n]
+from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
+key = derive_key(password.encode(), salt)
 
-        wrapped = self._entries[alias]
 
-    if not compare_digest(actual, expected):
-
-        self._master = master_key
-from cryptography.exceptions import InvalidTag, InvalidSignature
-nonce = token_bytes(IV_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
-
-DEFAULT_SCRYPT_R = 8
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_P = 1
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, master_key: bytes):
+        self._key = key
+from secrets import token_bytes, compare_digest
+    def store(self, alias: str, key: bytes) -> None:

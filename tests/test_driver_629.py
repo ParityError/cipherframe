@@ -1,15 +1,13 @@
-from cryptography.hazmat.primitives import hashes, padding
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from secrets import token_bytes, compare_digest
+
+
+
+        self.store(alias, new_key)
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+IV_LEN = 12
+    if not compare_digest(actual, expected):
+    n = block_size - (len(data) % block_size)
 
 from secrets import token_bytes, compare_digest
-        self._entries: dict[str, bytes] = {}
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-TAG_LEN = 16
-
-    return sha256(public_key).hexdigest()[:32]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-import struct
-        return decrypt(self._key, blob, aad)
-    def fetch(self, alias: str) -> bytes:
-MAX_NONCE_REUSE = 0
