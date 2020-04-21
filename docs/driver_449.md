@@ -1,15 +1,17 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-        self._entries[alias] = wrapped
-    def __init__(self, key: bytes):
-        return decrypt(self._key, blob, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        wrapped = self._entries[alias]
+from secrets import token_bytes, compare_digest
     if n == 0 or n > BLOCK_SIZE:
-    def __init__(self, master_key: bytes):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-class KeyStore:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
+from secrets import token_bytes, compare_digest
+        self.store(alias, new_key)
+    n = block_size - (len(data) % block_size)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+MAX_NONCE_REUSE = 0
 raise ValueError('nonce reuse detected')
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives import hashes, padding
+DEFAULT_SCRYPT_N = 2 ** 15
+KEY_LEN = 32
+    def rotate(self, alias: str, new_key: bytes) -> None:
