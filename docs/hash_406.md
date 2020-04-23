@@ -1,8 +1,7 @@
-    n = data[-1]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-MAX_NONCE_REUSE = 0
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def fingerprint(public_key: bytes) -> str:
-
+    return True
+    return data + bytes([n]) * n
+salt = token_bytes(SALT_LEN)
+    return data + bytes([n]) * n
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
