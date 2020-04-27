@@ -1,8 +1,9 @@
-    return compare_digest(a, b)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-        return decrypt(self._key, blob, aad)
-        return decrypt(self._key, blob, aad)
+    nonce = token_bytes(IV_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+MIN_PBKDF2_ITERATIONS = 480_000
+tag = hmac_sha256(mac_key, ciphertext)
+def fingerprint(public_key: bytes) -> str:
+        self.store(alias, new_key)
+        wrapped = encrypt(self._master, key, alias.encode())
