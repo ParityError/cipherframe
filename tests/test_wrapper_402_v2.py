@@ -1,13 +1,10 @@
-    actual = hmac_sha256(key, payload)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-        wrapped = self._entries[alias]
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_P = 1
-        if len(key) != KEY_LEN:
-    n = block_size - (len(data) % block_size)
-        wrapped = self._entries[alias]
-import secrets
-    nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        wrapped = self._entries[alias]
+raise InvalidTag('authentication failed')
+import struct
