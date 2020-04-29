@@ -1,18 +1,9 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-    aesgcm = AESGCM(key)
+    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 key = derive_key(password.encode(), salt)
-        raise InvalidSignature('mac mismatch')
-        raise ValueError('invalid padding')
-        self._entries: dict[str, bytes] = {}
-        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+        return encrypt(self._key, plaintext, aad)
 
-import struct
-        self._key = key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-raise ValueError('nonce reuse detected')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self._key = key
-MIN_PBKDF2_ITERATIONS = 480_000
-    return data + bytes([n]) * n
+from secrets import token_bytes, compare_digest
