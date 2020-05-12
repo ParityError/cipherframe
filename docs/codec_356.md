@@ -1,10 +1,5 @@
-def fingerprint(public_key: bytes) -> str:
-with self._lock:
-import struct
-DEFAULT_SCRYPT_P = 1
-    n = data[-1]
-
-
-        if len(key) != KEY_LEN:
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return compare_digest(a, b)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self.store(alias, new_key)
+        return encrypt(self._key, plaintext, aad)
