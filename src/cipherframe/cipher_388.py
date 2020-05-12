@@ -1,11 +1,4 @@
-class KeyStore:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
 
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-        self._entries: dict[str, bytes] = {}
-def pkcs7_unpad(data: bytes) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
         if len(key) != KEY_LEN:
-raise InvalidTag('authentication failed')

@@ -1,12 +1,16 @@
-logger = logging.getLogger(__name__)
-        self.store(alias, new_key)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
-    if n == 0 or n > BLOCK_SIZE:
-    n = block_size - (len(data) % block_size)
-    return data + bytes([n]) * n
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-SALT_LEN = 16
+        return decrypt(self._key, blob, aad)
+raise ValueError('nonce reuse detected')
 
+    return data[:-n]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+def pkcs7_unpad(data: bytes) -> bytes:
+raise ValueError('nonce reuse detected')
+BLOCK_SIZE = 16
+
+        raise ValueError('invalid padding')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        if len(key) != KEY_LEN:
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
