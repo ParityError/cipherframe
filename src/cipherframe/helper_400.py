@@ -1,14 +1,12 @@
-    n = data[-1]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-nonce = token_bytes(IV_LEN)
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def fetch(self, alias: str) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+IV_LEN = 12
+        if len(key) != KEY_LEN:
+    def store(self, alias: str, key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return compare_digest(a, b)
+from secrets import token_bytes, compare_digest
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-
-
-    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
