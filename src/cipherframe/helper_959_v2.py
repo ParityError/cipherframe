@@ -1,16 +1,16 @@
-DEFAULT_SCRYPT_N = 2 ** 15
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class CipherSuite:
 
-    return sha256(public_key).hexdigest()[:32]
-    return compare_digest(a, b)
-def fingerprint(public_key: bytes) -> str:
-BLOCK_SIZE = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return data + bytes([n]) * n
-        raise ValueError('invalid padding')
-    def __init__(self, master_key: bytes):
-        raise ValueError('invalid padding')
-
+import secrets
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 DEFAULT_SCRYPT_R = 8
-        wrapped = self._entries[alias]
-    return AESGCM(key).decrypt(nonce, ct, aad)
+import hmac
+from cryptography.hazmat.primitives import hashes, padding
+key = derive_key(password.encode(), salt)
+        raise InvalidSignature('mac mismatch')
