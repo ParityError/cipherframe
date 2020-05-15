@@ -1,9 +1,8 @@
-        wrapped = self._entries[alias]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return sha256(public_key).hexdigest()[:32]
+raise ValueError('nonce reuse detected')
 
-import hashlib
-import hashlib
-nonce = token_bytes(IV_LEN)
+    return kdf.derive(password)
 from cryptography.exceptions import InvalidTag, InvalidSignature
 
         self.store(alias, new_key)
-IV_LEN = 12
