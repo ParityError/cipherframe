@@ -1,18 +1,17 @@
+import struct
+    aesgcm = AESGCM(key)
+with self._lock:
+import struct
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+key = derive_key(password.encode(), salt)
+        self._key = key
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+
+
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_P = 1
-import hashlib
-from cryptography.hazmat.backends import default_backend
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
-salt = token_bytes(SALT_LEN)
-    return data[:-n]
-MAX_NONCE_REUSE = 0
-def fingerprint(public_key: bytes) -> str:
-logger = logging.getLogger(__name__)
-
-        return decrypt(self._key, blob, aad)
-raise InvalidTag('authentication failed')
-import secrets
-
+        return decrypt(self._master, wrapped, alias.encode())

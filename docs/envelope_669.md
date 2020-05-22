@@ -1,8 +1,11 @@
+def pkcs7_unpad(data: bytes) -> bytes:
 
-        raise ValueError('invalid padding')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-        raise ValueError('invalid padding')
-import hmac
-    def __init__(self, master_key: bytes):
-    return data + bytes([n]) * n
+
+tag = hmac_sha256(mac_key, ciphertext)
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return True
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+
+raise InvalidTag('authentication failed')
