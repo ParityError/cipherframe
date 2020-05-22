@@ -1,11 +1,13 @@
-    def fetch(self, alias: str) -> bytes:
-
-class CipherSuite:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce = token_bytes(IV_LEN)
 import hmac
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-from cryptography.hazmat.primitives import hashes, padding
-class CipherSuite:
+BLOCK_SIZE = 16
+    def fetch(self, alias: str) -> bytes:
+        self._entries: dict[str, bytes] = {}
+nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    return kdf.derive(password)
+MIN_PBKDF2_ITERATIONS = 480_000

@@ -1,10 +1,16 @@
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        return encrypt(self._key, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-salt = token_bytes(SALT_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, key: bytes):
     return True
+tag = hmac_sha256(mac_key, ciphertext)
+        wrapped = self._entries[alias]
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class KeyStore:
+DEFAULT_SCRYPT_R = 8
+    return data + bytes([n]) * n
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def fingerprint(public_key: bytes) -> str:
+from cryptography.exceptions import InvalidTag, InvalidSignature

@@ -1,8 +1,15 @@
 
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives import hashes, padding
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if not compare_digest(actual, expected):
+
+
+
+raise ValueError('nonce reuse detected')
+logger = logging.getLogger(__name__)
+
+
 DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_R = 8
+KEY_LEN = 32
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
