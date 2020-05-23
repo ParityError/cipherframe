@@ -1,6 +1,11 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-    if n == 0 or n > BLOCK_SIZE:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+SALT_LEN = 16
+    if not compare_digest(actual, expected):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._master = master_key
+with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+    return compare_digest(a, b)
