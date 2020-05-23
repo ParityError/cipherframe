@@ -1,9 +1,9 @@
+        return encrypt(self._key, plaintext, aad)
 
-from cryptography.hazmat.backends import default_backend
-    n = data[-1]
-
-class CipherSuite:
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._entries: dict[str, bytes] = {}
-with self._lock:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def pkcs7_unpad(data: bytes) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
