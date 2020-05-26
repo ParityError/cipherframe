@@ -1,16 +1,18 @@
-class CipherSuite:
-        return decrypt(self._key, blob, aad)
-    n = data[-1]
-    n = block_size - (len(data) % block_size)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        return decrypt(self._master, wrapped, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 from cryptography.hazmat.backends import default_backend
-
-    def fetch(self, alias: str) -> bytes:
-key = derive_key(password.encode(), salt)
+KEY_LEN = 32
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import struct
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
+    return data + bytes([n]) * n
+BLOCK_SIZE = 16
 class KeyStore:
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._key, blob, aad)
+    return compare_digest(a, b)
+    if n == 0 or n > BLOCK_SIZE:
+            raise ValueError(f'key must be {KEY_LEN} bytes')

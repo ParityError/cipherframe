@@ -1,10 +1,14 @@
+class KeyStore:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
     nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
+    return compare_digest(a, b)
 
-key = derive_key(password.encode(), salt)
-import secrets
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives import hashes, padding
+        raise InvalidSignature('mac mismatch')
         return decrypt(self._master, wrapped, alias.encode())
-import secrets
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = self._entries[alias]
-        return decrypt(self._master, wrapped, alias.encode())
+from secrets import token_bytes, compare_digest
+        raise InvalidSignature('mac mismatch')
+    actual = hmac_sha256(key, payload)
+def fingerprint(public_key: bytes) -> str:
