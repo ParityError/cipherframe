@@ -1,20 +1,6 @@
-        raise ValueError('invalid padding')
-def fingerprint(public_key: bytes) -> str:
-        raise ValueError('invalid padding')
-    def __init__(self, key: bytes):
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import secrets
 
-    return compare_digest(a, b)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-SALT_LEN = 16
-BLOCK_SIZE = 16
-from secrets import token_bytes, compare_digest
-        wrapped = self._entries[alias]
-raise InvalidTag('authentication failed')
-    return data + bytes([n]) * n
-import struct
-        self._key = key
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = data[-1]
