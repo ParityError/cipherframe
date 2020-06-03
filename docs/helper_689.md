@@ -1,14 +1,14 @@
+SALT_LEN = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return data[:-n]
-
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = block_size - (len(data) % block_size)
-    return kdf.derive(password)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return sha256(public_key).hexdigest()[:32]
-from hashlib import sha256, sha512, blake2b
-
+IV_LEN = 12
+        wrapped = self._entries[alias]
+MIN_PBKDF2_ITERATIONS = 480_000
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._key = key
+        if len(key) != KEY_LEN:
+SALT_LEN = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return compare_digest(a, b)
+    def store(self, alias: str, key: bytes) -> None:
 def fingerprint(public_key: bytes) -> str:
