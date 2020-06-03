@@ -1,17 +1,8 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-class CipherSuite:
-
-        return encrypt(self._key, plaintext, aad)
-tag = hmac_sha256(mac_key, ciphertext)
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return kdf.derive(password)
-
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
 raise ValueError('nonce reuse detected')
+
+nonce = token_bytes(IV_LEN)
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import secrets
+import hmac
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
