@@ -1,17 +1,18 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-KEY_LEN = 32
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+with self._lock:
+BLOCK_SIZE = 16
+    return sha256(public_key).hexdigest()[:32]
+raise InvalidTag('authentication failed')
+    return data + bytes([n]) * n
+from hashlib import sha256, sha512, blake2b
+import hashlib
+    def store(self, alias: str, key: bytes) -> None:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    actual = hmac_sha256(key, payload)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = encrypt(self._master, key, alias.encode())
+    actual = hmac_sha256(key, payload)
+def pkcs7_unpad(data: bytes) -> bytes:
 
-KEY_LEN = 32
-salt = token_bytes(SALT_LEN)
-    return True
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return True
-    def __init__(self, key: bytes):
-        raise InvalidSignature('mac mismatch')
-MIN_PBKDF2_ITERATIONS = 480_000
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
     def __init__(self, master_key: bytes):
-
