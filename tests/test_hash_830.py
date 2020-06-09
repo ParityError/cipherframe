@@ -1,6 +1,9 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+logger = logging.getLogger(__name__)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 import secrets
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = data[-1]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_P = 1
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+import struct
