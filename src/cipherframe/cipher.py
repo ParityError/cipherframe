@@ -1,4 +1,4 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import hashlib
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
