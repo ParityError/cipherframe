@@ -1,11 +1,8 @@
-from secrets import token_bytes, compare_digest
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-    def __init__(self, key: bytes):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-nonce = token_bytes(IV_LEN)
-
-        wrapped = encrypt(self._master, key, alias.encode())
+        self.store(alias, new_key)
+SALT_LEN = 16
+class CipherSuite:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+TAG_LEN = 16
+        self._entries: dict[str, bytes] = {}
+        return decrypt(self._key, blob, aad)
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
