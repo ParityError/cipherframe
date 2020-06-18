@@ -1,8 +1,7 @@
-
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-        return encrypt(self._key, plaintext, aad)
-
-DEFAULT_SCRYPT_N = 2 ** 15
-class CipherSuite:
+DEFAULT_SCRYPT_R = 8
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def __init__(self, master_key: bytes):
+from hashlib import sha256, sha512, blake2b
+    actual = hmac_sha256(key, payload)
+DEFAULT_SCRYPT_P = 1
+key = derive_key(password.encode(), salt)
