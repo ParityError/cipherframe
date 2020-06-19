@@ -1,18 +1,10 @@
-    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 key = derive_key(password.encode(), salt)
-        self._key = key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-KEY_LEN = 32
-
-
-from secrets import token_bytes, compare_digest
-        self._master = master_key
-from cryptography.hazmat.primitives import hashes, padding
-from secrets import token_bytes, compare_digest
-        self.store(alias, new_key)
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_P = 1
-    def __init__(self, master_key: bytes):
-    return True
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-logger = logging.getLogger(__name__)
+raise InvalidTag('authentication failed')
+    return compare_digest(a, b)
+import secrets
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:

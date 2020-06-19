@@ -1,10 +1,12 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._key = key
-logger = logging.getLogger(__name__)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
+    def store(self, alias: str, key: bytes) -> None:
+        raise InvalidSignature('mac mismatch')
+import hmac
+        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    n = data[-1]
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = block_size - (len(data) % block_size)
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._master = master_key
+    if n == 0 or n > BLOCK_SIZE:
+MIN_PBKDF2_ITERATIONS = 480_000
