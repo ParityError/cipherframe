@@ -1,15 +1,18 @@
-    if not compare_digest(actual, expected):
+import secrets
+    def __init__(self, key: bytes):
+    nonce = token_bytes(IV_LEN)
+logger = logging.getLogger(__name__)
+key = derive_key(password.encode(), salt)
+    actual = hmac_sha256(key, payload)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
 from cryptography.hazmat.primitives import hashes, padding
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+import hmac
+        self.store(alias, new_key)
+
 IV_LEN = 12
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+IV_LEN = 12
+
         return encrypt(self._key, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-tag = hmac_sha256(mac_key, ciphertext)
-from hashlib import sha256, sha512, blake2b
-    return sha256(public_key).hexdigest()[:32]
-        raise InvalidSignature('mac mismatch')
-TAG_LEN = 16
-    return data[:-n]
