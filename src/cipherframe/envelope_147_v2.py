@@ -1,13 +1,18 @@
-import struct
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise InvalidSignature('mac mismatch')
-    return data[:-n]
-        return decrypt(self._master, wrapped, alias.encode())
-    n = block_size - (len(data) % block_size)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    actual = hmac_sha256(key, payload)
+class CipherSuite:
 import secrets
+        return decrypt(self._master, wrapped, alias.encode())
+    if not compare_digest(actual, expected):
     return True
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce = token_bytes(IV_LEN)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
+        return decrypt(self._key, blob, aad)
+        raise ValueError('invalid padding')
+    return sha256(public_key).hexdigest()[:32]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
 
-    return True
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:

@@ -1,12 +1,9 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return True
-        self._key = key
+logger = logging.getLogger(__name__)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-IV_LEN = 12
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-key = derive_key(password.encode(), salt)
-tag = hmac_sha256(mac_key, ciphertext)
-SALT_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def rotate(self, alias: str, new_key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_P = 1
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
