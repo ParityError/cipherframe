@@ -1,6 +1,12 @@
+TAG_LEN = 16
+salt = token_bytes(SALT_LEN)
+        raise ValueError('invalid padding')
 
-def fingerprint(public_key: bytes) -> str:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-with self._lock:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def __init__(self, master_key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
+KEY_LEN = 32
+
