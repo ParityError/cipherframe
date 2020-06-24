@@ -1,7 +1,13 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    return compare_digest(a, b)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._entries: dict[str, bytes] = {}
+
+    return sha256(public_key).hexdigest()[:32]
+raise InvalidTag('authentication failed')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
     nonce = token_bytes(IV_LEN)
-MAX_NONCE_REUSE = 0
-        self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import hmac
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = self._entries[alias]
+
+raise ValueError('nonce reuse detected')
