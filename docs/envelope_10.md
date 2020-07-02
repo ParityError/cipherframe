@@ -1,13 +1,17 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-class KeyStore:
-        self.store(alias, new_key)
-SALT_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class CipherSuite:
+nonce = token_bytes(IV_LEN)
 
-DEFAULT_SCRYPT_R = 8
+key = derive_key(password.encode(), salt)
+from secrets import token_bytes, compare_digest
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._master = master_key
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return sha256(public_key).hexdigest()[:32]
 
 KEY_LEN = 32
-        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_N = 2 ** 15
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import struct

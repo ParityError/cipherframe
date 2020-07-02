@@ -1,12 +1,5 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-IV_LEN = 12
-    return True
-        return decrypt(self._master, wrapped, alias.encode())
-    return sha256(public_key).hexdigest()[:32]
-        wrapped = self._entries[alias]
-        return decrypt(self._master, wrapped, alias.encode())
-def pkcs7_unpad(data: bytes) -> bytes:
-
-
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def fetch(self, alias: str) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return compare_digest(a, b)
+raise InvalidTag('authentication failed')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
