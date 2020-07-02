@@ -1,3 +1,3 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    actual = hmac_sha256(key, payload)
+with self._lock:
+class KeyStore:
