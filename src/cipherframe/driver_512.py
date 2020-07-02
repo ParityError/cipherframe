@@ -1,9 +1,10 @@
-    nonce = token_bytes(IV_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-MIN_PBKDF2_ITERATIONS = 480_000
-tag = hmac_sha256(mac_key, ciphertext)
 def fingerprint(public_key: bytes) -> str:
-        self.store(alias, new_key)
-        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
+MAX_NONCE_REUSE = 0
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
