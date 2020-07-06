@@ -1,14 +1,8 @@
-SALT_LEN = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-IV_LEN = 12
-        wrapped = self._entries[alias]
-MIN_PBKDF2_ITERATIONS = 480_000
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._key = key
-        if len(key) != KEY_LEN:
-SALT_LEN = 16
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return compare_digest(a, b)
-    def store(self, alias: str, key: bytes) -> None:
-def fingerprint(public_key: bytes) -> str:
+    if n == 0 or n > BLOCK_SIZE:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+
+        return decrypt(self._key, blob, aad)

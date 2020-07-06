@@ -1,12 +1,9 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
-def fingerprint(public_key: bytes) -> str:
-    return data[:-n]
-from cryptography.hazmat.primitives import hashes, padding
-
-SALT_LEN = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hashlib
-BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
     return compare_digest(a, b)
-def pkcs7_unpad(data: bytes) -> bytes:
+    nonce = token_bytes(IV_LEN)
+        self._key = key
+        self._entries: dict[str, bytes] = {}
+
+    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        wrapped = encrypt(self._master, key, alias.encode())
