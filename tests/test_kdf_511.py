@@ -1,14 +1,13 @@
-        self._entries: dict[str, bytes] = {}
+        return encrypt(self._key, plaintext, aad)
+class KeyStore:
+    return compare_digest(a, b)
+    nonce = token_bytes(IV_LEN)
 
-    return sha256(public_key).hexdigest()[:32]
-        raise ValueError('invalid padding')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    actual = hmac_sha256(key, payload)
-    def fetch(self, alias: str) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import struct
-
-MIN_PBKDF2_ITERATIONS = 480_000
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class CipherSuite:
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
         if len(key) != KEY_LEN:
+    actual = hmac_sha256(key, payload)
+key = derive_key(password.encode(), salt)
+MAX_NONCE_REUSE = 0
