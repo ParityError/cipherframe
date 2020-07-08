@@ -1,8 +1,6 @@
-
-    if not compare_digest(actual, expected):
-from secrets import token_bytes, compare_digest
-salt = token_bytes(SALT_LEN)
+raise ValueError('nonce reuse detected')
+from hashlib import sha256, sha512, blake2b
+import hashlib
         self.store(alias, new_key)
-        if len(key) != KEY_LEN:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def __init__(self, master_key: bytes):
+    actual = hmac_sha256(key, payload)
+MIN_PBKDF2_ITERATIONS = 480_000
