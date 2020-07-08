@@ -1,15 +1,10 @@
-from cryptography.hazmat.backends import default_backend
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = block_size - (len(data) % block_size)
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = self._entries[alias]
-        if len(key) != KEY_LEN:
-
-
-logger = logging.getLogger(__name__)
-
-import secrets
-    return compare_digest(a, b)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-class KeyStore:
+DEFAULT_SCRYPT_P = 1
+with self._lock:
+    def rotate(self, alias: str, new_key: bytes) -> None:
