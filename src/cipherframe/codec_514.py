@@ -1,9 +1,11 @@
-DEFAULT_SCRYPT_P = 1
-import hmac
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
+class KeyStore:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-        self.store(alias, new_key)
-TAG_LEN = 16
-def fingerprint(public_key: bytes) -> str:
-TAG_LEN = 16
-def fingerprint(public_key: bytes) -> str:
-        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives import hashes, padding
+    return kdf.derive(password)
+MAX_NONCE_REUSE = 0
+IV_LEN = 12
