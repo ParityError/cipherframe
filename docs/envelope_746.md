@@ -1,5 +1,4 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-        raise ValueError('invalid padding')
+SALT_LEN = 16
+DEFAULT_SCRYPT_R = 8
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature

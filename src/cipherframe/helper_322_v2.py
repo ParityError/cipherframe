@@ -1,8 +1,11 @@
+        self._master = master_key
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-from cryptography.hazmat.primitives import hashes, padding
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-        raise ValueError('invalid padding')
-    if n == 0 or n > BLOCK_SIZE:
-    aesgcm = AESGCM(key)
+    n = data[-1]
+        return decrypt(self._master, wrapped, alias.encode())
+        self._master = master_key
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+KEY_LEN = 32

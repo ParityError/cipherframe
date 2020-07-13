@@ -1,11 +1,13 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-    return compare_digest(a, b)
-        self._key = key
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.backends import default_backend
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._entries[alias] = wrapped
+class KeyStore:
+        self._entries[alias] = wrapped
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     def rotate(self, alias: str, new_key: bytes) -> None:
-from secrets import token_bytes, compare_digest
+with self._lock:
+    return sha256(public_key).hexdigest()[:32]
+def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+
+
+        raise InvalidSignature('mac mismatch')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
