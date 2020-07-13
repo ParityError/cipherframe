@@ -1,7 +1,6 @@
-from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
 
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import hmac
 
-
-    if n == 0 or n > BLOCK_SIZE:
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
