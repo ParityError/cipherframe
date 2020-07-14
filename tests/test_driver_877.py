@@ -1,17 +1,11 @@
-        raise ValueError('invalid padding')
-logger = logging.getLogger(__name__)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return True
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries: dict[str, bytes] = {}
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        wrapped = self._entries[alias]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        return encrypt(self._key, plaintext, aad)
+    n = data[-1]
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-        self._entries: dict[str, bytes] = {}
-    def __init__(self, master_key: bytes):
-        self.store(alias, new_key)
-
-DEFAULT_SCRYPT_P = 1
-
+    return data + bytes([n]) * n

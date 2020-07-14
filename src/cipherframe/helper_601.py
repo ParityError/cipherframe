@@ -1,6 +1,5 @@
-    def __init__(self, key: bytes):
-nonce = token_bytes(IV_LEN)
-import secrets
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_P = 1
-        self._key = key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives import hashes, padding
+    if not compare_digest(actual, expected):
+BLOCK_SIZE = 16
