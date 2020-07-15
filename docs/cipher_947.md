@@ -1,16 +1,15 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, master_key: bytes):
-        self._master = master_key
-    if n == 0 or n > BLOCK_SIZE:
-        return decrypt(self._master, wrapped, alias.encode())
-    def store(self, alias: str, key: bytes) -> None:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
-KEY_LEN = 32
-        return decrypt(self._key, blob, aad)
+    if not compare_digest(actual, expected):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
 
-        self._entries[alias] = wrapped
-        self.store(alias, new_key)
+raise InvalidTag('authentication failed')
+salt = token_bytes(SALT_LEN)
+    return data[:-n]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_P = 1
+def fingerprint(public_key: bytes) -> str:
+raise ValueError('nonce reuse detected')
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
