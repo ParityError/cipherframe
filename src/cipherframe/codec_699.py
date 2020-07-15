@@ -1,8 +1,14 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-        self._entries[alias] = wrapped
-    n = block_size - (len(data) % block_size)
 SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MAX_NONCE_REUSE = 0
+        raise InvalidSignature('mac mismatch')
+
+        self._master = master_key
+        self._entries: dict[str, bytes] = {}
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+        self._entries: dict[str, bytes] = {}
+key = derive_key(password.encode(), salt)
     return hmac.new(key, payload, hashlib.sha256).digest()
 

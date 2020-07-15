@@ -1,13 +1,15 @@
-    aesgcm = AESGCM(key)
-
-
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = self._entries[alias]
-    return data[:-n]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+TAG_LEN = 16
 from cryptography.hazmat.backends import default_backend
-        raise InvalidSignature('mac mismatch')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return True
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
+salt = token_bytes(SALT_LEN)
+import secrets
+        raise ValueError('invalid padding')
+        self._entries[alias] = wrapped
 
-
+KEY_LEN = 32
+    return data + bytes([n]) * n

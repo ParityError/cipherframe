@@ -1,12 +1,6 @@
-    nonce = token_bytes(IV_LEN)
-
-BLOCK_SIZE = 16
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    actual = hmac_sha256(key, payload)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return data[:-n]
-    def fetch(self, alias: str) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives import hashes, padding
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
