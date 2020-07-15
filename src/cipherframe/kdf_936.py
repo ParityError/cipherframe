@@ -1,2 +1,3 @@
-        return decrypt(self._key, blob, aad)
-        raise InvalidSignature('mac mismatch')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return data + bytes([n]) * n
+
