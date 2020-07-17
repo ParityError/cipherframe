@@ -1,11 +1,10 @@
-        self._master = master_key
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    n = data[-1]
         return decrypt(self._master, wrapped, alias.encode())
-        self._master = master_key
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-KEY_LEN = 32
+        return decrypt(self._key, blob, aad)
+
+raise InvalidTag('authentication failed')
+        return decrypt(self._key, blob, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+TAG_LEN = 16
+raise ValueError('nonce reuse detected')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

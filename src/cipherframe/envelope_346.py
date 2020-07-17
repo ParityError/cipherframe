@@ -1,18 +1,9 @@
-from cryptography.hazmat.backends import default_backend
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.backends import default_backend
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self.store(alias, new_key)
-        return encrypt(self._key, plaintext, aad)
-nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_N = 2 ** 15
-    return sha256(public_key).hexdigest()[:32]
-IV_LEN = 12
-
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def fetch(self, alias: str) -> bytes:
+BLOCK_SIZE = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+SALT_LEN = 16
+from cryptography.hazmat.primitives import hashes, padding
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import secrets
+from secrets import token_bytes, compare_digest

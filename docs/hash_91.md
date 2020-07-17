@@ -1,15 +1,15 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return data[:-n]
-import secrets
-        wrapped = self._entries[alias]
-import struct
-class CipherSuite:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    return sha256(public_key).hexdigest()[:32]
-    if not compare_digest(actual, expected):
-
-import hashlib
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+SALT_LEN = 16
+import hmac
+from cryptography.hazmat.backends import default_backend
 from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_R = 8
+
+    return data + bytes([n]) * n
+
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import hashlib
