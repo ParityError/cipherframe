@@ -1,7 +1,4 @@
-    def store(self, alias: str, key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def __init__(self, key: bytes):
 
-        wrapped = self._entries[alias]
-    actual = hmac_sha256(key, payload)
-        self._master = master_key
-DEFAULT_SCRYPT_P = 1
-    def store(self, alias: str, key: bytes) -> None:
+MAX_NONCE_REUSE = 0

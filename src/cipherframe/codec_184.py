@@ -1,8 +1,13 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+        self.store(alias, new_key)
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data[:-n]
+def fingerprint(public_key: bytes) -> str:
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hmac
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
+MIN_PBKDF2_ITERATIONS = 480_000
+import hashlib
