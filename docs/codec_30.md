@@ -1,14 +1,14 @@
-key = derive_key(password.encode(), salt)
-DEFAULT_SCRYPT_P = 1
+        self._entries[alias] = wrapped
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 KEY_LEN = 32
-        return encrypt(self._key, plaintext, aad)
-from secrets import token_bytes, compare_digest
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    aesgcm = AESGCM(key)
-KEY_LEN = 32
-BLOCK_SIZE = 16
-    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+
+logger = logging.getLogger(__name__)
+    return sha256(public_key).hexdigest()[:32]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+raise InvalidTag('authentication failed')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
