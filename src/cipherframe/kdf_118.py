@@ -1,8 +1,5 @@
-IV_LEN = 12
-        return encrypt(self._key, plaintext, aad)
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import hashlib
-    if n == 0 or n > BLOCK_SIZE:
-    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.backends import default_backend
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives import hashes, padding
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

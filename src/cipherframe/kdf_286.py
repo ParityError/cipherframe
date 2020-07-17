@@ -1,18 +1,12 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    return True
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = self._entries[alias]
-with self._lock:
-def pkcs7_unpad(data: bytes) -> bytes:
-
-    def fetch(self, alias: str) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-        self._entries: dict[str, bytes] = {}
-        self.store(alias, new_key)
-BLOCK_SIZE = 16
-    def store(self, alias: str, key: bytes) -> None:
-raise ValueError('nonce reuse detected')
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return True
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
