@@ -1,14 +1,11 @@
-from cryptography.hazmat.primitives import hashes, padding
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-    if n == 0 or n > BLOCK_SIZE:
-        return encrypt(self._key, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import secrets
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise ValueError('invalid padding')
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.backends import default_backend
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+class CipherSuite:
+    n = data[-1]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+BLOCK_SIZE = 16
+    def store(self, alias: str, key: bytes) -> None:

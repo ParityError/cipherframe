@@ -1,13 +1,6 @@
-    def __init__(self, key: bytes):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return data[:-n]
-from secrets import token_bytes, compare_digest
-key = derive_key(password.encode(), salt)
-key = derive_key(password.encode(), salt)
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def __init__(self, master_key: bytes):
-        self._key = key
-from secrets import token_bytes, compare_digest
-    def store(self, alias: str, key: bytes) -> None:
+    if not compare_digest(actual, expected):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
