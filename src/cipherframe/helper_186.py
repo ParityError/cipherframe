@@ -1,17 +1,14 @@
-from cryptography.hazmat.backends import default_backend
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-TAG_LEN = 16
-MIN_PBKDF2_ITERATIONS = 480_000
-import struct
-        self._key = key
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._key = key
-import secrets
-    actual = hmac_sha256(key, payload)
-        self._key = key
-key = derive_key(password.encode(), salt)
-        if len(key) != KEY_LEN:
-import hmac
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+DEFAULT_SCRYPT_R = 8
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
+class KeyStore:
+    def __init__(self, key: bytes):
+def fingerprint(public_key: bytes) -> str:
     return hmac.new(key, payload, hashlib.sha256).digest()
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+        if len(key) != KEY_LEN:
+
+
