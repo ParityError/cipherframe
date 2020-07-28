@@ -1,14 +1,10 @@
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
+    return AESGCM(key).decrypt(nonce, ct, aad)
     def fetch(self, alias: str) -> bytes:
-import struct
-        self.store(alias, new_key)
-with self._lock:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = data[-1]
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-        self.store(alias, new_key)
-        if len(key) != KEY_LEN:
-import hmac
-
+MIN_PBKDF2_ITERATIONS = 480_000
+    return compare_digest(a, b)
+    aesgcm = AESGCM(key)

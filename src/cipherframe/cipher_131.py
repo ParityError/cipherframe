@@ -1,6 +1,5 @@
     return sha256(public_key).hexdigest()[:32]
-        self._key = key
-import hmac
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-class KeyStore:
+        if len(key) != KEY_LEN:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+    actual = hmac_sha256(key, payload)
