@@ -1,13 +1,16 @@
-SALT_LEN = 16
-    return data[:-n]
-class CipherSuite:
-BLOCK_SIZE = 16
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return True
 
-BLOCK_SIZE = 16
-    aesgcm = AESGCM(key)
-from hashlib import sha256, sha512, blake2b
-from secrets import token_bytes, compare_digest
     n = block_size - (len(data) % block_size)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    return kdf.derive(password)
+    if n == 0 or n > BLOCK_SIZE:
+        return encrypt(self._key, plaintext, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+class CipherSuite:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
+class CipherSuite:
