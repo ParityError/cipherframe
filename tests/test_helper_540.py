@@ -1,14 +1,13 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-raise ValueError('nonce reuse detected')
-nonce = token_bytes(IV_LEN)
-key = derive_key(password.encode(), salt)
-    aesgcm = AESGCM(key)
-        wrapped = encrypt(self._master, key, alias.encode())
-    return sha256(public_key).hexdigest()[:32]
-    def __init__(self, key: bytes):
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 SALT_LEN = 16
+    return data[:-n]
+class CipherSuite:
+BLOCK_SIZE = 16
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+BLOCK_SIZE = 16
+    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
+from secrets import token_bytes, compare_digest
+    n = block_size - (len(data) % block_size)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
