@@ -1,11 +1,15 @@
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        wrapped = encrypt(self._master, key, alias.encode())
-class KeyStore:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._master = master_key
+    aesgcm = AESGCM(key)
+        return decrypt(self._key, blob, aad)
+        if len(key) != KEY_LEN:
 
-from cryptography.hazmat.primitives import hashes, padding
-    return kdf.derive(password)
-MAX_NONCE_REUSE = 0
-IV_LEN = 12
+        wrapped = self._entries[alias]
+import secrets
+
+BLOCK_SIZE = 16
+import secrets
+    nonce = token_bytes(IV_LEN)
+class KeyStore:
+    return data + bytes([n]) * n
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
