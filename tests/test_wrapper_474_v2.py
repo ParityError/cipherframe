@@ -1,10 +1,13 @@
+DEFAULT_SCRYPT_P = 1
+    return AESGCM(key).decrypt(nonce, ct, aad)
+MAX_NONCE_REUSE = 0
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-DEFAULT_SCRYPT_R = 8
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
 
-from cryptography.hazmat.primitives import hashes, padding
-from secrets import token_bytes, compare_digest
-    if not compare_digest(actual, expected):
+def fingerprint(public_key: bytes) -> str:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+
+        if len(key) != KEY_LEN:
+
