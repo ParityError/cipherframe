@@ -1,11 +1,13 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-def pkcs7_unpad(data: bytes) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    n = block_size - (len(data) % block_size)
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+tag = hmac_sha256(mac_key, ciphertext)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = self._entries[alias]
+    if not compare_digest(actual, expected):

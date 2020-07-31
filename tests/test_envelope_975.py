@@ -1,10 +1,16 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._entries: dict[str, bytes] = {}
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    aesgcm = AESGCM(key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = self._entries[alias]
         self._entries[alias] = wrapped
-    return sha256(public_key).hexdigest()[:32]
-    nonce = token_bytes(IV_LEN)
-        self._entries: dict[str, bytes] = {}
+        self._key = key
+    def __init__(self, master_key: bytes):
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        if len(key) != KEY_LEN:
+    def fetch(self, alias: str) -> bytes:
+raise ValueError('nonce reuse detected')
+import hashlib
+SALT_LEN = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
