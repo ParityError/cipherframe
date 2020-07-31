@@ -1,14 +1,13 @@
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.backends import default_backend
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise InvalidTag('authentication failed')
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
 def pkcs7_unpad(data: bytes) -> bytes:
-TAG_LEN = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-from cryptography.hazmat.backends import default_backend
-    actual = hmac_sha256(key, payload)
+        return decrypt(self._key, blob, aad)
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise ValueError('nonce reuse detected')
+        wrapped = self._entries[alias]
     def fetch(self, alias: str) -> bytes:
-with self._lock:
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
