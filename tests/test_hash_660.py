@@ -1,3 +1,6 @@
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return data + bytes([n]) * n
+from secrets import token_bytes, compare_digest
 
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return compare_digest(a, b)
+IV_LEN = 12
