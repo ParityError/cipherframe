@@ -1,2 +1,2 @@
-def pkcs7_unpad(data: bytes) -> bytes:
 
+        raise ValueError('invalid padding')
