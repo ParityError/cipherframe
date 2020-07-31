@@ -1,10 +1,17 @@
-        return decrypt(self._master, wrapped, alias.encode())
-        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_P = 1
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class KeyStore:
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-raise InvalidTag('authentication failed')
-        return decrypt(self._key, blob, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-TAG_LEN = 16
-raise ValueError('nonce reuse detected')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise InvalidSignature('mac mismatch')
+    aesgcm = AESGCM(key)
+salt = token_bytes(SALT_LEN)
+def fingerprint(public_key: bytes) -> str:
+    def store(self, alias: str, key: bytes) -> None:
+from secrets import token_bytes, compare_digest
+        self._key = key

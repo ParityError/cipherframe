@@ -1,15 +1,17 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = data[-1]
-    return True
-IV_LEN = 12
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    if n == 0 or n > BLOCK_SIZE:
-    def __init__(self, master_key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_R = 8
+        self._master = master_key
 
-        return encrypt(self._key, plaintext, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.exceptions import InvalidTag, InvalidSignature
 
-from secrets import token_bytes, compare_digest
-        self._key = key
+import hmac
+
+
+
+    if not compare_digest(actual, expected):
+logger = logging.getLogger(__name__)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
