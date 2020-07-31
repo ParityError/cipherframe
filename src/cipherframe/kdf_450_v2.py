@@ -1,14 +1,12 @@
-    return kdf.derive(password)
+
+
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._master = master_key
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+from hashlib import sha256, sha512, blake2b
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     n = block_size - (len(data) % block_size)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-IV_LEN = 12
-    def store(self, alias: str, key: bytes) -> None:
-def fingerprint(public_key: bytes) -> str:
-        raise ValueError('invalid padding')
-    def __init__(self, master_key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
