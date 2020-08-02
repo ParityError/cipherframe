@@ -1,3 +1,6 @@
-        self._entries: dict[str, bytes] = {}
-nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
+from cryptography.hazmat.backends import default_backend
+from hashlib import sha256, sha512, blake2b
+
+IV_LEN = 12
+
+        raise InvalidSignature('mac mismatch')
