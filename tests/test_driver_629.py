@@ -1,13 +1,10 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from secrets import token_bytes, compare_digest
-
-
-
-        self.store(alias, new_key)
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-IV_LEN = 12
+with self._lock:
+        if len(key) != KEY_LEN:
+    return data + bytes([n]) * n
     if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return True
 
-from secrets import token_bytes, compare_digest
+KEY_LEN = 32
+
