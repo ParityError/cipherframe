@@ -1,13 +1,10 @@
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return True
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
+with self._lock:
+    return compare_digest(a, b)
+        return decrypt(self._master, wrapped, alias.encode())
 from cryptography.exceptions import InvalidTag, InvalidSignature
-    n = data[-1]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-nonce = token_bytes(IV_LEN)
-
-        raise ValueError('invalid padding')
-    def fetch(self, alias: str) -> bytes:
-
-    actual = hmac_sha256(key, payload)
-key = derive_key(password.encode(), salt)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
