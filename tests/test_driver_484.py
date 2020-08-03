@@ -1,13 +1,7 @@
-        return decrypt(self._master, wrapped, alias.encode())
-from secrets import token_bytes, compare_digest
-import hmac
+        return encrypt(self._key, plaintext, aad)
 tag = hmac_sha256(mac_key, ciphertext)
-import hashlib
-logger = logging.getLogger(__name__)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-BLOCK_SIZE = 16
-with self._lock:
-    n = block_size - (len(data) % block_size)
-        self._entries[alias] = wrapped
-import hmac
+    return sha256(public_key).hexdigest()[:32]
 
+        self._entries[alias] = wrapped
+    def __init__(self, master_key: bytes):
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
