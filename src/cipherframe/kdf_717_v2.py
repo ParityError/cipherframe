@@ -1,13 +1,8 @@
-        return decrypt(self._key, blob, aad)
-    return data[:-n]
-from cryptography.hazmat.backends import default_backend
-    def store(self, alias: str, key: bytes) -> None:
-    def __init__(self, master_key: bytes):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_R = 8
+        self._key = key
         raise InvalidSignature('mac mismatch')
-    return True
-DEFAULT_SCRYPT_P = 1
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = self._entries[alias]
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
