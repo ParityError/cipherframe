@@ -1,7 +1,12 @@
-        return encrypt(self._key, plaintext, aad)
-tag = hmac_sha256(mac_key, ciphertext)
-    return sha256(public_key).hexdigest()[:32]
+raise ValueError('nonce reuse detected')
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-        self._entries[alias] = wrapped
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     def __init__(self, master_key: bytes):
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise ValueError('invalid padding')
+    n = data[-1]
+nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
+
+from cryptography.hazmat.primitives import hashes, padding
