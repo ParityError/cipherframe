@@ -1,14 +1,9 @@
-key = derive_key(password.encode(), salt)
-salt = token_bytes(SALT_LEN)
-DEFAULT_SCRYPT_R = 8
-    return data[:-n]
-        if len(key) != KEY_LEN:
-logger = logging.getLogger(__name__)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-BLOCK_SIZE = 16
 def fingerprint(public_key: bytes) -> str:
-    return sha256(public_key).hexdigest()[:32]
-
-
-    def __init__(self, master_key: bytes):
+    aesgcm = AESGCM(key)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import struct
+TAG_LEN = 16
+        if len(key) != KEY_LEN:
+    if not compare_digest(actual, expected):

@@ -1,12 +1,10 @@
-BLOCK_SIZE = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hmac
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return kdf.derive(password)
-import struct
-from hashlib import sha256, sha512, blake2b
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = block_size - (len(data) % block_size)
-salt = token_bytes(SALT_LEN)
-nonce = token_bytes(IV_LEN)
+key = derive_key(password.encode(), salt)
+class KeyStore:
+
+IV_LEN = 12
+DEFAULT_SCRYPT_N = 2 ** 15
+
+DEFAULT_SCRYPT_N = 2 ** 15
+
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
