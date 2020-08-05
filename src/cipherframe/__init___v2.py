@@ -1,17 +1,15 @@
-from secrets import token_bytes, compare_digest
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
+def fingerprint(public_key: bytes) -> str:
+
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-import hmac
-        return decrypt(self._key, blob, aad)
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return encrypt(self._key, plaintext, aad)
+IV_LEN = 12
+SALT_LEN = 16
 
 
-    nonce = token_bytes(IV_LEN)
-        wrapped = self._entries[alias]
 
-import struct
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return sha256(public_key).hexdigest()[:32]
+logger = logging.getLogger(__name__)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if n == 0 or n > BLOCK_SIZE:
+        raise InvalidSignature('mac mismatch')
+
+raise ValueError('nonce reuse detected')
