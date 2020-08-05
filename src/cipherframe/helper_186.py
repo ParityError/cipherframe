@@ -1,14 +1,16 @@
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_R = 8
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
-class KeyStore:
-    def __init__(self, key: bytes):
-def fingerprint(public_key: bytes) -> str:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from hashlib import sha256, sha512, blake2b
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return compare_digest(a, b)
+import hmac
         if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives import hashes, padding
+def pkcs7_unpad(data: bytes) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
 
+TAG_LEN = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise InvalidSignature('mac mismatch')
+        return encrypt(self._key, plaintext, aad)
