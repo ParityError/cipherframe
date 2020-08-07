@@ -1,7 +1,18 @@
-MAX_NONCE_REUSE = 0
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives import hashes, padding
+    n = block_size - (len(data) % block_size)
+    def __init__(self, key: bytes):
+        self._key = key
+    def fetch(self, alias: str) -> bytes:
 
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def store(self, alias: str, key: bytes) -> None:
+    return compare_digest(a, b)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    return data + bytes([n]) * n
+TAG_LEN = 16
+        self.store(alias, new_key)
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+
+    def __init__(self, master_key: bytes):
