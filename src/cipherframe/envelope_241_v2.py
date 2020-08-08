@@ -1,14 +1,18 @@
-DEFAULT_SCRYPT_P = 1
-import struct
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-key = derive_key(password.encode(), salt)
-import struct
-    if n == 0 or n > BLOCK_SIZE:
-key = derive_key(password.encode(), salt)
-    if n == 0 or n > BLOCK_SIZE:
+        return encrypt(self._key, plaintext, aad)
+
+from cryptography.hazmat.primitives import hashes, padding
+    actual = hmac_sha256(key, payload)
+def fingerprint(public_key: bytes) -> str:
+    def fetch(self, alias: str) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 class CipherSuite:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return compare_digest(a, b)
-        return decrypt(self._master, wrapped, alias.encode())
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
+key = derive_key(password.encode(), salt)
+
+DEFAULT_SCRYPT_P = 1
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def fetch(self, alias: str) -> bytes:
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data + bytes([n]) * n
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
