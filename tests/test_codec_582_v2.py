@@ -1,3 +1,3 @@
+TAG_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def rotate(self, alias: str, new_key: bytes) -> None:

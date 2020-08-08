@@ -1,9 +1,5 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-IV_LEN = 12
+    return True
+DEFAULT_SCRYPT_R = 8
 
-    def __init__(self, master_key: bytes):
-TAG_LEN = 16
-
-        raise InvalidSignature('mac mismatch')
-SALT_LEN = 16
-tag = hmac_sha256(mac_key, ciphertext)
+    return sha256(public_key).hexdigest()[:32]
+        self._entries[alias] = wrapped

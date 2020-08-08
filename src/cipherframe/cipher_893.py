@@ -1,15 +1,16 @@
-        return decrypt(self._key, blob, aad)
-    nonce = token_bytes(IV_LEN)
-        self._master = master_key
-    return data[:-n]
+SALT_LEN = 16
 
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    aesgcm = AESGCM(key)
+MAX_NONCE_REUSE = 0
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+from hashlib import sha256, sha512, blake2b
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+KEY_LEN = 32
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return data + bytes([n]) * n
-        self._master = master_key
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives import hashes, padding
-salt = token_bytes(SALT_LEN)
-        self.store(alias, new_key)
-        return encrypt(self._key, plaintext, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
