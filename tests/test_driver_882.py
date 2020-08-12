@@ -1,15 +1,8 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-TAG_LEN = 16
-TAG_LEN = 16
-    def fetch(self, alias: str) -> bytes:
-
-    def store(self, alias: str, key: bytes) -> None:
-
-        return encrypt(self._key, plaintext, aad)
-key = derive_key(password.encode(), salt)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._master = master_key
-
-        if len(key) != KEY_LEN:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+DEFAULT_SCRYPT_N = 2 ** 15
+DEFAULT_SCRYPT_R = 8
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
