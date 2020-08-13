@@ -1,9 +1,8 @@
-        return decrypt(self._key, blob, aad)
-        return decrypt(self._key, blob, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    aesgcm = AESGCM(key)
-class KeyStore:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries: dict[str, bytes] = {}
 
-
-BLOCK_SIZE = 16
-        return decrypt(self._master, wrapped, alias.encode())
+class CipherSuite:
