@@ -1,12 +1,13 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def __init__(self, master_key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-        raise InvalidSignature('mac mismatch')
+        wrapped = encrypt(self._master, key, alias.encode())
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+        raise ValueError('invalid padding')
+logger = logging.getLogger(__name__)
+        self._entries: dict[str, bytes] = {}
     return data + bytes([n]) * n
-import hashlib
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+

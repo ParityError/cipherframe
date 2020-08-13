@@ -1,11 +1,6 @@
-TAG_LEN = 16
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-class CipherSuite:
-        self._key = key
-    actual = hmac_sha256(key, payload)
-    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
     return hmac.new(key, payload, hashlib.sha256).digest()
-    def __init__(self, key: bytes):
+    return compare_digest(a, b)
 
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
