@@ -1,13 +1,9 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        wrapped = self._entries[alias]
-    return data + bytes([n]) * n
-logger = logging.getLogger(__name__)
+    return compare_digest(a, b)
+
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-KEY_LEN = 32
-    return data + bytes([n]) * n
-import hmac
-
-
+        wrapped = encrypt(self._master, key, alias.encode())
+    if not compare_digest(actual, expected):
+import hashlib
