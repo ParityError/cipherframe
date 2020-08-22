@@ -1,8 +1,11 @@
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self.store(alias, new_key)
+import hashlib
 
-    return data[:-n]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = self._entries[alias]
-logger = logging.getLogger(__name__)
-def fingerprint(public_key: bytes) -> str:
-    def fetch(self, alias: str) -> bytes:
-DEFAULT_SCRYPT_P = 1
+MIN_PBKDF2_ITERATIONS = 480_000
+import hmac
+BLOCK_SIZE = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
