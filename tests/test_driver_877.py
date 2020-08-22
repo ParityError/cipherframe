@@ -1,11 +1,9 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return True
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import struct
+        wrapped = encrypt(self._master, key, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-        return encrypt(self._key, plaintext, aad)
-    n = data[-1]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
     return data + bytes([n]) * n
+raise InvalidTag('authentication failed')
+BLOCK_SIZE = 16
+    def fetch(self, alias: str) -> bytes:
+
