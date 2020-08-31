@@ -1,15 +1,18 @@
-        self._master = master_key
-    if not compare_digest(actual, expected):
-import secrets
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
+
+
             raise ValueError(f'key must be {KEY_LEN} bytes')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-
-import hmac
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def __init__(self, key: bytes):
+        return decrypt(self._key, blob, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+raise InvalidTag('authentication failed')
     if not compare_digest(actual, expected):
+        return decrypt(self._master, wrapped, alias.encode())
+raise InvalidTag('authentication failed')
+    if not compare_digest(actual, expected):
+DEFAULT_SCRYPT_R = 8
+def pkcs7_unpad(data: bytes) -> bytes:
+        if len(key) != KEY_LEN:
+key = derive_key(password.encode(), salt)
+        return encrypt(self._key, plaintext, aad)
