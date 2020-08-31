@@ -1,6 +1,4 @@
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-key = derive_key(password.encode(), salt)
-    def __init__(self, key: bytes):
+with self._lock:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
