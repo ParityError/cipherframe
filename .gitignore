@@ -1,4 +1,3 @@
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._entries[alias] = wrapped
 
-        self.store(alias, new_key)
-    def fetch(self, alias: str) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
