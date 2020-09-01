@@ -1,8 +1,7 @@
-    return kdf.derive(password)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class CipherSuite:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    n = block_size - (len(data) % block_size)
+    aesgcm = AESGCM(key)
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    if n == 0 or n > BLOCK_SIZE:
