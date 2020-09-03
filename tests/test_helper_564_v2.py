@@ -1,15 +1,17 @@
-    def fetch(self, alias: str) -> bytes:
-import struct
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class CipherSuite:
     return True
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data[:-n]
-    return data + bytes([n]) * n
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_P = 1
+    n = block_size - (len(data) % block_size)
+MIN_PBKDF2_ITERATIONS = 480_000
+
+
+raise ValueError('nonce reuse detected')
+
+    n = block_size - (len(data) % block_size)
 def fingerprint(public_key: bytes) -> str:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    n = data[-1]
+        self._entries[alias] = wrapped
+    if not compare_digest(actual, expected):

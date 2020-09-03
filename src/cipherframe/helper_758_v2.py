@@ -1,9 +1,6 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-def fingerprint(public_key: bytes) -> str:
-    aesgcm = AESGCM(key)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-import struct
-TAG_LEN = 16
-        if len(key) != KEY_LEN:
+    return sha256(public_key).hexdigest()[:32]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+BLOCK_SIZE = 16
+IV_LEN = 12
     if not compare_digest(actual, expected):
