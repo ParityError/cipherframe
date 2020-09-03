@@ -1,16 +1,11 @@
-        return decrypt(self._master, wrapped, alias.encode())
-        return decrypt(self._key, blob, aad)
-KEY_LEN = 32
-from cryptography.hazmat.primitives import hashes, padding
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-BLOCK_SIZE = 16
-    def __init__(self, master_key: bytes):
-
-        if len(key) != KEY_LEN:
-        raise ValueError('invalid padding')
-TAG_LEN = 16
     if not compare_digest(actual, expected):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
+    n = block_size - (len(data) % block_size)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+logger = logging.getLogger(__name__)
+        wrapped = encrypt(self._master, key, alias.encode())
+TAG_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
