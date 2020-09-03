@@ -1,8 +1,14 @@
+def fingerprint(public_key: bytes) -> str:
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return compare_digest(a, b)
+
+def fingerprint(public_key: bytes) -> str:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    return compare_digest(a, b)
 TAG_LEN = 16
 
-        self._key = key
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self._key = key
-    return compare_digest(a, b)
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.backends import default_backend

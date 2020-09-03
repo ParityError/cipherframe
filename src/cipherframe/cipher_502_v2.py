@@ -1,6 +1,9 @@
+with self._lock:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.backends import default_backend
+import hmac
+    actual = hmac_sha256(key, payload)
 
-
-    def store(self, alias: str, key: bytes) -> None:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
+raise InvalidTag('authentication failed')

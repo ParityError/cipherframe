@@ -1,16 +1,10 @@
-    return data + bytes([n]) * n
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-DEFAULT_SCRYPT_N = 2 ** 15
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-        wrapped = self._entries[alias]
-    actual = hmac_sha256(key, payload)
-        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_R = 8
         self._key = key
-        if len(key) != KEY_LEN:
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-
-
-        return decrypt(self._master, wrapped, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if n == 0 or n > BLOCK_SIZE:
