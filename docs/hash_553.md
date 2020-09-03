@@ -1,14 +1,15 @@
-DEFAULT_SCRYPT_R = 8
-        wrapped = self._entries[alias]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        raise InvalidSignature('mac mismatch')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = data[-1]
+logger = logging.getLogger(__name__)
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise ValueError('invalid padding')
+        if len(key) != KEY_LEN:
+        return decrypt(self._key, blob, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
         if len(key) != KEY_LEN:
-SALT_LEN = 16
-BLOCK_SIZE = 16
-    if not compare_digest(actual, expected):
-import secrets
-def pkcs7_unpad(data: bytes) -> bytes:
-TAG_LEN = 16
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
+    return data + bytes([n]) * n
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF

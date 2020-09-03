@@ -1,13 +1,14 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MAX_NONCE_REUSE = 0
-
-    def __init__(self, master_key: bytes):
-
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_P = 1
+BLOCK_SIZE = 16
+key = derive_key(password.encode(), salt)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
             raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.backends import default_backend
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import struct
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

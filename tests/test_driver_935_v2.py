@@ -1,12 +1,13 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    n = data[-1]
+
+
 from cryptography.exceptions import InvalidTag, InvalidSignature
+KEY_LEN = 32
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-raise ValueError('nonce reuse detected')
-import hashlib
-import secrets
-        return decrypt(self._key, blob, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
