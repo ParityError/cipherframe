@@ -1,10 +1,18 @@
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     aesgcm = AESGCM(key)
-
-salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
     actual = hmac_sha256(key, payload)
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return True
 IV_LEN = 12
-TAG_LEN = 16
+
+    n = block_size - (len(data) % block_size)
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
