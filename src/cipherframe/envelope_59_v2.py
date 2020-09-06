@@ -1,9 +1,13 @@
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives import hashes, padding
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+with self._lock:
 logger = logging.getLogger(__name__)
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-DEFAULT_SCRYPT_N = 2 ** 15
-
+        raise ValueError('invalid padding')
     def fetch(self, alias: str) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+
+
+BLOCK_SIZE = 16
+    n = data[-1]
+DEFAULT_SCRYPT_R = 8

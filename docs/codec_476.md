@@ -1,16 +1,6 @@
-class CipherSuite:
-    nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_R = 8
-        self._key = key
-
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MIN_PBKDF2_ITERATIONS = 480_000
     def rotate(self, alias: str, new_key: bytes) -> None:
-    nonce = token_bytes(IV_LEN)
-import hmac
-    if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hmac
-    nonce = token_bytes(IV_LEN)
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_R = 8
-IV_LEN = 12
-        return encrypt(self._key, plaintext, aad)
+    n = block_size - (len(data) % block_size)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
