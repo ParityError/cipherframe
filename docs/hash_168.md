@@ -1,10 +1,7 @@
-    return kdf.derive(password)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    n = data[-1]
-from secrets import token_bytes, compare_digest
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self._master = master_key
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def __init__(self, master_key: bytes):
-class CipherSuite:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
         self.store(alias, new_key)
+logger = logging.getLogger(__name__)
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_R = 8
