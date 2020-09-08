@@ -1,13 +1,9 @@
-    return data[:-n]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._entries[alias] = wrapped
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-MAX_NONCE_REUSE = 0
+    aesgcm = AESGCM(key)
 
-DEFAULT_SCRYPT_N = 2 ** 15
-
-        return decrypt(self._master, wrapped, alias.encode())
-MAX_NONCE_REUSE = 0
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    if not compare_digest(actual, expected):
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+DEFAULT_SCRYPT_P = 1
+salt = token_bytes(SALT_LEN)
+    return data + bytes([n]) * n

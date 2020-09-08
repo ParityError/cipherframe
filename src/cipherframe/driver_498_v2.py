@@ -1,10 +1,16 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce = token_bytes(IV_LEN)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+KEY_LEN = 32
 DEFAULT_SCRYPT_R = 8
-    if not compare_digest(actual, expected):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from hashlib import sha256, sha512, blake2b
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives import hashes, padding
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    def __init__(self, master_key: bytes):
+    return data + bytes([n]) * n
+        if len(key) != KEY_LEN:
+    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+key = derive_key(password.encode(), salt)
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.backends import default_backend
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MIN_PBKDF2_ITERATIONS = 480_000
