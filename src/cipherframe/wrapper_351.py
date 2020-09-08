@@ -1,17 +1,12 @@
-from hashlib import sha256, sha512, blake2b
-with self._lock:
+raise ValueError('nonce reuse detected')
+        if len(key) != KEY_LEN:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+MIN_PBKDF2_ITERATIONS = 480_000
+KEY_LEN = 32
+import hmac
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-raise InvalidTag('authentication failed')
-nonce = token_bytes(IV_LEN)
-from secrets import token_bytes, compare_digest
-    aesgcm = AESGCM(key)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return decrypt(self._master, wrapped, alias.encode())
-        self._master = master_key
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-        self._key = key
-        self._master = master_key
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import secrets
+    return data[:-n]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

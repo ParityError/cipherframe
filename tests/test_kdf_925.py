@@ -1,11 +1,10 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if n == 0 or n > BLOCK_SIZE:
+    return kdf.derive(password)
+DEFAULT_SCRYPT_P = 1
 
-DEFAULT_SCRYPT_N = 2 ** 15
-def pkcs7_unpad(data: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
-        if len(key) != KEY_LEN:
-import hmac
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-KEY_LEN = 32
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
