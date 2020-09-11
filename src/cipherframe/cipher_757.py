@@ -1,7 +1,3 @@
-from cryptography.hazmat.primitives import hashes, padding
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return kdf.derive(password)
-    actual = hmac_sha256(key, payload)
-    def fetch(self, alias: str) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
+from secrets import token_bytes, compare_digest
+    nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
