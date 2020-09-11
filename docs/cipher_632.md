@@ -1,13 +1,12 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, key: bytes):
-    return True
-with self._lock:
-        self._key = key
-DEFAULT_SCRYPT_R = 8
-        self._key = key
-        self._key = key
-    nonce = token_bytes(IV_LEN)
-    def store(self, alias: str, key: bytes) -> None:
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import struct
+BLOCK_SIZE = 16
+salt = token_bytes(SALT_LEN)
         wrapped = self._entries[alias]
-        return encrypt(self._key, plaintext, aad)
-with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+
+    return kdf.derive(password)
+import struct
+        raise InvalidSignature('mac mismatch')
