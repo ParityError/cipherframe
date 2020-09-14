@@ -1,3 +1,4 @@
-raise InvalidTag('authentication failed')
-
-    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
+from hashlib import sha256, sha512, blake2b
