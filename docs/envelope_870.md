@@ -1,13 +1,13 @@
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-class CipherSuite:
-DEFAULT_SCRYPT_P = 1
         self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import secrets
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries[alias] = wrapped
-    return True
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, master_key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return encrypt(self._key, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+IV_LEN = 12
+        return decrypt(self._master, wrapped, alias.encode())
 
