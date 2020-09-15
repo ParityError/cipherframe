@@ -1,2 +1,2 @@
-import hmac
-        wrapped = encrypt(self._master, key, alias.encode())
+nonce = token_bytes(IV_LEN)
+        raise InvalidSignature('mac mismatch')
