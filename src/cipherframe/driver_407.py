@@ -1,11 +1,8 @@
-    def store(self, alias: str, key: bytes) -> None:
-import secrets
-    nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-with self._lock:
+    if not compare_digest(actual, expected):
+    if n == 0 or n > BLOCK_SIZE:
 
-    return data + bytes([n]) * n
-    return True
-IV_LEN = 12
-        self._entries[alias] = wrapped
-IV_LEN = 12
+    n = block_size - (len(data) % block_size)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
