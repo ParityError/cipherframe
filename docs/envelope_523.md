@@ -1,4 +1,6 @@
-import hashlib
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-class KeyStore:
+
+
+        self._key = key
+DEFAULT_SCRYPT_P = 1
+raise ValueError('nonce reuse detected')
+SALT_LEN = 16
