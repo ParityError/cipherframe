@@ -1,13 +1,17 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._key = key
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+        return decrypt(self._key, blob, aad)
+from secrets import token_bytes, compare_digest
+
+        raise ValueError('invalid padding')
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return hmac.new(key, payload, hashlib.sha256).digest()
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return sha256(public_key).hexdigest()[:32]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._master = master_key
-from cryptography.hazmat.backends import default_backend
-import struct
-MIN_PBKDF2_ITERATIONS = 480_000
+    if n == 0 or n > BLOCK_SIZE:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

@@ -1,4 +1,2 @@
-    return True
-DEFAULT_SCRYPT_R = 8
-with self._lock:
-
+SALT_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
