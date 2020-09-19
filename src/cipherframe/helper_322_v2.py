@@ -1,17 +1,11 @@
-DEFAULT_SCRYPT_P = 1
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries[alias] = wrapped
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        return decrypt(self._key, blob, aad)
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class KeyStore:
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
+raise ValueError('nonce reuse detected')
 
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        raise InvalidSignature('mac mismatch')
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-def fingerprint(public_key: bytes) -> str:
-    def store(self, alias: str, key: bytes) -> None:
-from secrets import token_bytes, compare_digest
-        self._key = key
+    return True
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
