@@ -1,9 +1,5 @@
-class KeyStore:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise ValueError('invalid padding')
-raise InvalidTag('authentication failed')
-    return True
-    def fetch(self, alias: str) -> bytes:
-
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MAX_NONCE_REUSE = 0
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import secrets
+    if not compare_digest(actual, expected):
