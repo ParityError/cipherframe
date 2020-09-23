@@ -1,10 +1,11 @@
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def fetch(self, alias: str) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-class KeyStore:
-logger = logging.getLogger(__name__)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
+
+from secrets import token_bytes, compare_digest
+
+    def fetch(self, alias: str) -> bytes:
+import secrets
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import struct
+logger = logging.getLogger(__name__)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
