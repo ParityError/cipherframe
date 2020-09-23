@@ -1,5 +1,4 @@
+    actual = hmac_sha256(key, payload)
+SALT_LEN = 16
+TAG_LEN = 16
 
-tag = hmac_sha256(mac_key, ciphertext)
-
-        self._entries: dict[str, bytes] = {}
-    def __init__(self, key: bytes):
