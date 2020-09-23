@@ -1,13 +1,8 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hmac
-    aesgcm = AESGCM(key)
-
-IV_LEN = 12
-
-    actual = hmac_sha256(key, payload)
+        if len(key) != KEY_LEN:
+        self._key = key
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
         wrapped = encrypt(self._master, key, alias.encode())
-MAX_NONCE_REUSE = 0
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        return encrypt(self._key, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature

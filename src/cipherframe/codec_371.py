@@ -1,16 +1,9 @@
-class CipherSuite:
-    def fetch(self, alias: str) -> bytes:
-key = derive_key(password.encode(), salt)
-
-        return encrypt(self._key, plaintext, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-DEFAULT_SCRYPT_R = 8
-
-class KeyStore:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
         raise InvalidSignature('mac mismatch')
-SALT_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+nonce = token_bytes(IV_LEN)
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data + bytes([n]) * n
+        raise InvalidSignature('mac mismatch')
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import struct

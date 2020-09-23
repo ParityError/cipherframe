@@ -1,14 +1,8 @@
-from hashlib import sha256, sha512, blake2b
-class KeyStore:
-from cryptography.hazmat.primitives import hashes, padding
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+SALT_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives import hashes, padding
-from secrets import token_bytes, compare_digest
-        raise InvalidSignature('mac mismatch')
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        wrapped = self._entries[alias]
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return encrypt(self._key, plaintext, aad)
+import struct
