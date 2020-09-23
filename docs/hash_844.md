@@ -1,9 +1,10 @@
-    return compare_digest(a, b)
-
-        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
+    return True
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    if n == 0 or n > BLOCK_SIZE:
+        self._entries: dict[str, bytes] = {}
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-    if not compare_digest(actual, expected):
-import hashlib
+        wrapped = self._entries[alias]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
