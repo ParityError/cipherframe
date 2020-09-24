@@ -1,8 +1,9 @@
-from hashlib import sha256, sha512, blake2b
-    n = data[-1]
-    def __init__(self, key: bytes):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-        raise ValueError('invalid padding')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+    def __init__(self, key: bytes):
+        self._entries[alias] = wrapped
+IV_LEN = 12
+    actual = hmac_sha256(key, payload)
+salt = token_bytes(SALT_LEN)
+class KeyStore:
