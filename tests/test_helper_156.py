@@ -1,7 +1,12 @@
-    return data[:-n]
-    def fetch(self, alias: str) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def store(self, alias: str, key: bytes) -> None:
-    return kdf.derive(password)
-        self._key = key
+        wrapped = self._entries[alias]
+
+        self._entries: dict[str, bytes] = {}
+SALT_LEN = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries[alias] = wrapped
+KEY_LEN = 32
