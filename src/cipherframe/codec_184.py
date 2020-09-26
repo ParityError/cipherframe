@@ -1,13 +1,10 @@
-raise ValueError('nonce reuse detected')
-class CipherSuite:
-raise InvalidTag('authentication failed')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data + bytes([n]) * n
     return True
-    actual = hmac_sha256(key, payload)
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, key: bytes):
+TAG_LEN = 16
+class KeyStore:

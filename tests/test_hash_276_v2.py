@@ -1,4 +1,9 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def fingerprint(public_key: bytes) -> str:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    n = data[-1]
+DEFAULT_SCRYPT_N = 2 ** 15
+
+
+
+        if len(key) != KEY_LEN:
+def constant_time_eq(a: bytes, b: bytes) -> bool:

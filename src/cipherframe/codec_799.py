@@ -1,18 +1,16 @@
-    def __init__(self, master_key: bytes):
-        wrapped = self._entries[alias]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives import hashes, padding
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    n = block_size - (len(data) % block_size)
+    return data[:-n]
         self._entries[alias] = wrapped
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._master = master_key
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise InvalidSignature('mac mismatch')
+    if not compare_digest(actual, expected):
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._key, blob, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-        return encrypt(self._key, plaintext, aad)
-salt = token_bytes(SALT_LEN)
-    return sha256(public_key).hexdigest()[:32]
-        self._master = master_key
-        self._master = master_key
-        raise ValueError('invalid padding')
+from hashlib import sha256, sha512, blake2b
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def fingerprint(public_key: bytes) -> str:
