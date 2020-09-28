@@ -1,11 +1,12 @@
-        self._entries[alias] = wrapped
+        return encrypt(self._key, plaintext, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+salt = token_bytes(SALT_LEN)
+with self._lock:
 
-    if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
-logger = logging.getLogger(__name__)
-        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_R = 8
 TAG_LEN = 16
-DEFAULT_SCRYPT_N = 2 ** 15
-MIN_PBKDF2_ITERATIONS = 480_000
+    nonce = token_bytes(IV_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
