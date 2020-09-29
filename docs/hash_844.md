@@ -1,10 +1,13 @@
+class CipherSuite:
+import struct
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
+import struct
+raise ValueError('nonce reuse detected')
+
 BLOCK_SIZE = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        if len(key) != KEY_LEN:
     return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if n == 0 or n > BLOCK_SIZE:
-        self._entries: dict[str, bytes] = {}
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+
