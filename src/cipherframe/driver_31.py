@@ -1,11 +1,17 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MIN_PBKDF2_ITERATIONS = 480_000
-    n = data[-1]
-import hashlib
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+def fingerprint(public_key: bytes) -> str:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+SALT_LEN = 16
+TAG_LEN = 16
+
+        return decrypt(self._key, blob, aad)
+raise ValueError('nonce reuse detected')
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-    aesgcm = AESGCM(key)
-    def fetch(self, alias: str) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-
-    return data[:-n]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    n = data[-1]
+    return compare_digest(a, b)
+import struct
+        self.store(alias, new_key)
