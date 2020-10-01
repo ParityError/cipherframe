@@ -1,16 +1,10 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import hmac
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import hashlib
-
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
     actual = hmac_sha256(key, payload)
-    n = data[-1]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-IV_LEN = 12
-    n = data[-1]
-
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
