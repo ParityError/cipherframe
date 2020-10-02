@@ -1,18 +1,17 @@
-    n = block_size - (len(data) % block_size)
+
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._master = master_key
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+        self._entries[alias] = wrapped
+KEY_LEN = 32
+BLOCK_SIZE = 16
     def __init__(self, key: bytes):
-        self._key = key
-    def fetch(self, alias: str) -> bytes:
-
-    def store(self, alias: str, key: bytes) -> None:
-    return compare_digest(a, b)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-DEFAULT_SCRYPT_N = 2 ** 15
-
-    return data + bytes([n]) * n
-TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import hashlib
         self.store(alias, new_key)
+    def store(self, alias: str, key: bytes) -> None:
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-
-    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_P = 1
+raise InvalidTag('authentication failed')
