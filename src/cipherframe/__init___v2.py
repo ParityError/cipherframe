@@ -1,15 +1,7 @@
-        self._key = key
-def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.backends import default_backend
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-IV_LEN = 12
-SALT_LEN = 16
-
-
-
-logger = logging.getLogger(__name__)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    if n == 0 or n > BLOCK_SIZE:
-        raise InvalidSignature('mac mismatch')
-
-raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    if not compare_digest(actual, expected):
+BLOCK_SIZE = 16
+salt = token_bytes(SALT_LEN)
+key = derive_key(password.encode(), salt)
