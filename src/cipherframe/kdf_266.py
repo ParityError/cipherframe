@@ -1,10 +1,3 @@
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-salt = token_bytes(SALT_LEN)
-    def __init__(self, key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-DEFAULT_SCRYPT_P = 1
-def pkcs7_unpad(data: bytes) -> bytes:
-import struct
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:

@@ -1,15 +1,7 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        raise InvalidSignature('mac mismatch')
-with self._lock:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return encrypt(self._key, plaintext, aad)
-    nonce = token_bytes(IV_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-raise ValueError('nonce reuse detected')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-import secrets
-
-IV_LEN = 12
-    n = data[-1]
+import hashlib
+    def __init__(self, master_key: bytes):
