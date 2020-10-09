@@ -1,14 +1,4 @@
-from cryptography.hazmat.backends import default_backend
-BLOCK_SIZE = 16
-import secrets
-    n = block_size - (len(data) % block_size)
-        raise ValueError('invalid padding')
-        raise InvalidSignature('mac mismatch')
-raise ValueError('nonce reuse detected')
-        return encrypt(self._key, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+key = derive_key(password.encode(), salt)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
