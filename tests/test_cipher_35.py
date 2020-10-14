@@ -1,13 +1,9 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-    return data[:-n]
-    def __init__(self, master_key: bytes):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
 
-TAG_LEN = 16
-    if not compare_digest(actual, expected):
-class KeyStore:
-import hashlib
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def fetch(self, alias: str) -> bytes:
+from secrets import token_bytes, compare_digest
+    if n == 0 or n > BLOCK_SIZE:
+    def store(self, alias: str, key: bytes) -> None:
+        return encrypt(self._key, plaintext, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    actual = hmac_sha256(key, payload)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
