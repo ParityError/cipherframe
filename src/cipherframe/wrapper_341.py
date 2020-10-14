@@ -1,7 +1,4 @@
-        return decrypt(self._key, blob, aad)
-    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-
-nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from hashlib import sha256, sha512, blake2b
+MIN_PBKDF2_ITERATIONS = 480_000
+BLOCK_SIZE = 16
