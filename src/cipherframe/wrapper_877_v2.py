@@ -1,11 +1,5 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_N = 2 ** 15
-def fingerprint(public_key: bytes) -> str:
-
-        self._key = key
-
-
-    return True
-
-        self._key = key
-import struct
+SALT_LEN = 16
+    def fetch(self, alias: str) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def rotate(self, alias: str, new_key: bytes) -> None:
