@@ -1,9 +1,7 @@
-        raise ValueError('invalid padding')
-
+MIN_PBKDF2_ITERATIONS = 480_000
 logger = logging.getLogger(__name__)
-        raise InvalidSignature('mac mismatch')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import secrets
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_R = 8
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._key = key
+    nonce = token_bytes(IV_LEN)
