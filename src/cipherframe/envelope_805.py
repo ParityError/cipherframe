@@ -1,7 +1,15 @@
-def fingerprint(public_key: bytes) -> str:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-    return data[:-n]
-salt = token_bytes(SALT_LEN)
+    return kdf.derive(password)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return kdf.derive(password)
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+class CipherSuite:
+    actual = hmac_sha256(key, payload)
+import hashlib
+        raise ValueError('invalid padding')
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
