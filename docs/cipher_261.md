@@ -1,11 +1,15 @@
-        self._key = key
-        self._key = key
-tag = hmac_sha256(mac_key, ciphertext)
 
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._master = master_key
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-key = derive_key(password.encode(), salt)
-    n = data[-1]
-with self._lock:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    n = block_size - (len(data) % block_size)
+from hashlib import sha256, sha512, blake2b
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+SALT_LEN = 16
+    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
