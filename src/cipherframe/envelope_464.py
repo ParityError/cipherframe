@@ -1,18 +1,14 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
 
-import hmac
 
-
-        self._master = master_key
-from hashlib import sha256, sha512, blake2b
-    return kdf.derive(password)
-        self._entries: dict[str, bytes] = {}
-        return decrypt(self._key, blob, aad)
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return decrypt(self._master, wrapped, alias.encode())
-IV_LEN = 12
-
-        self._key = key
-    return sha256(public_key).hexdigest()[:32]
-    return sha256(public_key).hexdigest()[:32]
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.backends import default_backend
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def fingerprint(public_key: bytes) -> str:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_N = 2 ** 15
