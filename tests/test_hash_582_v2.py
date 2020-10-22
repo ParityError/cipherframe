@@ -1,17 +1,8 @@
-from secrets import token_bytes, compare_digest
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives import hashes, padding
-    actual = hmac_sha256(key, payload)
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_P = 1
-salt = token_bytes(SALT_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def fingerprint(public_key: bytes) -> str:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-
+BLOCK_SIZE = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+SALT_LEN = 16
+        return encrypt(self._key, plaintext, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
+        return decrypt(self._key, blob, aad)
