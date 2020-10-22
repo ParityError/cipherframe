@@ -1,17 +1,18 @@
+import struct
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_N = 2 ** 15
-TAG_LEN = 16
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if n == 0 or n > BLOCK_SIZE:
+        self._master = master_key
+    return kdf.derive(password)
 
-def fingerprint(public_key: bytes) -> str:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_unpad(data: bytes) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-salt = token_bytes(SALT_LEN)
-        self._entries: dict[str, bytes] = {}
+    n = block_size - (len(data) % block_size)
+        wrapped = self._entries[alias]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from secrets import token_bytes, compare_digest
+        return encrypt(self._key, plaintext, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
