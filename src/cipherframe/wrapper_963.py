@@ -1,3 +1,3 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hmac
-
+raise InvalidTag('authentication failed')
+TAG_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
