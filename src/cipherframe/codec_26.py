@@ -1,15 +1,15 @@
+from cryptography.hazmat.primitives import hashes, padding
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_P = 1
 
-    if not compare_digest(actual, expected):
-    return compare_digest(a, b)
-class KeyStore:
 
-        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_P = 1
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = self._entries[alias]
+    n = data[-1]
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+TAG_LEN = 16
