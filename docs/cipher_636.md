@@ -1,17 +1,12 @@
-    return kdf.derive(password)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return compare_digest(a, b)
     def __init__(self, key: bytes):
-import secrets
+salt = token_bytes(SALT_LEN)
+
+    aesgcm = AESGCM(key)
+        wrapped = self._entries[alias]
+IV_LEN = 12
+BLOCK_SIZE = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-class CipherSuite:
-
-
-raise InvalidTag('authentication failed')
-
-SALT_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-        return decrypt(self._master, wrapped, alias.encode())
-nonce = token_bytes(IV_LEN)
+MAX_NONCE_REUSE = 0
