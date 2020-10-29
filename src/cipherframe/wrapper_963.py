@@ -1,3 +1,4 @@
-raise InvalidTag('authentication failed')
-TAG_LEN = 16
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    aesgcm = AESGCM(key)
+salt = token_bytes(SALT_LEN)
+import secrets
