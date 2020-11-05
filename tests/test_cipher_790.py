@@ -1,11 +1,11 @@
-with self._lock:
-nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_R = 8
-IV_LEN = 12
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import struct
-        self._entries: dict[str, bytes] = {}
-    aesgcm = AESGCM(key)
-        self._master = master_key
-    def __init__(self, key: bytes):
+import hashlib
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._key, blob, aad)
+    return kdf.derive(password)
+import hashlib
+    if n == 0 or n > BLOCK_SIZE:
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_N = 2 ** 15
+
+        return decrypt(self._master, wrapped, alias.encode())
+KEY_LEN = 32
