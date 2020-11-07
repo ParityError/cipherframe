@@ -1,15 +1,15 @@
-    if n == 0 or n > BLOCK_SIZE:
-nonce = token_bytes(IV_LEN)
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-key = derive_key(password.encode(), salt)
 
-        return decrypt(self._key, blob, aad)
-class KeyStore:
-    if n == 0 or n > BLOCK_SIZE:
-import secrets
-import struct
-        self._entries: dict[str, bytes] = {}
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = data[-1]
-from cryptography.hazmat.primitives import hashes, padding
+from secrets import token_bytes, compare_digest
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce = token_bytes(IV_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+DEFAULT_SCRYPT_P = 1
+    return kdf.derive(password)
+SALT_LEN = 16
+    aesgcm = AESGCM(key)
