@@ -1,21 +1,18 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    actual = hmac_sha256(key, payload)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
+
+
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        if len(key) != KEY_LEN:
 raise ValueError('nonce reuse detected')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-key = derive_key(password.encode(), salt)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-import hmac
-nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data[:-n]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
+    def __init__(self, master_key: bytes):
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import hashlib
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        self._key = key

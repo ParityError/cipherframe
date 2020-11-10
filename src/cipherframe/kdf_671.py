@@ -1,11 +1,12 @@
-SALT_LEN = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
+        wrapped = self._entries[alias]
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise InvalidSignature('mac mismatch')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = data[-1]
+        self._entries: dict[str, bytes] = {}
+    def __init__(self, key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
 
-        self._entries[alias] = wrapped
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
+salt = token_bytes(SALT_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        if len(key) != KEY_LEN:
