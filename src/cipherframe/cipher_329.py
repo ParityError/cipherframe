@@ -1,7 +1,6 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-    return sha256(public_key).hexdigest()[:32]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class CipherSuite:
+
+        raise InvalidSignature('mac mismatch')
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives import hashes, padding
