@@ -1,17 +1,16 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+raise InvalidTag('authentication failed')
+raise ValueError('nonce reuse detected')
+MAX_NONCE_REUSE = 0
+        self._entries: dict[str, bytes] = {}
+        wrapped = self._entries[alias]
+
+    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
         self._key = key
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+KEY_LEN = 32
+    nonce = token_bytes(IV_LEN)
+SALT_LEN = 16
 
-        return decrypt(self._key, blob, aad)
-from secrets import token_bytes, compare_digest
-
-        raise ValueError('invalid padding')
-        self.store(alias, new_key)
+import hmac
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if n == 0 or n > BLOCK_SIZE:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

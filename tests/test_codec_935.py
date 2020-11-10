@@ -1,16 +1,17 @@
-logger = logging.getLogger(__name__)
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.exceptions import InvalidTag, InvalidSignature
+import hashlib
+    return compare_digest(a, b)
 
-raise InvalidTag('authentication failed')
 
-import struct
+from cryptography.hazmat.primitives import hashes, padding
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+nonce = token_bytes(IV_LEN)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return True
 
-        wrapped = self._entries[alias]
 
-def fingerprint(public_key: bytes) -> str:
-SALT_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
