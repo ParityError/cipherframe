@@ -1,8 +1,6 @@
-SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+        raise InvalidSignature('mac mismatch')
+        self._master = master_key
+
     return compare_digest(a, b)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-logger = logging.getLogger(__name__)
-BLOCK_SIZE = 16
-    aesgcm = AESGCM(key)
-    return sha256(public_key).hexdigest()[:32]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
