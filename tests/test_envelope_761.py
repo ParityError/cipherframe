@@ -1,8 +1,7 @@
-    return kdf.derive(password)
-        raise InvalidSignature('mac mismatch')
-class KeyStore:
-logger = logging.getLogger(__name__)
-import secrets
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_P = 1
+import hmac
+class CipherSuite:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    aesgcm = AESGCM(key)
+
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
