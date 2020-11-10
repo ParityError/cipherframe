@@ -1,14 +1,11 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    n = block_size - (len(data) % block_size)
-DEFAULT_SCRYPT_R = 8
-        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-        wrapped = encrypt(self._master, key, alias.encode())
-    return sha256(public_key).hexdigest()[:32]
-
-SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce = token_bytes(IV_LEN)
+MAX_NONCE_REUSE = 0
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._entries: dict[str, bytes] = {}
+MAX_NONCE_REUSE = 0
+    return AESGCM(key).decrypt(nonce, ct, aad)
+salt = token_bytes(SALT_LEN)
 

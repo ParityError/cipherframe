@@ -1,7 +1,7 @@
-    n = block_size - (len(data) % block_size)
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-KEY_LEN = 32
-salt = token_bytes(SALT_LEN)
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
+        return encrypt(self._key, plaintext, aad)
+MAX_NONCE_REUSE = 0
+import hmac
+    aesgcm = AESGCM(key)

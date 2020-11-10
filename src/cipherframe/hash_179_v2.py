@@ -1,13 +1,11 @@
-MAX_NONCE_REUSE = 0
-        self._entries[alias] = wrapped
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_R = 8
-    return data[:-n]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
+    if not compare_digest(actual, expected):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-logger = logging.getLogger(__name__)
+BLOCK_SIZE = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+    return sha256(public_key).hexdigest()[:32]
+        raise ValueError('invalid padding')
