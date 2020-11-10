@@ -1,18 +1,11 @@
-MAX_NONCE_REUSE = 0
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-        wrapped = encrypt(self._master, key, alias.encode())
-        wrapped = encrypt(self._master, key, alias.encode())
+    return sha256(public_key).hexdigest()[:32]
+KEY_LEN = 32
+DEFAULT_SCRYPT_N = 2 ** 15
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 IV_LEN = 12
-SALT_LEN = 16
-        self._key = key
-
-    def __init__(self, key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
-raise InvalidTag('authentication failed')
-    def __init__(self, master_key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
-with self._lock:
-def pkcs7_unpad(data: bytes) -> bytes:
+        wrapped = self._entries[alias]
+salt = token_bytes(SALT_LEN)
+BLOCK_SIZE = 16
+        wrapped = self._entries[alias]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
