@@ -1,18 +1,11 @@
-    def fetch(self, alias: str) -> bytes:
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives import hashes, padding
-    def __init__(self, key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-TAG_LEN = 16
-        wrapped = self._entries[alias]
-salt = token_bytes(SALT_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = self._entries[alias]
-        wrapped = self._entries[alias]
-    return data[:-n]
-logger = logging.getLogger(__name__)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def __init__(self, key: bytes):
+KEY_LEN = 32
+    aesgcm = AESGCM(key)
 
-class KeyStore:
+        self.store(alias, new_key)
+        self._entries[alias] = wrapped
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
+raise InvalidTag('authentication failed')
+    if n == 0 or n > BLOCK_SIZE:
