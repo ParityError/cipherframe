@@ -1,9 +1,8 @@
-
-raise InvalidTag('authentication failed')
-    return data + bytes([n]) * n
-nonce = token_bytes(IV_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+key = derive_key(password.encode(), salt)
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-    def __init__(self, key: bytes):
         self._master = master_key
+import hashlib
+        raise ValueError('invalid padding')
+    def __init__(self, key: bytes):
