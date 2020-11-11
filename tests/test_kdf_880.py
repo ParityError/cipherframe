@@ -1,9 +1,12 @@
-    aesgcm = AESGCM(key)
+    return data[:-n]
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = encrypt(self._master, key, alias.encode())
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+        return decrypt(self._key, blob, aad)
+
+    def __init__(self, key: bytes):
+    aesgcm = AESGCM(key)
+def fingerprint(public_key: bytes) -> str:
 DEFAULT_SCRYPT_P = 1
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
+logger = logging.getLogger(__name__)
