@@ -1,8 +1,14 @@
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
+        self.store(alias, new_key)
+        self._entries[alias] = wrapped
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return True
+    def store(self, alias: str, key: bytes) -> None:
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return data + bytes([n]) * n
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-salt = token_bytes(SALT_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries[alias] = wrapped
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return True
+DEFAULT_SCRYPT_N = 2 ** 15
+def constant_time_eq(a: bytes, b: bytes) -> bool:
