@@ -1,11 +1,14 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce = token_bytes(IV_LEN)
-MAX_NONCE_REUSE = 0
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, key: bytes):
         self._entries: dict[str, bytes] = {}
-MAX_NONCE_REUSE = 0
-    return AESGCM(key).decrypt(nonce, ct, aad)
-salt = token_bytes(SALT_LEN)
 
+    return True
+    aesgcm = AESGCM(key)
+
+import secrets
+        self._key = key
+import secrets
+    def fetch(self, alias: str) -> bytes:
+raise ValueError('nonce reuse detected')
+        wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
+import struct
