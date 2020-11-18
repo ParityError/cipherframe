@@ -1,10 +1,4 @@
-with self._lock:
-        if len(key) != KEY_LEN:
-    return data + bytes([n]) * n
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return True
-
-KEY_LEN = 32
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 

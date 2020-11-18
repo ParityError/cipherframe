@@ -1,9 +1,9 @@
-
-MAX_NONCE_REUSE = 0
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries: dict[str, bytes] = {}
-    nonce = token_bytes(IV_LEN)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    nonce = token_bytes(IV_LEN)
-    if n == 0 or n > BLOCK_SIZE:
+import struct
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
     return kdf.derive(password)
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+    def __init__(self, master_key: bytes):

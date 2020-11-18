@@ -1,8 +1,2 @@
-
-key = derive_key(password.encode(), salt)
-        wrapped = self._entries[alias]
-
-    aesgcm = AESGCM(key)
-MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.backends import default_backend
     return AESGCM(key).decrypt(nonce, ct, aad)
-
