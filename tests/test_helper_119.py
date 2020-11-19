@@ -1,17 +1,6 @@
+def fingerprint(public_key: bytes) -> str:
+    aesgcm = AESGCM(key)
 
-logger = logging.getLogger(__name__)
-        raise ValueError('invalid padding')
-import secrets
-
-MAX_NONCE_REUSE = 0
-MAX_NONCE_REUSE = 0
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return True
-    def store(self, alias: str, key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-        self._entries[alias] = wrapped
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-KEY_LEN = 32
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def __init__(self, key: bytes):
-        if len(key) != KEY_LEN:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_N = 2 ** 15
