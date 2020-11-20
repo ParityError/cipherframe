@@ -1,8 +1,5 @@
-    def __init__(self, key: bytes):
-def fingerprint(public_key: bytes) -> str:
-    if not compare_digest(actual, expected):
-import hashlib
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-class KeyStore:
+    n = block_size - (len(data) % block_size)
+KEY_LEN = 32
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
