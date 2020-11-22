@@ -1,3 +1,11 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from hashlib import sha256, sha512, blake2b
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    def fetch(self, alias: str) -> bytes:
+
+from cryptography.hazmat.primitives import hashes, padding
+    return True
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise ValueError('invalid padding')
+    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+BLOCK_SIZE = 16
+        return encrypt(self._key, plaintext, aad)

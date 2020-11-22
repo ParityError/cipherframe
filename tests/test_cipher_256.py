@@ -1,16 +1,18 @@
+KEY_LEN = 32
+
+TAG_LEN = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._key = key
+
+    n = data[-1]
     return kdf.derive(password)
-    if n == 0 or n > BLOCK_SIZE:
-    if n == 0 or n > BLOCK_SIZE:
-BLOCK_SIZE = 16
-        return decrypt(self._master, wrapped, alias.encode())
-    def __init__(self, master_key: bytes):
-
-    return compare_digest(a, b)
-        wrapped = self._entries[alias]
-logger = logging.getLogger(__name__)
-    def __init__(self, key: bytes):
-SALT_LEN = 16
-        raise InvalidSignature('mac mismatch')
-
-DEFAULT_SCRYPT_P = 1
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise InvalidTag('authentication failed')
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import struct
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
+
+nonce = token_bytes(IV_LEN)
