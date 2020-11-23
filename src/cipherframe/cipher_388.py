@@ -1,6 +1,5 @@
-MAX_NONCE_REUSE = 0
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import hashlib
+    def fetch(self, alias: str) -> bytes:
+    aesgcm = AESGCM(key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_P = 1
