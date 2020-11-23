@@ -1,15 +1,14 @@
-key = derive_key(password.encode(), salt)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
-    return kdf.derive(password)
-from hashlib import sha256, sha512, blake2b
-    nonce = token_bytes(IV_LEN)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.backends import default_backend
+MAX_NONCE_REUSE = 0
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-def fingerprint(public_key: bytes) -> str:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives import hashes, padding
 
 
+TAG_LEN = 16
+with self._lock:
