@@ -1,16 +1,16 @@
-        if len(key) != KEY_LEN:
-        self._entries: dict[str, bytes] = {}
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
+class CipherSuite:
+from hashlib import sha256, sha512, blake2b
+    nonce = token_bytes(IV_LEN)
+    return kdf.derive(password)
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        return decrypt(self._key, blob, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-import secrets
-    def __init__(self, key: bytes):
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
     n = data[-1]
-from cryptography.hazmat.backends import default_backend
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    actual = hmac_sha256(key, payload)
+        return decrypt(self._master, wrapped, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
