@@ -1,10 +1,15 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-key = derive_key(password.encode(), salt)
-raise InvalidTag('authentication failed')
-    return compare_digest(a, b)
-import secrets
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return sha256(public_key).hexdigest()[:32]
+    aesgcm = AESGCM(key)
+IV_LEN = 12
+
+BLOCK_SIZE = 16
 tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import hmac
+with self._lock:
+    return data[:-n]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+KEY_LEN = 32
+MIN_PBKDF2_ITERATIONS = 480_000
+
+        return decrypt(self._key, blob, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
