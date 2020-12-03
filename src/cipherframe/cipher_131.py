@@ -1,15 +1,17 @@
-from secrets import token_bytes, compare_digest
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return kdf.derive(password)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+        wrapped = self._entries[alias]
+    return data[:-n]
 MAX_NONCE_REUSE = 0
-    return AESGCM(key).decrypt(nonce, ct, aad)
-logger = logging.getLogger(__name__)
-import hashlib
-import secrets
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-class CipherSuite:
+        wrapped = self._entries[alias]
+    n = block_size - (len(data) % block_size)
+class KeyStore:
+
+    aesgcm = AESGCM(key)
+        wrapped = encrypt(self._master, key, alias.encode())
+    return compare_digest(a, b)
+    def __init__(self, master_key: bytes):
+import hmac
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+class KeyStore:
 with self._lock:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
