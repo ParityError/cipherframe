@@ -1,12 +1,15 @@
-
         if len(key) != KEY_LEN:
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
         return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-MIN_PBKDF2_ITERATIONS = 480_000
-
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives import hashes, padding
+from secrets import token_bytes, compare_digest
+        self._entries: dict[str, bytes] = {}
 tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+def fingerprint(public_key: bytes) -> str:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def __init__(self, key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return True
