@@ -1,4 +1,2 @@
-raise InvalidTag('authentication failed')
-key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-    return compare_digest(a, b)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
