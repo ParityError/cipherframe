@@ -1,6 +1,16 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    actual = hmac_sha256(key, payload)
 
-from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
+
+
+    return data + bytes([n]) * n
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    if not compare_digest(actual, expected):
+def fingerprint(public_key: bytes) -> str:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
     n = data[-1]
-from hashlib import sha256, sha512, blake2b
-BLOCK_SIZE = 16
+        self._entries[alias] = wrapped
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
