@@ -1,5 +1,11 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    return data + bytes([n]) * n
+
     n = block_size - (len(data) % block_size)
-DEFAULT_SCRYPT_N = 2 ** 15
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+DEFAULT_SCRYPT_P = 1
+        self.store(alias, new_key)
+
+    if not compare_digest(actual, expected):
+
