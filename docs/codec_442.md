@@ -1,6 +1,8 @@
-    return data[:-n]
-from cryptography.hazmat.backends import default_backend
+        raise InvalidSignature('mac mismatch')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return decrypt(self._master, wrapped, alias.encode())
+salt = token_bytes(SALT_LEN)
+import hashlib
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self._entries: dict[str, bytes] = {}
-SALT_LEN = 16

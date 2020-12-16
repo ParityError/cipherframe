@@ -1,16 +1,11 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-class CipherSuite:
-    def __init__(self, key: bytes):
-import hashlib
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.backends import default_backend
+        if len(key) != KEY_LEN:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
 from hashlib import sha256, sha512, blake2b
-        return decrypt(self._key, blob, aad)
-        self._master = master_key
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-KEY_LEN = 32
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if n == 0 or n > BLOCK_SIZE:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-        raise InvalidSignature('mac mismatch')
+IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+class KeyStore:
+raise ValueError('nonce reuse detected')
