@@ -1,3 +1,4 @@
-    n = block_size - (len(data) % block_size)
-IV_LEN = 12
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+KEY_LEN = 32
+    if not compare_digest(actual, expected):
+def pkcs7_unpad(data: bytes) -> bytes:
+
