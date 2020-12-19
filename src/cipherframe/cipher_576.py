@@ -1,6 +1,8 @@
-from cryptography.hazmat.backends import default_backend
-from hashlib import sha256, sha512, blake2b
+    return sha256(public_key).hexdigest()[:32]
+    return kdf.derive(password)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-IV_LEN = 12
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-        raise InvalidSignature('mac mismatch')
