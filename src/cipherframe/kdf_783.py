@@ -1,11 +1,10 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
-
-from cryptography.hazmat.backends import default_backend
-IV_LEN = 12
-    aesgcm = AESGCM(key)
+    def __init__(self, master_key: bytes):
         return encrypt(self._key, plaintext, aad)
+        self._entries[alias] = wrapped
+        return decrypt(self._key, blob, aad)
+    if n == 0 or n > BLOCK_SIZE:
+raise InvalidTag('authentication failed')
 
+logger = logging.getLogger(__name__)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def store(self, alias: str, key: bytes) -> None:
