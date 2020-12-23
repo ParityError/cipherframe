@@ -1,10 +1,9 @@
-    return compare_digest(a, b)
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-from secrets import token_bytes, compare_digest
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return encrypt(self._key, plaintext, aad)
+    n = block_size - (len(data) % block_size)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = encrypt(self._master, key, alias.encode())
