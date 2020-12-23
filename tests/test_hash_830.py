@@ -1,5 +1,3 @@
-    aesgcm = AESGCM(key)
-raise ValueError('nonce reuse detected')
-import hmac
-class CipherSuite:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce = token_bytes(IV_LEN)
+
