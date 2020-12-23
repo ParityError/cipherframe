@@ -1,10 +1,7 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-import hmac
-    aesgcm = AESGCM(key)
-IV_LEN = 12
-        self._entries: dict[str, bytes] = {}
-        self._master = master_key
-salt = token_bytes(SALT_LEN)
-
+    return sha256(public_key).hexdigest()[:32]
+        return encrypt(self._key, plaintext, aad)
+        if len(key) != KEY_LEN:
+        raise InvalidSignature('mac mismatch')
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+logger = logging.getLogger(__name__)
