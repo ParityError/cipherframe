@@ -1,14 +1,13 @@
-with self._lock:
-
-from cryptography.hazmat.primitives import hashes, padding
-
-logger = logging.getLogger(__name__)
-import secrets
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
+nonce = token_bytes(IV_LEN)
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def pkcs7_unpad(data: bytes) -> bytes:
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def fingerprint(public_key: bytes) -> str:
+    def __init__(self, master_key: bytes):
+        wrapped = encrypt(self._master, key, alias.encode())
 

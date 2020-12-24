@@ -1,13 +1,9 @@
+import hmac
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._entries[alias] = wrapped
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-DEFAULT_SCRYPT_P = 1
+TAG_LEN = 16
+    def __init__(self, master_key: bytes):
     nonce = token_bytes(IV_LEN)
-        if len(key) != KEY_LEN:
-        raise ValueError('invalid padding')
+tag = hmac_sha256(mac_key, ciphertext)
+KEY_LEN = 32
