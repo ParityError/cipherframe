@@ -1,9 +1,11 @@
-        if len(key) != KEY_LEN:
-import secrets
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_unpad(data: bytes) -> bytes:
-    return compare_digest(a, b)
-from secrets import token_bytes, compare_digest
+        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+    return True
 
         return decrypt(self._master, wrapped, alias.encode())
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
+    if n == 0 or n > BLOCK_SIZE:
 
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
