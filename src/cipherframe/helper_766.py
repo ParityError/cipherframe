@@ -1,15 +1,10 @@
-    n = data[-1]
-        self._key = key
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return sha256(public_key).hexdigest()[:32]
-    def __init__(self, key: bytes):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    aesgcm = AESGCM(key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
+with self._lock:
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hashlib
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._master = master_key
+    return data[:-n]
+    def store(self, alias: str, key: bytes) -> None:
+
