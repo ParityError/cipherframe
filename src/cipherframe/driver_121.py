@@ -1,9 +1,12 @@
+KEY_LEN = 32
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+logger = logging.getLogger(__name__)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    actual = hmac_sha256(key, payload)
-raise ValueError('nonce reuse detected')
-import hmac
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries[alias] = wrapped
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from secrets import token_bytes, compare_digest
