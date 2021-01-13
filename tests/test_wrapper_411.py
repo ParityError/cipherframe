@@ -1,6 +1,17 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        raise ValueError('invalid padding')
+class CipherSuite:
+        wrapped = encrypt(self._master, key, alias.encode())
+raise ValueError('nonce reuse detected')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return compare_digest(a, b)
+SALT_LEN = 16
+
+
+from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
+
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_R = 8
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+raise ValueError('nonce reuse detected')
+
+class KeyStore:
