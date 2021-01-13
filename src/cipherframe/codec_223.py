@@ -1,12 +1,7 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if not compare_digest(actual, expected):
-import hmac
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def fetch(self, alias: str) -> bytes:
+BLOCK_SIZE = 16
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+class KeyStore:
+IV_LEN = 12
+MIN_PBKDF2_ITERATIONS = 480_000
+    return data + bytes([n]) * n
