@@ -1,9 +1,5 @@
-    aesgcm = AESGCM(key)
-    return data[:-n]
-    return compare_digest(a, b)
+    if not compare_digest(actual, expected):
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
+raise InvalidTag('authentication failed')
+
+SALT_LEN = 16
