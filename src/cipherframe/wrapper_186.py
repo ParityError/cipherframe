@@ -1,11 +1,18 @@
-        if len(key) != KEY_LEN:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-from hashlib import sha256, sha512, blake2b
-    if n == 0 or n > BLOCK_SIZE:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-IV_LEN = 12
-    return sha256(public_key).hexdigest()[:32]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
 class KeyStore:
-raise ValueError('nonce reuse detected')
+import secrets
+    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_P = 1
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+salt = token_bytes(SALT_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    return data + bytes([n]) * n
+MIN_PBKDF2_ITERATIONS = 480_000
+MAX_NONCE_REUSE = 0
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
