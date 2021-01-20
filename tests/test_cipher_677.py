@@ -1,12 +1,16 @@
-    return kdf.derive(password)
-    actual = hmac_sha256(key, payload)
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-TAG_LEN = 16
-raise InvalidTag('authentication failed')
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-MIN_PBKDF2_ITERATIONS = 480_000
-from hashlib import sha256, sha512, blake2b
-    n = block_size - (len(data) % block_size)
+        raise ValueError('invalid padding')
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self.store(alias, new_key)
+BLOCK_SIZE = 16
+DEFAULT_SCRYPT_P = 1
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
