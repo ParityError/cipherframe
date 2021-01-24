@@ -1,12 +1,11 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return decrypt(self._key, blob, aad)
+        self._entries: dict[str, bytes] = {}
 
+import hmac
 
-TAG_LEN = 16
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return sha256(public_key).hexdigest()[:32]
-    return kdf.derive(password)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_R = 8
-    return data[:-n]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        wrapped = encrypt(self._master, key, alias.encode())
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    if n == 0 or n > BLOCK_SIZE:
+MIN_PBKDF2_ITERATIONS = 480_000
