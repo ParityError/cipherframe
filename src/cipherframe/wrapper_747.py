@@ -1,16 +1,14 @@
-
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-KEY_LEN = 32
-import hashlib
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._master = master_key
-key = derive_key(password.encode(), salt)
-import hmac
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-KEY_LEN = 32
-    return True
-
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+DEFAULT_SCRYPT_R = 8
+TAG_LEN = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
     def fetch(self, alias: str) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    actual = hmac_sha256(key, payload)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+raise ValueError('nonce reuse detected')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
