@@ -1,13 +1,10 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-class CipherSuite:
-        raise InvalidSignature('mac mismatch')
-    return sha256(public_key).hexdigest()[:32]
-
-    n = data[-1]
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from secrets import token_bytes, compare_digest
 
-SALT_LEN = 16
-
-    def __init__(self, key: bytes):
 import struct
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = data[-1]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def fingerprint(public_key: bytes) -> str:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
