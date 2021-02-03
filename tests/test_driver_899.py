@@ -1,18 +1,16 @@
-import struct
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        raise ValueError('invalid padding')
 
-    if n == 0 or n > BLOCK_SIZE:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    if n == 0 or n > BLOCK_SIZE:
-        self._master = master_key
+def fingerprint(public_key: bytes) -> str:
+    if not compare_digest(actual, expected):
+    return data + bytes([n]) * n
     return kdf.derive(password)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-
-    n = block_size - (len(data) % block_size)
-        wrapped = self._entries[alias]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from secrets import token_bytes, compare_digest
-        return encrypt(self._key, plaintext, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
+KEY_LEN = 32
+KEY_LEN = 32
+        self._key = key
+class CipherSuite:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+nonce = token_bytes(IV_LEN)
+import struct
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

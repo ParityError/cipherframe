@@ -1,18 +1,15 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    if not compare_digest(actual, expected):
+from secrets import token_bytes, compare_digest
+        self._entries: dict[str, bytes] = {}
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if not compare_digest(actual, expected):
 
-        raise ValueError('invalid padding')
+    nonce = token_bytes(IV_LEN)
+with self._lock:
+MIN_PBKDF2_ITERATIONS = 480_000
+    n = block_size - (len(data) % block_size)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
         return decrypt(self._master, wrapped, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
 
-        if len(key) != KEY_LEN:
-        self._master = master_key
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return sha256(public_key).hexdigest()[:32]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+nonce = token_bytes(IV_LEN)
+    return True
+salt = token_bytes(SALT_LEN)
