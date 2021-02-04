@@ -1,3 +1,3 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._key = key
-from cryptography.hazmat.backends import default_backend
+def fingerprint(public_key: bytes) -> str:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
