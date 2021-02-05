@@ -1,10 +1,15 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    if n == 0 or n > BLOCK_SIZE:
-    return kdf.derive(password)
-DEFAULT_SCRYPT_P = 1
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return True
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+key = derive_key(password.encode(), salt)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return kdf.derive(password)
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = block_size - (len(data) % block_size)
+
