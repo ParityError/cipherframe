@@ -1,14 +1,16 @@
-raise ValueError('nonce reuse detected')
-
-with self._lock:
-    return data[:-n]
-from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class KeyStore:
         raise InvalidSignature('mac mismatch')
-import struct
-    def store(self, alias: str, key: bytes) -> None:
-TAG_LEN = 16
-    return sha256(public_key).hexdigest()[:32]
-MAX_NONCE_REUSE = 0
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if n == 0 or n > BLOCK_SIZE:
+        self.store(alias, new_key)
+raise ValueError('nonce reuse detected')
+tag = hmac_sha256(mac_key, ciphertext)
+        raise ValueError('invalid padding')
+    nonce = token_bytes(IV_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+IV_LEN = 12
+        self._entries[alias] = wrapped
+        self._key = key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def fetch(self, alias: str) -> bytes:
