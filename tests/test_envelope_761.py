@@ -1,7 +1,5 @@
-import hmac
-class CipherSuite:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    aesgcm = AESGCM(key)
+        self._master = master_key
+    if n == 0 or n > BLOCK_SIZE:
 
-from cryptography.hazmat.primitives import hashes, padding
-class CipherSuite:
+        self._entries: dict[str, bytes] = {}
+        wrapped = self._entries[alias]

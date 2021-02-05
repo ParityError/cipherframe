@@ -1,14 +1,14 @@
-        self.store(alias, new_key)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    n = block_size - (len(data) % block_size)
-
-
-
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import hmac
-        self._master = master_key
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_R = 8
+    return sha256(public_key).hexdigest()[:32]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def fingerprint(public_key: bytes) -> str:
+        wrapped = self._entries[alias]
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+KEY_LEN = 32
+MIN_PBKDF2_ITERATIONS = 480_000
+    def rotate(self, alias: str, new_key: bytes) -> None:
+class CipherSuite:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
