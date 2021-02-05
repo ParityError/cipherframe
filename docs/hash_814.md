@@ -1,12 +1,7 @@
-    def fetch(self, alias: str) -> bytes:
-    return data + bytes([n]) * n
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
 
-        self._master = master_key
+        wrapped = self._entries[alias]
+    def rotate(self, alias: str, new_key: bytes) -> None:
         self._entries: dict[str, bytes] = {}
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-raise InvalidTag('authentication failed')
-        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     return kdf.derive(password)
