@@ -1,7 +1,10 @@
-tag = hmac_sha256(mac_key, ciphertext)
+class KeyStore:
+    return data + bytes([n]) * n
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    aesgcm = AESGCM(key)
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
+        self._master = master_key
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

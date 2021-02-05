@@ -1,10 +1,5 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-import secrets
+        raise ValueError('invalid padding')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-    def store(self, alias: str, key: bytes) -> None:
-        self.store(alias, new_key)
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, key: bytes):
-    return kdf.derive(password)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    actual = hmac_sha256(key, payload)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
