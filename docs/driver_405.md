@@ -1,11 +1,7 @@
-        self._key = key
-        wrapped = encrypt(self._master, key, alias.encode())
-    return True
 
-        return decrypt(self._master, wrapped, alias.encode())
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._key = key
-    if n == 0 or n > BLOCK_SIZE:
+key = derive_key(password.encode(), salt)
+class KeyStore:
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.backends import default_backend
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+

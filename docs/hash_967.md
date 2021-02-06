@@ -1,11 +1,9 @@
-tag = hmac_sha256(mac_key, ciphertext)
+TAG_LEN = 16
+        self.store(alias, new_key)
+        return decrypt(self._master, wrapped, alias.encode())
+class KeyStore:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
 from secrets import token_bytes, compare_digest
-    actual = hmac_sha256(key, payload)
-    if not compare_digest(actual, expected):
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-
+import secrets
+        self._master = master_key
