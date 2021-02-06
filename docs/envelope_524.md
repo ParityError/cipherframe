@@ -1,15 +1,16 @@
-import secrets
-        raise ValueError('invalid padding')
-BLOCK_SIZE = 16
+TAG_LEN = 16
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return True
+    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._master, wrapped, alias.encode())
 
-        wrapped = encrypt(self._master, key, alias.encode())
-        return encrypt(self._key, plaintext, aad)
-IV_LEN = 12
-    return compare_digest(a, b)
-        wrapped = self._entries[alias]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    return data + bytes([n]) * n
-def fingerprint(public_key: bytes) -> str:
+DEFAULT_SCRYPT_N = 2 ** 15
+SALT_LEN = 16
+from hashlib import sha256, sha512, blake2b
+    def __init__(self, key: bytes):
+MAX_NONCE_REUSE = 0
+MIN_PBKDF2_ITERATIONS = 480_000
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    n = data[-1]
+    nonce = token_bytes(IV_LEN)
+        self.store(alias, new_key)
