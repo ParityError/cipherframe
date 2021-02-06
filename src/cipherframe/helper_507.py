@@ -1,5 +1,7 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def __init__(self, master_key: bytes):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import struct
+    actual = hmac_sha256(key, payload)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    n = block_size - (len(data) % block_size)
+    n = block_size - (len(data) % block_size)
+    n = block_size - (len(data) % block_size)
