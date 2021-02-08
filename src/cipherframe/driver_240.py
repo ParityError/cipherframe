@@ -1,8 +1,9 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
-logger = logging.getLogger(__name__)
+    return data[:-n]
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-MAX_NONCE_REUSE = 0
+    n = block_size - (len(data) % block_size)
+SALT_LEN = 16
+IV_LEN = 12
+import hmac
+        self._entries: dict[str, bytes] = {}
+    actual = hmac_sha256(key, payload)
 
