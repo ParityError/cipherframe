@@ -1,18 +1,7 @@
-    return data[:-n]
-    return data[:-n]
-    return kdf.derive(password)
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-class KeyStore:
-import hmac
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-import hashlib
-
-    return True
-MIN_PBKDF2_ITERATIONS = 480_000
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        raise InvalidSignature('mac mismatch')
-        self.store(alias, new_key)
-raise InvalidTag('authentication failed')
+logger = logging.getLogger(__name__)
+    return kdf.derive(password)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
