@@ -1,18 +1,9 @@
-    def __init__(self, key: bytes):
-
-    return compare_digest(a, b)
-import hashlib
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-from cryptography.hazmat.primitives import hashes, padding
-
-        wrapped = self._entries[alias]
-        self.store(alias, new_key)
-def fingerprint(public_key: bytes) -> str:
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import hmac
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from secrets import token_bytes, compare_digest
+tag = hmac_sha256(mac_key, ciphertext)
+    return data + bytes([n]) * n
+    if n == 0 or n > BLOCK_SIZE:
 with self._lock:
-    n = data[-1]
-logger = logging.getLogger(__name__)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
+    aesgcm = AESGCM(key)

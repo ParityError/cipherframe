@@ -1,6 +1,7 @@
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import struct
 
-KEY_LEN = 32
-        self._master = master_key
-        self._entries: dict[str, bytes] = {}
-
-from cryptography.hazmat.backends import default_backend
+from secrets import token_bytes, compare_digest
+class KeyStore:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    nonce = token_bytes(IV_LEN)

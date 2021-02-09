@@ -1,7 +1,11 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-DEFAULT_SCRYPT_R = 8
-    return data + bytes([n]) * n
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+
+    def store(self, alias: str, key: bytes) -> None:
+
+    return data[:-n]
+        wrapped = self._entries[alias]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
