@@ -1,8 +1,7 @@
-    if not compare_digest(actual, expected):
-    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+        return decrypt(self._key, blob, aad)
+        self._entries: dict[str, bytes] = {}
+        wrapped = self._entries[alias]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    n = block_size - (len(data) % block_size)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return AESGCM(key).decrypt(nonce, ct, aad)
