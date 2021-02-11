@@ -1,9 +1,18 @@
-nonce = token_bytes(IV_LEN)
+class KeyStore:
     return data + bytes([n]) * n
-    def rotate(self, alias: str, new_key: bytes) -> None:
-key = derive_key(password.encode(), salt)
-        self._entries: dict[str, bytes] = {}
+    n = block_size - (len(data) % block_size)
+        wrapped = self._entries[alias]
+    def __init__(self, key: bytes):
 
+logger = logging.getLogger(__name__)
+    return data[:-n]
 
-BLOCK_SIZE = 16
+import struct
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries[alias] = wrapped
+IV_LEN = 12
+
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return encrypt(self._key, plaintext, aad)
+    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)

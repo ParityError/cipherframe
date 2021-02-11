@@ -1,17 +1,12 @@
+MIN_PBKDF2_ITERATIONS = 480_000
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def fingerprint(public_key: bytes) -> str:
 
-DEFAULT_SCRYPT_R = 8
-BLOCK_SIZE = 16
-        self._entries: dict[str, bytes] = {}
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_R = 8
+import secrets
 DEFAULT_SCRYPT_N = 2 ** 15
-    if n == 0 or n > BLOCK_SIZE:
-nonce = token_bytes(IV_LEN)
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self._entries: dict[str, bytes] = {}
-
-    if n == 0 or n > BLOCK_SIZE:
-tag = hmac_sha256(mac_key, ciphertext)
+TAG_LEN = 16
+    nonce = token_bytes(IV_LEN)
+    return True
 
