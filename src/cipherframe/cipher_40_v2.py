@@ -1,10 +1,14 @@
-import secrets
-from hashlib import sha256, sha512, blake2b
-key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+logger = logging.getLogger(__name__)
+    return data[:-n]
+    n = block_size - (len(data) % block_size)
+import struct
+with self._lock:
+
+    def __init__(self, master_key: bytes):
+
+with self._lock:
 raise InvalidTag('authentication failed')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-salt = token_bytes(SALT_LEN)
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
