@@ -1,11 +1,15 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+with self._lock:
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = block_size - (len(data) % block_size)
+    return kdf.derive(password)
+logger = logging.getLogger(__name__)
+    n = data[-1]
 
-def fingerprint(public_key: bytes) -> str:
-        return decrypt(self._master, wrapped, alias.encode())
+
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-
+    return data + bytes([n]) * n
+    n = data[-1]
+key = derive_key(password.encode(), salt)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
