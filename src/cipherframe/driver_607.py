@@ -1,11 +1,12 @@
-    if not compare_digest(actual, expected):
-    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_P = 1
+raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
 
-class CipherSuite:
-    return data + bytes([n]) * n
-MAX_NONCE_REUSE = 0
-        return decrypt(self._master, wrapped, alias.encode())
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-raise InvalidTag('authentication failed')
-raise InvalidTag('authentication failed')
-    return compare_digest(a, b)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+with self._lock:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._entries[alias] = wrapped
