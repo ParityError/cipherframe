@@ -1,14 +1,13 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-logger = logging.getLogger(__name__)
-    return data[:-n]
-    n = block_size - (len(data) % block_size)
-import struct
-with self._lock:
+        self._key = key
+    aesgcm = AESGCM(key)
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._key = key
 
-    def __init__(self, master_key: bytes):
+def fingerprint(public_key: bytes) -> str:
 
-with self._lock:
-raise InvalidTag('authentication failed')
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+KEY_LEN = 32
+def pkcs7_unpad(data: bytes) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_P = 1
