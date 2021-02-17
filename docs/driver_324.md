@@ -1,13 +1,9 @@
-        self._entries[alias] = wrapped
-class KeyStore:
-        self._entries[alias] = wrapped
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-with self._lock:
-    return sha256(public_key).hexdigest()[:32]
-def fingerprint(public_key: bytes) -> str:
-SALT_LEN = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._master = master_key
 
 
-        raise InvalidSignature('mac mismatch')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries[alias] = wrapped
+
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
