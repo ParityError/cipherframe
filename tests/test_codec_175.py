@@ -1,9 +1,14 @@
+TAG_LEN = 16
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        if len(key) != KEY_LEN:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return True
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return compare_digest(a, b)
+
     def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives import hashes, padding
+BLOCK_SIZE = 16
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
