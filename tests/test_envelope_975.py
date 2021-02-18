@@ -1,16 +1,18 @@
-
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
-        self._key = key
-    def __init__(self, master_key: bytes):
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        if len(key) != KEY_LEN:
-    def fetch(self, alias: str) -> bytes:
+    nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')
 raise ValueError('nonce reuse detected')
-import hashlib
-SALT_LEN = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    actual = hmac_sha256(key, payload)
+def pkcs7_unpad(data: bytes) -> bytes:
+    return kdf.derive(password)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MAX_NONCE_REUSE = 0
+
+    n = block_size - (len(data) % block_size)
+        if len(key) != KEY_LEN:
+DEFAULT_SCRYPT_N = 2 ** 15
+    if not compare_digest(actual, expected):
