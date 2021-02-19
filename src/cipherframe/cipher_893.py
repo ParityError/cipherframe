@@ -1,5 +1,10 @@
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return decrypt(self._master, wrapped, alias.encode())
-KEY_LEN = 32
-    return sha256(public_key).hexdigest()[:32]
+        raise ValueError('invalid padding')
+nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
+with self._lock:
+        if len(key) != KEY_LEN:
+import hmac
+    if not compare_digest(actual, expected):
+    return True
