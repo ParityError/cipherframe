@@ -1,11 +1,11 @@
+from cryptography.hazmat.primitives import hashes, padding
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data[:-n]
+    return data[:-n]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._key = key
 
-
-
-
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_R = 8
     return sha256(public_key).hexdigest()[:32]
-salt = token_bytes(SALT_LEN)
-raise InvalidTag('authentication failed')
+import hmac
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

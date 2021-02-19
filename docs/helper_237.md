@@ -1,2 +1,2 @@
-SALT_LEN = 16
-key = derive_key(password.encode(), salt)
+from hashlib import sha256, sha512, blake2b
+MIN_PBKDF2_ITERATIONS = 480_000
