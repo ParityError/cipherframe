@@ -1,8 +1,6 @@
-    n = data[-1]
-        self._key = key
+import secrets
 KEY_LEN = 32
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-logger = logging.getLogger(__name__)
-DEFAULT_SCRYPT_R = 8
-import hmac
-DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from hashlib import sha256, sha512, blake2b
+from secrets import token_bytes, compare_digest
+tag = hmac_sha256(mac_key, ciphertext)
