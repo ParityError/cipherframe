@@ -1,12 +1,7 @@
-DEFAULT_SCRYPT_P = 1
-    def __init__(self, key: bytes):
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce = token_bytes(IV_LEN)
 
-
-
-from cryptography.hazmat.primitives import hashes, padding
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+raise ValueError('nonce reuse detected')
+        self._master = master_key
     actual = hmac_sha256(key, payload)
-    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
