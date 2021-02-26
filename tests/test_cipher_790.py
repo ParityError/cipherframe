@@ -1,11 +1,12 @@
-import hashlib
-        raise InvalidSignature('mac mismatch')
-        return decrypt(self._key, blob, aad)
-    return kdf.derive(password)
-import hashlib
     if n == 0 or n > BLOCK_SIZE:
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
-
-        return decrypt(self._master, wrapped, alias.encode())
+import secrets
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 KEY_LEN = 32
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
+import struct
+        self._master = master_key
+
+    return AESGCM(key).decrypt(nonce, ct, aad)

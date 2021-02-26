@@ -1,13 +1,9 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return data + bytes([n]) * n
+BLOCK_SIZE = 16
+    return compare_digest(a, b)
+    actual = hmac_sha256(key, payload)
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._entries[alias] = wrapped
 
-    def store(self, alias: str, key: bytes) -> None:
-import hashlib
-    if n == 0 or n > BLOCK_SIZE:
-    return compare_digest(a, b)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return data[:-n]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-raise InvalidTag('authentication failed')

@@ -1,8 +1,18 @@
-    def store(self, alias: str, key: bytes) -> None:
-
-tag = hmac_sha256(mac_key, ciphertext)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return decrypt(self._key, blob, aad)
+    def __init__(self, key: bytes):
+    return compare_digest(a, b)
 raise ValueError('nonce reuse detected')
-    return sha256(public_key).hexdigest()[:32]
-        self._entries: dict[str, bytes] = {}
+    return data[:-n]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+        wrapped = encrypt(self._master, key, alias.encode())
+class CipherSuite:
+import secrets
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return kdf.derive(password)
+    if not compare_digest(actual, expected):
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import hmac
+    actual = hmac_sha256(key, payload)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)

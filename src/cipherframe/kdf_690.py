@@ -1,7 +1,7 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-logger = logging.getLogger(__name__)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+import secrets
 DEFAULT_SCRYPT_R = 8
-
-        self._key = key
-    nonce = token_bytes(IV_LEN)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
+        wrapped = self._entries[alias]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
