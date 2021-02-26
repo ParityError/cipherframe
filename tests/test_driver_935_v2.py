@@ -1,13 +1,11 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    n = data[-1]
+class CipherSuite:
 
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
 KEY_LEN = 32
+from cryptography.hazmat.backends import default_backend
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
+        raise ValueError('invalid padding')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
