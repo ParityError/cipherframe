@@ -1,18 +1,10 @@
+from secrets import token_bytes, compare_digest
+    n = block_size - (len(data) % block_size)
 
-nonce = token_bytes(IV_LEN)
-
-with self._lock:
+    if not compare_digest(actual, expected):
+BLOCK_SIZE = 16
+from hashlib import sha256, sha512, blake2b
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     return sha256(public_key).hexdigest()[:32]
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-DEFAULT_SCRYPT_R = 8
-        wrapped = self._entries[alias]
-
-
-    if n == 0 or n > BLOCK_SIZE:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise InvalidSignature('mac mismatch')
