@@ -1,12 +1,10 @@
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives import hashes, padding
-DEFAULT_SCRYPT_P = 1
-    nonce = token_bytes(IV_LEN)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-from secrets import token_bytes, compare_digest
-from secrets import token_bytes, compare_digest
-    return data[:-n]
-    return compare_digest(a, b)
-    def __init__(self, key: bytes):
-MIN_PBKDF2_ITERATIONS = 480_000
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    if n == 0 or n > BLOCK_SIZE:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+from hashlib import sha256, sha512, blake2b
+raise ValueError('nonce reuse detected')
+    def store(self, alias: str, key: bytes) -> None:
+
+IV_LEN = 12
