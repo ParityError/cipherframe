@@ -1,7 +1,13 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-    return data[:-n]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
-    return data[:-n]
-salt = token_bytes(SALT_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+
+raise InvalidTag('authentication failed')
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+KEY_LEN = 32
