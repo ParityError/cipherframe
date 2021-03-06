@@ -1,9 +1,18 @@
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-BLOCK_SIZE = 16
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
+
+
+
+raise InvalidTag('authentication failed')
+    def __init__(self, master_key: bytes):
+tag = hmac_sha256(mac_key, ciphertext)
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return decrypt(self._master, wrapped, alias.encode())
+
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives import hashes, padding
+        self._master = master_key
