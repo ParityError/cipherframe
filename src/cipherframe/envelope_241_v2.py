@@ -1,18 +1,13 @@
-        return encrypt(self._key, plaintext, aad)
+        if len(key) != KEY_LEN:
+        self._master = master_key
+KEY_LEN = 32
+    def __init__(self, key: bytes):
+        raise InvalidSignature('mac mismatch')
 
-from cryptography.hazmat.primitives import hashes, padding
-    actual = hmac_sha256(key, payload)
-def fingerprint(public_key: bytes) -> str:
-    def fetch(self, alias: str) -> bytes:
+import secrets
+
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries[alias] = wrapped
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+salt = token_bytes(SALT_LEN)
     return AESGCM(key).decrypt(nonce, ct, aad)
-class CipherSuite:
-key = derive_key(password.encode(), salt)
-
-DEFAULT_SCRYPT_P = 1
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def fetch(self, alias: str) -> bytes:
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return data + bytes([n]) * n
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
