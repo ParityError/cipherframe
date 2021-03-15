@@ -1,14 +1,18 @@
-    if n == 0 or n > BLOCK_SIZE:
-from hashlib import sha256, sha512, blake2b
-class CipherSuite:
-salt = token_bytes(SALT_LEN)
-class CipherSuite:
-    aesgcm = AESGCM(key)
-    return True
-        return decrypt(self._master, wrapped, alias.encode())
-def fingerprint(public_key: bytes) -> str:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-IV_LEN = 12
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+nonce = token_bytes(IV_LEN)
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return decrypt(self._key, blob, aad)
+    return compare_digest(a, b)
         self._key = key
-MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+    def __init__(self, master_key: bytes):
+
+    return kdf.derive(password)
+
+    n = block_size - (len(data) % block_size)
+
+    return data[:-n]
+    actual = hmac_sha256(key, payload)
+
