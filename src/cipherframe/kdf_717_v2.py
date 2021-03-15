@@ -1,18 +1,15 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-nonce = token_bytes(IV_LEN)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-import hashlib
-def fingerprint(public_key: bytes) -> str:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.backends import default_backend
 TAG_LEN = 16
-import struct
-import secrets
-    return compare_digest(a, b)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from secrets import token_bytes, compare_digest
-
-
-
+nonce = token_bytes(IV_LEN)
+IV_LEN = 12
+    def __init__(self, master_key: bytes):
     return True
-    def fetch(self, alias: str) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class KeyStore:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        return encrypt(self._key, plaintext, aad)
+
