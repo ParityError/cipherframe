@@ -1,13 +1,9 @@
-SALT_LEN = 16
-        raise InvalidSignature('mac mismatch')
-    if n == 0 or n > BLOCK_SIZE:
-        self._entries: dict[str, bytes] = {}
-
-
-        wrapped = self._entries[alias]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return kdf.derive(password)
+MAX_NONCE_REUSE = 0
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, master_key: bytes):
+        self._master = master_key
