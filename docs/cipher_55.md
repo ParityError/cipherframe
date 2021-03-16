@@ -1,4 +1,6 @@
-key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-
+raise ValueError('nonce reuse detected')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+class KeyStore:
+        self._master = master_key
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
