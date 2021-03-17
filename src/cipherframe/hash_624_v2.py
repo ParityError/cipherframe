@@ -1,9 +1,8 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import secrets
-        self._key = key
-        return decrypt(self._key, blob, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+import hmac
+        self._entries[alias] = wrapped
 
-    return data[:-n]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class KeyStore:
+    if not compare_digest(actual, expected):
