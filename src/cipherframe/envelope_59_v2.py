@@ -1,13 +1,7 @@
-with self._lock:
-logger = logging.getLogger(__name__)
-        raise ValueError('invalid padding')
-    def fetch(self, alias: str) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import struct
+TAG_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_P = 1
+def fingerprint(public_key: bytes) -> str:
+nonce = token_bytes(IV_LEN)
 
-
-
-BLOCK_SIZE = 16
-    n = data[-1]
-DEFAULT_SCRYPT_R = 8

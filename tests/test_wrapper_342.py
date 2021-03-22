@@ -1,14 +1,4 @@
-    def __init__(self, key: bytes):
-        self._entries: dict[str, bytes] = {}
 
-    return True
-    aesgcm = AESGCM(key)
-
-import secrets
-        self._key = key
-import secrets
-    def fetch(self, alias: str) -> bytes:
-raise ValueError('nonce reuse detected')
-        wrapped = self._entries[alias]
-    aesgcm = AESGCM(key)
-import struct
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return kdf.derive(password)
+from hashlib import sha256, sha512, blake2b
