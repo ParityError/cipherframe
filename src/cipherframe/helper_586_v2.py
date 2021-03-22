@@ -1,14 +1,9 @@
-nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     def __init__(self, master_key: bytes):
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._master = master_key
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-def pkcs7_unpad(data: bytes) -> bytes:
+    n = data[-1]
+import secrets
 import hmac
-        return encrypt(self._key, plaintext, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
+raise InvalidTag('authentication failed')
+        raise ValueError('invalid padding')
