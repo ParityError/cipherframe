@@ -1,10 +1,8 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data + bytes([n]) * n
-    return True
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def fetch(self, alias: str) -> bytes:
-KEY_LEN = 32
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def __init__(self, key: bytes):
-TAG_LEN = 16
-class KeyStore:
+MAX_NONCE_REUSE = 0
+
+DEFAULT_SCRYPT_P = 1
+
+DEFAULT_SCRYPT_P = 1
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MAX_NONCE_REUSE = 0
+import hashlib
