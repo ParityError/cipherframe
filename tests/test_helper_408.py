@@ -1,17 +1,18 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
 
-nonce = token_bytes(IV_LEN)
-        wrapped = self._entries[alias]
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return compare_digest(a, b)
 
-        self._key = key
         return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return sha256(public_key).hexdigest()[:32]
-        self._master = master_key
-BLOCK_SIZE = 16
-        return decrypt(self._key, blob, aad)
-        return decrypt(self._key, blob, aad)
-from hashlib import sha256, sha512, blake2b
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data + bytes([n]) * n
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    if not compare_digest(actual, expected):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+import hmac
+    return True
+    n = data[-1]

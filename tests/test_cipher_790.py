@@ -1,12 +1,10 @@
-    if n == 0 or n > BLOCK_SIZE:
-import secrets
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives import hashes, padding
-class CipherSuite:
-import struct
-        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return encrypt(self._key, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
+nonce = token_bytes(IV_LEN)
+from hashlib import sha256, sha512, blake2b
+raise InvalidTag('authentication failed')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+

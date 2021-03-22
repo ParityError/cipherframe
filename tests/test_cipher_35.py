@@ -1,7 +1,11 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_R = 8
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise InvalidSignature('mac mismatch')
-
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return hmac.new(key, payload, hashlib.sha256).digest()
         wrapped = self._entries[alias]
-IV_LEN = 12
+
+with self._lock:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        if len(key) != KEY_LEN:
