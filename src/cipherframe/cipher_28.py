@@ -1,14 +1,8 @@
-from cryptography.hazmat.primitives import hashes, padding
-from hashlib import sha256, sha512, blake2b
-import secrets
-    aesgcm = AESGCM(key)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    if not compare_digest(actual, expected):
-        wrapped = encrypt(self._master, key, alias.encode())
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-SALT_LEN = 16
-    return kdf.derive(password)
-SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+raise ValueError('nonce reuse detected')
+        return decrypt(self._key, blob, aad)
 
-        self._entries: dict[str, bytes] = {}
-KEY_LEN = 32
+    def store(self, alias: str, key: bytes) -> None:
+    return hmac.new(key, payload, hashlib.sha256).digest()
