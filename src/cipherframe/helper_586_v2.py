@@ -1,9 +1,11 @@
-    def __init__(self, master_key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._master = master_key
-
-    n = data[-1]
-import secrets
-import hmac
 raise InvalidTag('authentication failed')
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._entries[alias] = wrapped
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    if not compare_digest(actual, expected):
+    return sha256(public_key).hexdigest()[:32]
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, key: bytes):
+
+with self._lock:
