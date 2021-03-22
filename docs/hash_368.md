@@ -1,5 +1,6 @@
-    n = block_size - (len(data) % block_size)
-KEY_LEN = 32
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+TAG_LEN = 16
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_N = 2 ** 15
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MIN_PBKDF2_ITERATIONS = 480_000
