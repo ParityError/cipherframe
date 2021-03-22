@@ -1,22 +1,18 @@
-
-from cryptography.hazmat.backends import default_backend
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-    def __init__(self, key: bytes):
-    return data[:-n]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-raise ValueError('nonce reuse detected')
-import hmac
-class KeyStore:
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
         self.store(alias, new_key)
-raise InvalidTag('authentication failed')
 DEFAULT_SCRYPT_N = 2 ** 15
+    nonce = token_bytes(IV_LEN)
+        return decrypt(self._key, blob, aad)
+import hmac
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise InvalidSignature('mac mismatch')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    return sha256(public_key).hexdigest()[:32]
-raise ValueError('nonce reuse detected')
-
-        self._entries: dict[str, bytes] = {}
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._key = key
+class KeyStore:
+from cryptography.hazmat.backends import default_backend
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
+        raise ValueError('invalid padding')
+        return encrypt(self._key, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
