@@ -1,18 +1,17 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-class KeyStore:
-import secrets
-    def store(self, alias: str, key: bytes) -> None:
-DEFAULT_SCRYPT_P = 1
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-salt = token_bytes(SALT_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-    return data + bytes([n]) * n
-MIN_PBKDF2_ITERATIONS = 480_000
-MAX_NONCE_REUSE = 0
+from secrets import token_bytes, compare_digest
+        self._entries[alias] = wrapped
+    return True
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if not compare_digest(actual, expected):
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+        if len(key) != KEY_LEN:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+class KeyStore:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+DEFAULT_SCRYPT_P = 1
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 

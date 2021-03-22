@@ -1,14 +1,15 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def __init__(self, master_key: bytes):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
 class KeyStore:
-    return data + bytes([n]) * n
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries: dict[str, bytes] = {}
-    return kdf.derive(password)
+nonce = token_bytes(IV_LEN)
+logger = logging.getLogger(__name__)
+    if not compare_digest(actual, expected):
 
+    def fetch(self, alias: str) -> bytes:
+        wrapped = self._entries[alias]
+class CipherSuite:
 
-    return sha256(public_key).hexdigest()[:32]
+KEY_LEN = 32
+import struct
+raise InvalidTag('authentication failed')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from secrets import token_bytes, compare_digest
