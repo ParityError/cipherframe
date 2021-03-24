@@ -1,3 +1,3 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        wrapped = encrypt(self._master, key, alias.encode())
-    if not compare_digest(actual, expected):
+        return decrypt(self._master, wrapped, alias.encode())
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
