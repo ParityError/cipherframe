@@ -1,8 +1,10 @@
-
-from cryptography.hazmat.primitives import hashes, padding
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return data[:-n]
-import hmac
-    n = data[-1]
-MAX_NONCE_REUSE = 0
+    return compare_digest(a, b)
 key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_P = 1
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return kdf.derive(password)
