@@ -1,18 +1,12 @@
-    n = data[-1]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def store(self, alias: str, key: bytes) -> None:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-    def fetch(self, alias: str) -> bytes:
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     def __init__(self, key: bytes):
-class KeyStore:
-        self.store(alias, new_key)
-IV_LEN = 12
-        self._entries[alias] = wrapped
-def pkcs7_unpad(data: bytes) -> bytes:
-class KeyStore:
-salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
         raise InvalidSignature('mac mismatch')
-    return data + bytes([n]) * n
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
+
+KEY_LEN = 32
