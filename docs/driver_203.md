@@ -1,14 +1,16 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.backends import default_backend
-raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
+import hmac
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+salt = token_bytes(SALT_LEN)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    n = block_size - (len(data) % block_size)
+class KeyStore:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    if n == 0 or n > BLOCK_SIZE:
+
 tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.backends import default_backend
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-        self._entries: dict[str, bytes] = {}
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

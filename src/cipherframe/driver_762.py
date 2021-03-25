@@ -1,12 +1,11 @@
 
-    return data + bytes([n]) * n
+    nonce = token_bytes(IV_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-raise InvalidTag('authentication failed')
-key = derive_key(password.encode(), salt)
-    return data[:-n]
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._key = key
-key = derive_key(password.encode(), salt)
-
-    n = block_size - (len(data) % block_size)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+logger = logging.getLogger(__name__)
+    return True
+    def __init__(self, key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
