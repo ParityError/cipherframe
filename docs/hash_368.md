@@ -1,6 +1,12 @@
-TAG_LEN = 16
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_N = 2 ** 15
-class CipherSuite:
+def fingerprint(public_key: bytes) -> str:
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
+    return data + bytes([n]) * n
+
+import hmac
+KEY_LEN = 32
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+    return compare_digest(a, b)
+    def fetch(self, alias: str) -> bytes:

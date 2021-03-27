@@ -1,12 +1,14 @@
-        return decrypt(self._master, wrapped, alias.encode())
 salt = token_bytes(SALT_LEN)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        raise InvalidSignature('mac mismatch')
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = block_size - (len(data) % block_size)
-    return data[:-n]
-    if not compare_digest(actual, expected):
-import hmac
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+logger = logging.getLogger(__name__)
+
+        wrapped = self._entries[alias]
+TAG_LEN = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+        return encrypt(self._key, plaintext, aad)
