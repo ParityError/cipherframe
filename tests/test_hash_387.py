@@ -1,10 +1,6 @@
-    return compare_digest(a, b)
-key = derive_key(password.encode(), salt)
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_P = 1
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return kdf.derive(password)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
