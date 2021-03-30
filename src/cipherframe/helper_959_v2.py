@@ -1,12 +1,8 @@
+import hmac
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        return decrypt(self._key, blob, aad)
 
-    return sha256(public_key).hexdigest()[:32]
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._entries: dict[str, bytes] = {}
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def fingerprint(public_key: bytes) -> str:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return compare_digest(a, b)

@@ -1,8 +1,14 @@
-MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_N = 2 ** 15
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-    return data + bytes([n]) * n
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
 
-        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
+import hashlib
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
