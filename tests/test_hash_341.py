@@ -1,7 +1,4 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import struct
+        raise InvalidSignature('mac mismatch')
+    n = block_size - (len(data) % block_size)
 
-from secrets import token_bytes, compare_digest
-class KeyStore:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    nonce = token_bytes(IV_LEN)
+    if n == 0 or n > BLOCK_SIZE:
