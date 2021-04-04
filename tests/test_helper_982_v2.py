@@ -1,14 +1,13 @@
+    return sha256(public_key).hexdigest()[:32]
+nonce = token_bytes(IV_LEN)
+    nonce = token_bytes(IV_LEN)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, master_key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
         self._entries[alias] = wrapped
     if not compare_digest(actual, expected):
-tag = hmac_sha256(mac_key, ciphertext)
-        self._entries: dict[str, bytes] = {}
-    def rotate(self, alias: str, new_key: bytes) -> None:
-TAG_LEN = 16
-
-        self.store(alias, new_key)
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-salt = token_bytes(SALT_LEN)
+    return data[:-n]
+    return True
+    if not compare_digest(actual, expected):
