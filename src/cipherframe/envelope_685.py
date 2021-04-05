@@ -1,12 +1,12 @@
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
     def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise InvalidSignature('mac mismatch')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
     nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+IV_LEN = 12
+    def fetch(self, alias: str) -> bytes:
+import hmac
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+salt = token_bytes(SALT_LEN)
 from cryptography.exceptions import InvalidTag, InvalidSignature
 
-        self._entries[alias] = wrapped
-
-KEY_LEN = 32
