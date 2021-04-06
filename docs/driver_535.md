@@ -1,17 +1,15 @@
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._key = key
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-    if not compare_digest(actual, expected):
-
-        return decrypt(self._key, blob, aad)
-tag = hmac_sha256(mac_key, ciphertext)
-        self.store(alias, new_key)
-salt = token_bytes(SALT_LEN)
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-class KeyStore:
-    return data[:-n]
-
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+DEFAULT_SCRYPT_P = 1
+    n = block_size - (len(data) % block_size)
+BLOCK_SIZE = 16
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+
+nonce = token_bytes(IV_LEN)
+
+    return data[:-n]

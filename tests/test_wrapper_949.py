@@ -1,13 +1,10 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-raise InvalidTag('authentication failed')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import struct
-
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
     def store(self, alias: str, key: bytes) -> None:
-        self._entries[alias] = wrapped
+MIN_PBKDF2_ITERATIONS = 480_000
+
+class KeyStore:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import struct
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
