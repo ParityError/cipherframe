@@ -1,7 +1,6 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hmac
-    if n == 0 or n > BLOCK_SIZE:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return data[:-n]
-
+import secrets
+        return encrypt(self._key, plaintext, aad)
+        self._entries: dict[str, bytes] = {}
+MIN_PBKDF2_ITERATIONS = 480_000
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
