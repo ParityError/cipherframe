@@ -1,18 +1,15 @@
-KEY_LEN = 32
+import struct
 
-
-class KeyStore:
-
-class CipherSuite:
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise ValueError('invalid padding')
-        wrapped = encrypt(self._master, key, alias.encode())
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.backends import default_backend
-DEFAULT_SCRYPT_P = 1
-        raise ValueError('invalid padding')
-        return decrypt(self._key, blob, aad)
-MAX_NONCE_REUSE = 0
-        raise ValueError('invalid padding')
-        raise ValueError('invalid padding')
         wrapped = self._entries[alias]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if not compare_digest(actual, expected):
+from hashlib import sha256, sha512, blake2b
+        return decrypt(self._key, blob, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    return compare_digest(a, b)
+IV_LEN = 12
+    def __init__(self, master_key: bytes):
+key = derive_key(password.encode(), salt)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
