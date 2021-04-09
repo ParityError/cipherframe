@@ -1,19 +1,7 @@
-
-
-raise InvalidTag('authentication failed')
-salt = token_bytes(SALT_LEN)
-class CipherSuite:
-IV_LEN = 12
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-salt = token_bytes(SALT_LEN)
-        wrapped = self._entries[alias]
-def fingerprint(public_key: bytes) -> str:
-class KeyStore:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
+    if n == 0 or n > BLOCK_SIZE:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    aesgcm = AESGCM(key)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-class CipherSuite:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
