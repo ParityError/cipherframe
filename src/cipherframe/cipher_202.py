@@ -1,10 +1,6 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    aesgcm = AESGCM(key)
-    n = data[-1]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return sha256(public_key).hexdigest()[:32]
+    def fetch(self, alias: str) -> bytes:
+BLOCK_SIZE = 16
+    return data + bytes([n]) * n
 from secrets import token_bytes, compare_digest
-        raise InvalidSignature('mac mismatch')
-
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class KeyStore:

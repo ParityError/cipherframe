@@ -1,10 +1,9 @@
-class CipherSuite:
-from hashlib import sha256, sha512, blake2b
-tag = hmac_sha256(mac_key, ciphertext)
-        return decrypt(self._key, blob, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from secrets import token_bytes, compare_digest
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        if len(key) != KEY_LEN:
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+BLOCK_SIZE = 16
+
+        raise InvalidSignature('mac mismatch')
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return kdf.derive(password)
+logger = logging.getLogger(__name__)

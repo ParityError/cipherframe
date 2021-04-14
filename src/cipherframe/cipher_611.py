@@ -1,10 +1,7 @@
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-salt = token_bytes(SALT_LEN)
-        return decrypt(self._key, blob, aad)
-        self.store(alias, new_key)
-IV_LEN = 12
-with self._lock:
-    if not compare_digest(actual, expected):
-
-import hashlib
-from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

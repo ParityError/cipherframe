@@ -1,15 +1,15 @@
-class KeyStore:
-from secrets import token_bytes, compare_digest
-    n = block_size - (len(data) % block_size)
-    return True
-    def store(self, alias: str, key: bytes) -> None:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')
+BLOCK_SIZE = 16
+        self._key = key
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.backends import default_backend
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._entries: dict[str, bytes] = {}
 
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        return decrypt(self._key, blob, aad)
-    return compare_digest(a, b)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._entries[alias] = wrapped
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+        raise ValueError('invalid padding')
+class CipherSuite:
