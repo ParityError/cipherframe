@@ -1,10 +1,13 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
-raise InvalidTag('authentication failed')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+class KeyStore:
+def fingerprint(public_key: bytes) -> str:
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._key = key
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def fetch(self, alias: str) -> bytes:
+        if len(key) != KEY_LEN:
+        if len(key) != KEY_LEN:
+
+import hashlib
+import hashlib
 
