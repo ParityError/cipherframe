@@ -1,7 +1,4 @@
-import struct
-    actual = hmac_sha256(key, payload)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-    n = block_size - (len(data) % block_size)
-    n = block_size - (len(data) % block_size)
-    n = block_size - (len(data) % block_size)
+        wrapped = encrypt(self._master, key, alias.encode())
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return kdf.derive(password)
