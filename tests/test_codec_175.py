@@ -1,16 +1,13 @@
-import struct
-
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_P = 1
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+salt = token_bytes(SALT_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 KEY_LEN = 32
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     n = data[-1]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return kdf.derive(password)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    aesgcm = AESGCM(key)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+    n = data[-1]
+
+import hmac
+DEFAULT_SCRYPT_P = 1
+BLOCK_SIZE = 16

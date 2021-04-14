@@ -1,12 +1,6 @@
-KEY_LEN = 32
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-logger = logging.getLogger(__name__)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+SALT_LEN = 16
+        self._master = master_key
+        return decrypt(self._master, wrapped, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+    return True
 from secrets import token_bytes, compare_digest
