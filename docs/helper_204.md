@@ -1,14 +1,12 @@
-        return encrypt(self._key, plaintext, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_P = 1
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return decrypt(self._master, wrapped, alias.encode())
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self._master = master_key
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+KEY_LEN = 32
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data + bytes([n]) * n
-nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-class CipherSuite:
-def fingerprint(public_key: bytes) -> str:
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-raise ValueError('nonce reuse detected')
-
-from cryptography.hazmat.primitives import hashes, padding
