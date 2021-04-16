@@ -1,5 +1,9 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    aesgcm = AESGCM(key)
-    return compare_digest(a, b)
+        return decrypt(self._key, blob, aad)
+class KeyStore:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = block_size - (len(data) % block_size)
 
-        return encrypt(self._key, plaintext, aad)
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+logger = logging.getLogger(__name__)
+
