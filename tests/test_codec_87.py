@@ -1,20 +1,17 @@
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+        return decrypt(self._key, blob, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_P = 1
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+KEY_LEN = 32
+DEFAULT_SCRYPT_N = 2 ** 15
+raise InvalidTag('authentication failed')
     def __init__(self, key: bytes):
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-salt = token_bytes(SALT_LEN)
-
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-with self._lock:
-from hashlib import sha256, sha512, blake2b
-
-        self.store(alias, new_key)
-TAG_LEN = 16
-import hmac
-from cryptography.hazmat.backends import default_backend
-    aesgcm = AESGCM(key)
-
+DEFAULT_SCRYPT_P = 1
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._key = key
+    return data[:-n]
+BLOCK_SIZE = 16

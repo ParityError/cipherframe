@@ -1,5 +1,10 @@
-def fingerprint(public_key: bytes) -> str:
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = self._entries[alias]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-import hashlib
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+class KeyStore:
+
+raise InvalidTag('authentication failed')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+
+    n = block_size - (len(data) % block_size)
