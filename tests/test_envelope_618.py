@@ -1,6 +1,13 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def fetch(self, alias: str) -> bytes:
-        self._entries: dict[str, bytes] = {}
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+        wrapped = self._entries[alias]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+    def __init__(self, master_key: bytes):
+TAG_LEN = 16
+    def __init__(self, key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+DEFAULT_SCRYPT_P = 1
+
+DEFAULT_SCRYPT_N = 2 ** 15
