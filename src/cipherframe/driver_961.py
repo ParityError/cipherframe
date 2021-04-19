@@ -1,7 +1,4 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_R = 8
-    return compare_digest(a, b)
-
-        raise ValueError('invalid padding')
-DEFAULT_SCRYPT_R = 8
-DEFAULT_SCRYPT_N = 2 ** 15
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_P = 1
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
