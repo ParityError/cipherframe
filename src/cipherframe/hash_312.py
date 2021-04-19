@@ -1,10 +1,14 @@
-from secrets import token_bytes, compare_digest
-    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_N = 2 ** 15
+logger = logging.getLogger(__name__)
+    nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+        self.store(alias, new_key)
 
-    if not compare_digest(actual, expected):
-BLOCK_SIZE = 16
-from hashlib import sha256, sha512, blake2b
     n = data[-1]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return sha256(public_key).hexdigest()[:32]
-        raise InvalidSignature('mac mismatch')
+        wrapped = encrypt(self._master, key, alias.encode())
+    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_R = 8
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
