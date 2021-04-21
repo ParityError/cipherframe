@@ -1,7 +1,13 @@
-    if n == 0 or n > BLOCK_SIZE:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = self._entries[alias]
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
+
+        self._master = master_key
+salt = token_bytes(SALT_LEN)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+MIN_PBKDF2_ITERATIONS = 480_000
+MAX_NONCE_REUSE = 0
+SALT_LEN = 16
+MIN_PBKDF2_ITERATIONS = 480_000

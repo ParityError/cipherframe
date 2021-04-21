@@ -1,18 +1,8 @@
-
-        self._entries[alias] = wrapped
-    return data[:-n]
-from cryptography.hazmat.primitives import hashes, padding
-class KeyStore:
-with self._lock:
-
+    aesgcm = AESGCM(key)
 def pkcs7_unpad(data: bytes) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-TAG_LEN = 16
-
-    return data[:-n]
-        self._entries[alias] = wrapped
-        self._master = master_key
-MIN_PBKDF2_ITERATIONS = 480_000
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    if n == 0 or n > BLOCK_SIZE:
-raise ValueError('nonce reuse detected')
+import hmac
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_N = 2 ** 15
+    n = data[-1]
+salt = token_bytes(SALT_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:

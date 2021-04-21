@@ -1,6 +1,4 @@
-import struct
 
-import struct
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise InvalidSignature('mac mismatch')
-import hashlib
+from hashlib import sha256, sha512, blake2b
+    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._master, wrapped, alias.encode())
