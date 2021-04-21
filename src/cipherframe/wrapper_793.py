@@ -1,2 +1,3 @@
 
-        raise ValueError('invalid padding')
+
+    return data[:-n]

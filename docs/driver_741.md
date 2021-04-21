@@ -1,8 +1,10 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return sha256(public_key).hexdigest()[:32]
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+raise InvalidTag('authentication failed')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 SALT_LEN = 16
-    actual = hmac_sha256(key, payload)
-    aesgcm = AESGCM(key)
-def pkcs7_unpad(data: bytes) -> bytes:
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import hashlib
