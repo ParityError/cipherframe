@@ -1,2 +1,7 @@
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = encrypt(self._master, key, alias.encode())
+        return encrypt(self._key, plaintext, aad)
+        wrapped = self._entries[alias]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
