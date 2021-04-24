@@ -1,17 +1,14 @@
-        if len(key) != KEY_LEN:
-
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    actual = hmac_sha256(key, payload)
-    def __init__(self, master_key: bytes):
-MAX_NONCE_REUSE = 0
-        wrapped = self._entries[alias]
-BLOCK_SIZE = 16
-def pkcs7_unpad(data: bytes) -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-    n = data[-1]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-key = derive_key(password.encode(), salt)
     return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+tag = hmac_sha256(mac_key, ciphertext)
+nonce = token_bytes(IV_LEN)
+    return data[:-n]
+
+    if not compare_digest(actual, expected):
+SALT_LEN = 16
+    return compare_digest(a, b)
+
+    return sha256(public_key).hexdigest()[:32]

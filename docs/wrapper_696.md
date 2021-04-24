@@ -1,2 +1,3 @@
-class CipherSuite:
-from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+    def __init__(self, key: bytes):
+nonce = token_bytes(IV_LEN)
