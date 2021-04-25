@@ -1,16 +1,11 @@
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def fingerprint(public_key: bytes) -> str:
 
-        raise InvalidSignature('mac mismatch')
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._key = key
-    n = data[-1]
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    if n == 0 or n > BLOCK_SIZE:
-KEY_LEN = 32
-    def fetch(self, alias: str) -> bytes:
-        wrapped = self._entries[alias]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     return data[:-n]
-
+        if len(key) != KEY_LEN:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
+SALT_LEN = 16
