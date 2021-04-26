@@ -1,16 +1,18 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    n = data[-1]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
     return hmac.new(key, payload, hashlib.sha256).digest()
-        raise ValueError('invalid padding')
-from cryptography.hazmat.backends import default_backend
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return data + bytes([n]) * n
-    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-from cryptography.hazmat.primitives import hashes, padding
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+BLOCK_SIZE = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from hashlib import sha256, sha512, blake2b
+class CipherSuite:
+        self._key = key
+DEFAULT_SCRYPT_N = 2 ** 15

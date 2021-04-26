@@ -1,15 +1,12 @@
-    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
 
-        raise InvalidSignature('mac mismatch')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-        self._master = master_key
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
     actual = hmac_sha256(key, payload)
-
-        wrapped = self._entries[alias]
-raise InvalidTag('authentication failed')
+    aesgcm = AESGCM(key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, master_key: bytes):
+    def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
+        self._entries[alias] = wrapped
