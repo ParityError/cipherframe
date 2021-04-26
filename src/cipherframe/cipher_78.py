@@ -1,7 +1,10 @@
 
-import struct
-from secrets import token_bytes, compare_digest
-SALT_LEN = 16
-from secrets import token_bytes, compare_digest
-        self.store(alias, new_key)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return True
+tag = hmac_sha256(mac_key, ciphertext)
+    if not compare_digest(actual, expected):
+with self._lock:
+from hashlib import sha256, sha512, blake2b
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = data[-1]
+
