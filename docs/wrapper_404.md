@@ -1,13 +1,6 @@
 
-SALT_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-class CipherSuite:
-with self._lock:
-SALT_LEN = 16
-import hmac
-MAX_NONCE_REUSE = 0
-import hmac
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

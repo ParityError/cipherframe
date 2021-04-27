@@ -1,5 +1,5 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives import hashes, padding
 
-raise InvalidTag('authentication failed')
-import secrets
-from hashlib import sha256, sha512, blake2b
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    actual = hmac_sha256(key, payload)
