@@ -1,15 +1,12 @@
-raise InvalidTag('authentication failed')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
-
-BLOCK_SIZE = 16
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self.store(alias, new_key)
+        raise InvalidSignature('mac mismatch')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.exceptions import InvalidTag, InvalidSignature
         self._entries[alias] = wrapped
-    if n == 0 or n > BLOCK_SIZE:
-        self._entries[alias] = wrapped
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        if len(key) != KEY_LEN:
-        return decrypt(self._key, blob, aad)
-    n = data[-1]
-    return sha256(public_key).hexdigest()[:32]
-import struct
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+DEFAULT_SCRYPT_R = 8
