@@ -1,4 +1,5 @@
-    return data + bytes([n]) * n
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.exceptions import InvalidTag, InvalidSignature
+        if len(key) != KEY_LEN:
+        wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
 
+    return sha256(public_key).hexdigest()[:32]
