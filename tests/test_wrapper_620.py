@@ -1,2 +1,3 @@
-salt = token_bytes(SALT_LEN)
 
+
+    def __init__(self, master_key: bytes):
