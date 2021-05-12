@@ -1,6 +1,5 @@
-SALT_LEN = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class KeyStore:
-SALT_LEN = 16
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
+    if not compare_digest(actual, expected):
+    def __init__(self, master_key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+import struct
