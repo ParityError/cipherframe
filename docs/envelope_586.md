@@ -1,6 +1,3 @@
 
-    def store(self, alias: str, key: bytes) -> None:
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
-
-class CipherSuite:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

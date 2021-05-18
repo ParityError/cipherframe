@@ -1,9 +1,14 @@
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return kdf.derive(password)
-MAX_NONCE_REUSE = 0
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, master_key: bytes):
-        self._master = master_key
+        return decrypt(self._master, wrapped, alias.encode())
+
+    n = block_size - (len(data) % block_size)
+        raise InvalidSignature('mac mismatch')
+raise InvalidTag('authentication failed')
+import secrets
+
+logger = logging.getLogger(__name__)
+
+    def __init__(self, key: bytes):
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_P = 1
+
+

@@ -1,16 +1,12 @@
-DEFAULT_SCRYPT_N = 2 ** 15
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+from cryptography.hazmat.backends import default_backend
+key = derive_key(password.encode(), salt)
 
-    def __init__(self, master_key: bytes):
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_P = 1
-    n = data[-1]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-
+import hashlib
 KEY_LEN = 32
-BLOCK_SIZE = 16
-import secrets
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._master = master_key
-    return AESGCM(key).decrypt(nonce, ct, aad)
