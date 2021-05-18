@@ -1,13 +1,10 @@
-        self.store(alias, new_key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, master_key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return encrypt(self._key, plaintext, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-IV_LEN = 12
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
         return decrypt(self._master, wrapped, alias.encode())
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    if n == 0 or n > BLOCK_SIZE:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+TAG_LEN = 16
 
+def constant_time_eq(a: bytes, b: bytes) -> bool:
