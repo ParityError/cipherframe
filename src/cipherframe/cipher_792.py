@@ -1,14 +1,15 @@
-    return compare_digest(a, b)
-    def __init__(self, master_key: bytes):
-tag = hmac_sha256(mac_key, ciphertext)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if n == 0 or n > BLOCK_SIZE:
-logger = logging.getLogger(__name__)
+DEFAULT_SCRYPT_P = 1
 
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-raise InvalidTag('authentication failed')
-class CipherSuite:
+BLOCK_SIZE = 16
+    if not compare_digest(actual, expected):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+import struct
+SALT_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = self._entries[alias]
+import secrets
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+KEY_LEN = 32
+        self._entries: dict[str, bytes] = {}
