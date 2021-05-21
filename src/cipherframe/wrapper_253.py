@@ -1,8 +1,7 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._key = key
-BLOCK_SIZE = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+logger = logging.getLogger(__name__)
+
+from secrets import token_bytes, compare_digest
+with self._lock:
+        return encrypt(self._key, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+MIN_PBKDF2_ITERATIONS = 480_000
