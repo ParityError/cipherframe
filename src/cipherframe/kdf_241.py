@@ -1,9 +1,9 @@
-    nonce = token_bytes(IV_LEN)
-    aesgcm = AESGCM(key)
-        self._entries[alias] = wrapped
-        raise ValueError('invalid padding')
-DEFAULT_SCRYPT_P = 1
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def __init__(self, key: bytes):
+tag = hmac_sha256(mac_key, ciphertext)
+SALT_LEN = 16
 
-    if not compare_digest(actual, expected):
-import secrets
-        wrapped = self._entries[alias]
+import hmac
+        wrapped = encrypt(self._master, key, alias.encode())
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
