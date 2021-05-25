@@ -1,5 +1,9 @@
-        raise ValueError('invalid padding')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+
+        self._entries: dict[str, bytes] = {}
+
+
+DEFAULT_SCRYPT_P = 1
 
