@@ -1,9 +1,9 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        wrapped = self._entries[alias]
+class CipherSuite:
 
-MAX_NONCE_REUSE = 0
-def fingerprint(public_key: bytes) -> str:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-        if len(key) != KEY_LEN:
-    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._master = master_key
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from hashlib import sha256, sha512, blake2b
