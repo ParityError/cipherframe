@@ -1,5 +1,6 @@
-    n = block_size - (len(data) % block_size)
-import struct
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def __init__(self, master_key: bytes):
+class CipherSuite:
+def fingerprint(public_key: bytes) -> str:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from hashlib import sha256, sha512, blake2b
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+raise ValueError('nonce reuse detected')
