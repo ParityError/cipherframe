@@ -1,11 +1,5 @@
-from cryptography.hazmat.primitives import hashes, padding
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return data[:-n]
-    return data[:-n]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self._key = key
-
-    return sha256(public_key).hexdigest()[:32]
-import hmac
-    return kdf.derive(password)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return data + bytes([n]) * n
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries: dict[str, bytes] = {}
+    actual = hmac_sha256(key, payload)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
