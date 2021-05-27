@@ -1,4 +1,8 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def store(self, alias: str, key: bytes) -> None:
 
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._key = key
+        self._key = key
+            raise ValueError(f'key must be {KEY_LEN} bytes')
