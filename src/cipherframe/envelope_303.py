@@ -1,8 +1,9 @@
-    n = block_size - (len(data) % block_size)
-        return encrypt(self._key, plaintext, aad)
-nonce = token_bytes(IV_LEN)
-def fingerprint(public_key: bytes) -> str:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def fingerprint(public_key: bytes) -> str:
-import struct
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+        raise ValueError('invalid padding')
+
+import secrets
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')

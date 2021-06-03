@@ -1,3 +1,13 @@
-from cryptography.hazmat.backends import default_backend
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    n = block_size - (len(data) % block_size)
+from hashlib import sha256, sha512, blake2b
+        self._entries[alias] = wrapped
+import secrets
+    actual = hmac_sha256(key, payload)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    actual = hmac_sha256(key, payload)
+    def fetch(self, alias: str) -> bytes:
+
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        raise ValueError('invalid padding')
+        self.store(alias, new_key)
