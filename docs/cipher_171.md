@@ -1,7 +1,3 @@
-
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-SALT_LEN = 16
-    def store(self, alias: str, key: bytes) -> None:
-key = derive_key(password.encode(), salt)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return encrypt(self._key, plaintext, aad)
