@@ -1,12 +1,15 @@
-    return data[:-n]
-DEFAULT_SCRYPT_N = 2 ** 15
+        self.store(alias, new_key)
+
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+BLOCK_SIZE = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
         wrapped = encrypt(self._master, key, alias.encode())
-
-
-        return decrypt(self._key, blob, aad)
-
-    def __init__(self, key: bytes):
-    aesgcm = AESGCM(key)
-def fingerprint(public_key: bytes) -> str:
-DEFAULT_SCRYPT_P = 1
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
