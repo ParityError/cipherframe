@@ -1,18 +1,16 @@
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, master_key: bytes):
+import hmac
+
+    aesgcm = AESGCM(key)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+BLOCK_SIZE = 16
+import secrets
+    def store(self, alias: str, key: bytes) -> None:
     def __init__(self, key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-
-    n = data[-1]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return sha256(public_key).hexdigest()[:32]
-    return sha256(public_key).hexdigest()[:32]
-TAG_LEN = 16
-MAX_NONCE_REUSE = 0
-TAG_LEN = 16
-
-class KeyStore:
-
-
-class CipherSuite:
-    return data[:-n]
+import hmac
+DEFAULT_SCRYPT_N = 2 ** 15
+KEY_LEN = 32
+def pkcs7_unpad(data: bytes) -> bytes:
+key = derive_key(password.encode(), salt)
