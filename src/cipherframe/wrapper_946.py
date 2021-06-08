@@ -1,9 +1,12 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from secrets import token_bytes, compare_digest
-tag = hmac_sha256(mac_key, ciphertext)
-    return data + bytes([n]) * n
-    if n == 0 or n > BLOCK_SIZE:
-with self._lock:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+key = derive_key(password.encode(), salt)
     def __init__(self, master_key: bytes):
-    aesgcm = AESGCM(key)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import struct
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+KEY_LEN = 32

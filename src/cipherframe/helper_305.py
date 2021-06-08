@@ -1,16 +1,7 @@
-logger = logging.getLogger(__name__)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-raise ValueError('nonce reuse detected')
-        self._key = key
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-
-def fingerprint(public_key: bytes) -> str:
-
-
-
+    def store(self, alias: str, key: bytes) -> None:
     return data[:-n]
-salt = token_bytes(SALT_LEN)
-        self.store(alias, new_key)
+from cryptography.hazmat.backends import default_backend
 
+SALT_LEN = 16
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
