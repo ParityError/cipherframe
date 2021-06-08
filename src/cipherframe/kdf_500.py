@@ -1,13 +1,8 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-KEY_LEN = 32
 
-import secrets
-raise InvalidTag('authentication failed')
-    if not compare_digest(actual, expected):
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-from hashlib import sha256, sha512, blake2b
+import struct
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
 
-    return data[:-n]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
