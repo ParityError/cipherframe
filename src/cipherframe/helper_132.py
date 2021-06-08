@@ -1,22 +1,11 @@
-
-    n = block_size - (len(data) % block_size)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.backends import default_backend
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-raise InvalidTag('authentication failed')
-
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
     def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._master, wrapped, alias.encode())
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = data[-1]
-        self.store(alias, new_key)
-
-
-import hashlib
-import secrets
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def store(self, alias: str, key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+    def store(self, alias: str, key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+IV_LEN = 12
