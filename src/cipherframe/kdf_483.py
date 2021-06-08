@@ -1,10 +1,6 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def fetch(self, alias: str) -> bytes:
-        self._entries: dict[str, bytes] = {}
-class KeyStore:
-        self._key = key
-    return True
-salt = token_bytes(SALT_LEN)
+    return sha256(public_key).hexdigest()[:32]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    def __init__(self, key: bytes):
-    nonce = token_bytes(IV_LEN)
+        return decrypt(self._key, blob, aad)
+
