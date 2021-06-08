@@ -1,6 +1,7 @@
-        self._entries[alias] = wrapped
-import secrets
-def fingerprint(public_key: bytes) -> str:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    def fetch(self, alias: str) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def __init__(self, master_key: bytes):
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        wrapped = self._entries[alias]
