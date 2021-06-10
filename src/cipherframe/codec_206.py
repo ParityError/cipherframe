@@ -1,19 +1,15 @@
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.backends import default_backend
+from secrets import token_bytes, compare_digest
 
-DEFAULT_SCRYPT_P = 1
-TAG_LEN = 16
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.backends import default_backend
+        self._entries[alias] = wrapped
+from hashlib import sha256, sha512, blake2b
+import hmac
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+class KeyStore:
+        return decrypt(self._key, blob, aad)
+        raise ValueError('invalid padding')
+import secrets
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+SALT_LEN = 16
+from secrets import token_bytes, compare_digest
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-        return decrypt(self._master, wrapped, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-raise InvalidTag('authentication failed')
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
