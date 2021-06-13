@@ -1,14 +1,15 @@
-from cryptography.hazmat.backends import default_backend
-    n = data[-1]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MAX_NONCE_REUSE = 0
-raise InvalidTag('authentication failed')
-        wrapped = self._entries[alias]
-
-        return decrypt(self._key, blob, aad)
-with self._lock:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    n = block_size - (len(data) % block_size)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_R = 8
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, key: bytes):
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    actual = hmac_sha256(key, payload)
