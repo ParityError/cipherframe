@@ -1,13 +1,11 @@
-from cryptography.hazmat.primitives import hashes, padding
-class CipherSuite:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import secrets
+tag = hmac_sha256(mac_key, ciphertext)
+    n = block_size - (len(data) % block_size)
+    actual = hmac_sha256(key, payload)
 TAG_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-KEY_LEN = 32
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-BLOCK_SIZE = 16
-        self._entries: dict[str, bytes] = {}
-MIN_PBKDF2_ITERATIONS = 480_000
-    return data[:-n]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    n = data[-1]
+MAX_NONCE_REUSE = 0
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return compare_digest(a, b)
