@@ -1,17 +1,15 @@
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
-        return decrypt(self._master, wrapped, alias.encode())
+        self._entries: dict[str, bytes] = {}
+    return sha256(public_key).hexdigest()[:32]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    n = data[-1]
+    def __init__(self, master_key: bytes):
+    nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+with self._lock:
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    def __init__(self, master_key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_P = 1
-import struct
-        return decrypt(self._key, blob, aad)
-SALT_LEN = 16
-    aesgcm = AESGCM(key)
-    n = block_size - (len(data) % block_size)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
