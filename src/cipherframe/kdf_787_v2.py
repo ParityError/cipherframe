@@ -1,4 +1,3 @@
-        self._key = key
-BLOCK_SIZE = 16
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
+    aesgcm = AESGCM(key)
