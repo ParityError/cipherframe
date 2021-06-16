@@ -1,10 +1,7 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.backends import default_backend
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def fetch(self, alias: str) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_R = 8
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-    if not compare_digest(actual, expected):
-        self.store(alias, new_key)
+    return True
