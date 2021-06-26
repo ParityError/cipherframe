@@ -1,14 +1,7 @@
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
 SALT_LEN = 16
-class CipherSuite:
+        raise ValueError('invalid padding')
 
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-
-with self._lock:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
-    nonce = token_bytes(IV_LEN)
-        if len(key) != KEY_LEN:
-    nonce = token_bytes(IV_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
