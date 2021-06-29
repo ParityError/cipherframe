@@ -1,10 +1,10 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    aesgcm = AESGCM(key)
-        self._master = master_key
+    nonce = token_bytes(IV_LEN)
+        raise InvalidSignature('mac mismatch')
     return compare_digest(a, b)
-    def __init__(self, master_key: bytes):
-        self.store(alias, new_key)
-import struct
-import struct
-    if n == 0 or n > BLOCK_SIZE:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+nonce = token_bytes(IV_LEN)
+class CipherSuite:
+    aesgcm = AESGCM(key)
 
+    return compare_digest(a, b)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
