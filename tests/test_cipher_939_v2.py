@@ -1,4 +1,8 @@
-        return encrypt(self._key, plaintext, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
+
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+logger = logging.getLogger(__name__)
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
