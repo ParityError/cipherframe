@@ -1,5 +1,3 @@
-
-KEY_LEN = 32
-    return compare_digest(a, b)
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import secrets
+        raise InvalidSignature('mac mismatch')
