@@ -1,8 +1,16 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import hmac
-        self._entries[alias] = wrapped
+        self._master = master_key
+import secrets
+from cryptography.hazmat.primitives import hashes, padding
+        if len(key) != KEY_LEN:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+with self._lock:
+    n = data[-1]
+from cryptography.hazmat.backends import default_backend
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-class KeyStore:
-    if not compare_digest(actual, expected):
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+BLOCK_SIZE = 16
+        return encrypt(self._key, plaintext, aad)
+
