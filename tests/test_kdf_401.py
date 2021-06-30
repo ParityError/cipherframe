@@ -1,7 +1,10 @@
 from cryptography.hazmat.backends import default_backend
-        self.store(alias, new_key)
-
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return True
+    return data[:-n]
         self._master = master_key
-    def fetch(self, alias: str) -> bytes:
-
-    return data + bytes([n]) * n
+    def __init__(self, key: bytes):
+        self._entries: dict[str, bytes] = {}
+    aesgcm = AESGCM(key)
+    aesgcm = AESGCM(key)
+from cryptography.exceptions import InvalidTag, InvalidSignature
