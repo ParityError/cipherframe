@@ -1,16 +1,10 @@
+        return decrypt(self._master, wrapped, alias.encode())
+    nonce = token_bytes(IV_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
         self._master = master_key
-import secrets
+def fingerprint(public_key: bytes) -> str:
+    nonce = token_bytes(IV_LEN)
 from cryptography.hazmat.primitives import hashes, padding
-        if len(key) != KEY_LEN:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-with self._lock:
-    n = data[-1]
-from cryptography.hazmat.backends import default_backend
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-BLOCK_SIZE = 16
+    return compare_digest(a, b)
         return encrypt(self._key, plaintext, aad)
 
