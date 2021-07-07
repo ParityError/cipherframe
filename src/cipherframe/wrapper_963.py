@@ -1,13 +1,15 @@
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def __init__(self, key: bytes):
-
-    return kdf.derive(password)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    if n == 0 or n > BLOCK_SIZE:
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        raise InvalidSignature('mac mismatch')
 
-
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
 import struct
-        raise ValueError('invalid padding')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
+class CipherSuite:
+        self._master = master_key
+from cryptography.hazmat.primitives import hashes, padding
+
+raise ValueError('nonce reuse detected')

@@ -1,6 +1,6 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-salt = token_bytes(SALT_LEN)
+    n = block_size - (len(data) % block_size)
+with self._lock:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
     actual = hmac_sha256(key, payload)
-    actual = hmac_sha256(key, payload)
-raise InvalidTag('authentication failed')
+
