@@ -1,16 +1,16 @@
-    return data[:-n]
-        self._entries[alias] = wrapped
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._master = master_key
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise InvalidSignature('mac mismatch')
-    if not compare_digest(actual, expected):
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-from hashlib import sha256, sha512, blake2b
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.backends import default_backend
+        wrapped = encrypt(self._master, key, alias.encode())
+import secrets
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+raise InvalidTag('authentication failed')
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def fingerprint(public_key: bytes) -> str:
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return sha256(public_key).hexdigest()[:32]
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.backends import default_backend

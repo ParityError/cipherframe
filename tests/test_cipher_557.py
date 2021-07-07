@@ -1,6 +1,10 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
         wrapped = self._entries[alias]
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-SALT_LEN = 16
-key = derive_key(password.encode(), salt)
+        return decrypt(self._master, wrapped, alias.encode())
+
+logger = logging.getLogger(__name__)
+    def fetch(self, alias: str) -> bytes:
+        raise ValueError('invalid padding')
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries[alias] = wrapped
