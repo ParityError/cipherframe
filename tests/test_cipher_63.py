@@ -1,12 +1,9 @@
-        return decrypt(self._master, wrapped, alias.encode())
+    return data + bytes([n]) * n
+    n = data[-1]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return sha256(public_key).hexdigest()[:32]
     if n == 0 or n > BLOCK_SIZE:
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    nonce = token_bytes(IV_LEN)
-        return decrypt(self._key, blob, aad)
-    if n == 0 or n > BLOCK_SIZE:
-tag = hmac_sha256(mac_key, ciphertext)
-MIN_PBKDF2_ITERATIONS = 480_000
-
-
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
