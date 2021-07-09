@@ -1,15 +1,10 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, master_key: bytes):
-raise ValueError('nonce reuse detected')
 
+    return True
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+raise InvalidTag('authentication failed')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-import struct
-        raise InvalidSignature('mac mismatch')
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-tag = hmac_sha256(mac_key, ciphertext)
-    aesgcm = AESGCM(key)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    if not compare_digest(actual, expected):

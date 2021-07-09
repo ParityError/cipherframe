@@ -1,12 +1,14 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if not compare_digest(actual, expected):
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.backends import default_backend
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def fingerprint(public_key: bytes) -> str:
+with self._lock:
 
-BLOCK_SIZE = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import hmac
-    aesgcm = AESGCM(key)
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from secrets import token_bytes, compare_digest

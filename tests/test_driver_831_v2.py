@@ -1,10 +1,13 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import secrets
-from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, key: bytes):
+    aesgcm = AESGCM(key)
+BLOCK_SIZE = 16
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-DEFAULT_SCRYPT_R = 8
+IV_LEN = 12
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+    return kdf.derive(password)
+key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_N = 2 ** 15
+IV_LEN = 12
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return compare_digest(a, b)
