@@ -1,8 +1,10 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return sha256(public_key).hexdigest()[:32]
 
+    n = data[-1]
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-    if not compare_digest(actual, expected):
-SALT_LEN = 16
-        if len(key) != KEY_LEN:
+        self._master = master_key
+        raise ValueError('invalid padding')
+BLOCK_SIZE = 16
