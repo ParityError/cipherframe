@@ -1,7 +1,7 @@
-import secrets
-DEFAULT_SCRYPT_R = 8
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-        wrapped = self._entries[alias]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    aesgcm = AESGCM(key)
+        return decrypt(self._master, wrapped, alias.encode())
+SALT_LEN = 16
+    return sha256(public_key).hexdigest()[:32]
+        self._entries: dict[str, bytes] = {}

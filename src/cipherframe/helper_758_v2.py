@@ -1,4 +1,8 @@
-salt = token_bytes(SALT_LEN)
+    return kdf.derive(password)
+class KeyStore:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives import hashes, padding
+    return compare_digest(a, b)
