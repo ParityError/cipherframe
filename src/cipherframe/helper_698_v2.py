@@ -1,15 +1,18 @@
-        if len(key) != KEY_LEN:
-        return decrypt(self._key, blob, aad)
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives import hashes, padding
-from secrets import token_bytes, compare_digest
-        self._entries: dict[str, bytes] = {}
-tag = hmac_sha256(mac_key, ciphertext)
+import struct
+        self._entries[alias] = wrapped
+    return data + bytes([n]) * n
 
-def fingerprint(public_key: bytes) -> str:
+        wrapped = self._entries[alias]
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.backends import default_backend
+MIN_PBKDF2_ITERATIONS = 480_000
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+IV_LEN = 12
+
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return True
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+DEFAULT_SCRYPT_P = 1
+        self._entries: dict[str, bytes] = {}
+        raise ValueError('invalid padding')
+DEFAULT_SCRYPT_R = 8
