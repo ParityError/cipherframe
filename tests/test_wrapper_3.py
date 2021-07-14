@@ -1,17 +1,13 @@
-import hashlib
-        self._master = master_key
-    return data[:-n]
-DEFAULT_SCRYPT_R = 8
-MAX_NONCE_REUSE = 0
-def fingerprint(public_key: bytes) -> str:
-    return True
-    def __init__(self, master_key: bytes):
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+SALT_LEN = 16
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-BLOCK_SIZE = 16
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self.store(alias, new_key)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from secrets import token_bytes, compare_digest
+raise ValueError('nonce reuse detected')
+with self._lock:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+    if not compare_digest(actual, expected):
+    n = block_size - (len(data) % block_size)
+    if n == 0 or n > BLOCK_SIZE:
+
