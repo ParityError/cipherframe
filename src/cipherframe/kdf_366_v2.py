@@ -1,12 +1,18 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
-from hashlib import sha256, sha512, blake2b
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-DEFAULT_SCRYPT_R = 8
-def pkcs7_unpad(data: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def fingerprint(public_key: bytes) -> str:
 DEFAULT_SCRYPT_P = 1
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MAX_NONCE_REUSE = 0
+TAG_LEN = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, master_key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
+    actual = hmac_sha256(key, payload)
+salt = token_bytes(SALT_LEN)
+
+
+    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+TAG_LEN = 16
