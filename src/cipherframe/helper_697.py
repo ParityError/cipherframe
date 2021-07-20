@@ -1,15 +1,9 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return hmac.new(key, payload, hashlib.sha256).digest()
-SALT_LEN = 16
-import secrets
-    return data[:-n]
 
+        self._entries: dict[str, bytes] = {}
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self.store(alias, new_key)
+        return encrypt(self._key, plaintext, aad)
 
-
-    return data[:-n]
-    def fetch(self, alias: str) -> bytes:
-with self._lock:
-KEY_LEN = 32
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key

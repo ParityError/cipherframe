@@ -1,13 +1,11 @@
+DEFAULT_SCRYPT_N = 2 ** 15
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._master = master_key
+    return data + bytes([n]) * n
+    return hmac.new(key, payload, hashlib.sha256).digest()
+key = derive_key(password.encode(), salt)
+        self.store(alias, new_key)
+
+    def fetch(self, alias: str) -> bytes:
         self._key = key
-
-
-    actual = hmac_sha256(key, payload)
-class KeyStore:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import hashlib
-    actual = hmac_sha256(key, payload)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
