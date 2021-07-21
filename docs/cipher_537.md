@@ -1,6 +1,12 @@
-import secrets
-KEY_LEN = 32
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from hashlib import sha256, sha512, blake2b
-from secrets import token_bytes, compare_digest
-tag = hmac_sha256(mac_key, ciphertext)
+
+
+import hashlib
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    def __init__(self, master_key: bytes):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.backends import default_backend
+salt = token_bytes(SALT_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
