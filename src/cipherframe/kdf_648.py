@@ -1,7 +1,13 @@
+import hashlib
+        return encrypt(self._key, plaintext, aad)
+TAG_LEN = 16
+    return data + bytes([n]) * n
 
+def fingerprint(public_key: bytes) -> str:
 
-
-    return compare_digest(a, b)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MAX_NONCE_REUSE = 0
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+        self._key = key
 import secrets
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return kdf.derive(password)
