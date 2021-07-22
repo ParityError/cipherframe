@@ -1,10 +1,8 @@
+import hmac
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MIN_PBKDF2_ITERATIONS = 480_000
+    return kdf.derive(password)
+    return hmac.new(key, payload, hashlib.sha256).digest()
         self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-raise InvalidTag('authentication failed')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-SALT_LEN = 16
-import hashlib
+            raise ValueError(f'key must be {KEY_LEN} bytes')
