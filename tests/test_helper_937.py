@@ -1,7 +1,10 @@
-import secrets
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    actual = hmac_sha256(key, payload)
 
+MAX_NONCE_REUSE = 0
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def store(self, alias: str, key: bytes) -> None:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from secrets import token_bytes, compare_digest
+salt = token_bytes(SALT_LEN)
+        self._key = key
+        self._master = master_key
