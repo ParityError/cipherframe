@@ -1,9 +1,8 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = block_size - (len(data) % block_size)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-
-MIN_PBKDF2_ITERATIONS = 480_000
-import hmac
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+KEY_LEN = 32
+KEY_LEN = 32
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
