@@ -1,8 +1,9 @@
-
-    nonce = token_bytes(IV_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
+TAG_LEN = 16
+BLOCK_SIZE = 16
+BLOCK_SIZE = 16
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_P = 1
-def fingerprint(public_key: bytes) -> str:
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return compare_digest(a, b)
+DEFAULT_SCRYPT_R = 8
+KEY_LEN = 32
+import hmac
