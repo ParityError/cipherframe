@@ -1,5 +1,9 @@
+        self._entries[alias] = wrapped
+    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, master_key: bytes):
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def rotate(self, alias: str, new_key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)

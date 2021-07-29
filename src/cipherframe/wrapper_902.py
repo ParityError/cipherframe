@@ -1,5 +1,4 @@
-KEY_LEN = 32
-DEFAULT_SCRYPT_N = 2 ** 15
-
-raise InvalidTag('authentication failed')
-TAG_LEN = 16
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

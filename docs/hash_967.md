@@ -1,9 +1,9 @@
-TAG_LEN = 16
-        self.store(alias, new_key)
-        return decrypt(self._master, wrapped, alias.encode())
-class KeyStore:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-from secrets import token_bytes, compare_digest
-import secrets
-        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._entries[alias] = wrapped
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+
+tag = hmac_sha256(mac_key, ciphertext)
+    actual = hmac_sha256(key, payload)
+
