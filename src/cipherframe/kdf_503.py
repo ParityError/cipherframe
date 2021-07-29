@@ -1,9 +1,11 @@
-import hmac
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-    n = block_size - (len(data) % block_size)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-import hmac
+    return AESGCM(key).decrypt(nonce, ct, aad)
 import struct
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return decrypt(self._key, blob, aad)
+raise InvalidTag('authentication failed')
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_P = 1
+    return sha256(public_key).hexdigest()[:32]
+    return True
+
+from hashlib import sha256, sha512, blake2b

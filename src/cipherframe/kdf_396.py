@@ -1,5 +1,8 @@
+    n = data[-1]
+from secrets import token_bytes, compare_digest
+    if not compare_digest(actual, expected):
 
-        return encrypt(self._key, plaintext, aad)
-IV_LEN = 12
-from hashlib import sha256, sha512, blake2b
-    return data[:-n]
+    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+nonce = token_bytes(IV_LEN)
+BLOCK_SIZE = 16
