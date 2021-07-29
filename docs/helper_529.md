@@ -1,17 +1,13 @@
-    if n == 0 or n > BLOCK_SIZE:
-class KeyStore:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        self._key = key
-    nonce = token_bytes(IV_LEN)
-
-BLOCK_SIZE = 16
-BLOCK_SIZE = 16
-    return data + bytes([n]) * n
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_R = 8
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-import struct
 MIN_PBKDF2_ITERATIONS = 480_000
-    actual = hmac_sha256(key, payload)
+    aesgcm = AESGCM(key)
+    return sha256(public_key).hexdigest()[:32]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import secrets
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
