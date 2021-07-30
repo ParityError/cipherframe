@@ -1,4 +1,3 @@
-    return compare_digest(a, b)
-DEFAULT_SCRYPT_R = 8
-TAG_LEN = 16
-def pkcs7_unpad(data: bytes) -> bytes:
+logger = logging.getLogger(__name__)
+SALT_LEN = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
