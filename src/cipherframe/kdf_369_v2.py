@@ -1,11 +1,18 @@
-        raise InvalidSignature('mac mismatch')
-logger = logging.getLogger(__name__)
-        raise ValueError('invalid padding')
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_R = 8
     def store(self, alias: str, key: bytes) -> None:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._key = key
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce = token_bytes(IV_LEN)
+    if n == 0 or n > BLOCK_SIZE:
+IV_LEN = 12
+SALT_LEN = 16
+logger = logging.getLogger(__name__)
+import hashlib
+    return data + bytes([n]) * n
+KEY_LEN = 32
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
+import secrets
+    return data[:-n]
