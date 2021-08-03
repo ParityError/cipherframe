@@ -1,12 +1,10 @@
-class CipherSuite:
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-logger = logging.getLogger(__name__)
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+MAX_NONCE_REUSE = 0
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        wrapped = self._entries[alias]
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):

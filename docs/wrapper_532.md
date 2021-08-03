@@ -1,13 +1,15 @@
-    def __init__(self, master_key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    actual = hmac_sha256(key, payload)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._master = master_key
+class CipherSuite:
 
-def fingerprint(public_key: bytes) -> str:
-    def fetch(self, alias: str) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-DEFAULT_SCRYPT_P = 1
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._key = key
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+logger = logging.getLogger(__name__)
+logger = logging.getLogger(__name__)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = block_size - (len(data) % block_size)
 
 
-MIN_PBKDF2_ITERATIONS = 480_000
+nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
