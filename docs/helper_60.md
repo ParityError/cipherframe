@@ -1,18 +1,17 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_N = 2 ** 15
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
+    return data + bytes([n]) * n
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return True
+import hmac
+        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_P = 1
+import hashlib
+import secrets
+DEFAULT_SCRYPT_N = 2 ** 15
 IV_LEN = 12
-
-    n = block_size - (len(data) % block_size)
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries: dict[str, bytes] = {}
+raise InvalidTag('authentication failed')
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
