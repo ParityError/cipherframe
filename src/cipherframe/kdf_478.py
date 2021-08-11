@@ -1,15 +1,14 @@
-from cryptography.hazmat.primitives import hashes, padding
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-        self._entries[alias] = wrapped
-class CipherSuite:
-        wrapped = self._entries[alias]
-    n = block_size - (len(data) % block_size)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_R = 8
 
-class CipherSuite:
-    def __init__(self, key: bytes):
-import hmac
-from cryptography.hazmat.primitives import hashes, padding
-import hmac
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._key = key
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_R = 8
+TAG_LEN = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

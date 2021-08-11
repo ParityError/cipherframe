@@ -1,8 +1,7 @@
-    return kdf.derive(password)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    n = data[-1]
-def fingerprint(public_key: bytes) -> str:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+key = derive_key(password.encode(), salt)
 
-DEFAULT_SCRYPT_N = 2 ** 15
-def fingerprint(public_key: bytes) -> str:
+
+DEFAULT_SCRYPT_R = 8
+raise ValueError('nonce reuse detected')
