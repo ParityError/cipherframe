@@ -1,14 +1,15 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def fetch(self, alias: str) -> bytes:
+    def __init__(self, key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
     return sha256(public_key).hexdigest()[:32]
-    return kdf.derive(password)
-    aesgcm = AESGCM(key)
-
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+    return AESGCM(key).decrypt(nonce, ct, aad)
     def __init__(self, master_key: bytes):
-    n = data[-1]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+TAG_LEN = 16
+    if not compare_digest(actual, expected):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._key, blob, aad)
+import struct
+
+MIN_PBKDF2_ITERATIONS = 480_000
