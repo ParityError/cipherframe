@@ -1,10 +1,8 @@
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self.store(alias, new_key)
+SALT_LEN = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-from hashlib import sha256, sha512, blake2b
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-tag = hmac_sha256(mac_key, ciphertext)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise ValueError('nonce reuse detected')
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    actual = hmac_sha256(key, payload)
+import hmac
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
