@@ -1,16 +1,16 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 TAG_LEN = 16
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return True
-    return sha256(public_key).hexdigest()[:32]
-        return decrypt(self._master, wrapped, alias.encode())
-
-
-DEFAULT_SCRYPT_N = 2 ** 15
-SALT_LEN = 16
-from hashlib import sha256, sha512, blake2b
-    def __init__(self, key: bytes):
-MAX_NONCE_REUSE = 0
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+        self._key = key
+raise ValueError('nonce reuse detected')
         self.store(alias, new_key)
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+BLOCK_SIZE = 16
+SALT_LEN = 16
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return kdf.derive(password)
