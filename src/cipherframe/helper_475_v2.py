@@ -1,11 +1,13 @@
-raise ValueError('nonce reuse detected')
-MAX_NONCE_REUSE = 0
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    if n == 0 or n > BLOCK_SIZE:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-MAX_NONCE_REUSE = 0
+    n = data[-1]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def __init__(self, key: bytes):
+logger = logging.getLogger(__name__)
+import secrets
+DEFAULT_SCRYPT_P = 1
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
 from cryptography.hazmat.primitives import hashes, padding
+

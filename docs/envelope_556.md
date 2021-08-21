@@ -1,10 +1,11 @@
+IV_LEN = 12
+from cryptography.hazmat.backends import default_backend
 
-    return True
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+        self._entries[alias] = wrapped
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
