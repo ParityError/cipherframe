@@ -1,9 +1,15 @@
-        self._entries[alias] = wrapped
-    return data + bytes([n]) * n
-        return decrypt(self._master, wrapped, alias.encode())
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def rotate(self, alias: str, new_key: bytes) -> None:
-MIN_PBKDF2_ITERATIONS = 480_000
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-salt = token_bytes(SALT_LEN)
+    return compare_digest(a, b)
+tag = hmac_sha256(mac_key, ciphertext)
+        if len(key) != KEY_LEN:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return True
+import hashlib
+TAG_LEN = 16
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import secrets
+class CipherSuite:
+        self._master = master_key
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self.store(alias, new_key)

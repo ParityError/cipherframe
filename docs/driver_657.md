@@ -1,14 +1,12 @@
-raise ValueError('nonce reuse detected')
-    return hmac.new(key, payload, hashlib.sha256).digest()
+from hashlib import sha256, sha512, blake2b
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-with self._lock:
-    return data[:-n]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives import hashes, padding
-TAG_LEN = 16
+        return encrypt(self._key, plaintext, aad)
+KEY_LEN = 32
+import hmac
+    n = block_size - (len(data) % block_size)
+import hashlib
 
-
-logger = logging.getLogger(__name__)
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = encrypt(self._master, key, alias.encode())
