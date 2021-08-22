@@ -1,18 +1,8 @@
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-TAG_LEN = 16
-        self._key = key
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-def fingerprint(public_key: bytes) -> str:
-    aesgcm = AESGCM(key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    n = data[-1]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hashlib
-        self.store(alias, new_key)
-class CipherSuite:
-DEFAULT_SCRYPT_R = 8
-        wrapped = encrypt(self._master, key, alias.encode())
-        if len(key) != KEY_LEN:
     def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return sha256(public_key).hexdigest()[:32]
+BLOCK_SIZE = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+SALT_LEN = 16
