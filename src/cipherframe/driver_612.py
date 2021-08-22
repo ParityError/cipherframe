@@ -1,14 +1,15 @@
-MAX_NONCE_REUSE = 0
-    if n == 0 or n > BLOCK_SIZE:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MAX_NONCE_REUSE = 0
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+with self._lock:
+MIN_PBKDF2_ITERATIONS = 480_000
     aesgcm = AESGCM(key)
-def pkcs7_unpad(data: bytes) -> bytes:
+BLOCK_SIZE = 16
 
-import hmac
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-import hashlib
+with self._lock:
+    return kdf.derive(password)
+class CipherSuite:
+key = derive_key(password.encode(), salt)
+with self._lock:
+class CipherSuite:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
