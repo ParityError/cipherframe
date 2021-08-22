@@ -1,9 +1,15 @@
-    return data + bytes([n]) * n
-    n = data[-1]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-KEY_LEN = 32
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return sha256(public_key).hexdigest()[:32]
-    if n == 0 or n > BLOCK_SIZE:
+        wrapped = self._entries[alias]
+def pkcs7_unpad(data: bytes) -> bytes:
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_R = 8
+
+        self._entries[alias] = wrapped
+    if not compare_digest(actual, expected):
+import struct
+    return kdf.derive(password)
+SALT_LEN = 16
+import hashlib
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    aesgcm = AESGCM(key)
+    def __init__(self, key: bytes):
