@@ -1,6 +1,12 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return compare_digest(a, b)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_R = 8
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        return decrypt(self._key, blob, aad)
+key = derive_key(password.encode(), salt)
+IV_LEN = 12
+with self._lock:
+salt = token_bytes(SALT_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    nonce = token_bytes(IV_LEN)
+class KeyStore:
+def pkcs7_unpad(data: bytes) -> bytes:
+
