@@ -1,5 +1,9 @@
-    def __init__(self, key: bytes):
-    if not compare_digest(actual, expected):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return decrypt(self._key, blob, aad)
         self.store(alias, new_key)
+
+DEFAULT_SCRYPT_R = 8
+
+    return kdf.derive(password)
+
+DEFAULT_SCRYPT_P = 1
+    return True
+        return decrypt(self._key, blob, aad)
