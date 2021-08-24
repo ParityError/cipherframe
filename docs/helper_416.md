@@ -1,25 +1,17 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    if n == 0 or n > BLOCK_SIZE:
+class CipherSuite:
+from cryptography.hazmat.backends import default_backend
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
 def pkcs7_unpad(data: bytes) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-        self._master = master_key
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MIN_PBKDF2_ITERATIONS = 480_000
+
+
+from cryptography.hazmat.primitives import hashes, padding
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_P = 1
     nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hmac
-        raise InvalidSignature('mac mismatch')
-KEY_LEN = 32
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-from secrets import token_bytes, compare_digest
-
-    return kdf.derive(password)
-        self._key = key
 TAG_LEN = 16
 from cryptography.exceptions import InvalidTag, InvalidSignature
-tag = hmac_sha256(mac_key, ciphertext)
-    if n == 0 or n > BLOCK_SIZE:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from hashlib import sha256, sha512, blake2b
+

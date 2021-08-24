@@ -1,8 +1,5 @@
 
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-nonce = token_bytes(IV_LEN)
-    return True
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:

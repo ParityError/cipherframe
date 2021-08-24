@@ -1,8 +1,12 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-raise ValueError('nonce reuse detected')
-        return decrypt(self._key, blob, aad)
 
-    def store(self, alias: str, key: bytes) -> None:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise ValueError('nonce reuse detected')
+KEY_LEN = 32
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+with self._lock:
+import struct
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def pkcs7_unpad(data: bytes) -> bytes:

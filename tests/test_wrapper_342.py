@@ -1,14 +1,16 @@
-        self._key = key
-import hashlib
-class KeyStore:
+key = derive_key(password.encode(), salt)
+    def fetch(self, alias: str) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+salt = token_bytes(SALT_LEN)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def fingerprint(public_key: bytes) -> str:
+        wrapped = encrypt(self._master, key, alias.encode())
+    if not compare_digest(actual, expected):
 
-MAX_NONCE_REUSE = 0
-import hashlib
-    return True
-TAG_LEN = 16
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-        self._key = key
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return data + bytes([n]) * n
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    aesgcm = AESGCM(key)
+import secrets
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC

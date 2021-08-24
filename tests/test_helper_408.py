@@ -1,18 +1,13 @@
-    if not compare_digest(actual, expected):
-    def __init__(self, key: bytes):
+        wrapped = encrypt(self._master, key, alias.encode())
+IV_LEN = 12
 
-
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
         return decrypt(self._key, blob, aad)
+KEY_LEN = 32
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return data + bytes([n]) * n
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    if not compare_digest(actual, expected):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    if n == 0 or n > BLOCK_SIZE:
-import hmac
-    return True
-    n = data[-1]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+class KeyStore:
+DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+raise ValueError('nonce reuse detected')

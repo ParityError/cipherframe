@@ -1,13 +1,13 @@
-from hashlib import sha256, sha512, blake2b
-        self._entries[alias] = wrapped
-import secrets
-    actual = hmac_sha256(key, payload)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    actual = hmac_sha256(key, payload)
-    def fetch(self, alias: str) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._master, wrapped, alias.encode())
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+TAG_LEN = 16
+def fingerprint(public_key: bytes) -> str:
 
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        raise ValueError('invalid padding')
-        self.store(alias, new_key)
+        self._entries: dict[str, bytes] = {}
+
+TAG_LEN = 16
+IV_LEN = 12
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+KEY_LEN = 32
+DEFAULT_SCRYPT_P = 1
