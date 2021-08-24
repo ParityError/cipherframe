@@ -1,6 +1,16 @@
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def fingerprint(public_key: bytes) -> str:
+        self._entries: dict[str, bytes] = {}
 SALT_LEN = 16
-        raise InvalidSignature('mac mismatch')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self.store(alias, new_key)
-from cryptography.hazmat.backends import default_backend
+
+        if len(key) != KEY_LEN:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    actual = hmac_sha256(key, payload)
+
+
+key = derive_key(password.encode(), salt)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+BLOCK_SIZE = 16
