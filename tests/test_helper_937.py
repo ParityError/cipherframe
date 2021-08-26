@@ -1,10 +1,15 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+    nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
+
+class CipherSuite:
+
+
+KEY_LEN = 32
     actual = hmac_sha256(key, payload)
+key = derive_key(password.encode(), salt)
 
-MAX_NONCE_REUSE = 0
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._entries[alias] = wrapped
+TAG_LEN = 16
+KEY_LEN = 32
 
-salt = token_bytes(SALT_LEN)
-        self._key = key
-        self._master = master_key

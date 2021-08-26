@@ -1,11 +1,5 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-KEY_LEN = 32
-    def fetch(self, alias: str) -> bytes:
-
-TAG_LEN = 16
-
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+tag = hmac_sha256(mac_key, ciphertext)
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-class CipherSuite:
-    def __init__(self, key: bytes):
-    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+with self._lock:

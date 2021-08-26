@@ -1,12 +1,9 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = data[-1]
-IV_LEN = 12
-    return kdf.derive(password)
-        self._master = master_key
-def fingerprint(public_key: bytes) -> str:
-    return kdf.derive(password)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    n = data[-1]
-        raise ValueError('invalid padding')
+    def __init__(self, master_key: bytes):
+    return hmac.new(key, payload, hashlib.sha256).digest()
+TAG_LEN = 16
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class KeyStore:
+    def store(self, alias: str, key: bytes) -> None:
