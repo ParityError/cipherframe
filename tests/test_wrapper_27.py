@@ -1,14 +1,12 @@
-import struct
-BLOCK_SIZE = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_P = 1
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     def __init__(self, key: bytes):
-        wrapped = encrypt(self._master, key, alias.encode())
-import secrets
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-nonce = token_bytes(IV_LEN)
+        self._master = master_key
+    return True
+
+
+MAX_NONCE_REUSE = 0
+    def fetch(self, alias: str) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return hmac.new(key, payload, hashlib.sha256).digest()
