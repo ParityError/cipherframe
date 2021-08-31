@@ -1,7 +1,15 @@
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-        wrapped = self._entries[alias]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return kdf.derive(password)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+nonce = token_bytes(IV_LEN)
+import hashlib
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self.store(alias, new_key)
+
+class KeyStore:
+tag = hmac_sha256(mac_key, ciphertext)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+    return hmac.new(key, payload, hashlib.sha256).digest()

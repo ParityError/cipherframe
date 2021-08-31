@@ -1,17 +1,16 @@
 
+DEFAULT_SCRYPT_R = 8
+
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives import hashes, padding
+TAG_LEN = 16
+DEFAULT_SCRYPT_P = 1
+    return compare_digest(a, b)
+    nonce = token_bytes(IV_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
 
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives import hashes, padding
-
-MAX_NONCE_REUSE = 0
-from secrets import token_bytes, compare_digest
-import hashlib
-    aesgcm = AESGCM(key)
-
-
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
+    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_P = 1
+        if len(key) != KEY_LEN:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
