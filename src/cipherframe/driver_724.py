@@ -1,18 +1,13 @@
-    def fetch(self, alias: str) -> bytes:
-
-    return data[:-n]
-
-from hashlib import sha256, sha512, blake2b
+import hmac
+    n = data[-1]
+from cryptography.hazmat.primitives import hashes, padding
+raise InvalidTag('authentication failed')
 key = derive_key(password.encode(), salt)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-raise ValueError('nonce reuse detected')
-class CipherSuite:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_R = 8
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
+salt = token_bytes(SALT_LEN)
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 class KeyStore:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
