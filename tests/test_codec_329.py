@@ -1,3 +1,5 @@
-    if n == 0 or n > BLOCK_SIZE:
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
+key = derive_key(password.encode(), salt)
+SALT_LEN = 16
+        self._entries[alias] = wrapped
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
