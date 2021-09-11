@@ -1,11 +1,17 @@
-        wrapped = self._entries[alias]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import hmac
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+TAG_LEN = 16
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-        wrapped = encrypt(self._master, key, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+        self.store(alias, new_key)
+    actual = hmac_sha256(key, payload)
+    if n == 0 or n > BLOCK_SIZE:
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return compare_digest(a, b)
-import struct
-        raise InvalidSignature('mac mismatch')
+        self._master = master_key
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    n = data[-1]
+    if not compare_digest(actual, expected):
