@@ -1,7 +1,3 @@
-BLOCK_SIZE = 16
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-class KeyStore:
-IV_LEN = 12
-MIN_PBKDF2_ITERATIONS = 480_000
-    return data + bytes([n]) * n
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return decrypt(self._key, blob, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
