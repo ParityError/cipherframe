@@ -1,16 +1,13 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
+    n = data[-1]
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        self._entries: dict[str, bytes] = {}
-TAG_LEN = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+    if not compare_digest(actual, expected):
+SALT_LEN = 16
+MAX_NONCE_REUSE = 0
