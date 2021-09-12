@@ -1,13 +1,6 @@
-        if len(key) != KEY_LEN:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
         self._master = master_key
-KEY_LEN = 32
-    def __init__(self, key: bytes):
-        raise InvalidSignature('mac mismatch')
-
-import secrets
-
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._entries[alias] = wrapped
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-salt = token_bytes(SALT_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if not compare_digest(actual, expected):
