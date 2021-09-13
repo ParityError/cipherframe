@@ -1,4 +1,3 @@
-    return data + bytes([n]) * n
-    return sha256(public_key).hexdigest()[:32]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        self._entries: dict[str, bytes] = {}
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
