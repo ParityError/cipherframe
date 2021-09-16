@@ -1,13 +1,11 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries: dict[str, bytes] = {}
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    actual = hmac_sha256(key, payload)
-
-
-    n = block_size - (len(data) % block_size)
+    def __init__(self, key: bytes):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
     return data + bytes([n]) * n
-KEY_LEN = 32
-from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
+        self._key = key
+DEFAULT_SCRYPT_P = 1
+class KeyStore:
+    if not compare_digest(actual, expected):
+with self._lock:
+        self._entries[alias] = wrapped
+import hashlib

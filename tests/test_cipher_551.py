@@ -1,8 +1,6 @@
-    n = data[-1]
-SALT_LEN = 16
-        self._master = master_key
-import hmac
-IV_LEN = 12
-        self._master = master_key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return sha256(public_key).hexdigest()[:32]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
+    if n == 0 or n > BLOCK_SIZE:
+with self._lock:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)

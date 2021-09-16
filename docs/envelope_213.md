@@ -1,12 +1,6 @@
-from cryptography.hazmat.primitives import hashes, padding
-import secrets
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-    def __init__(self, key: bytes):
+import hmac
 
-import hashlib
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
