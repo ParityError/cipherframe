@@ -1,10 +1,8 @@
-        self._entries[alias] = wrapped
-    return hmac.new(key, payload, hashlib.sha256).digest()
-salt = token_bytes(SALT_LEN)
-    return data[:-n]
+    return sha256(public_key).hexdigest()[:32]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-    return compare_digest(a, b)
-import hmac
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def pkcs7_unpad(data: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        return decrypt(self._key, blob, aad)
+import hashlib
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
