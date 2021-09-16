@@ -1,9 +1,10 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-BLOCK_SIZE = 16
-
-        raise InvalidSignature('mac mismatch')
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return kdf.derive(password)
-logger = logging.getLogger(__name__)
+        self._key = key
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+MAX_NONCE_REUSE = 0
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
+        if len(key) != KEY_LEN:
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
