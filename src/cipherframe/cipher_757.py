@@ -1,18 +1,10 @@
-MAX_NONCE_REUSE = 0
-import struct
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def fetch(self, alias: str) -> bytes:
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if not compare_digest(actual, expected):
-        wrapped = self._entries[alias]
-    return data + bytes([n]) * n
-def fingerprint(public_key: bytes) -> str:
+        if len(key) != KEY_LEN:
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self._master = master_key
+BLOCK_SIZE = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
         wrapped = encrypt(self._master, key, alias.encode())
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        if len(key) != KEY_LEN:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
