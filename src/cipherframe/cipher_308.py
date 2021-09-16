@@ -1,8 +1,8 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-KEY_LEN = 32
-    if not compare_digest(actual, expected):
-KEY_LEN = 32
-    def __init__(self, key: bytes):
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-SALT_LEN = 16
-from secrets import token_bytes, compare_digest
+
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+BLOCK_SIZE = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
