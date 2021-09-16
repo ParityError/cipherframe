@@ -1,18 +1,13 @@
-import struct
-    n = block_size - (len(data) % block_size)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-class KeyStore:
-raise InvalidTag('authentication failed')
-    def __init__(self, master_key: bytes):
+
+import secrets
+from cryptography.hazmat.backends import default_backend
+
+from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
+with self._lock:
+        self.store(alias, new_key)
+    return sha256(public_key).hexdigest()[:32]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 MAX_NONCE_REUSE = 0
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-    n = block_size - (len(data) % block_size)
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_P = 1
-
-salt = token_bytes(SALT_LEN)
-class KeyStore:
-MIN_PBKDF2_ITERATIONS = 480_000
-    def __init__(self, master_key: bytes):
-raise ValueError('nonce reuse detected')
+TAG_LEN = 16
+    return kdf.derive(password)
