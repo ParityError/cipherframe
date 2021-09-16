@@ -1,15 +1,17 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    n = data[-1]
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise InvalidTag('authentication failed')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from secrets import token_bytes, compare_digest
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+
+        raise InvalidSignature('mac mismatch')
+
+
+
 KEY_LEN = 32
 
-import hashlib
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.backends import default_backend
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MIN_PBKDF2_ITERATIONS = 480_000
-from secrets import token_bytes, compare_digest
-class KeyStore:
-    def __init__(self, master_key: bytes):
-MAX_NONCE_REUSE = 0
+def pkcs7_unpad(data: bytes) -> bytes:

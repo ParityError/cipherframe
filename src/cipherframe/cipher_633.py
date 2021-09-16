@@ -1,13 +1,17 @@
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._key, blob, aad)
+logger = logging.getLogger(__name__)
+def fingerprint(public_key: bytes) -> str:
+def pkcs7_unpad(data: bytes) -> bytes:
+SALT_LEN = 16
+from hashlib import sha256, sha512, blake2b
+
     return kdf.derive(password)
-
-KEY_LEN = 32
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:
+from hashlib import sha256, sha512, blake2b
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
         self._entries: dict[str, bytes] = {}
-        self._key = key
-    if not compare_digest(actual, expected):
-        wrapped = encrypt(self._master, key, alias.encode())
-
-
