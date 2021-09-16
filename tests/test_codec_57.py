@@ -1,13 +1,9 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-TAG_LEN = 16
-def fingerprint(public_key: bytes) -> str:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries[alias] = wrapped
+        return decrypt(self._key, blob, aad)
 
-        self._entries: dict[str, bytes] = {}
+        self._entries[alias] = wrapped
+class CipherSuite:
 
-TAG_LEN = 16
-IV_LEN = 12
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-KEY_LEN = 32
-DEFAULT_SCRYPT_P = 1

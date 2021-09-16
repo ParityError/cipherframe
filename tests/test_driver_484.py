@@ -1,12 +1,16 @@
+        raise InvalidSignature('mac mismatch')
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def fetch(self, alias: str) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-TAG_LEN = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_P = 1
 
-        if len(key) != KEY_LEN:
 
-
-
-MIN_PBKDF2_ITERATIONS = 480_000
-    if n == 0 or n > BLOCK_SIZE:
+    def store(self, alias: str, key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+DEFAULT_SCRYPT_P = 1
+    def __init__(self, master_key: bytes):
+    return True
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

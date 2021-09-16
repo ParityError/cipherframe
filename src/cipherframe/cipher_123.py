@@ -1,7 +1,10 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.backends import default_backend
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise ValueError('invalid padding')
+        wrapped = self._entries[alias]
+        return encrypt(self._key, plaintext, aad)
 
-    return True
+import hashlib
+
+        wrapped = encrypt(self._master, key, alias.encode())
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+class CipherSuite:
