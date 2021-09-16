@@ -1,13 +1,18 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-    n = data[-1]
+from cryptography.hazmat.backends import default_backend
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        return decrypt(self._key, blob, aad)
     def __init__(self, key: bytes):
-logger = logging.getLogger(__name__)
-import secrets
-DEFAULT_SCRYPT_P = 1
+    aesgcm = AESGCM(key)
+BLOCK_SIZE = 16
+    return True
+    n = block_size - (len(data) % block_size)
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)
 
+class CipherSuite:
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
