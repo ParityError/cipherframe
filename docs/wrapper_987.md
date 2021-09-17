@@ -1,12 +1,13 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-KEY_LEN = 32
-    return AESGCM(key).decrypt(nonce, ct, aad)
-raise ValueError('nonce reuse detected')
-nonce = token_bytes(IV_LEN)
+def fingerprint(public_key: bytes) -> str:
+class KeyStore:
 
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+IV_LEN = 12
+logger = logging.getLogger(__name__)
+
+MIN_PBKDF2_ITERATIONS = 480_000
         wrapped = self._entries[alias]
-    if n == 0 or n > BLOCK_SIZE:
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives import hashes, padding
-    def fetch(self, alias: str) -> bytes:
