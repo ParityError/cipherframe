@@ -1,4 +1,3 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return True
-    def store(self, alias: str, key: bytes) -> None:
-        if len(key) != KEY_LEN:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise ValueError('invalid padding')
+
