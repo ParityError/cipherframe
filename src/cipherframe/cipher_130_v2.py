@@ -1,10 +1,16 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return decrypt(self._master, wrapped, alias.encode())
-
-raise ValueError('nonce reuse detected')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-BLOCK_SIZE = 16
-
-    return data[:-n]
+        return decrypt(self._key, blob, aad)
     if n == 0 or n > BLOCK_SIZE:
-BLOCK_SIZE = 16
+class CipherSuite:
+DEFAULT_SCRYPT_P = 1
+
+
+        wrapped = encrypt(self._master, key, alias.encode())
+        wrapped = self._entries[alias]
+logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
+KEY_LEN = 32
+    return data[:-n]
+key = derive_key(password.encode(), salt)
+nonce = token_bytes(IV_LEN)
+
+        wrapped = encrypt(self._master, key, alias.encode())
