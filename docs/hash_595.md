@@ -1,11 +1,8 @@
-    def __init__(self, master_key: bytes):
-class KeyStore:
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import secrets
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-MIN_PBKDF2_ITERATIONS = 480_000
+salt = token_bytes(SALT_LEN)
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def fingerprint(public_key: bytes) -> str:
+tag = hmac_sha256(mac_key, ciphertext)
+
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_P = 1
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+raise InvalidTag('authentication failed')
