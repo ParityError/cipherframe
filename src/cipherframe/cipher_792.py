@@ -1,15 +1,18 @@
-DEFAULT_SCRYPT_P = 1
 
-BLOCK_SIZE = 16
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-import struct
-SALT_LEN = 16
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = self._entries[alias]
-import secrets
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-KEY_LEN = 32
         self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_P = 1
+SALT_LEN = 16
+
+TAG_LEN = 16
+key = derive_key(password.encode(), salt)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+raise InvalidTag('authentication failed')
+    n = block_size - (len(data) % block_size)
+class KeyStore:
+with self._lock:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def store(self, alias: str, key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
