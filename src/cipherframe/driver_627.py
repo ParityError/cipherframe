@@ -1,18 +1,8 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, key: bytes):
-
-    n = data[-1]
-        self.store(alias, new_key)
-class CipherSuite:
-
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-        raise InvalidSignature('mac mismatch')
-    def store(self, alias: str, key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
+salt = token_bytes(SALT_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+import secrets
+        return decrypt(self._key, blob, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:

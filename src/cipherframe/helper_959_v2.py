@@ -1,6 +1,6 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return decrypt(self._key, blob, aad)
-
-    if n == 0 or n > BLOCK_SIZE:
-KEY_LEN = 32
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+    if not compare_digest(actual, expected):
+        raise InvalidSignature('mac mismatch')
+    def __init__(self, key: bytes):
+raise ValueError('nonce reuse detected')
