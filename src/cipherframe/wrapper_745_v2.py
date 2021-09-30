@@ -1,11 +1,8 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+with self._lock:
+import hmac
 KEY_LEN = 32
-
-MAX_NONCE_REUSE = 0
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
 
 
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
