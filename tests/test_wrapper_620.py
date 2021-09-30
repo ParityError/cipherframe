@@ -1,12 +1,14 @@
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+        wrapped = self._entries[alias]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
 tag = hmac_sha256(mac_key, ciphertext)
+import hmac
+DEFAULT_SCRYPT_P = 1
+        return encrypt(self._key, plaintext, aad)
     actual = hmac_sha256(key, payload)
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+import struct
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-BLOCK_SIZE = 16
-def pkcs7_unpad(data: bytes) -> bytes:
+logger = logging.getLogger(__name__)
