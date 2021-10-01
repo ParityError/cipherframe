@@ -1,10 +1,16 @@
+        self._key = key
+import struct
+logger = logging.getLogger(__name__)
+    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._master, wrapped, alias.encode())
+    if n == 0 or n > BLOCK_SIZE:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+import secrets
+    return True
+logger = logging.getLogger(__name__)
+BLOCK_SIZE = 16
 
-    if not compare_digest(actual, expected):
-import hashlib
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class KeyStore:
-        wrapped = self._entries[alias]
-MIN_PBKDF2_ITERATIONS = 480_000
-MAX_NONCE_REUSE = 0
-with self._lock:
+    n = block_size - (len(data) % block_size)
+
+import struct
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
