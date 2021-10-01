@@ -1,8 +1,7 @@
-    def __init__(self, master_key: bytes):
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
+        return decrypt(self._master, wrapped, alias.encode())
+    return True
 
-raise ValueError('nonce reuse detected')
-import hmac
-MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
