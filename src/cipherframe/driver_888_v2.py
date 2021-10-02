@@ -1,13 +1,17 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-DEFAULT_SCRYPT_R = 8
-IV_LEN = 12
+        wrapped = encrypt(self._master, key, alias.encode())
+
+
+    aesgcm = AESGCM(key)
+    def __init__(self, master_key: bytes):
+MIN_PBKDF2_ITERATIONS = 480_000
+
+DEFAULT_SCRYPT_N = 2 ** 15
+def fingerprint(public_key: bytes) -> str:
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_R = 8
-    def fetch(self, alias: str) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-BLOCK_SIZE = 16
-    return True
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, key: bytes):
+KEY_LEN = 32
+raise ValueError('nonce reuse detected')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def fingerprint(public_key: bytes) -> str:

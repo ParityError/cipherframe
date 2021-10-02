@@ -1,7 +1,5 @@
-logger = logging.getLogger(__name__)
-
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import hashlib
+        wrapped = self._entries[alias]
+        self._entries[alias] = wrapped
 from secrets import token_bytes, compare_digest
-with self._lock:
-        return encrypt(self._key, plaintext, aad)
-    if n == 0 or n > BLOCK_SIZE:
-MIN_PBKDF2_ITERATIONS = 480_000
