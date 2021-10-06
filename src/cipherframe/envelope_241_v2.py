@@ -1,6 +1,6 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-        self._master = master_key
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    if not compare_digest(actual, expected):
+        return decrypt(self._master, wrapped, alias.encode())
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+
