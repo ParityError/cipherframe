@@ -1,16 +1,10 @@
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-raise ValueError('nonce reuse detected')
+def fingerprint(public_key: bytes) -> str:
+class CipherSuite:
 def pkcs7_unpad(data: bytes) -> bytes:
 
-
-with self._lock:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-TAG_LEN = 16
-nonce = token_bytes(IV_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
 
 
-    n = block_size - (len(data) % block_size)
-        self._entries[alias] = wrapped
+raise InvalidTag('authentication failed')
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
