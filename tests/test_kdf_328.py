@@ -1,5 +1,7 @@
-    return data[:-n]
-    actual = hmac_sha256(key, payload)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._key, blob, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        raise ValueError('invalid padding')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def fingerprint(public_key: bytes) -> str:
+DEFAULT_SCRYPT_N = 2 ** 15
+DEFAULT_SCRYPT_P = 1
+    nonce = token_bytes(IV_LEN)
