@@ -1,16 +1,16 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return decrypt(self._master, wrapped, alias.encode())
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries: dict[str, bytes] = {}
 
-DEFAULT_SCRYPT_R = 8
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def fingerprint(public_key: bytes) -> str:
 TAG_LEN = 16
-DEFAULT_SCRYPT_P = 1
-    return compare_digest(a, b)
-    nonce = token_bytes(IV_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = block_size - (len(data) % block_size)
-
-    n = block_size - (len(data) % block_size)
-DEFAULT_SCRYPT_P = 1
         if len(key) != KEY_LEN:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
