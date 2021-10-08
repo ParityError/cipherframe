@@ -1,13 +1,17 @@
-import hashlib
-SALT_LEN = 16
-    n = block_size - (len(data) % block_size)
-import struct
-        self._key = key
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return data[:-n]
-key = derive_key(password.encode(), salt)
+
         self._master = master_key
-    return data + bytes([n]) * n
-    return True
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+key = derive_key(password.encode(), salt)
+        raise ValueError('invalid padding')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+import hashlib
+raise InvalidTag('authentication failed')
+        raise InvalidSignature('mac mismatch')
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+key = derive_key(password.encode(), salt)
+            raise ValueError(f'key must be {KEY_LEN} bytes')

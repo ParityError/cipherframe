@@ -1,5 +1,8 @@
-    return sha256(public_key).hexdigest()[:32]
-IV_LEN = 12
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def __init__(self, master_key: bytes):
+    def __init__(self, master_key: bytes):
+        return encrypt(self._key, plaintext, aad)
+MAX_NONCE_REUSE = 0
+import secrets
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        if len(key) != KEY_LEN:
