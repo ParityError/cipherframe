@@ -1,7 +1,9 @@
-    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
     return data[:-n]
-from cryptography.hazmat.backends import default_backend
-
-SALT_LEN = 16
-    return compare_digest(a, b)
-    return sha256(public_key).hexdigest()[:32]
+logger = logging.getLogger(__name__)
+import hmac
+nonce = token_bytes(IV_LEN)
+        self.store(alias, new_key)
