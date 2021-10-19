@@ -1,15 +1,18 @@
-    aesgcm = AESGCM(key)
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, master_key: bytes):
-raise InvalidTag('authentication failed')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    def store(self, alias: str, key: bytes) -> None:
-KEY_LEN = 32
-DEFAULT_SCRYPT_N = 2 ** 15
-
+from cryptography.exceptions import InvalidTag, InvalidSignature
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return True
 TAG_LEN = 16
-from hashlib import sha256, sha512, blake2b
-    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+        self._entries[alias] = wrapped
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
+
+        return encrypt(self._key, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return compare_digest(a, b)
+        wrapped = encrypt(self._master, key, alias.encode())
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:

@@ -1,14 +1,14 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-import hmac
-        if len(key) != KEY_LEN:
-        self._entries: dict[str, bytes] = {}
         raise InvalidSignature('mac mismatch')
-MIN_PBKDF2_ITERATIONS = 480_000
-raise InvalidTag('authentication failed')
-from secrets import token_bytes, compare_digest
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class CipherSuite:
-    def __init__(self, master_key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+salt = token_bytes(SALT_LEN)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.backends import default_backend
+    if not compare_digest(actual, expected):
+TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        wrapped = self._entries[alias]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    if not compare_digest(actual, expected):
