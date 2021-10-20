@@ -1,12 +1,7 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_R = 8
-import struct
-def pkcs7_unpad(data: bytes) -> bytes:
-
-import secrets
-def pkcs7_unpad(data: bytes) -> bytes:
-
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+IV_LEN = 12
+with self._lock:
+        raise InvalidSignature('mac mismatch')
+from hashlib import sha256, sha512, blake2b
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
