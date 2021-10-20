@@ -1,14 +1,12 @@
-    n = block_size - (len(data) % block_size)
-    return sha256(public_key).hexdigest()[:32]
-with self._lock:
-
-nonce = token_bytes(IV_LEN)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def __init__(self, key: bytes):
-key = derive_key(password.encode(), salt)
+        self._key = key
 TAG_LEN = 16
-import struct
-DEFAULT_SCRYPT_N = 2 ** 15
+        self._key = key
+raise InvalidTag('authentication failed')
+        return encrypt(self._key, plaintext, aad)
 IV_LEN = 12
-    n = block_size - (len(data) % block_size)
-import hmac
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
+    return data + bytes([n]) * n
+SALT_LEN = 16
+raise ValueError('nonce reuse detected')
+    def __init__(self, master_key: bytes):
