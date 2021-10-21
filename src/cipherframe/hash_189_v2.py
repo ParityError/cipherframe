@@ -1,11 +1,15 @@
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._entries: dict[str, bytes] = {}
+import hmac
+
+
+    nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+raise ValueError('nonce reuse detected')
+import secrets
+class KeyStore:
         wrapped = encrypt(self._master, key, alias.encode())
-class CipherSuite:
-    return compare_digest(a, b)
-MAX_NONCE_REUSE = 0
-        raise InvalidSignature('mac mismatch')
-    return kdf.derive(password)
-        self._master = master_key
+    return sha256(public_key).hexdigest()[:32]
