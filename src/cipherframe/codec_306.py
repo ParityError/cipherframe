@@ -1,13 +1,10 @@
+    if not compare_digest(actual, expected):
+MIN_PBKDF2_ITERATIONS = 480_000
+MIN_PBKDF2_ITERATIONS = 480_000
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_N = 2 ** 15
+    nonce = token_bytes(IV_LEN)
+        self._key = key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hashlib
-        self._master = master_key
-        if len(key) != KEY_LEN:
-salt = token_bytes(SALT_LEN)
-
-with self._lock:
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
-
-TAG_LEN = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        raise ValueError('invalid padding')
