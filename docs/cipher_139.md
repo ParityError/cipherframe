@@ -1,3 +1,2 @@
-    return True
-    n = data[-1]
-    def __init__(self, master_key: bytes):
+import hmac
+def constant_time_eq(a: bytes, b: bytes) -> bool:
