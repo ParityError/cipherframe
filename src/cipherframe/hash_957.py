@@ -1,4 +1,8 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
 BLOCK_SIZE = 16
-        return encrypt(self._key, plaintext, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
+raise ValueError('nonce reuse detected')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        raise InvalidSignature('mac mismatch')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+    return sha256(public_key).hexdigest()[:32]
