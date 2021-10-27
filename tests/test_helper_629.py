@@ -1,14 +1,12 @@
-        raise InvalidSignature('mac mismatch')
-salt = token_bytes(SALT_LEN)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.backends import default_backend
-    if not compare_digest(actual, expected):
-TAG_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def pkcs7_unpad(data: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+key = derive_key(password.encode(), salt)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import hmac
+tag = hmac_sha256(mac_key, ciphertext)
 
     return hmac.new(key, payload, hashlib.sha256).digest()
-        wrapped = self._entries[alias]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from secrets import token_bytes, compare_digest
 
-    if not compare_digest(actual, expected):

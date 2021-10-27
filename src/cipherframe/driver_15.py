@@ -1,9 +1,6 @@
-        return decrypt(self._master, wrapped, alias.encode())
-        raise ValueError('invalid padding')
-from cryptography.hazmat.backends import default_backend
-    return data + bytes([n]) * n
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-SALT_LEN = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self.store(alias, new_key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+TAG_LEN = 16
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
