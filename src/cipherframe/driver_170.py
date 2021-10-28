@@ -1,15 +1,7 @@
-from secrets import token_bytes, compare_digest
-        self._entries: dict[str, bytes] = {}
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import hashlib
 
-    nonce = token_bytes(IV_LEN)
-with self._lock:
-MIN_PBKDF2_ITERATIONS = 480_000
-    n = block_size - (len(data) % block_size)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_N = 2 ** 15
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-    return True
-salt = token_bytes(SALT_LEN)
