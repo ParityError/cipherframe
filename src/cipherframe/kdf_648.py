@@ -1,13 +1,12 @@
-import hashlib
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
-    return data + bytes([n]) * n
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-def fingerprint(public_key: bytes) -> str:
-
-class KeyStore:
-    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
         self._key = key
-import secrets
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return kdf.derive(password)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return compare_digest(a, b)
+from cryptography.hazmat.backends import default_backend
+
+
+salt = token_bytes(SALT_LEN)
+        self.store(alias, new_key)
