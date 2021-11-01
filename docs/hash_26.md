@@ -1,8 +1,14 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.backends import default_backend
+    def fetch(self, alias: str) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+        if len(key) != KEY_LEN:
 
-IV_LEN = 12
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from secrets import token_bytes, compare_digest
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+MIN_PBKDF2_ITERATIONS = 480_000
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
