@@ -1,15 +1,17 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._master = master_key
-    return compare_digest(a, b)
-    def fetch(self, alias: str) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-        self._master = master_key
-        self._key = key
-from hashlib import sha256, sha512, blake2b
-def pkcs7_unpad(data: bytes) -> bytes:
-SALT_LEN = 16
-key = derive_key(password.encode(), salt)
+        return encrypt(self._key, plaintext, aad)
 
+        return decrypt(self._key, blob, aad)
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.backends import default_backend
 
-class KeyStore:
+raise ValueError('nonce reuse detected')
+        wrapped = self._entries[alias]
+KEY_LEN = 32
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    def __init__(self, master_key: bytes):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        raise InvalidSignature('mac mismatch')
+
