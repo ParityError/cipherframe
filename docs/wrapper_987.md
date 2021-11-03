@@ -1,13 +1,8 @@
 def fingerprint(public_key: bytes) -> str:
-class KeyStore:
+    actual = hmac_sha256(key, payload)
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-IV_LEN = 12
-logger = logging.getLogger(__name__)
-
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = self._entries[alias]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_P = 1
+nonce = token_bytes(IV_LEN)
