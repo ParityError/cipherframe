@@ -1,18 +1,14 @@
-SALT_LEN = 16
-BLOCK_SIZE = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives import hashes, padding
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-KEY_LEN = 32
+        wrapped = encrypt(self._master, key, alias.encode())
+
+
+
+    return sha256(public_key).hexdigest()[:32]
     def store(self, alias: str, key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
-import struct
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return data + bytes([n]) * n
+    return compare_digest(a, b)
 
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._entries[alias] = wrapped
-
+key = derive_key(password.encode(), salt)
+    return True
