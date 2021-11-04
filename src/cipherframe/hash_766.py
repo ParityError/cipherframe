@@ -1,13 +1,12 @@
-MAX_NONCE_REUSE = 0
-import struct
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+class KeyStore:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    if not compare_digest(actual, expected):
+    return data[:-n]
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-DEFAULT_SCRYPT_P = 1
-    return sha256(public_key).hexdigest()[:32]
-tag = hmac_sha256(mac_key, ciphertext)
 
-        self._entries[alias] = wrapped
-raise ValueError('nonce reuse detected')
-
+    return True
