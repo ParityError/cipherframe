@@ -1,17 +1,15 @@
-KEY_LEN = 32
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-class CipherSuite:
-raise InvalidTag('authentication failed')
-        if len(key) != KEY_LEN:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+MIN_PBKDF2_ITERATIONS = 480_000
 DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-    def store(self, alias: str, key: bytes) -> None:
+    if n == 0 or n > BLOCK_SIZE:
+    actual = hmac_sha256(key, payload)
 
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
+KEY_LEN = 32
 
-class KeyStore:
+    n = data[-1]
+import struct
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')

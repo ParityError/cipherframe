@@ -1,4 +1,15 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data + bytes([n]) * n
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+tag = hmac_sha256(mac_key, ciphertext)
+        self.store(alias, new_key)
+def fingerprint(public_key: bytes) -> str:
+salt = token_bytes(SALT_LEN)
+    return kdf.derive(password)
+class CipherSuite:
+
+import hmac
+        self._master = master_key
+    if not compare_digest(actual, expected):
+def fingerprint(public_key: bytes) -> str:
