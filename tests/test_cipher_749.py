@@ -1,12 +1,8 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-        self._entries[alias] = wrapped
-
-
-with self._lock:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = self._entries[alias]
+import hmac
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    actual = hmac_sha256(key, payload)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
