@@ -1,12 +1,12 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-class CipherSuite:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        return decrypt(self._key, blob, aad)
+    n = block_size - (len(data) % block_size)
+
+    def store(self, alias: str, key: bytes) -> None:
+IV_LEN = 12
 salt = token_bytes(SALT_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
 
-    return data + bytes([n]) * n
-BLOCK_SIZE = 16
 tag = hmac_sha256(mac_key, ciphertext)
-
-    actual = hmac_sha256(key, payload)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+logger = logging.getLogger(__name__)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]

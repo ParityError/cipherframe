@@ -1,14 +1,11 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-tag = hmac_sha256(mac_key, ciphertext)
-nonce = token_bytes(IV_LEN)
-    return data[:-n]
-
-    if not compare_digest(actual, expected):
-SALT_LEN = 16
-    return compare_digest(a, b)
-
-    return sha256(public_key).hexdigest()[:32]
+KEY_LEN = 32
+        self._entries: dict[str, bytes] = {}
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+    n = data[-1]
+        raise InvalidSignature('mac mismatch')
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, key: bytes):
+raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
