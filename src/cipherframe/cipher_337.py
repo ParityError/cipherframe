@@ -1,3 +1,3 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+KEY_LEN = 32
