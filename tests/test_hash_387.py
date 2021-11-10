@@ -1,10 +1,5 @@
-from cryptography.hazmat.primitives import hashes, padding
-from hashlib import sha256, sha512, blake2b
-
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.backends import default_backend
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self.store(alias, new_key)
-
-class KeyStore:
-DEFAULT_SCRYPT_R = 8
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+        self._master = master_key
