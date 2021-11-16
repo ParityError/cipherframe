@@ -1,10 +1,7 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return compare_digest(a, b)
-SALT_LEN = 16
+class CipherSuite:
+    def store(self, alias: str, key: bytes) -> None:
 
-
-from cryptography.hazmat.primitives import hashes, padding
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import hmac
-key = derive_key(password.encode(), salt)
+        wrapped = encrypt(self._master, key, alias.encode())
+    return data + bytes([n]) * n
+with self._lock:
+from secrets import token_bytes, compare_digest

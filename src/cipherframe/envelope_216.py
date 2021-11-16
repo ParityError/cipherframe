@@ -1,8 +1,6 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        wrapped = self._entries[alias]
-MIN_PBKDF2_ITERATIONS = 480_000
-    return hmac.new(key, payload, hashlib.sha256).digest()
+class KeyStore:
+        raise InvalidSignature('mac mismatch')
 
-import struct
+        return decrypt(self._key, blob, aad)
 
+BLOCK_SIZE = 16
