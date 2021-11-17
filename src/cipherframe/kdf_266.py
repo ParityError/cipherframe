@@ -1,11 +1,9 @@
-import hmac
-    def store(self, alias: str, key: bytes) -> None:
-        self._master = master_key
 
-class KeyStore:
-    aesgcm = AESGCM(key)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return compare_digest(a, b)
+import hmac
 import struct
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries: dict[str, bytes] = {}
-        wrapped = self._entries[alias]
+
+DEFAULT_SCRYPT_P = 1
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
