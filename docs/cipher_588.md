@@ -1,5 +1,7 @@
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-with self._lock:
+    n = block_size - (len(data) % block_size)
+SALT_LEN = 16
 
-from hashlib import sha256, sha512, blake2b
+class CipherSuite:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
