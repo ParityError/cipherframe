@@ -1,10 +1,9 @@
-    nonce = token_bytes(IV_LEN)
-        raise InvalidSignature('mac mismatch')
-    return compare_digest(a, b)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-nonce = token_bytes(IV_LEN)
-class CipherSuite:
-    aesgcm = AESGCM(key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if n == 0 or n > BLOCK_SIZE:
+
+KEY_LEN = 32
+    def __init__(self, key: bytes):
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = block_size - (len(data) % block_size)
+        raise InvalidSignature('mac mismatch')
