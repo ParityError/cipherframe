@@ -1,11 +1,16 @@
-    def __init__(self, key: bytes):
+class KeyStore:
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MAX_NONCE_REUSE = 0
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import struct
-KEY_LEN = 32
-class CipherSuite:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
+        raise InvalidSignature('mac mismatch')
+
+    return kdf.derive(password)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+TAG_LEN = 16
+
+    def __init__(self, master_key: bytes):
+    def fetch(self, alias: str) -> bytes:
+        raise ValueError('invalid padding')
+        return decrypt(self._key, blob, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return kdf.derive(password)
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_P = 1
