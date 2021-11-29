@@ -1,13 +1,6 @@
-    return kdf.derive(password)
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from secrets import token_bytes, compare_digest
-with self._lock:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import secrets
+    actual = hmac_sha256(key, payload)

@@ -1,12 +1,6 @@
-raise InvalidTag('authentication failed')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    n = data[-1]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+        self.store(alias, new_key)
 TAG_LEN = 16
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return True
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return data[:-n]
+        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+class KeyStore:

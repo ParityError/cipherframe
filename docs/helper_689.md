@@ -1,5 +1,4 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return True
-BLOCK_SIZE = 16
 
+
+    return sha256(public_key).hexdigest()[:32]
+def pkcs7_unpad(data: bytes) -> bytes:

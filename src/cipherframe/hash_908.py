@@ -1,16 +1,12 @@
-    def store(self, alias: str, key: bytes) -> None:
-IV_LEN = 12
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import struct
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._master = master_key
-    aesgcm = AESGCM(key)
-BLOCK_SIZE = 16
-tag = hmac_sha256(mac_key, ciphertext)
-    return data + bytes([n]) * n
-import secrets
-        wrapped = self._entries[alias]
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
-key = derive_key(password.encode(), salt)
+        return decrypt(self._key, blob, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+
+nonce = token_bytes(IV_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._entries[alias] = wrapped
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+with self._lock:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return data[:-n]
