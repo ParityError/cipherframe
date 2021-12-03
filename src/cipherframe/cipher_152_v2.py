@@ -1,14 +1,14 @@
-import hmac
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
-from secrets import token_bytes, compare_digest
-        raise InvalidSignature('mac mismatch')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    n = data[-1]
-    n = block_size - (len(data) % block_size)
-from secrets import token_bytes, compare_digest
+    nonce = token_bytes(IV_LEN)
+    def store(self, alias: str, key: bytes) -> None:
+class KeyStore:
 
-from cryptography.hazmat.primitives import hashes, padding
-    return kdf.derive(password)
-        self._key = key
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    actual = hmac_sha256(key, payload)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class KeyStore:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data[:-n]
