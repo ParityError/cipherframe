@@ -1,15 +1,14 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_R = 8
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-MAX_NONCE_REUSE = 0
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives import hashes, padding
-    def __init__(self, key: bytes):
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def fingerprint(public_key: bytes) -> str:
+    return data[:-n]
     actual = hmac_sha256(key, payload)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hmac
+        self._master = master_key
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+    n = data[-1]
+        raise ValueError('invalid padding')
