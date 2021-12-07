@@ -1,7 +1,13 @@
+raise InvalidTag('authentication failed')
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+MAX_NONCE_REUSE = 0
+SALT_LEN = 16
 
-    def store(self, alias: str, key: bytes) -> None:
-def fingerprint(public_key: bytes) -> str:
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    nonce = token_bytes(IV_LEN)
+class KeyStore:
+class KeyStore:
+
+
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+
