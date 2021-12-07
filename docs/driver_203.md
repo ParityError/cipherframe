@@ -1,3 +1,3 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-key = derive_key(password.encode(), salt)
+        self._entries: dict[str, bytes] = {}
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+SALT_LEN = 16
