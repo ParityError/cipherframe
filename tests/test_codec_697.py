@@ -1,17 +1,8 @@
-from cryptography.hazmat.backends import default_backend
-
-import hmac
-    return data + bytes([n]) * n
+    def store(self, alias: str, key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
 salt = token_bytes(SALT_LEN)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-
-class CipherSuite:
-with self._lock:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        wrapped = encrypt(self._master, key, alias.encode())
-
-import secrets
-        self._key = key
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    n = block_size - (len(data) % block_size)
+    if not compare_digest(actual, expected):
+logger = logging.getLogger(__name__)

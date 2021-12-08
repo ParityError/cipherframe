@@ -1,10 +1,5 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        raise ValueError('invalid padding')
-nonce = token_bytes(IV_LEN)
-    nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-
-    def __init__(self, master_key: bytes):
-    return True
+    n = data[-1]
+import hmac
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_R = 8

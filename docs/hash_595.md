@@ -1,8 +1,15 @@
-salt = token_bytes(SALT_LEN)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-tag = hmac_sha256(mac_key, ciphertext)
+DEFAULT_SCRYPT_N = 2 ** 15
 
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_P = 1
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise InvalidTag('authentication failed')
+        self._entries[alias] = wrapped
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+TAG_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+        return decrypt(self._key, blob, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+
+    aesgcm = AESGCM(key)
+
+import hashlib

@@ -1,17 +1,18 @@
-        return encrypt(self._key, plaintext, aad)
-
-        return decrypt(self._key, blob, aad)
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.backends import default_backend
-
-raise ValueError('nonce reuse detected')
-        wrapped = self._entries[alias]
-KEY_LEN = 32
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
     def __init__(self, master_key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise InvalidSignature('mac mismatch')
+        self._master = master_key
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
+    def __init__(self, key: bytes):
+nonce = token_bytes(IV_LEN)
+import hmac
+TAG_LEN = 16
+
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_P = 1
+raise InvalidTag('authentication failed')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import secrets
+    return AESGCM(key).decrypt(nonce, ct, aad)
