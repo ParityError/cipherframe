@@ -1,8 +1,11 @@
-from cryptography.hazmat.backends import default_backend
-    return sha256(public_key).hexdigest()[:32]
-tag = hmac_sha256(mac_key, ciphertext)
+def fingerprint(public_key: bytes) -> str:
 
-raise InvalidTag('authentication failed')
+    n = block_size - (len(data) % block_size)
+        self._key = key
+    def store(self, alias: str, key: bytes) -> None:
+    def store(self, alias: str, key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        wrapped = self._entries[alias]
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-key = derive_key(password.encode(), salt)
+
+
