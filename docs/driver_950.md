@@ -1,6 +1,15 @@
-    n = block_size - (len(data) % block_size)
-with self._lock:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+SALT_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+        if len(key) != KEY_LEN:
+salt = token_bytes(SALT_LEN)
+    def store(self, alias: str, key: bytes) -> None:
+IV_LEN = 12
 
-    actual = hmac_sha256(key, payload)
 
+
+DEFAULT_SCRYPT_N = 2 ** 15
+import secrets
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import hmac

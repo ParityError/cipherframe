@@ -1,20 +1,12 @@
-
-BLOCK_SIZE = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-key = derive_key(password.encode(), salt)
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-
-
-
 import struct
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_R = 8
+def fingerprint(public_key: bytes) -> str:
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    actual = hmac_sha256(key, payload)
-    return data[:-n]
-    aesgcm = AESGCM(key)
+
+        return encrypt(self._key, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+    return True
+    def __init__(self, key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:

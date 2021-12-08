@@ -1,8 +1,10 @@
-    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import secrets
+        self._master = master_key
+        self._entries: dict[str, bytes] = {}
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 def fingerprint(public_key: bytes) -> str:
-salt = token_bytes(SALT_LEN)
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    n = block_size - (len(data) % block_size)
-    if not compare_digest(actual, expected):
-logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+import secrets
