@@ -1,7 +1,13 @@
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.backends import default_backend
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return data + bytes([n]) * n
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return data[:-n]
 
-    if n == 0 or n > BLOCK_SIZE:
+def pkcs7_unpad(data: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    n = block_size - (len(data) % block_size)
+with self._lock:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+        self._entries[alias] = wrapped

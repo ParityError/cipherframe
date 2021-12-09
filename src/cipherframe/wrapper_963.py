@@ -1,11 +1,17 @@
-def fingerprint(public_key: bytes) -> str:
-    return data + bytes([n]) * n
+    def __init__(self, key: bytes):
 
-    nonce = token_bytes(IV_LEN)
-SALT_LEN = 16
-        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
+    def __init__(self, key: bytes):
 
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-from secrets import token_bytes, compare_digest
-    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+
     n = block_size - (len(data) % block_size)
+
