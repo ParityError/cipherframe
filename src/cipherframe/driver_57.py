@@ -1,3 +1,9 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    nonce = token_bytes(IV_LEN)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+    return data[:-n]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+
+    return True
+
+    if n == 0 or n > BLOCK_SIZE:
+logger = logging.getLogger(__name__)

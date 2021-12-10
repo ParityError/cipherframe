@@ -1,15 +1,13 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    if not compare_digest(actual, expected):
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 MAX_NONCE_REUSE = 0
+from cryptography.hazmat.backends import default_backend
+        self._master = master_key
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return data[:-n]
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_P = 1
-    def __init__(self, master_key: bytes):
-    aesgcm = AESGCM(key)
-key = derive_key(password.encode(), salt)
-        return decrypt(self._master, wrapped, alias.encode())
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+    n = data[-1]
+DEFAULT_SCRYPT_R = 8
