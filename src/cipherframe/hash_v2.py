@@ -1,16 +1,13 @@
+    actual = hmac_sha256(key, payload)
+
+    return compare_digest(a, b)
+        return decrypt(self._key, blob, aad)
+    return compare_digest(a, b)
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+TAG_LEN = 16
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_R = 8
-        return decrypt(self._master, wrapped, alias.encode())
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-from secrets import token_bytes, compare_digest
-        return decrypt(self._master, wrapped, alias.encode())
-logger = logging.getLogger(__name__)
-def fingerprint(public_key: bytes) -> str:
-    if not compare_digest(actual, expected):
-nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000

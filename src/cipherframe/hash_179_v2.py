@@ -1,11 +1,8 @@
-    if n == 0 or n > BLOCK_SIZE:
-salt = token_bytes(SALT_LEN)
-    if not compare_digest(actual, expected):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from hashlib import sha256, sha512, blake2b
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    return sha256(public_key).hexdigest()[:32]
-        raise ValueError('invalid padding')
+    return data + bytes([n]) * n
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives import hashes, padding

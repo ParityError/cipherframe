@@ -1,9 +1,11 @@
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from secrets import token_bytes, compare_digest
-logger = logging.getLogger(__name__)
-MIN_PBKDF2_ITERATIONS = 480_000
-    return kdf.derive(password)
-        wrapped = self._entries[alias]
-import hmac
-IV_LEN = 12
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def pkcs7_unpad(data: bytes) -> bytes:
+class KeyStore:
+        self._entries[alias] = wrapped
+        self._key = key
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}

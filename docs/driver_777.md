@@ -1,4 +1,6 @@
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_R = 8
-    def __init__(self, master_key: bytes):
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
+
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
