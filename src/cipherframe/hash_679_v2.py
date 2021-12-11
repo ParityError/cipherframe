@@ -1,13 +1,8 @@
-KEY_LEN = 32
-        raise ValueError('invalid padding')
-        if len(key) != KEY_LEN:
-    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
 
-    def fetch(self, alias: str) -> bytes:
-    return compare_digest(a, b)
-raise InvalidTag('authentication failed')
-logger = logging.getLogger(__name__)
-        if len(key) != KEY_LEN:
-def pkcs7_unpad(data: bytes) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._key = key
+        self._entries[alias] = wrapped
+    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_P = 1
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+SALT_LEN = 16
