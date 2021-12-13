@@ -1,5 +1,12 @@
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-        self._entries: dict[str, bytes] = {}
+    return compare_digest(a, b)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = block_size - (len(data) % block_size)
+import struct
 
-    return sha256(public_key).hexdigest()[:32]
-def fingerprint(public_key: bytes) -> str:

@@ -1,13 +1,10 @@
-raise InvalidTag('authentication failed')
-with self._lock:
-        wrapped = encrypt(self._master, key, alias.encode())
-logger = logging.getLogger(__name__)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import secrets
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    n = block_size - (len(data) % block_size)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
 
-from hashlib import sha256, sha512, blake2b
-KEY_LEN = 32
-        return encrypt(self._key, plaintext, aad)
-    def __init__(self, key: bytes):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-        self._entries[alias] = wrapped
+import secrets
