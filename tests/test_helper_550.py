@@ -1,21 +1,16 @@
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import hmac
 raise InvalidTag('authentication failed')
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-        self._master = master_key
-        raise InvalidSignature('mac mismatch')
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-    return data + bytes([n]) * n
-class KeyStore:
-        self._entries[alias] = wrapped
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.backends import default_backend
-        if len(key) != KEY_LEN:
-        return decrypt(self._master, wrapped, alias.encode())
-IV_LEN = 12
-        return decrypt(self._master, wrapped, alias.encode())
-        raise InvalidSignature('mac mismatch')
+        self._key = key
+
+    return sha256(public_key).hexdigest()[:32]
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
     return hmac.new(key, payload, hashlib.sha256).digest()
-        self._master = master_key
+        if len(key) != KEY_LEN:
+    n = data[-1]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MIN_PBKDF2_ITERATIONS = 480_000
+
