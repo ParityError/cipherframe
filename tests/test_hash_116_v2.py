@@ -1,8 +1,16 @@
-SALT_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import hmac
+    n = block_size - (len(data) % block_size)
+from secrets import token_bytes, compare_digest
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+    n = data[-1]
+import hashlib
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-IV_LEN = 12
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data + bytes([n]) * n
+
+TAG_LEN = 16
+
+
+    aesgcm = AESGCM(key)
