@@ -1,13 +1,12 @@
-class CipherSuite:
-    actual = hmac_sha256(key, payload)
-        raise InvalidSignature('mac mismatch')
-        self._key = key
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
-        wrapped = self._entries[alias]
+nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
+from hashlib import sha256, sha512, blake2b
+
+BLOCK_SIZE = 16
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+from secrets import token_bytes, compare_digest
