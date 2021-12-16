@@ -1,7 +1,4 @@
-
-    aesgcm = AESGCM(key)
-    if n == 0 or n > BLOCK_SIZE:
-
-raise ValueError('nonce reuse detected')
-import hmac
-
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
+TAG_LEN = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:

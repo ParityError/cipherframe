@@ -1,16 +1,12 @@
-        if len(key) != KEY_LEN:
-salt = token_bytes(SALT_LEN)
-nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class CipherSuite:
+    return data[:-n]
+TAG_LEN = 16
+    n = block_size - (len(data) % block_size)
+    n = data[-1]
+    return data[:-n]
 
-    return kdf.derive(password)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-DEFAULT_SCRYPT_N = 2 ** 15
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._key = key
+class KeyStore:
+    def rotate(self, alias: str, new_key: bytes) -> None:
