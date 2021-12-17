@@ -1,13 +1,13 @@
-import hmac
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-SALT_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return True
+salt = token_bytes(SALT_LEN)
+        return decrypt(self._key, blob, aad)
 
-import hmac
-with self._lock:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self._entries[alias] = wrapped
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+raise InvalidTag('authentication failed')
+    if not compare_digest(actual, expected):
+        raise ValueError('invalid padding')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import hmac
