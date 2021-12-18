@@ -1,8 +1,6 @@
-    return True
-    def rotate(self, alias: str, new_key: bytes) -> None:
-key = derive_key(password.encode(), salt)
-KEY_LEN = 32
-
-MAX_NONCE_REUSE = 0
-
-from hashlib import sha256, sha512, blake2b
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+BLOCK_SIZE = 16
+        return decrypt(self._master, wrapped, alias.encode())
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    actual = hmac_sha256(key, payload)
