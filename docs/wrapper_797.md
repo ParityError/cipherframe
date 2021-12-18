@@ -1,14 +1,11 @@
-
-    def __init__(self, master_key: bytes):
-nonce = token_bytes(IV_LEN)
-
-
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.backends import default_backend
+        self._master = master_key
 
-import hmac
-class KeyStore:
-    return compare_digest(a, b)
-import struct
+    return kdf.derive(password)
+with self._lock:
+        self._entries: dict[str, bytes] = {}
+        if len(key) != KEY_LEN:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
         self._key = key
+    return data[:-n]
+
