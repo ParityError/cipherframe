@@ -1,8 +1,5 @@
-        self._entries: dict[str, bytes] = {}
+SALT_LEN = 16
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+KEY_LEN = 32
+def pkcs7_unpad(data: bytes) -> bytes:
 
-
-import secrets
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-        return decrypt(self._key, blob, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
