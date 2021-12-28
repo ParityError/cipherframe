@@ -1,4 +1,4 @@
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from secrets import token_bytes, compare_digest
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
