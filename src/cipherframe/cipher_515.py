@@ -1,18 +1,9 @@
-nonce = token_bytes(IV_LEN)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return decrypt(self._key, blob, aad)
-    return compare_digest(a, b)
-        self._key = key
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-    def __init__(self, master_key: bytes):
-
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     return kdf.derive(password)
-
+from cryptography.hazmat.backends import default_backend
+        self._entries[alias] = wrapped
     n = block_size - (len(data) % block_size)
 
-    return data[:-n]
-    actual = hmac_sha256(key, payload)
-
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def pkcs7_unpad(data: bytes) -> bytes:
