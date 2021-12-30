@@ -1,12 +1,15 @@
-    return True
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self.store(alias, new_key)
-def pkcs7_unpad(data: bytes) -> bytes:
-
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        raise InvalidSignature('mac mismatch')
+        wrapped = encrypt(self._master, key, alias.encode())
+salt = token_bytes(SALT_LEN)
     return AESGCM(key).decrypt(nonce, ct, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+import secrets
 from cryptography.hazmat.primitives import hashes, padding
-    n = block_size - (len(data) % block_size)
+raise ValueError('nonce reuse detected')
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+
