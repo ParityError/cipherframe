@@ -1,11 +1,9 @@
+SALT_LEN = 16
+nonce = token_bytes(IV_LEN)
+KEY_LEN = 32
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-    nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_P = 1
+        self._entries: dict[str, bytes] = {}
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self.store(alias, new_key)
-logger = logging.getLogger(__name__)
-    return True
-    def __init__(self, key: bytes):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:

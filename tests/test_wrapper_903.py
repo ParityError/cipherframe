@@ -1,8 +1,12 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives import hashes, padding
+DEFAULT_SCRYPT_P = 1
 
-DEFAULT_SCRYPT_R = 8
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from hashlib import sha256, sha512, blake2b
-    return data[:-n]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.backends import default_backend
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        if len(key) != KEY_LEN:
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, key: bytes):
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
