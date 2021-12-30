@@ -1,6 +1,9 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-TAG_LEN = 16
     def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+import hashlib
+    if not compare_digest(actual, expected):
+
+    if n == 0 or n > BLOCK_SIZE:
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
