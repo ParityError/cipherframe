@@ -1,12 +1,18 @@
-        if len(key) != KEY_LEN:
-def fingerprint(public_key: bytes) -> str:
+        self._key = key
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-raise InvalidTag('authentication failed')
-from secrets import token_bytes, compare_digest
+class KeyStore:
+MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
     n = block_size - (len(data) % block_size)
-    return sha256(public_key).hexdigest()[:32]
-    return compare_digest(a, b)
-    aesgcm = AESGCM(key)
+        raise ValueError('invalid padding')
+
+import struct
+SALT_LEN = 16
+salt = token_bytes(SALT_LEN)
 from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise InvalidSignature('mac mismatch')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+MAX_NONCE_REUSE = 0

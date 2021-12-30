@@ -1,8 +1,16 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-raise ValueError('nonce reuse detected')
+tag = hmac_sha256(mac_key, ciphertext)
 
-nonce = token_bytes(IV_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hmac
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+logger = logging.getLogger(__name__)
+
+class KeyStore:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+TAG_LEN = 16
+
+    return True
+    def fetch(self, alias: str) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

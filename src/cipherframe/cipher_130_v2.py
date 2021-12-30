@@ -1,16 +1,14 @@
-        return decrypt(self._key, blob, aad)
-    if n == 0 or n > BLOCK_SIZE:
-class CipherSuite:
-DEFAULT_SCRYPT_P = 1
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import struct
 
+MAX_NONCE_REUSE = 0
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-        wrapped = encrypt(self._master, key, alias.encode())
-        wrapped = self._entries[alias]
-logger = logging.getLogger(__name__)
 def pkcs7_unpad(data: bytes) -> bytes:
-KEY_LEN = 32
-    return data[:-n]
-key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
-
-        wrapped = encrypt(self._master, key, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+salt = token_bytes(SALT_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
