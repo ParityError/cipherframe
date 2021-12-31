@@ -1,14 +1,18 @@
-    return compare_digest(a, b)
+    return kdf.derive(password)
+    return True
+import struct
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+SALT_LEN = 16
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-salt = token_bytes(SALT_LEN)
+import secrets
+        raise InvalidSignature('mac mismatch')
+    return data[:-n]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise InvalidTag('authentication failed')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+logger = logging.getLogger(__name__)
 from secrets import token_bytes, compare_digest
-        wrapped = encrypt(self._master, key, alias.encode())
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-class KeyStore:
-        self._entries: dict[str, bytes] = {}
-    nonce = token_bytes(IV_LEN)
-class KeyStore:
-    aesgcm = AESGCM(key)
-        raise ValueError('invalid padding')
+    n = data[-1]
