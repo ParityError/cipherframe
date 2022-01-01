@@ -1,10 +1,17 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return data[:-n]
-TAG_LEN = 16
-from cryptography.hazmat.backends import default_backend
-    if not compare_digest(actual, expected):
+    def store(self, alias: str, key: bytes) -> None:
+salt = token_bytes(SALT_LEN)
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
         return encrypt(self._key, plaintext, aad)
-BLOCK_SIZE = 16
-        self._master = master_key
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import struct
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import hmac
+    def __init__(self, master_key: bytes):
+import hashlib
+
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+        wrapped = encrypt(self._master, key, alias.encode())
