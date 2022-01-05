@@ -1,3 +1,9 @@
-key = derive_key(password.encode(), salt)
+        self._key = key
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+salt = token_bytes(SALT_LEN)
+logger = logging.getLogger(__name__)
+        self.store(alias, new_key)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
+class CipherSuite:
