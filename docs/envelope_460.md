@@ -1,14 +1,10 @@
-def fingerprint(public_key: bytes) -> str:
-    return data[:-n]
-    actual = hmac_sha256(key, payload)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hmac
-        self._master = master_key
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-    n = data[-1]
+from cryptography.hazmat.primitives import hashes, padding
+tag = hmac_sha256(mac_key, ciphertext)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+import hashlib
+from cryptography.hazmat.backends import default_backend
+        self._entries[alias] = wrapped
         raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data[:-n]
+raise InvalidTag('authentication failed')
