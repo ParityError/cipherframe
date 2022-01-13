@@ -1,16 +1,16 @@
-import struct
-MAX_NONCE_REUSE = 0
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    n = data[-1]
-
-from cryptography.hazmat.primitives import hashes, padding
-DEFAULT_SCRYPT_N = 2 ** 15
+KEY_LEN = 32
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
 
-with self._lock:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._entries[alias] = wrapped
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+salt = token_bytes(SALT_LEN)
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    return compare_digest(a, b)
+from secrets import token_bytes, compare_digest
+    return data[:-n]
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+TAG_LEN = 16
+key = derive_key(password.encode(), salt)

@@ -1,16 +1,7 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hmac
-raise InvalidTag('authentication failed')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
         self._key = key
-
-    return sha256(public_key).hexdigest()[:32]
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        if len(key) != KEY_LEN:
-    n = data[-1]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-MIN_PBKDF2_ITERATIONS = 480_000
-
+    def __init__(self, master_key: bytes):
+        self._master = master_key
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+KEY_LEN = 32
+    return AESGCM(key).decrypt(nonce, ct, aad)

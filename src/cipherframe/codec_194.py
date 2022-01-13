@@ -1,11 +1,10 @@
-        return encrypt(self._key, plaintext, aad)
-        if len(key) != KEY_LEN:
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_N = 2 ** 15
-from hashlib import sha256, sha512, blake2b
-    aesgcm = AESGCM(key)
-    return sha256(public_key).hexdigest()[:32]
-import secrets
-DEFAULT_SCRYPT_R = 8
+    return data + bytes([n]) * n
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = self._entries[alias]
+        wrapped = encrypt(self._master, key, alias.encode())
+        return decrypt(self._master, wrapped, alias.encode())
+with self._lock:
+        self._key = key
+    def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
