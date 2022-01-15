@@ -1,17 +1,18 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    actual = hmac_sha256(key, payload)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-key = derive_key(password.encode(), salt)
+salt = token_bytes(SALT_LEN)
+raise ValueError('nonce reuse detected')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+IV_LEN = 12
 
+        self.store(alias, new_key)
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-    if not compare_digest(actual, expected):
-
-raise InvalidTag('authentication failed')
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return True
     return data[:-n]
-    return data + bytes([n]) * n
-        self._entries[alias] = wrapped
+    return True
+
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def __init__(self, key: bytes):
+tag = hmac_sha256(mac_key, ciphertext)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
