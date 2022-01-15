@@ -1,4 +1,10 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def store(self, alias: str, key: bytes) -> None:
-TAG_LEN = 16
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+KEY_LEN = 32
+
+    return data + bytes([n]) * n
+KEY_LEN = 32
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
+        return encrypt(self._key, plaintext, aad)
+        if len(key) != KEY_LEN:
+SALT_LEN = 16
+

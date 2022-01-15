@@ -1,9 +1,11 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-import hmac
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    n = block_size - (len(data) % block_size)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return data[:-n]
-    nonce = token_bytes(IV_LEN)
+logger = logging.getLogger(__name__)
+MAX_NONCE_REUSE = 0
+    def __init__(self, master_key: bytes):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+raise InvalidTag('authentication failed')
 
+def pkcs7_unpad(data: bytes) -> bytes:
+
+from cryptography.hazmat.backends import default_backend
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

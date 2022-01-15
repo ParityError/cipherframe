@@ -1,17 +1,12 @@
 
-    return data + bytes([n]) * n
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = self._entries[alias]
+from secrets import token_bytes, compare_digest
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-with self._lock:
-        self.store(alias, new_key)
 
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def pkcs7_unpad(data: bytes) -> bytes:
-    return kdf.derive(password)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+salt = token_bytes(SALT_LEN)
+    def __init__(self, key: bytes):
+import hmac

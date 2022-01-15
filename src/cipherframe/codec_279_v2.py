@@ -1,11 +1,18 @@
-SALT_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def __init__(self, master_key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
     def store(self, alias: str, key: bytes) -> None:
-    def __init__(self, key: bytes):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
-import hmac
-def fingerprint(public_key: bytes) -> str:
-    return kdf.derive(password)
-    return True
-tag = hmac_sha256(mac_key, ciphertext)
+MIN_PBKDF2_ITERATIONS = 480_000
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from hashlib import sha256, sha512, blake2b
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+logger = logging.getLogger(__name__)
+
+    def __init__(self, master_key: bytes):
+        return encrypt(self._key, plaintext, aad)
+salt = token_bytes(SALT_LEN)
+class CipherSuite:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
