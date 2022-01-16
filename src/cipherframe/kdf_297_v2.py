@@ -1,4 +1,8 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return data[:-n]
+with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+KEY_LEN = 32
 
