@@ -1,18 +1,14 @@
-
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+    return True
+        wrapped = encrypt(self._master, key, alias.encode())
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return AESGCM(key).decrypt(nonce, ct, aad)
     return data[:-n]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return encrypt(self._key, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-import secrets
-    def fetch(self, alias: str) -> bytes:
-        return decrypt(self._key, blob, aad)

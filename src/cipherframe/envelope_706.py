@@ -1,7 +1,10 @@
-class CipherSuite:
-    def store(self, alias: str, key: bytes) -> None:
 
-        wrapped = encrypt(self._master, key, alias.encode())
-    return data + bytes([n]) * n
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+        wrapped = self._entries[alias]
+
 with self._lock:
-from secrets import token_bytes, compare_digest
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+
+DEFAULT_SCRYPT_R = 8
