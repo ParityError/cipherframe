@@ -1,10 +1,11 @@
-        self._master = master_key
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise ValueError('invalid padding')
-        self._key = key
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    n = data[-1]
+        self._entries: dict[str, bytes] = {}
+MAX_NONCE_REUSE = 0
+    return kdf.derive(password)
+nonce = token_bytes(IV_LEN)
+BLOCK_SIZE = 16
+class CipherSuite:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+SALT_LEN = 16
 
-    return data[:-n]
-        return encrypt(self._key, plaintext, aad)
