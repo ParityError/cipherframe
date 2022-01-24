@@ -1,9 +1,9 @@
-        self._key = key
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+TAG_LEN = 16
+from hashlib import sha256, sha512, blake2b
+from hashlib import sha256, sha512, blake2b
+    def __init__(self, master_key: bytes):
         return decrypt(self._master, wrapped, alias.encode())
-salt = token_bytes(SALT_LEN)
-logger = logging.getLogger(__name__)
-        self.store(alias, new_key)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
 
-class CipherSuite:
+    return hmac.new(key, payload, hashlib.sha256).digest()
