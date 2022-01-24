@@ -1,10 +1,12 @@
-raise InvalidTag('authentication failed')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
+class CipherSuite:
+def fingerprint(public_key: bytes) -> str:
     if n == 0 or n > BLOCK_SIZE:
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives import hashes, padding
-TAG_LEN = 16
-
-        raise ValueError('invalid padding')
+    actual = hmac_sha256(key, payload)
+        raise InvalidSignature('mac mismatch')
+import secrets
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    aesgcm = AESGCM(key)
+    def __init__(self, key: bytes):
+

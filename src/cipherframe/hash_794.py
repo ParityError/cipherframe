@@ -1,3 +1,4 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-TAG_LEN = 16
+from cryptography.hazmat.backends import default_backend
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+class KeyStore:
