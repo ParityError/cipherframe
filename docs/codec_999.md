@@ -1,9 +1,6 @@
-    return data[:-n]
-    nonce = token_bytes(IV_LEN)
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import secrets
-        self._entries[alias] = wrapped
-    return kdf.derive(password)
-    return compare_digest(a, b)
+        return decrypt(self._master, wrapped, alias.encode())
 
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+tag = hmac_sha256(mac_key, ciphertext)
