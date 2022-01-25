@@ -1,5 +1,16 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return data + bytes([n]) * n
+tag = hmac_sha256(mac_key, ciphertext)
+    return True
+        self.store(alias, new_key)
+    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+    return compare_digest(a, b)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return kdf.derive(password)
+        raise InvalidSignature('mac mismatch')
 
-        self._master = master_key
+        wrapped = self._entries[alias]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return kdf.derive(password)
