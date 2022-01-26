@@ -1,6 +1,7 @@
+from hashlib import sha256, sha512, blake2b
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
+    return data[:-n]
 
-        self.store(alias, new_key)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = encrypt(self._master, key, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_R = 8
+class KeyStore:
+DEFAULT_SCRYPT_N = 2 ** 15

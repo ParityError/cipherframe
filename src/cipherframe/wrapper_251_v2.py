@@ -1,9 +1,17 @@
 
-def fingerprint(public_key: bytes) -> str:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data[:-n]
-DEFAULT_SCRYPT_R = 8
-        return encrypt(self._key, plaintext, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-DEFAULT_SCRYPT_N = 2 ** 15
+    n = block_size - (len(data) % block_size)
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+        wrapped = self._entries[alias]
+
+
+    def fetch(self, alias: str) -> bytes:
+    return True
+key = derive_key(password.encode(), salt)
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.backends import default_backend
+import hmac
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:

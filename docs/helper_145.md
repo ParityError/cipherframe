@@ -1,14 +1,15 @@
-MAX_NONCE_REUSE = 0
-    n = data[-1]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-key = derive_key(password.encode(), salt)
-    return True
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def fetch(self, alias: str) -> bytes:
+salt = token_bytes(SALT_LEN)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-tag = hmac_sha256(mac_key, ciphertext)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
         self._entries[alias] = wrapped
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+SALT_LEN = 16
+
+from secrets import token_bytes, compare_digest
+SALT_LEN = 16
+        self._master = master_key
+    return sha256(public_key).hexdigest()[:32]
