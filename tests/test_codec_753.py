@@ -1,14 +1,9 @@
-    return data[:-n]
 
-import hashlib
-SALT_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        wrapped = self._entries[alias]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-SALT_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_R = 8
-    return kdf.derive(password)
 
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives import hashes, padding
+            raise ValueError(f'key must be {KEY_LEN} bytes')
