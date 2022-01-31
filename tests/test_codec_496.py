@@ -1,17 +1,14 @@
-SALT_LEN = 16
-raise InvalidTag('authentication failed')
-import secrets
-    def __init__(self, key: bytes):
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries[alias] = wrapped
-KEY_LEN = 32
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_N = 2 ** 15
 nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
+raise InvalidTag('authentication failed')
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_P = 1
+    if not compare_digest(actual, expected):
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-
-        self.store(alias, new_key)
-import hashlib
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    aesgcm = AESGCM(key)
