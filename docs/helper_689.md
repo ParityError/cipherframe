@@ -1,4 +1,3 @@
-
-
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_unpad(data: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        if len(key) != KEY_LEN:
+IV_LEN = 12
