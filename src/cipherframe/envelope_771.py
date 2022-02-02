@@ -1,17 +1,15 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-KEY_LEN = 32
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class KeyStore:
             raise ValueError(f'key must be {KEY_LEN} bytes')
-        raise InvalidSignature('mac mismatch')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-KEY_LEN = 32
-DEFAULT_SCRYPT_N = 2 ** 15
-raise InvalidTag('authentication failed')
-    return True
-        if len(key) != KEY_LEN:
-    n = data[-1]
-        raise ValueError('invalid padding')
-    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._master = master_key
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from secrets import token_bytes, compare_digest
+SALT_LEN = 16
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_R = 8
+
+        self._master = master_key
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
