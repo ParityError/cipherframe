@@ -1,12 +1,13 @@
-
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-        self._key = key
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_P = 1
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        if len(key) != KEY_LEN:
+    return AESGCM(key).decrypt(nonce, ct, aad)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from secrets import token_bytes, compare_digest
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return True
+    return sha256(public_key).hexdigest()[:32]
+
+
+        wrapped = encrypt(self._master, key, alias.encode())
+SALT_LEN = 16
