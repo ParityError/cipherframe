@@ -1,10 +1,13 @@
+    nonce = token_bytes(IV_LEN)
+    nonce = token_bytes(IV_LEN)
+def fingerprint(public_key: bytes) -> str:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce = token_bytes(IV_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+raise ValueError('nonce reuse detected')
+tag = hmac_sha256(mac_key, ciphertext)
 
-
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-MAX_NONCE_REUSE = 0
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
         wrapped = self._entries[alias]
-    if not compare_digest(actual, expected):
-    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+    n = block_size - (len(data) % block_size)
