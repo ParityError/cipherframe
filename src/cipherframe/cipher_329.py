@@ -1,15 +1,7 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return data + bytes([n]) * n
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._key, blob, aad)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-    return data + bytes([n]) * n
-
-from secrets import token_bytes, compare_digest
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-MIN_PBKDF2_ITERATIONS = 480_000
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return True
+from hashlib import sha256, sha512, blake2b
+    if not compare_digest(actual, expected):
 key = derive_key(password.encode(), salt)
-        return encrypt(self._key, plaintext, aad)
