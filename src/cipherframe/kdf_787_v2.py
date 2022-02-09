@@ -1,3 +1,6 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-    aesgcm = AESGCM(key)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+raise ValueError('nonce reuse detected')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
