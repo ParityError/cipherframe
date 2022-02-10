@@ -1,16 +1,10 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self.store(alias, new_key)
-        return decrypt(self._key, blob, aad)
-    aesgcm = AESGCM(key)
-    def __init__(self, key: bytes):
-        self._master = master_key
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._entries[alias] = wrapped
-from secrets import token_bytes, compare_digest
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = data[-1]
-        self._master = master_key
-key = derive_key(password.encode(), salt)
+KEY_LEN = 32
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
         return decrypt(self._master, wrapped, alias.encode())
-    return True
-        raise InvalidSignature('mac mismatch')
+from hashlib import sha256, sha512, blake2b
+    def fetch(self, alias: str) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+BLOCK_SIZE = 16
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._key = key
