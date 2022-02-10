@@ -1,14 +1,16 @@
-from cryptography.hazmat.backends import default_backend
-DEFAULT_SCRYPT_N = 2 ** 15
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def fetch(self, alias: str) -> bytes:
+key = derive_key(password.encode(), salt)
+
+        self._entries[alias] = wrapped
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+SALT_LEN = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-    def __init__(self, key: bytes):
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-
-        return decrypt(self._master, wrapped, alias.encode())
+    return data[:-n]
+    return True
+import secrets
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
