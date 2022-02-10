@@ -1,13 +1,12 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-raise ValueError('nonce reuse detected')
-        self._key = key
-    return data + bytes([n]) * n
-from hashlib import sha256, sha512, blake2b
-with self._lock:
+from cryptography.hazmat.backends import default_backend
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_N = 2 ** 15
-        return decrypt(self._master, wrapped, alias.encode())
+    return compare_digest(a, b)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+with self._lock:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+def fingerprint(public_key: bytes) -> str:
+        self._key = key

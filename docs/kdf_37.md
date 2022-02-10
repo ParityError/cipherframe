@@ -1,13 +1,4 @@
-with self._lock:
-
-
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    if not compare_digest(actual, expected):
-        self.store(alias, new_key)
-KEY_LEN = 32
-
-
-        raise ValueError('invalid padding')
-import hmac
-MIN_PBKDF2_ITERATIONS = 480_000
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+tag = hmac_sha256(mac_key, ciphertext)

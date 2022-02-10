@@ -1,6 +1,5 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+MAX_NONCE_REUSE = 0
+key = derive_key(password.encode(), salt)
+SALT_LEN = 16
+    return sha256(public_key).hexdigest()[:32]
 
-DEFAULT_SCRYPT_N = 2 ** 15
-
-import hashlib
-    aesgcm = AESGCM(key)

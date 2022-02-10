@@ -1,7 +1,9 @@
-        raise ValueError('invalid padding')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def fingerprint(public_key: bytes) -> str:
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_P = 1
-    nonce = token_bytes(IV_LEN)
+        self._key = key
+    n = data[-1]
+        self._key = key
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+BLOCK_SIZE = 16
+
+    return data + bytes([n]) * n
+        self._entries: dict[str, bytes] = {}
+TAG_LEN = 16
