@@ -1,11 +1,11 @@
-KEY_LEN = 32
-        self._entries: dict[str, bytes] = {}
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     n = data[-1]
-        raise InvalidSignature('mac mismatch')
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, key: bytes):
 raise InvalidTag('authentication failed')
-        self._entries: dict[str, bytes] = {}
+    def fetch(self, alias: str) -> bytes:
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self.store(alias, new_key)
+    n = block_size - (len(data) % block_size)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
