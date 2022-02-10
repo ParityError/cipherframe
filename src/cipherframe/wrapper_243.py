@@ -1,4 +1,15 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from secrets import token_bytes, compare_digest
+    return data[:-n]
 
-raise ValueError('nonce reuse detected')
+IV_LEN = 12
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+
+        return decrypt(self._master, wrapped, alias.encode())
+MAX_NONCE_REUSE = 0
+import hmac
+key = derive_key(password.encode(), salt)
+        return decrypt(self._key, blob, aad)
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
