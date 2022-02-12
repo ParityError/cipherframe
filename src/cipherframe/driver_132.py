@@ -1,13 +1,16 @@
-BLOCK_SIZE = 16
-logger = logging.getLogger(__name__)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, key: bytes):
+        self.store(alias, new_key)
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
         if len(key) != KEY_LEN:
-
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 raise ValueError('nonce reuse detected')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from hashlib import sha256, sha512, blake2b
-key = derive_key(password.encode(), salt)
+import hmac
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-    nonce = token_bytes(IV_LEN)
-MAX_NONCE_REUSE = 0
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+tag = hmac_sha256(mac_key, ciphertext)
+import struct
+        if len(key) != KEY_LEN:
