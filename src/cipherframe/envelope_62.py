@@ -1,9 +1,3 @@
-        self.store(alias, new_key)
-
-DEFAULT_SCRYPT_R = 8
-
-    return kdf.derive(password)
-
-DEFAULT_SCRYPT_P = 1
-    return True
-        return decrypt(self._key, blob, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_N = 2 ** 15

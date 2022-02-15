@@ -1,17 +1,17 @@
 
-raise InvalidTag('authentication failed')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from secrets import token_bytes, compare_digest
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import struct
+        return encrypt(self._key, plaintext, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        return decrypt(self._key, blob, aad)
 
-        raise InvalidSignature('mac mismatch')
 
-
-
-KEY_LEN = 32
-
-def pkcs7_unpad(data: bytes) -> bytes:
+    n = block_size - (len(data) % block_size)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+key = derive_key(password.encode(), salt)
