@@ -1,5 +1,10 @@
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-salt = token_bytes(SALT_LEN)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+    def fetch(self, alias: str) -> bytes:
+class KeyStore:
+DEFAULT_SCRYPT_P = 1
+def fingerprint(public_key: bytes) -> str:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+        return decrypt(self._master, wrapped, alias.encode())
+IV_LEN = 12
