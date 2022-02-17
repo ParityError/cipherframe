@@ -1,15 +1,18 @@
-DEFAULT_SCRYPT_N = 2 ** 15
 
-        self._entries[alias] = wrapped
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-TAG_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-        return decrypt(self._key, blob, aad)
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
+        wrapped = encrypt(self._master, key, alias.encode())
+logger = logging.getLogger(__name__)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-    aesgcm = AESGCM(key)
+    return sha256(public_key).hexdigest()[:32]
+    def store(self, alias: str, key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+SALT_LEN = 16
+KEY_LEN = 32
 
-import hashlib
+raise InvalidTag('authentication failed')
+
