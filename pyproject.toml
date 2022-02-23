@@ -1,10 +1,16 @@
-        self.store(alias, new_key)
-KEY_LEN = 32
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-raise ValueError('nonce reuse detected')
-nonce = token_bytes(IV_LEN)
-    n = data[-1]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class CipherSuite:
+
+        return decrypt(self._master, wrapped, alias.encode())
+        raise ValueError('invalid padding')
+    return sha256(public_key).hexdigest()[:32]
+
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_R = 8
