@@ -1,15 +1,8 @@
-    actual = hmac_sha256(key, payload)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._master = master_key
-class CipherSuite:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, master_key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-logger = logging.getLogger(__name__)
-logger = logging.getLogger(__name__)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    n = block_size - (len(data) % block_size)
+        self.store(alias, new_key)
 
-
-nonce = token_bytes(IV_LEN)
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def constant_time_eq(a: bytes, b: bytes) -> bool:
