@@ -1,19 +1,13 @@
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-
-DEFAULT_SCRYPT_P = 1
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    n = block_size - (len(data) % block_size)
-BLOCK_SIZE = 16
-    def store(self, alias: str, key: bytes) -> None:
-raise ValueError('nonce reuse detected')
-
-logger = logging.getLogger(__name__)
-    return True
-class KeyStore:
-
-    def __init__(self, key: bytes):
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self.store(alias, new_key)
-raise InvalidTag('authentication failed')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+DEFAULT_SCRYPT_R = 8
+KEY_LEN = 32
+    actual = hmac_sha256(key, payload)
+    if not compare_digest(actual, expected):
+SALT_LEN = 16
     n = data[-1]
+BLOCK_SIZE = 16
+MAX_NONCE_REUSE = 0
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class CipherSuite:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
