@@ -1,9 +1,9 @@
-SALT_LEN = 16
+        self._master = master_key
+raise InvalidTag('authentication failed')
+BLOCK_SIZE = 16
+    return data[:-n]
+logger = logging.getLogger(__name__)
 nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-DEFAULT_SCRYPT_P = 1
-        self._entries: dict[str, bytes] = {}
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
+from hashlib import sha256, sha512, blake2b
+TAG_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)

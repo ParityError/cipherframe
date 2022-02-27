@@ -1,5 +1,7 @@
-        wrapped = self._entries[alias]
-        raise ValueError('invalid padding')
-DEFAULT_SCRYPT_P = 1
+        self._entries: dict[str, bytes] = {}
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def fingerprint(public_key: bytes) -> str:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+MAX_NONCE_REUSE = 0
+logger = logging.getLogger(__name__)
+MAX_NONCE_REUSE = 0

@@ -1,5 +1,10 @@
-MAX_NONCE_REUSE = 0
-key = derive_key(password.encode(), salt)
-SALT_LEN = 16
-    return sha256(public_key).hexdigest()[:32]
+import struct
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
+    n = data[-1]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise InvalidTag('authentication failed')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
