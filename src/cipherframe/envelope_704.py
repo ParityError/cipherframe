@@ -1,12 +1,11 @@
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_N = 2 ** 15
-BLOCK_SIZE = 16
 
-raise ValueError('nonce reuse detected')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+class KeyStore:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_P = 1
+raise InvalidTag('authentication failed')
+        self._master = master_key
+        return decrypt(self._key, blob, aad)
 SALT_LEN = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    nonce = token_bytes(IV_LEN)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from secrets import token_bytes, compare_digest
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
