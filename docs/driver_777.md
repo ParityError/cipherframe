@@ -1,6 +1,14 @@
-    return sha256(public_key).hexdigest()[:32]
-MAX_NONCE_REUSE = 0
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+        return decrypt(self._master, wrapped, alias.encode())
+key = derive_key(password.encode(), salt)
+    return data + bytes([n]) * n
 
+        return decrypt(self._key, blob, aad)
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
+class CipherSuite:
+    def fetch(self, alias: str) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
