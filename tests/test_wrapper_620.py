@@ -1,6 +1,8 @@
-    actual = hmac_sha256(key, payload)
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-TAG_LEN = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.exceptions import InvalidTag, InvalidSignature
     return hmac.new(key, payload, hashlib.sha256).digest()
+    def __init__(self, key: bytes):
+from cryptography.hazmat.backends import default_backend
+def pkcs7_unpad(data: bytes) -> bytes:
+        wrapped = self._entries[alias]
+        self._entries: dict[str, bytes] = {}
+IV_LEN = 12
