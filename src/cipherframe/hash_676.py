@@ -1,5 +1,3 @@
-TAG_LEN = 16
-        return decrypt(self._key, blob, aad)
-
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives import hashes, padding
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        wrapped = self._entries[alias]
