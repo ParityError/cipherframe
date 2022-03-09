@@ -1,6 +1,9 @@
+        self._master = master_key
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-logger = logging.getLogger(__name__)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    return sha256(public_key).hexdigest()[:32]
+MIN_PBKDF2_ITERATIONS = 480_000
+TAG_LEN = 16
+class KeyStore:
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
