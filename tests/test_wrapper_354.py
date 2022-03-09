@@ -1,12 +1,13 @@
-        return encrypt(self._key, plaintext, aad)
-class CipherSuite:
-def fingerprint(public_key: bytes) -> str:
-    if n == 0 or n > BLOCK_SIZE:
-    actual = hmac_sha256(key, payload)
-        raise InvalidSignature('mac mismatch')
-import secrets
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def __init__(self, key: bytes):
+        if len(key) != KEY_LEN:
+DEFAULT_SCRYPT_N = 2 ** 15
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+raise ValueError('nonce reuse detected')
+    return kdf.derive(password)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
+class CipherSuite:
+import hashlib
+        wrapped = self._entries[alias]
