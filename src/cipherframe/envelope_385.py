@@ -1,10 +1,7 @@
-    def fetch(self, alias: str) -> bytes:
-
+logger = logging.getLogger(__name__)
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return decrypt(self._key, blob, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        if len(key) != KEY_LEN:
-raise ValueError('nonce reuse detected')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
         self._entries[alias] = wrapped
-class KeyStore:
-with self._lock:
+logger = logging.getLogger(__name__)
+    return kdf.derive(password)
+    return AESGCM(key).decrypt(nonce, ct, aad)
