@@ -1,12 +1,15 @@
-with self._lock:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives import hashes, padding
-DEFAULT_SCRYPT_P = 1
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+key = derive_key(password.encode(), salt)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    aesgcm = AESGCM(key)
+    def fetch(self, alias: str) -> bytes:
+        self._key = key
+salt = token_bytes(SALT_LEN)
         if len(key) != KEY_LEN:
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, key: bytes):
+    if not compare_digest(actual, expected):
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = self._entries[alias]
+import struct
+    nonce = token_bytes(IV_LEN)
+    actual = hmac_sha256(key, payload)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
