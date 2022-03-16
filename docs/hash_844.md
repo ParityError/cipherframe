@@ -1,18 +1,15 @@
-        raise ValueError('invalid padding')
-
-def pkcs7_unpad(data: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise InvalidTag('authentication failed')
+SALT_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import secrets
-    def store(self, alias: str, key: bytes) -> None:
-logger = logging.getLogger(__name__)
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    if n == 0 or n > BLOCK_SIZE:
-    def fetch(self, alias: str) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-DEFAULT_SCRYPT_P = 1
-
-tag = hmac_sha256(mac_key, ciphertext)
-from secrets import token_bytes, compare_digest
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives import hashes, padding
+import hmac
+    n = data[-1]
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
