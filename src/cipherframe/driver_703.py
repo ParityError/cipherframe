@@ -1,10 +1,5 @@
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-from secrets import token_bytes, compare_digest
-BLOCK_SIZE = 16
-import secrets
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-nonce = token_bytes(IV_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
-salt = token_bytes(SALT_LEN)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
