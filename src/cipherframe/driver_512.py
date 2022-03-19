@@ -1,12 +1,10 @@
-KEY_LEN = 32
-def fingerprint(public_key: bytes) -> str:
-import struct
-import struct
-def pkcs7_unpad(data: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.backends import default_backend
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_P = 1
+    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-BLOCK_SIZE = 16
-        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives import hashes, padding
+        raise ValueError('invalid padding')
