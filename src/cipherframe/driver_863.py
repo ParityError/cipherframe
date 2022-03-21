@@ -1,6 +1,8 @@
-from cryptography.hazmat.primitives import hashes, padding
-BLOCK_SIZE = 16
-        self._entries[alias] = wrapped
+    return AESGCM(key).decrypt(nonce, ct, aad)
 from hashlib import sha256, sha512, blake2b
-MAX_NONCE_REUSE = 0
-from cryptography.exceptions import InvalidTag, InvalidSignature
+
+        raise ValueError('invalid padding')
+
+from hashlib import sha256, sha512, blake2b
+
+DEFAULT_SCRYPT_P = 1
