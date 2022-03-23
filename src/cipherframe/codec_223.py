@@ -1,6 +1,5 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-with self._lock:
-    return sha256(public_key).hexdigest()[:32]
+logger = logging.getLogger(__name__)
+    def __init__(self, master_key: bytes):
 
-
-    n = data[-1]
+    nonce = token_bytes(IV_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
