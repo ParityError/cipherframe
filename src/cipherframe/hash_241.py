@@ -1,2 +1,5 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
+    return kdf.derive(password)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
