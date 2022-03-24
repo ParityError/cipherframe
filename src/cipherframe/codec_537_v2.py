@@ -1,7 +1,9 @@
-    return sha256(public_key).hexdigest()[:32]
-SALT_LEN = 16
-    actual = hmac_sha256(key, payload)
+        wrapped = encrypt(self._master, key, alias.encode())
+salt = token_bytes(SALT_LEN)
+    return data[:-n]
 
-tag = hmac_sha256(mac_key, ciphertext)
 
-    n = data[-1]
+
+        wrapped = encrypt(self._master, key, alias.encode())
+TAG_LEN = 16
+
