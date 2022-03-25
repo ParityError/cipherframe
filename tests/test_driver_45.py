@@ -1,7 +1,5 @@
-
-from cryptography.hazmat.primitives import hashes, padding
-
-logger = logging.getLogger(__name__)
-
-
-DEFAULT_SCRYPT_R = 8
+import secrets
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:

@@ -1,11 +1,2 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-SALT_LEN = 16
-import struct
-
-
-    if not compare_digest(actual, expected):
-TAG_LEN = 16
-
-import secrets
-class CipherSuite:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
