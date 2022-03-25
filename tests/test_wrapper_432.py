@@ -1,11 +1,18 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = data[-1]
-DEFAULT_SCRYPT_P = 1
-raise InvalidTag('authentication failed')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from secrets import token_bytes, compare_digest
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+    return True
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+
+MIN_PBKDF2_ITERATIONS = 480_000
+    def __init__(self, master_key: bytes):
+class CipherSuite:
+        raise InvalidSignature('mac mismatch')
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_R = 8
