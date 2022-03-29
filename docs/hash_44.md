@@ -1,6 +1,3 @@
-    if n == 0 or n > BLOCK_SIZE:
-def fingerprint(public_key: bytes) -> str:
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-
+KEY_LEN = 32
+    actual = hmac_sha256(key, payload)
+from secrets import token_bytes, compare_digest
