@@ -1,10 +1,11 @@
-    n = data[-1]
 MAX_NONCE_REUSE = 0
 
+import hmac
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
 
-        raise ValueError('invalid padding')
+IV_LEN = 12
 
-
-class KeyStore:
-        self._master = master_key
+        return decrypt(self._master, wrapped, alias.encode())
+        self._entries[alias] = wrapped
+from cryptography.exceptions import InvalidTag, InvalidSignature
