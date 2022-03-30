@@ -1,13 +1,9 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    if n == 0 or n > BLOCK_SIZE:
+
 key = derive_key(password.encode(), salt)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    actual = hmac_sha256(key, payload)
-
-    return data + bytes([n]) * n
-import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
 MIN_PBKDF2_ITERATIONS = 480_000
-SALT_LEN = 16
-
-class KeyStore:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
+IV_LEN = 12

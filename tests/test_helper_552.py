@@ -1,13 +1,8 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from secrets import token_bytes, compare_digest
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-logger = logging.getLogger(__name__)
-    if n == 0 or n > BLOCK_SIZE:
-        self.store(alias, new_key)
-def pkcs7_unpad(data: bytes) -> bytes:
-
-    aesgcm = AESGCM(key)
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return data + bytes([n]) * n
+        wrapped = self._entries[alias]
+        self._entries[alias] = wrapped
+import hashlib
+KEY_LEN = 32
+        return decrypt(self._key, blob, aad)
+        raise ValueError('invalid padding')
+IV_LEN = 12
