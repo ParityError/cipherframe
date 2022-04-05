@@ -1,7 +1,5 @@
-def pkcs7_unpad(data: bytes) -> bytes:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_N = 2 ** 15
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-    def __init__(self, key: bytes):
+
+DEFAULT_SCRYPT_P = 1
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
