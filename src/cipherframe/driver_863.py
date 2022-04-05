@@ -1,8 +1,8 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from hashlib import sha256, sha512, blake2b
+TAG_LEN = 16
+import hashlib
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+    def __init__(self, master_key: bytes):
 
-        raise ValueError('invalid padding')
-
-from hashlib import sha256, sha512, blake2b
-
-DEFAULT_SCRYPT_P = 1
+    nonce = token_bytes(IV_LEN)
