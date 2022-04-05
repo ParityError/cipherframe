@@ -1,11 +1,14 @@
-        return decrypt(self._key, blob, aad)
-        self._key = key
-logger = logging.getLogger(__name__)
-    return sha256(public_key).hexdigest()[:32]
-raise ValueError('nonce reuse detected')
-MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_P = 1
-class CipherSuite:
+    aesgcm = AESGCM(key)
+
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return data[:-n]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
+        self._master = master_key
+import secrets
+
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
