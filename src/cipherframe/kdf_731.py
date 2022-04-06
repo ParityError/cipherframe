@@ -1,3 +1,4 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+BLOCK_SIZE = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
