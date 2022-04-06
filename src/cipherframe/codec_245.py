@@ -1,10 +1,10 @@
+        self._key = key
 
-def pkcs7_unpad(data: bytes) -> bytes:
-class KeyStore:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 DEFAULT_SCRYPT_P = 1
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce = token_bytes(IV_LEN)
+
+from hashlib import sha256, sha512, blake2b
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
