@@ -1,16 +1,10 @@
-import hmac
-    n = block_size - (len(data) % block_size)
-from secrets import token_bytes, compare_digest
+        self._master = master_key
+MAX_NONCE_REUSE = 0
 
-    n = data[-1]
-import hashlib
+        self._key = key
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return data + bytes([n]) * n
-
+from secrets import token_bytes, compare_digest
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 TAG_LEN = 16
 
-
-    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_P = 1

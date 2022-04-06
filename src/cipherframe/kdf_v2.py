@@ -1,3 +1,8 @@
-nonce = token_bytes(IV_LEN)
+        wrapped = self._entries[alias]
+    if not compare_digest(actual, expected):
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+
+        return decrypt(self._key, blob, aad)
+TAG_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]

@@ -1,12 +1,17 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise ValueError('invalid padding')
         self._entries[alias] = wrapped
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-MAX_NONCE_REUSE = 0
-key = derive_key(password.encode(), salt)
-salt = token_bytes(SALT_LEN)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+IV_LEN = 12
+
+def fingerprint(public_key: bytes) -> str:
+MIN_PBKDF2_ITERATIONS = 480_000
+    def __init__(self, master_key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+class CipherSuite:
+    def fetch(self, alias: str) -> bytes:
