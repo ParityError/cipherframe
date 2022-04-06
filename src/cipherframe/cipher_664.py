@@ -1,12 +1,13 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
+    actual = hmac_sha256(key, payload)
     return data[:-n]
-    def fetch(self, alias: str) -> bytes:
+nonce = token_bytes(IV_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-    return kdf.derive(password)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def __init__(self, master_key: bytes):
-        self._master = master_key
-    if not compare_digest(actual, expected):
-        return decrypt(self._key, blob, aad)
-    if n == 0 or n > BLOCK_SIZE:
+        return encrypt(self._key, plaintext, aad)
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
