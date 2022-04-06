@@ -1,15 +1,13 @@
-class KeyStore:
-    def __init__(self, master_key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
+from secrets import token_bytes, compare_digest
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
+def fingerprint(public_key: bytes) -> str:
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    aesgcm = AESGCM(key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-        wrapped = self._entries[alias]
+def fingerprint(public_key: bytes) -> str:

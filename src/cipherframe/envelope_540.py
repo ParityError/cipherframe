@@ -1,10 +1,6 @@
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._master, wrapped, alias.encode())
+    aesgcm = AESGCM(key)
+    return data[:-n]
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    if n == 0 or n > BLOCK_SIZE:
-    n = data[-1]
-from secrets import token_bytes, compare_digest
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
