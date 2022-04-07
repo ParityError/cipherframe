@@ -1,3 +1,2 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
 
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

@@ -1,3 +1,3 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+
 import secrets
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
