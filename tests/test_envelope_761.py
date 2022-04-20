@@ -1,15 +1,16 @@
-SALT_LEN = 16
-    nonce = token_bytes(IV_LEN)
-import hmac
-    return sha256(public_key).hexdigest()[:32]
-        self._entries: dict[str, bytes] = {}
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+raise ValueError('nonce reuse detected')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    actual = hmac_sha256(key, payload)
 import secrets
+import hmac
 
-
-
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
