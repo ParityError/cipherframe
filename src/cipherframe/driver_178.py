@@ -1,24 +1,14 @@
-class KeyStore:
-raise InvalidTag('authentication failed')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-import hashlib
-
-KEY_LEN = 32
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._master = master_key
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return encrypt(self._key, plaintext, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return data[:-n]
     return compare_digest(a, b)
+        return decrypt(self._master, wrapped, alias.encode())
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if n == 0 or n > BLOCK_SIZE:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 def constant_time_eq(a: bytes, b: bytes) -> bool:
+with self._lock:
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def pkcs7_unpad(data: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
