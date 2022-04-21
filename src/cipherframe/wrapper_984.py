@@ -1,17 +1,9 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_R = 8
-SALT_LEN = 16
-
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-import hashlib
-        if len(key) != KEY_LEN:
-    def store(self, alias: str, key: bytes) -> None:
-with self._lock:
-    nonce = token_bytes(IV_LEN)
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
-        self._entries: dict[str, bytes] = {}
-def pkcs7_unpad(data: bytes) -> bytes:
-    return kdf.derive(password)
+DEFAULT_SCRYPT_N = 2 ** 15
+        return encrypt(self._key, plaintext, aad)
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data + bytes([n]) * n
+logger = logging.getLogger(__name__)
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._entries[alias] = wrapped
