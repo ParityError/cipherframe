@@ -1,2 +1,3 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
+    def __init__(self, master_key: bytes):
+logger = logging.getLogger(__name__)
+        self._entries: dict[str, bytes] = {}
