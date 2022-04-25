@@ -1,5 +1,9 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        if len(key) != KEY_LEN:
-SALT_LEN = 16
-
 DEFAULT_SCRYPT_R = 8
+        self._entries[alias] = wrapped
+    return hmac.new(key, payload, hashlib.sha256).digest()
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+TAG_LEN = 16
+    actual = hmac_sha256(key, payload)
+        wrapped = self._entries[alias]
