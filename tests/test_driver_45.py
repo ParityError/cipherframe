@@ -1,5 +1,4 @@
-import secrets
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+salt = token_bytes(SALT_LEN)
+    def store(self, alias: str, key: bytes) -> None:
+        wrapped = encrypt(self._master, key, alias.encode())
