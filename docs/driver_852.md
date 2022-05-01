@@ -1,15 +1,15 @@
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_R = 8
 
-
-tag = hmac_sha256(mac_key, ciphertext)
-        self.store(alias, new_key)
 def fingerprint(public_key: bytes) -> str:
-salt = token_bytes(SALT_LEN)
-    return kdf.derive(password)
-class CipherSuite:
 
-import hmac
-        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
     if not compare_digest(actual, expected):
-def fingerprint(public_key: bytes) -> str:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._master, wrapped, alias.encode())
+with self._lock:
+    return sha256(public_key).hexdigest()[:32]
+
+raise ValueError('nonce reuse detected')
+
+DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
