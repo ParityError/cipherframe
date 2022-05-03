@@ -1,18 +1,15 @@
+TAG_LEN = 16
+DEFAULT_SCRYPT_R = 8
+        self._entries: dict[str, bytes] = {}
+nonce = token_bytes(IV_LEN)
+nonce = token_bytes(IV_LEN)
+import secrets
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self.store(alias, new_key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise InvalidSignature('mac mismatch')
+    return data[:-n]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hmac
+    return compare_digest(a, b)
 
-    return sha256(public_key).hexdigest()[:32]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from secrets import token_bytes, compare_digest
-raise ValueError('nonce reuse detected')
-
-        self._master = master_key
-    if n == 0 or n > BLOCK_SIZE:
-SALT_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-    def fetch(self, alias: str) -> bytes:
-with self._lock:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, key: bytes):
