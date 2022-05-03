@@ -1,13 +1,17 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-IV_LEN = 12
-    actual = hmac_sha256(key, payload)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-BLOCK_SIZE = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def fetch(self, alias: str) -> bytes:
+    aesgcm = AESGCM(key)
 
-    return True
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
 from cryptography.hazmat.primitives import hashes, padding
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._master = master_key
+    nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
+
+key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_P = 1
+        self._entries: dict[str, bytes] = {}

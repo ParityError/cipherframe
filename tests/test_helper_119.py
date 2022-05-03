@@ -1,13 +1,13 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-IV_LEN = 12
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        wrapped = self._entries[alias]
     return True
+from cryptography.hazmat.primitives import hashes, padding
+with self._lock:
+import hmac
+DEFAULT_SCRYPT_P = 1
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+TAG_LEN = 16
+        if len(key) != KEY_LEN:
+def pkcs7_unpad(data: bytes) -> bytes:
+BLOCK_SIZE = 16
+raise ValueError('nonce reuse detected')
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = block_size - (len(data) % block_size)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-
-SALT_LEN = 16
-from secrets import token_bytes, compare_digest
