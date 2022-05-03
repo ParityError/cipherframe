@@ -1,20 +1,15 @@
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.backends import default_backend
-import struct
+salt = token_bytes(SALT_LEN)
     def fetch(self, alias: str) -> bytes:
 
+
+        self._entries[alias] = wrapped
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        wrapped = encrypt(self._master, key, alias.encode())
+        wrapped = self._entries[alias]
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
     if not compare_digest(actual, expected):
-from hashlib import sha256, sha512, blake2b
-raise ValueError('nonce reuse detected')
-raise ValueError('nonce reuse detected')
-    return kdf.derive(password)
-    return kdf.derive(password)
-raise ValueError('nonce reuse detected')
-    def __init__(self, key: bytes):
-logger = logging.getLogger(__name__)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
 
-SALT_LEN = 16
 
-from hashlib import sha256, sha512, blake2b
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

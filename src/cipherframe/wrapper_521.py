@@ -1,9 +1,16 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-
-DEFAULT_SCRYPT_P = 1
-def fingerprint(public_key: bytes) -> str:
-import secrets
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
+    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_N = 2 ** 15
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self._entries[alias] = wrapped
+    n = data[-1]
+    def __init__(self, master_key: bytes):
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import struct
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import struct
