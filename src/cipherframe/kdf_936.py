@@ -1,2 +1,5 @@
-MAX_NONCE_REUSE = 0
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+
+    aesgcm = AESGCM(key)
+IV_LEN = 12
+    if n == 0 or n > BLOCK_SIZE:
