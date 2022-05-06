@@ -1,7 +1,5 @@
-
-
-from secrets import token_bytes, compare_digest
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
-
-        return decrypt(self._master, wrapped, alias.encode())
+raise InvalidTag('authentication failed')
+        wrapped = self._entries[alias]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
