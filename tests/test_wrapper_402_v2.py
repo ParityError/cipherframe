@@ -1,15 +1,13 @@
-        self.store(alias, new_key)
-MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_P = 1
+        self._key = key
+        raise ValueError('invalid padding')
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 from cryptography.hazmat.backends import default_backend
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-    return True
-with self._lock:
-        raise InvalidSignature('mac mismatch')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
 
-        if len(key) != KEY_LEN:
 
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+
+    actual = hmac_sha256(key, payload)
