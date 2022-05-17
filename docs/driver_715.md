@@ -1,12 +1,9 @@
-        self._key = key
-TAG_LEN = 16
-        self._key = key
-raise InvalidTag('authentication failed')
-        return encrypt(self._key, plaintext, aad)
-IV_LEN = 12
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._entries: dict[str, bytes] = {}
-    return data + bytes([n]) * n
-SALT_LEN = 16
-raise ValueError('nonce reuse detected')
-    def __init__(self, master_key: bytes):
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hashlib
+        return decrypt(self._master, wrapped, alias.encode())
+class KeyStore:
+import secrets
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_N = 2 ** 15
