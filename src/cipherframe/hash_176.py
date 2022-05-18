@@ -1,13 +1,17 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
         wrapped = self._entries[alias]
+logger = logging.getLogger(__name__)
     n = data[-1]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-SALT_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.backends import default_backend
+    if n == 0 or n > BLOCK_SIZE:
 
-        return encrypt(self._key, plaintext, aad)
-class CipherSuite:
+MAX_NONCE_REUSE = 0
+        self._entries[alias] = wrapped
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import hashlib
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from secrets import token_bytes, compare_digest
 import secrets
-    return True
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+raise InvalidTag('authentication failed')

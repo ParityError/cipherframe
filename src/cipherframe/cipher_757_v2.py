@@ -1,10 +1,5 @@
-    def fetch(self, alias: str) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-        if len(key) != KEY_LEN:
-
-BLOCK_SIZE = 16
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-        if len(key) != KEY_LEN:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+class CipherSuite:
