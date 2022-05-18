@@ -1,6 +1,6 @@
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    n = block_size - (len(data) % block_size)
+import hashlib
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return hmac.new(key, payload, hashlib.sha256).digest()
 
