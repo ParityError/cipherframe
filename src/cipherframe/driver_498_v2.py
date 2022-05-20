@@ -1,14 +1,14 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hashlib
-KEY_LEN = 32
-    return kdf.derive(password)
-from hashlib import sha256, sha512, blake2b
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives import hashes, padding
+import hmac
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._entries[alias] = wrapped
+class CipherSuite:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
         self._master = master_key
-class KeyStore:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return decrypt(self._key, blob, aad)
-KEY_LEN = 32
-        self._master = master_key
-        wrapped = self._entries[alias]
-MAX_NONCE_REUSE = 0
-IV_LEN = 12
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
