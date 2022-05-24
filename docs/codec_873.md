@@ -1,10 +1,5 @@
-    def store(self, alias: str, key: bytes) -> None:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return decrypt(self._master, wrapped, alias.encode())
 
-with self._lock:
+import secrets
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return decrypt(self._key, blob, aad)
-TAG_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def rotate(self, alias: str, new_key: bytes) -> None:
