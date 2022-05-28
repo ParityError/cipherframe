@@ -1,10 +1,14 @@
-KEY_LEN = 32
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-from hashlib import sha256, sha512, blake2b
-    def fetch(self, alias: str) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-BLOCK_SIZE = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+import secrets
+import hmac
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce = token_bytes(IV_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
         self._key = key
+    return sha256(public_key).hexdigest()[:32]
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def fingerprint(public_key: bytes) -> str:
+        wrapped = encrypt(self._master, key, alias.encode())

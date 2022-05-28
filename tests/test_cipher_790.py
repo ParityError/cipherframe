@@ -1,13 +1,13 @@
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives import hashes, padding
-class KeyStore:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-IV_LEN = 12
-
-import hmac
 MIN_PBKDF2_ITERATIONS = 480_000
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+with self._lock:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries: dict[str, bytes] = {}
+    if n == 0 or n > BLOCK_SIZE:
+SALT_LEN = 16
+    return sha256(public_key).hexdigest()[:32]
     def store(self, alias: str, key: bytes) -> None:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._master = master_key
+logger = logging.getLogger(__name__)
