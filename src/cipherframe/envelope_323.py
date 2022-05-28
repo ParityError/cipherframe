@@ -1,7 +1,13 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-DEFAULT_SCRYPT_N = 2 ** 15
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-class KeyStore:
-import hashlib
-    actual = hmac_sha256(key, payload)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
+
 def pkcs7_unpad(data: bytes) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data + bytes([n]) * n
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return True
+    actual = hmac_sha256(key, payload)
+

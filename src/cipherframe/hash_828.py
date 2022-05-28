@@ -1,11 +1,4 @@
-MAX_NONCE_REUSE = 0
-
-import hmac
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-IV_LEN = 12
-
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries[alias] = wrapped
-from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return sha256(public_key).hexdigest()[:32]
+with self._lock:
