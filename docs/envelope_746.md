@@ -1,12 +1,9 @@
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        if len(key) != KEY_LEN:
-    n = data[-1]
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data + bytes([n]) * n
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives import hashes, padding
+MIN_PBKDF2_ITERATIONS = 480_000
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    def __init__(self, master_key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._master = master_key
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
