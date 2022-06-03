@@ -1,10 +1,10 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import secrets
-        self._master = master_key
-        self._entries: dict[str, bytes] = {}
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
-def pkcs7_unpad(data: bytes) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+        if len(key) != KEY_LEN:
+SALT_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
 
-DEFAULT_SCRYPT_N = 2 ** 15
-import secrets
+
+    return True
+    def __init__(self, master_key: bytes):
+
+
