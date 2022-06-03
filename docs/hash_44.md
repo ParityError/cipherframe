@@ -1,3 +1,3 @@
-KEY_LEN = 32
-    actual = hmac_sha256(key, payload)
-from secrets import token_bytes, compare_digest
+
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
