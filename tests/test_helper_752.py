@@ -1,13 +1,15 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_N = 2 ** 15
-import struct
-        wrapped = encrypt(self._master, key, alias.encode())
-        wrapped = self._entries[alias]
-        wrapped = self._entries[alias]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    actual = hmac_sha256(key, payload)
-    return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+
+nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._entries[alias] = wrapped
+    def __init__(self, key: bytes):
+        self.store(alias, new_key)
+        wrapped = self._entries[alias]

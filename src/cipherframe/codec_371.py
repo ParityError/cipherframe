@@ -1,17 +1,15 @@
-    def store(self, alias: str, key: bytes) -> None:
-salt = token_bytes(SALT_LEN)
-
-        return encrypt(self._key, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import struct
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    return compare_digest(a, b)
+class KeyStore:
 import hmac
-    def __init__(self, master_key: bytes):
-import hashlib
-
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-        wrapped = encrypt(self._master, key, alias.encode())
+from secrets import token_bytes, compare_digest
+logger = logging.getLogger(__name__)
+    def fetch(self, alias: str) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
+        return decrypt(self._key, blob, aad)
+raise InvalidTag('authentication failed')
+        self._key = key
+    return data[:-n]
+from hashlib import sha256, sha512, blake2b
