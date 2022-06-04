@@ -1,11 +1,15 @@
-raise ValueError('nonce reuse detected')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-TAG_LEN = 16
-    def fetch(self, alias: str) -> bytes:
-DEFAULT_SCRYPT_R = 8
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._master = master_key
-    return sha256(public_key).hexdigest()[:32]
-import struct
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+        return decrypt(self._master, wrapped, alias.encode())
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise ValueError('invalid padding')
+    if n == 0 or n > BLOCK_SIZE:
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives import hashes, padding
+def pkcs7_unpad(data: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
