@@ -1,10 +1,8 @@
+
+nonce = token_bytes(IV_LEN)
+
+salt = token_bytes(SALT_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-    return True
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from hashlib import sha256, sha512, blake2b
-KEY_LEN = 32
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-    return kdf.derive(password)
+DEFAULT_SCRYPT_N = 2 ** 15

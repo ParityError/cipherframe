@@ -1,13 +1,12 @@
-        self._entries[alias] = wrapped
-    return data + bytes([n]) * n
-    n = data[-1]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
 
-BLOCK_SIZE = 16
-
-        self.store(alias, new_key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 def fingerprint(public_key: bytes) -> str:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
-        self._entries: dict[str, bytes] = {}
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+    def __init__(self, key: bytes):
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
