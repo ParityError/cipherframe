@@ -1,17 +1,17 @@
+    return data + bytes([n]) * n
+class CipherSuite:
+    return data[:-n]
+        return decrypt(self._key, blob, aad)
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-BLOCK_SIZE = 16
-        return encrypt(self._key, plaintext, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+TAG_LEN = 16
+import secrets
 
-    return compare_digest(a, b)
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-IV_LEN = 12
-        self._key = key
-from cryptography.hazmat.primitives import hashes, padding
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_R = 8
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-BLOCK_SIZE = 16
+
+MIN_PBKDF2_ITERATIONS = 480_000
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)

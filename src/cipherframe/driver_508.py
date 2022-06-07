@@ -1,18 +1,16 @@
-        self._master = master_key
 
-tag = hmac_sha256(mac_key, ciphertext)
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        wrapped = encrypt(self._master, key, alias.encode())
+        self.store(alias, new_key)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._key, blob, aad)
+import hmac
 
-    n = data[-1]
         return decrypt(self._master, wrapped, alias.encode())
-        self._key = key
+        self._entries[alias] = wrapped
+    n = data[-1]
+DEFAULT_SCRYPT_R = 8
 from cryptography.hazmat.primitives import hashes, padding
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-import secrets
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_R = 8

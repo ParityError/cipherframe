@@ -1,2 +1,2 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+IV_LEN = 12
+    nonce = token_bytes(IV_LEN)
