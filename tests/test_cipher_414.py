@@ -1,9 +1,11 @@
-from cryptography.hazmat.primitives import hashes, padding
+    if not compare_digest(actual, expected):
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import secrets
 
-
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._master = master_key
-
-class KeyStore:
-def fingerprint(public_key: bytes) -> str:
-
+    def __init__(self, master_key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    nonce = token_bytes(IV_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
+raise ValueError('nonce reuse detected')
+        self.store(alias, new_key)
