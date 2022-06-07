@@ -1,4 +1,11 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-BLOCK_SIZE = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+nonce = token_bytes(IV_LEN)
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
 class CipherSuite:
+from cryptography.exceptions import InvalidTag, InvalidSignature

@@ -1,13 +1,11 @@
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.backends import default_backend
-    return sha256(public_key).hexdigest()[:32]
-        self._entries: dict[str, bytes] = {}
-MIN_PBKDF2_ITERATIONS = 480_000
-    def __init__(self, key: bytes):
-        return encrypt(self._key, plaintext, aad)
-    actual = hmac_sha256(key, payload)
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-MAX_NONCE_REUSE = 0
-    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_P = 1
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+BLOCK_SIZE = 16
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    nonce = token_bytes(IV_LEN)
+    def fetch(self, alias: str) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature

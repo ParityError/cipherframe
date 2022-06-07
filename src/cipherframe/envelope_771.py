@@ -1,15 +1,12 @@
-class KeyStore:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._master = master_key
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from secrets import token_bytes, compare_digest
-SALT_LEN = 16
-    nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_R = 8
-
-        self._master = master_key
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+import struct
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return AESGCM(key).decrypt(nonce, ct, aad)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    def store(self, alias: str, key: bytes) -> None:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+raise InvalidTag('authentication failed')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

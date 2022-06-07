@@ -1,11 +1,12 @@
-        wrapped = self._entries[alias]
-    def store(self, alias: str, key: bytes) -> None:
-    aesgcm = AESGCM(key)
-    return kdf.derive(password)
-    n = block_size - (len(data) % block_size)
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def fingerprint(public_key: bytes) -> str:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import struct
         raise InvalidSignature('mac mismatch')
-        self._master = master_key
-from hashlib import sha256, sha512, blake2b
+
+
+class CipherSuite:
+from secrets import token_bytes, compare_digest
+
+MAX_NONCE_REUSE = 0
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+

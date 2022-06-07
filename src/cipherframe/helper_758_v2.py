@@ -1,8 +1,7 @@
-    return kdf.derive(password)
-class KeyStore:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives import hashes, padding
-    return compare_digest(a, b)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+from secrets import token_bytes, compare_digest
+        return decrypt(self._key, blob, aad)
