@@ -1,8 +1,16 @@
-        wrapped = self._entries[alias]
-    if not compare_digest(actual, expected):
+import struct
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hmac
 
-        return encrypt(self._key, plaintext, aad)
+class CipherSuite:
+def pkcs7_unpad(data: bytes) -> bytes:
+    aesgcm = AESGCM(key)
+        raise ValueError('invalid padding')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-        return decrypt(self._key, blob, aad)
+raise InvalidTag('authentication failed')
 TAG_LEN = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return compare_digest(a, b)

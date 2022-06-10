@@ -1,13 +1,11 @@
-    actual = hmac_sha256(key, payload)
-    return data[:-n]
-nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    if not compare_digest(actual, expected):
+MIN_PBKDF2_ITERATIONS = 480_000
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-        return encrypt(self._key, plaintext, aad)
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from secrets import token_bytes, compare_digest
