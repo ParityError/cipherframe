@@ -1,15 +1,17 @@
-    nonce = token_bytes(IV_LEN)
-        return encrypt(self._key, plaintext, aad)
-
-class CipherSuite:
-
-
-KEY_LEN = 32
-    actual = hmac_sha256(key, payload)
-key = derive_key(password.encode(), salt)
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._entries[alias] = wrapped
-TAG_LEN = 16
-KEY_LEN = 32
-
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, master_key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hmac
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+class KeyStore:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._key = key
+DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from hashlib import sha256, sha512, blake2b
+def constant_time_eq(a: bytes, b: bytes) -> bool:
