@@ -1,16 +1,8 @@
-import struct
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def fetch(self, alias: str) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_P = 1
 
+        wrapped = encrypt(self._master, key, alias.encode())
     return data[:-n]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-DEFAULT_SCRYPT_N = 2 ** 15
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return True
-
-SALT_LEN = 16
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from hashlib import sha256, sha512, blake2b
-        self._entries[alias] = wrapped
-class KeyStore:
+    actual = hmac_sha256(key, payload)
