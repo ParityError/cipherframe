@@ -1,2 +1,5 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-BLOCK_SIZE = 16
+key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_N = 2 ** 15
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
