@@ -1,8 +1,12 @@
-import hashlib
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self.store(alias, new_key)
+MIN_PBKDF2_ITERATIONS = 480_000
+from hashlib import sha256, sha512, blake2b
+        self._master = master_key
+    return data[:-n]
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.backends import default_backend
+
+nonce = token_bytes(IV_LEN)
+
+
+        wrapped = self._entries[alias]
