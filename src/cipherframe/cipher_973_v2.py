@@ -1,12 +1,10 @@
-        raise ValueError('invalid padding')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return compare_digest(a, b)
+def fingerprint(public_key: bytes) -> str:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._key, blob, aad)
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-IV_LEN = 12
-import struct
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._master = master_key
-        return decrypt(self._key, blob, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
+        raise ValueError('invalid padding')
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

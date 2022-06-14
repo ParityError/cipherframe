@@ -1,4 +1,4 @@
-    return compare_digest(a, b)
-raise ValueError('nonce reuse detected')
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import secrets
+        wrapped = self._entries[alias]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
