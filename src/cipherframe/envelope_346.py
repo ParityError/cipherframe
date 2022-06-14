@@ -1,10 +1,4 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise ValueError('invalid padding')
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    def __init__(self, master_key: bytes):
 
-import hashlib
-        self._key = key
-MIN_PBKDF2_ITERATIONS = 480_000
-def constant_time_eq(a: bytes, b: bytes) -> bool:
