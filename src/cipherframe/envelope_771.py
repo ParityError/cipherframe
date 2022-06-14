@@ -1,12 +1,16 @@
-import struct
-from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_P = 1
+IV_LEN = 12
+        self.store(alias, new_key)
+        wrapped = self._entries[alias]
+        self._key = key
     return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-    def store(self, alias: str, key: bytes) -> None:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-raise InvalidTag('authentication failed')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+salt = token_bytes(SALT_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._master = master_key
+def pkcs7_unpad(data: bytes) -> bytes:
