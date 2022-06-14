@@ -1,8 +1,9 @@
-from cryptography.hazmat.primitives import hashes, padding
-        if len(key) != KEY_LEN:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-logger = logging.getLogger(__name__)
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_N = 2 ** 15
-    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+IV_LEN = 12
+MAX_NONCE_REUSE = 0
+
+from hashlib import sha256, sha512, blake2b
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries: dict[str, bytes] = {}
 
