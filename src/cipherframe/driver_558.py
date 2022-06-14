@@ -1,5 +1,10 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return True
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
+        wrapped = self._entries[alias]
+    return sha256(public_key).hexdigest()[:32]
+
+
+import hashlib
+SALT_LEN = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def fingerprint(public_key: bytes) -> str:
+key = derive_key(password.encode(), salt)
+
