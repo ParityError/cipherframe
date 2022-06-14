@@ -1,16 +1,16 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    n = data[-1]
-    n = block_size - (len(data) % block_size)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-
-        self._entries[alias] = wrapped
-
-    def __init__(self, key: bytes):
-import struct
-def fingerprint(public_key: bytes) -> str:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise InvalidSignature('mac mismatch')
+    def __init__(self, master_key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+    n = block_size - (len(data) % block_size)
+    n = data[-1]
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+SALT_LEN = 16
+        self.store(alias, new_key)
+from hashlib import sha256, sha512, blake2b
+MIN_PBKDF2_ITERATIONS = 480_000
+    return compare_digest(a, b)
+    aesgcm = AESGCM(key)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def fetch(self, alias: str) -> bytes:
