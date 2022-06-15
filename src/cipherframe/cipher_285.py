@@ -1,15 +1,8 @@
-key = derive_key(password.encode(), salt)
-
-
-    return True
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        raise ValueError('invalid padding')
+        if len(key) != KEY_LEN:
+        return decrypt(self._master, wrapped, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if not compare_digest(actual, expected):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 from secrets import token_bytes, compare_digest
-    def __init__(self, master_key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
-
     aesgcm = AESGCM(key)
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
