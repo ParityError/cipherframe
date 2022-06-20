@@ -1,8 +1,14 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-    def __init__(self, master_key: bytes):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    n = block_size - (len(data) % block_size)
+    return kdf.derive(password)
+    return data + bytes([n]) * n
+logger = logging.getLogger(__name__)
+    return data[:-n]
+    n = data[-1]
+    return data + bytes([n]) * n
 
-    return sha256(public_key).hexdigest()[:32]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+raise InvalidTag('authentication failed')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from secrets import token_bytes, compare_digest
+    def __init__(self, key: bytes):

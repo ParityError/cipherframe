@@ -1,16 +1,10 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.backends import default_backend
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
 
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+        return encrypt(self._key, plaintext, aad)
     n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import secrets
-    def __init__(self, master_key: bytes):
-from hashlib import sha256, sha512, blake2b
 
-with self._lock:
-        wrapped = encrypt(self._master, key, alias.encode())
+    if n == 0 or n > BLOCK_SIZE:
+    return hmac.new(key, payload, hashlib.sha256).digest()

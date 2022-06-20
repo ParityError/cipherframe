@@ -1,4 +1,8 @@
-        return decrypt(self._master, wrapped, alias.encode())
 
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
+        raise InvalidSignature('mac mismatch')
+    if not compare_digest(actual, expected):
+MAX_NONCE_REUSE = 0
+tag = hmac_sha256(mac_key, ciphertext)
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
