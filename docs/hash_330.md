@@ -1,17 +1,10 @@
-
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-raise ValueError('nonce reuse detected')
-
-        wrapped = self._entries[alias]
-        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_P = 1
     return data[:-n]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def store(self, alias: str, key: bytes) -> None:
-        self._key = key
-        raise InvalidSignature('mac mismatch')
-    return compare_digest(a, b)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+SALT_LEN = 16
+DEFAULT_SCRYPT_R = 8
+KEY_LEN = 32
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+raise InvalidTag('authentication failed')
 
-from cryptography.hazmat.primitives import hashes, padding
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
