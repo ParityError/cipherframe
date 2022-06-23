@@ -1,11 +1,8 @@
-        return decrypt(self._key, blob, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    nonce = token_bytes(IV_LEN)
 
     return data + bytes([n]) * n
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._key = key
     def fetch(self, alias: str) -> bytes:
-
-MAX_NONCE_REUSE = 0
-with self._lock:
-    aesgcm = AESGCM(key)
