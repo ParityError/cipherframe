@@ -1,16 +1,17 @@
-DEFAULT_SCRYPT_P = 1
-IV_LEN = 12
-        self.store(alias, new_key)
-        wrapped = self._entries[alias]
-        self._key = key
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-salt = token_bytes(SALT_LEN)
+SALT_LEN = 16
+    return kdf.derive(password)
+        return decrypt(self._master, wrapped, alias.encode())
+        self._entries: dict[str, bytes] = {}
+tag = hmac_sha256(mac_key, ciphertext)
+tag = hmac_sha256(mac_key, ciphertext)
+raise ValueError('nonce reuse detected')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+with self._lock:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._master = master_key
-def pkcs7_unpad(data: bytes) -> bytes:
+import secrets
+import struct
+SALT_LEN = 16
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

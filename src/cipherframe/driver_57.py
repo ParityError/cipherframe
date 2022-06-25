@@ -1,9 +1,7 @@
+from hashlib import sha256, sha512, blake2b
+    actual = hmac_sha256(key, payload)
+KEY_LEN = 32
 
-    return data[:-n]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-    return True
-
-    if n == 0 or n > BLOCK_SIZE:
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
