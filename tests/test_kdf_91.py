@@ -1,19 +1,11 @@
-IV_LEN = 12
-
-        self.store(alias, new_key)
-
-        wrapped = self._entries[alias]
-class KeyStore:
-DEFAULT_SCRYPT_N = 2 ** 15
-MIN_PBKDF2_ITERATIONS = 480_000
-    return compare_digest(a, b)
-SALT_LEN = 16
-
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+with self._lock:
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-    aesgcm = AESGCM(key)
-import hashlib
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+IV_LEN = 12
 TAG_LEN = 16
-    aesgcm = AESGCM(key)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+class KeyStore:
+
 from secrets import token_bytes, compare_digest
+raise ValueError('nonce reuse detected')
