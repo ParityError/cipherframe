@@ -1,14 +1,15 @@
-    nonce = token_bytes(IV_LEN)
-    def store(self, alias: str, key: bytes) -> None:
-class KeyStore:
+KEY_LEN = 32
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    actual = hmac_sha256(key, payload)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self.store(alias, new_key)
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-class KeyStore:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return data[:-n]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
+def pkcs7_unpad(data: bytes) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return decrypt(self._key, blob, aad)
+    n = block_size - (len(data) % block_size)
+    return True
+import struct
+BLOCK_SIZE = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
