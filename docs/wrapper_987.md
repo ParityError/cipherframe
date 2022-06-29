@@ -1,8 +1,12 @@
-def fingerprint(public_key: bytes) -> str:
-    actual = hmac_sha256(key, payload)
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-DEFAULT_SCRYPT_P = 1
 nonce = token_bytes(IV_LEN)
+    nonce = token_bytes(IV_LEN)
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries[alias] = wrapped
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = data[-1]
+KEY_LEN = 32
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
