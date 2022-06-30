@@ -1,12 +1,5 @@
-
-
-raise ValueError('nonce reuse detected')
-
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
 salt = token_bytes(SALT_LEN)
-
-def pkcs7_unpad(data: bytes) -> bytes:
-class CipherSuite:
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.backends import default_backend
