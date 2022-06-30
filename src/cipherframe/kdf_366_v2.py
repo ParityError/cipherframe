@@ -1,18 +1,8 @@
-DEFAULT_SCRYPT_P = 1
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-MAX_NONCE_REUSE = 0
-TAG_LEN = 16
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return sha256(public_key).hexdigest()[:32]
-    def __init__(self, master_key: bytes):
-    if n == 0 or n > BLOCK_SIZE:
-    actual = hmac_sha256(key, payload)
-salt = token_bytes(SALT_LEN)
-
-
-    return sha256(public_key).hexdigest()[:32]
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-TAG_LEN = 16
+tag = hmac_sha256(mac_key, ciphertext)
+DEFAULT_SCRYPT_R = 8
+    return compare_digest(a, b)
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
+        raise ValueError('invalid padding')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return compare_digest(a, b)
