@@ -1,12 +1,9 @@
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return compare_digest(a, b)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-raise ValueError('nonce reuse detected')
-KEY_LEN = 32
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-with self._lock:
-import struct
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def pkcs7_unpad(data: bytes) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+        return encrypt(self._key, plaintext, aad)
+TAG_LEN = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self._entries[alias] = wrapped
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MAX_NONCE_REUSE = 0
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+BLOCK_SIZE = 16

@@ -1,15 +1,7 @@
+
+nonce = token_bytes(IV_LEN)
+
+DEFAULT_SCRYPT_P = 1
     return data[:-n]
-
-IV_LEN = 12
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
-
-        return decrypt(self._master, wrapped, alias.encode())
-MAX_NONCE_REUSE = 0
-import hmac
-key = derive_key(password.encode(), salt)
-        return decrypt(self._key, blob, aad)
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if not compare_digest(actual, expected):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
