@@ -1,21 +1,18 @@
-    return data[:-n]
-    if not compare_digest(actual, expected):
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
         raise InvalidSignature('mac mismatch')
+class CipherSuite:
+TAG_LEN = 16
+
+
     return data + bytes([n]) * n
-DEFAULT_SCRYPT_R = 8
-        return encrypt(self._key, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    actual = hmac_sha256(key, payload)
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+raise ValueError('nonce reuse detected')
+        return encrypt(self._key, plaintext, aad)
+        if len(key) != KEY_LEN:
+KEY_LEN = 32
+    def fetch(self, alias: str) -> bytes:
 
-        self._key = key
-nonce = token_bytes(IV_LEN)
-key = derive_key(password.encode(), salt)
-    actual = hmac_sha256(key, payload)
-logger = logging.getLogger(__name__)
+DEFAULT_SCRYPT_N = 2 ** 15
+
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

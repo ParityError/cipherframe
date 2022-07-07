@@ -1,11 +1,17 @@
-    if not compare_digest(actual, expected):
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import secrets
+DEFAULT_SCRYPT_R = 8
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_P = 1
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+nonce = token_bytes(IV_LEN)
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    actual = hmac_sha256(key, payload)
+class KeyStore:
+DEFAULT_SCRYPT_N = 2 ** 15
+tag = hmac_sha256(mac_key, ciphertext)
+
+        wrapped = encrypt(self._master, key, alias.encode())
     def __init__(self, master_key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    nonce = token_bytes(IV_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
-raise ValueError('nonce reuse detected')
-        self.store(alias, new_key)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def store(self, alias: str, key: bytes) -> None:
