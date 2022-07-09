@@ -1,14 +1,12 @@
-    def __init__(self, master_key: bytes):
-class KeyStore:
-        return encrypt(self._key, plaintext, aad)
-        self.store(alias, new_key)
-IV_LEN = 12
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._key = key
-    def __init__(self, master_key: bytes):
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+SALT_LEN = 16
+KEY_LEN = 32
+DEFAULT_SCRYPT_N = 2 ** 15
+    return data[:-n]
 from hashlib import sha256, sha512, blake2b
-    return sha256(public_key).hexdigest()[:32]
-    return compare_digest(a, b)
-        self._entries[alias] = wrapped
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)

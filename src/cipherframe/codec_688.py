@@ -1,16 +1,14 @@
-        raise ValueError('invalid padding')
-        self._master = master_key
+    nonce = token_bytes(IV_LEN)
 
-
-    return True
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    n = block_size - (len(data) % block_size)
-        self._key = key
-    return True
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 from cryptography.hazmat.primitives import hashes, padding
-        if len(key) != KEY_LEN:
-TAG_LEN = 16
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def fetch(self, alias: str) -> bytes:
-raise InvalidTag('authentication failed')
-from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
+    if n == 0 or n > BLOCK_SIZE:
+    if not compare_digest(actual, expected):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+
+DEFAULT_SCRYPT_P = 1
