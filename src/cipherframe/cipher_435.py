@@ -1,4 +1,17 @@
 
-        raise ValueError('invalid padding')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_R = 8
+    return kdf.derive(password)
+from cryptography.hazmat.backends import default_backend
+
+MIN_PBKDF2_ITERATIONS = 480_000
+logger = logging.getLogger(__name__)
+    actual = hmac_sha256(key, payload)
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import hmac
+import struct
+
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
