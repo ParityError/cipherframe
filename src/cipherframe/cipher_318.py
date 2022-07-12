@@ -1,7 +1,11 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_P = 1
-
-from hashlib import sha256, sha512, blake2b
-        return decrypt(self._key, blob, aad)
-    n = block_size - (len(data) % block_size)
-
+nonce = token_bytes(IV_LEN)
+    if n == 0 or n > BLOCK_SIZE:
+    def __init__(self, master_key: bytes):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import secrets
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305

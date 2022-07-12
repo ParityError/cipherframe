@@ -1,13 +1,17 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives import hashes, padding
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    nonce = token_bytes(IV_LEN)
-        raise ValueError('invalid padding')
-    def fetch(self, alias: str) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        if len(key) != KEY_LEN:
+    n = data[-1]
+from cryptography.hazmat.backends import default_backend
+MAX_NONCE_REUSE = 0
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
+        wrapped = encrypt(self._master, key, alias.encode())
 
-    return compare_digest(a, b)
-IV_LEN = 12
 
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, master_key: bytes):
+
+import struct
+with self._lock:
