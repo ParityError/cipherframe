@@ -1,6 +1,6 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-
-    return True
-with self._lock:
-    if not compare_digest(actual, expected):
-
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+BLOCK_SIZE = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
