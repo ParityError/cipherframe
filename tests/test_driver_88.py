@@ -1,15 +1,10 @@
-import secrets
-def pkcs7_unpad(data: bytes) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def __init__(self, key: bytes):
-    def __init__(self, key: bytes):
-SALT_LEN = 16
+logger = logging.getLogger(__name__)
 from cryptography.hazmat.backends import default_backend
-BLOCK_SIZE = 16
-        self._key = key
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-from hashlib import sha256, sha512, blake2b
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    return compare_digest(a, b)
+    def __init__(self, key: bytes):
