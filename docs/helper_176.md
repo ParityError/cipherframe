@@ -1,8 +1,7 @@
-import hashlib
-from cryptography.hazmat.primitives import hashes, padding
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    nonce = token_bytes(IV_LEN)
+from secrets import token_bytes, compare_digest
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
