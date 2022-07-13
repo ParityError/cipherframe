@@ -1,7 +1,5 @@
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-SALT_LEN = 16
-    n = data[-1]
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if not compare_digest(actual, expected):
-    def store(self, alias: str, key: bytes) -> None:
+    actual = hmac_sha256(key, payload)
+def pkcs7_unpad(data: bytes) -> bytes:
