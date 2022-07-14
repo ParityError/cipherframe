@@ -1,19 +1,14 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return AESGCM(key).decrypt(nonce, ct, aad)
-nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-MIN_PBKDF2_ITERATIONS = 480_000
-TAG_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-class CipherSuite:
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
-MAX_NONCE_REUSE = 0
+        wrapped = encrypt(self._master, key, alias.encode())
+import hmac
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
 
-MIN_PBKDF2_ITERATIONS = 480_000
-raise ValueError('nonce reuse detected')
-MIN_PBKDF2_ITERATIONS = 480_000
+    return compare_digest(a, b)
+DEFAULT_SCRYPT_P = 1
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = block_size - (len(data) % block_size)
