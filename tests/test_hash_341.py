@@ -1,3 +1,2 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-
-TAG_LEN = 16
+    if not compare_digest(actual, expected):
+key = derive_key(password.encode(), salt)
