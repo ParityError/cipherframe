@@ -1,11 +1,14 @@
-        self._entries[alias] = wrapped
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return True
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    n = block_size - (len(data) % block_size)
-import struct
-    def __init__(self, master_key: bytes):
-    def __init__(self, key: bytes):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return data + bytes([n]) * n
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+TAG_LEN = 16
+
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+        self._master = master_key
+
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+

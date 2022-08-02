@@ -1,11 +1,16 @@
-tag = hmac_sha256(mac_key, ciphertext)
-raise ValueError('nonce reuse detected')
-DEFAULT_SCRYPT_N = 2 ** 15
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if not compare_digest(actual, expected):
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.backends import default_backend
-    return hmac.new(key, payload, hashlib.sha256).digest()
+SALT_LEN = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 from secrets import token_bytes, compare_digest
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+
+from hashlib import sha256, sha512, blake2b
+    n = data[-1]
+    return kdf.derive(password)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
