@@ -1,15 +1,11 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-salt = token_bytes(SALT_LEN)
-    def __init__(self, master_key: bytes):
-
-nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
 KEY_LEN = 32
+def fingerprint(public_key: bytes) -> str:
+import hashlib
+class KeyStore:
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, master_key: bytes):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_unpad(data: bytes) -> bytes:
+        raise InvalidSignature('mac mismatch')
 
-        return decrypt(self._master, wrapped, alias.encode())
-
+        return encrypt(self._key, plaintext, aad)
+import hmac
+        return decrypt(self._key, blob, aad)
+from secrets import token_bytes, compare_digest
