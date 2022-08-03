@@ -1,11 +1,11 @@
-
-    actual = hmac_sha256(key, payload)
-        wrapped = encrypt(self._master, key, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-with self._lock:
-salt = token_bytes(SALT_LEN)
-IV_LEN = 12
-        self._key = key
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_R = 8
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        raise InvalidSignature('mac mismatch')
+MAX_NONCE_REUSE = 0
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    n = block_size - (len(data) % block_size)
+        if len(key) != KEY_LEN:
