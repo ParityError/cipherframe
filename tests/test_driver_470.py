@@ -1,17 +1,10 @@
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
         self._key = key
-    return compare_digest(a, b)
-import secrets
-from hashlib import sha256, sha512, blake2b
 import hmac
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise InvalidSignature('mac mismatch')
+def pkcs7_unpad(data: bytes) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+logger = logging.getLogger(__name__)
 
-        if len(key) != KEY_LEN:
-    def __init__(self, key: bytes):
-
-
-
-
-    aesgcm = AESGCM(key)
-    return compare_digest(a, b)

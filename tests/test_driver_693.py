@@ -1,6 +1,7 @@
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-SALT_LEN = 16
-TAG_LEN = 16
-    return hmac.new(key, payload, hashlib.sha256).digest()
+        self.store(alias, new_key)
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._key = key
+from secrets import token_bytes, compare_digest
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
