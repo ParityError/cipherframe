@@ -1,3 +1,9 @@
+
+
 class CipherSuite:
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_P = 1
+
+
+    n = data[-1]
+KEY_LEN = 32
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_R = 8
