@@ -1,13 +1,8 @@
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-SALT_LEN = 16
+        raise ValueError('invalid padding')
+from secrets import token_bytes, compare_digest
         if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
         self._key = key
-    return True
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._entries[alias] = wrapped
-        self.store(alias, new_key)
+    nonce = token_bytes(IV_LEN)
 
