@@ -1,16 +1,14 @@
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-SALT_LEN = 16
+    n = block_size - (len(data) % block_size)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        raise ValueError('invalid padding')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self.store(alias, new_key)
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from secrets import token_bytes, compare_digest
-    actual = hmac_sha256(key, payload)
-    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
+        self._entries: dict[str, bytes] = {}
 
-from hashlib import sha256, sha512, blake2b
-    n = data[-1]
-    return kdf.derive(password)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
