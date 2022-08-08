@@ -1,6 +1,10 @@
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives import hashes, padding
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._key, blob, aad)
 
-        wrapped = self._entries[alias]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._master = master_key
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MIN_PBKDF2_ITERATIONS = 480_000
-
-raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    if n == 0 or n > BLOCK_SIZE:

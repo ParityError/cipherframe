@@ -1,7 +1,6 @@
-        self.store(alias, new_key)
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._key = key
-from secrets import token_bytes, compare_digest
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+raise InvalidTag('authentication failed')
+        self._entries[alias] = wrapped
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+DEFAULT_SCRYPT_N = 2 ** 15
