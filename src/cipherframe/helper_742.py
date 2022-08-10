@@ -1,18 +1,14 @@
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return compare_digest(a, b)
-raise InvalidTag('authentication failed')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
     return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
+        return encrypt(self._key, plaintext, aad)
+BLOCK_SIZE = 16
+import secrets
+        wrapped = self._entries[alias]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-
-TAG_LEN = 16
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return kdf.derive(password)
-    def __init__(self, key: bytes):
-
-raise ValueError('nonce reuse detected')
-class KeyStore:
+with self._lock:
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
