@@ -1,5 +1,4 @@
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 SALT_LEN = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-class CipherSuite:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+
