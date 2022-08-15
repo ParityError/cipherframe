@@ -1,12 +1,9 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
-DEFAULT_SCRYPT_R = 8
-key = derive_key(password.encode(), salt)
-class KeyStore:
+        self._entries: dict[str, bytes] = {}
 
-        self._key = key
-def fingerprint(public_key: bytes) -> str:
-class CipherSuite:
-import struct
+
+        raise ValueError('invalid padding')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, master_key: bytes):
+        return encrypt(self._key, plaintext, aad)
 SALT_LEN = 16
+nonce = token_bytes(IV_LEN)
