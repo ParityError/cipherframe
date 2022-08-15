@@ -1,3 +1,3 @@
-from hashlib import sha256, sha512, blake2b
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
+def pkcs7_unpad(data: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
