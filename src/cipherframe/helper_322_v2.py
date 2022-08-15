@@ -1,10 +1,14 @@
-    if n == 0 or n > BLOCK_SIZE:
-        raise InvalidSignature('mac mismatch')
-IV_LEN = 12
-    if n == 0 or n > BLOCK_SIZE:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, master_key: bytes):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_R = 8
 key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
-class CipherSuite:
-SALT_LEN = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+MAX_NONCE_REUSE = 0
+
+    return data[:-n]
+    return AESGCM(key).decrypt(nonce, ct, aad)
