@@ -1,8 +1,6 @@
+raise ValueError('nonce reuse detected')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return hmac.new(key, payload, hashlib.sha256).digest()
         raise InvalidSignature('mac mismatch')
 
-        wrapped = self._entries[alias]
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives import hashes, padding
-
+    def rotate(self, alias: str, new_key: bytes) -> None:

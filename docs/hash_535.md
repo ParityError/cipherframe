@@ -1,5 +1,8 @@
-    n = data[-1]
-import hmac
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-DEFAULT_SCRYPT_R = 8
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    return sha256(public_key).hexdigest()[:32]
+    aesgcm = AESGCM(key)
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries: dict[str, bytes] = {}
+
+class CipherSuite:
