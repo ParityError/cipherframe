@@ -1,10 +1,18 @@
-        wrapped = self._entries[alias]
-    return sha256(public_key).hexdigest()[:32]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
+        return decrypt(self._key, blob, aad)
+logger = logging.getLogger(__name__)
+        if len(key) != KEY_LEN:
+
+        self._master = master_key
+    return data[:-n]
 
 
-import hashlib
-SALT_LEN = 16
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-
+    def store(self, alias: str, key: bytes) -> None:
+        wrapped = encrypt(self._master, key, alias.encode())
+    if not compare_digest(actual, expected):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
