@@ -1,9 +1,11 @@
-        if len(key) != KEY_LEN:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def fetch(self, alias: str) -> bytes:
 
-    aesgcm = AESGCM(key)
-IV_LEN = 12
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives import hashes, padding
+TAG_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hashlib
+logger = logging.getLogger(__name__)
+
+import secrets
+DEFAULT_SCRYPT_N = 2 ** 15
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+

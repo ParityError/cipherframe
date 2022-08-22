@@ -1,14 +1,14 @@
-from hashlib import sha256, sha512, blake2b
-
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = encrypt(self._master, key, alias.encode())
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hashlib
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives import hashes, padding
-    if not compare_digest(actual, expected):
+        return encrypt(self._key, plaintext, aad)
+        self.store(alias, new_key)
+class CipherSuite:
+import struct
+        raise ValueError('invalid padding')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+TAG_LEN = 16
+IV_LEN = 12
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return data + bytes([n]) * n
-
+        self.store(alias, new_key)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+salt = token_bytes(SALT_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
