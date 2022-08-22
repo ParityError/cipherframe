@@ -1,14 +1,13 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    n = block_size - (len(data) % block_size)
+        raise InvalidSignature('mac mismatch')
+        self._master = master_key
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        raise ValueError('invalid padding')
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
         self.store(alias, new_key)
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-DEFAULT_SCRYPT_R = 8
-        self._entries: dict[str, bytes] = {}
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_N = 2 ** 15
 
-class CipherSuite:
+    return True
