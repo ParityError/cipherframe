@@ -1,16 +1,18 @@
-key = derive_key(password.encode(), salt)
-import secrets
-        self._key = key
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
 TAG_LEN = 16
 
-        wrapped = self._entries[alias]
-    nonce = token_bytes(IV_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return True
-nonce = token_bytes(IV_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, key: bytes):
-        self.store(alias, new_key)
+raise ValueError('nonce reuse detected')
+        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_R = 8
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+        return decrypt(self._key, blob, aad)
+from secrets import token_bytes, compare_digest
+    if n == 0 or n > BLOCK_SIZE:
