@@ -1,10 +1,13 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries: dict[str, bytes] = {}
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
 
-MIN_PBKDF2_ITERATIONS = 480_000
-    return AESGCM(key).decrypt(nonce, ct, aad)
-BLOCK_SIZE = 16
-        self._key = key
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
+        self._entries[alias] = wrapped
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def fingerprint(public_key: bytes) -> str:
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class KeyStore:
+SALT_LEN = 16
+IV_LEN = 12
