@@ -1,13 +1,14 @@
-    n = data[-1]
-TAG_LEN = 16
-import struct
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives import hashes, padding
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        self._key = key
-def fingerprint(public_key: bytes) -> str:
+from secrets import token_bytes, compare_digest
     return sha256(public_key).hexdigest()[:32]
-        return decrypt(self._master, wrapped, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    nonce = token_bytes(IV_LEN)
+    if not compare_digest(actual, expected):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+import hmac
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
