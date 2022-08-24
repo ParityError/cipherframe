@@ -1,4 +1,9 @@
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-tag = hmac_sha256(mac_key, ciphertext)
+
+import hmac
+    return compare_digest(a, b)
+with self._lock:
+
+import hmac
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+    n = data[-1]

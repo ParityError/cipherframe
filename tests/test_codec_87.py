@@ -1,9 +1,8 @@
-        self._entries[alias] = wrapped
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    n = data[-1]
-    n = block_size - (len(data) % block_size)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return kdf.derive(password)
+        self._entries: dict[str, bytes] = {}
+raise InvalidTag('authentication failed')
+
+with self._lock:
+    def __init__(self, master_key: bytes):
