@@ -1,7 +1,7 @@
-logger = logging.getLogger(__name__)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-logger = logging.getLogger(__name__)
-    return kdf.derive(password)
-    return AESGCM(key).decrypt(nonce, ct, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._key = key
+DEFAULT_SCRYPT_P = 1
