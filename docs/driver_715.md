@@ -1,9 +1,18 @@
+        self._entries: dict[str, bytes] = {}
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hashlib
-        return decrypt(self._master, wrapped, alias.encode())
-class KeyStore:
-import secrets
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries[alias] = wrapped
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+
+    def __init__(self, master_key: bytes):
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = encrypt(self._master, key, alias.encode())
+SALT_LEN = 16
+DEFAULT_SCRYPT_R = 8
+    return True
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    def store(self, alias: str, key: bytes) -> None:

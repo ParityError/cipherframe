@@ -1,5 +1,5 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = block_size - (len(data) % block_size)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-salt = token_bytes(SALT_LEN)
+    return True
+IV_LEN = 12
+raise InvalidTag('authentication failed')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
