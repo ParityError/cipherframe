@@ -1,16 +1,13 @@
-        raise InvalidSignature('mac mismatch')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from secrets import token_bytes, compare_digest
-import hashlib
-
-import struct
-from secrets import token_bytes, compare_digest
-    return hmac.new(key, payload, hashlib.sha256).digest()
-with self._lock:
-    nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
-    n = block_size - (len(data) % block_size)
-    return data + bytes([n]) * n
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def fingerprint(public_key: bytes) -> str:
+MIN_PBKDF2_ITERATIONS = 480_000
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        raise ValueError('invalid padding')
+        self._master = master_key
+        wrapped = encrypt(self._master, key, alias.encode())
+import hmac
+raise ValueError('nonce reuse detected')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

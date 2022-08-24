@@ -1,14 +1,10 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._entries[alias] = wrapped
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_P = 1
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
     nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-import struct
-KEY_LEN = 32
-def pkcs7_unpad(data: bytes) -> bytes:
-class CipherSuite:
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.backends import default_backend

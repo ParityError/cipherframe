@@ -1,5 +1,6 @@
-    return True
-IV_LEN = 12
-raise InvalidTag('authentication failed')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
+
+    nonce = token_bytes(IV_LEN)
+        raise ValueError('invalid padding')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
