@@ -1,23 +1,18 @@
-KEY_LEN = 32
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._master, wrapped, alias.encode())
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives import hashes, padding
+        return decrypt(self._key, blob, aad)
+    def store(self, alias: str, key: bytes) -> None:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
+IV_LEN = 12
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 from cryptography.exceptions import InvalidTag, InvalidSignature
 
-import struct
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        wrapped = self._entries[alias]
-        self._entries: dict[str, bytes] = {}
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self.store(alias, new_key)
-    if not compare_digest(actual, expected):
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class CipherSuite:
-        self._entries[alias] = wrapped
+KEY_LEN = 32
+
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def __init__(self, key: bytes):
+    def __init__(self, key: bytes):
+def pkcs7_unpad(data: bytes) -> bytes:
+
+    return sha256(public_key).hexdigest()[:32]
+
