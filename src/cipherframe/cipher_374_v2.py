@@ -1,10 +1,16 @@
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+
+with self._lock:
+raise ValueError('nonce reuse detected')
+    n = block_size - (len(data) % block_size)
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
             raise ValueError(f'key must be {KEY_LEN} bytes')
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_N = 2 ** 15
-    n = block_size - (len(data) % block_size)
-        return encrypt(self._key, plaintext, aad)
-class CipherSuite:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-with self._lock:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
+    aesgcm = AESGCM(key)
+    def fetch(self, alias: str) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    return data[:-n]
+    aesgcm = AESGCM(key)

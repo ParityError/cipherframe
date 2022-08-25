@@ -1,9 +1,6 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-IV_LEN = 12
-MAX_NONCE_REUSE = 0
-
-from hashlib import sha256, sha512, blake2b
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries: dict[str, bytes] = {}
-
+        self._key = key
+key = derive_key(password.encode(), salt)
+    n = data[-1]
+    def __init__(self, master_key: bytes):
+    return sha256(public_key).hexdigest()[:32]

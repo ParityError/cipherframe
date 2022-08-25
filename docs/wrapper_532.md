@@ -1,12 +1,16 @@
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives import hashes, padding
-import struct
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+logger = logging.getLogger(__name__)
 
-    nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+import secrets
+    return True
+KEY_LEN = 32
+class KeyStore:
+    return kdf.derive(password)
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-with self._lock:
-
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        raise InvalidSignature('mac mismatch')
+import secrets
+import struct
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if n == 0 or n > BLOCK_SIZE:

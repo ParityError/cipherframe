@@ -1,14 +1,12 @@
-    return compare_digest(a, b)
-        if len(key) != KEY_LEN:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        if len(key) != KEY_LEN:
-    def store(self, alias: str, key: bytes) -> None:
-import hmac
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    if n == 0 or n > BLOCK_SIZE:
-class KeyStore:
+    return data[:-n]
+        wrapped = encrypt(self._master, key, alias.encode())
+logger = logging.getLogger(__name__)
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, key: bytes):
-    n = data[-1]
+    def fetch(self, alias: str) -> bytes:
+        self._master = master_key
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    nonce = token_bytes(IV_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import hmac
