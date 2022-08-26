@@ -1,13 +1,11 @@
-    nonce = token_bytes(IV_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives import hashes, padding
+        self.store(alias, new_key)
+        return decrypt(self._key, blob, aad)
 
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+logger = logging.getLogger(__name__)
 
-KEY_LEN = 32
-def pkcs7_unpad(data: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
-
-    return data + bytes([n]) * n
-
-    def fetch(self, alias: str) -> bytes:
-    def __init__(self, master_key: bytes):
-raise InvalidTag('authentication failed')
-from cryptography.exceptions import InvalidTag, InvalidSignature
+class CipherSuite:
