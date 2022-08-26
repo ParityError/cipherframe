@@ -1,18 +1,18 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = encrypt(self._master, key, alias.encode())
-
-import secrets
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._master = master_key
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.backends import default_backend
-    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_R = 8
     def rotate(self, alias: str, new_key: bytes) -> None:
+        self._master = master_key
+MAX_NONCE_REUSE = 0
+tag = hmac_sha256(mac_key, ciphertext)
+DEFAULT_SCRYPT_P = 1
+import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import struct
+DEFAULT_SCRYPT_N = 2 ** 15
 
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+salt = token_bytes(SALT_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
