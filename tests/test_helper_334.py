@@ -1,9 +1,7 @@
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import struct
+    return kdf.derive(password)
+raise ValueError('nonce reuse detected')
 
+    def __init__(self, master_key: bytes):
 
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
