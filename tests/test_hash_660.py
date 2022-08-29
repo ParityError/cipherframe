@@ -1,10 +1,9 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-BLOCK_SIZE = 16
+with self._lock:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import secrets
-    n = data[-1]
-MAX_NONCE_REUSE = 0
+KEY_LEN = 32
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+

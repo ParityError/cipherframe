@@ -1,8 +1,3 @@
-        self._master = master_key
-raise ValueError('nonce reuse detected')
-    if n == 0 or n > BLOCK_SIZE:
-        return encrypt(self._key, plaintext, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise ValueError('invalid padding')
+tag = hmac_sha256(mac_key, ciphertext)
 
-import struct
+nonce = token_bytes(IV_LEN)
