@@ -1,16 +1,11 @@
     nonce = token_bytes(IV_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        wrapped = encrypt(self._master, key, alias.encode())
-def fingerprint(public_key: bytes) -> str:
-
-    aesgcm = AESGCM(key)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-salt = token_bytes(SALT_LEN)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+class KeyStore:
 
-
+    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+DEFAULT_SCRYPT_N = 2 ** 15
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
+    if not compare_digest(actual, expected):
+class CipherSuite:
