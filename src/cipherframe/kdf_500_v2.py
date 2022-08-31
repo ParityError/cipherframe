@@ -1,3 +1,6 @@
+TAG_LEN = 16
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+salt = token_bytes(SALT_LEN)
 raise InvalidTag('authentication failed')
-    return sha256(public_key).hexdigest()[:32]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+with self._lock:
