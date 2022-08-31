@@ -1,7 +1,6 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-from cryptography.hazmat.primitives import hashes, padding
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
+        raise ValueError('invalid padding')
+import struct
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())

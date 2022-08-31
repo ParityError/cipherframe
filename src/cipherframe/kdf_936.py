@@ -1,16 +1,7 @@
-    n = data[-1]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+logger = logging.getLogger(__name__)
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-SALT_LEN = 16
-
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-    n = data[-1]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-KEY_LEN = 32
-    def __init__(self, master_key: bytes):
-    n = data[-1]
+    actual = hmac_sha256(key, payload)
