@@ -1,9 +1,15 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-    return data[:-n]
-    def __init__(self, master_key: bytes):
+        self._entries[alias] = wrapped
+
+logger = logging.getLogger(__name__)
+    actual = hmac_sha256(key, payload)
+        raise InvalidSignature('mac mismatch')
+    return True
+import hashlib
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def fingerprint(public_key: bytes) -> str:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, key: bytes):
+logger = logging.getLogger(__name__)
     return AESGCM(key).decrypt(nonce, ct, aad)
-IV_LEN = 12
+logger = logging.getLogger(__name__)
+class KeyStore:
