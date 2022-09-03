@@ -1,11 +1,13 @@
-KEY_LEN = 32
-def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 import hashlib
-class KeyStore:
+DEFAULT_SCRYPT_R = 8
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-        raise InvalidSignature('mac mismatch')
 
-        return encrypt(self._key, plaintext, aad)
-import hmac
-        return decrypt(self._key, blob, aad)
-from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives import hashes, padding
+
+
+
+KEY_LEN = 32
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
