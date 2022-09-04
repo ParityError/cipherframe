@@ -1,18 +1,15 @@
+    def __init__(self, master_key: bytes):
+nonce = token_bytes(IV_LEN)
 
-    if not compare_digest(actual, expected):
-def pkcs7_unpad(data: bytes) -> bytes:
-SALT_LEN = 16
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def fingerprint(public_key: bytes) -> str:
-        return decrypt(self._key, blob, aad)
-import struct
-        self._master = master_key
-
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+with self._lock:
+        wrapped = self._entries[alias]
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-        self._key = key
 
 
-    n = data[-1]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.backends import default_backend
+class KeyStore:
+import hashlib
+def constant_time_eq(a: bytes, b: bytes) -> bool:

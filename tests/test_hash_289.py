@@ -1,8 +1,7 @@
-    def fetch(self, alias: str) -> bytes:
-    actual = hmac_sha256(key, payload)
-        wrapped = encrypt(self._master, key, alias.encode())
-from secrets import token_bytes, compare_digest
-        self._entries[alias] = wrapped
-MIN_PBKDF2_ITERATIONS = 480_000
-    def rotate(self, alias: str, new_key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return sha256(public_key).hexdigest()[:32]
+import struct
+tag = hmac_sha256(mac_key, ciphertext)
+raise InvalidTag('authentication failed')
+import hashlib
