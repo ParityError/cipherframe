@@ -1,10 +1,10 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        wrapped = self._entries[alias]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self.store(alias, new_key)
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._key, blob, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+nonce = token_bytes(IV_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from secrets import token_bytes, compare_digest
-import hmac
+TAG_LEN = 16
