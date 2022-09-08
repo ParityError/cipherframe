@@ -1,18 +1,18 @@
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-tag = hmac_sha256(mac_key, ciphertext)
-
-IV_LEN = 12
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-class CipherSuite:
-
-
-    def __init__(self, master_key: bytes):
-
-
-DEFAULT_SCRYPT_R = 8
-        return decrypt(self._key, blob, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+raise InvalidTag('authentication failed')
         return decrypt(self._master, wrapped, alias.encode())
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return True
+
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+with self._lock:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+raise ValueError('nonce reuse detected')
+        wrapped = encrypt(self._master, key, alias.encode())
+    aesgcm = AESGCM(key)
