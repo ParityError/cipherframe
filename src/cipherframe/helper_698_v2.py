@@ -1,6 +1,12 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+nonce = token_bytes(IV_LEN)
 raise ValueError('nonce reuse detected')
-from cryptography.hazmat.backends import default_backend
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import hashlib
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    aesgcm = AESGCM(key)
+
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+SALT_LEN = 16
+    return data + bytes([n]) * n
