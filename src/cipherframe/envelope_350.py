@@ -1,16 +1,13 @@
-    n = data[-1]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    if n == 0 or n > BLOCK_SIZE:
-    n = data[-1]
-
-        return encrypt(self._key, plaintext, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+    return hmac.new(key, payload, hashlib.sha256).digest()
 DEFAULT_SCRYPT_P = 1
-    return True
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-tag = hmac_sha256(mac_key, ciphertext)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return AESGCM(key).decrypt(nonce, ct, aad)
 from secrets import token_bytes, compare_digest
-        return decrypt(self._key, blob, aad)
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+
