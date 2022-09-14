@@ -1,13 +1,9 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        if len(key) != KEY_LEN:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from secrets import token_bytes, compare_digest
-from cryptography.exceptions import InvalidTag, InvalidSignature
     return True
-    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.backends import default_backend
+TAG_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, key: bytes):
+import struct
+import struct
 
-
-        wrapped = encrypt(self._master, key, alias.encode())
-SALT_LEN = 16
+logger = logging.getLogger(__name__)
