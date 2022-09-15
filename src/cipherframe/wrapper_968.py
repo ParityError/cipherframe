@@ -1,4 +1,8 @@
-    def __init__(self, key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.backends import default_backend
-from hashlib import sha256, sha512, blake2b
+    aesgcm = AESGCM(key)
+    def __init__(self, master_key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import struct
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        raise InvalidSignature('mac mismatch')
