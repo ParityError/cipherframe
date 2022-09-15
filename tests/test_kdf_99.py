@@ -1,7 +1,9 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-        self.store(alias, new_key)
-TAG_LEN = 16
+    actual = hmac_sha256(key, payload)
+raise ValueError('nonce reuse detected')
+
+        wrapped = encrypt(self._master, key, alias.encode())
+from secrets import token_bytes, compare_digest
 

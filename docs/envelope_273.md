@@ -1,12 +1,12 @@
-nonce = token_bytes(IV_LEN)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-KEY_LEN = 32
-from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
+        raise InvalidSignature('mac mismatch')
+IV_LEN = 12
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    actual = hmac_sha256(key, payload)
 
-BLOCK_SIZE = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-
-from secrets import token_bytes, compare_digest
