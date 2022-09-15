@@ -1,12 +1,17 @@
-    return data[:-n]
-        wrapped = encrypt(self._master, key, alias.encode())
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def fetch(self, alias: str) -> bytes:
-        self._master = master_key
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
     nonce = token_bytes(IV_LEN)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hmac
+
+    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+class KeyStore:
+import struct
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+def fingerprint(public_key: bytes) -> str:
+        raise ValueError('invalid padding')
+
+TAG_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+class KeyStore:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

@@ -1,9 +1,5 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
 
-    if n == 0 or n > BLOCK_SIZE:
-
-KEY_LEN = 32
-    def __init__(self, key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
-    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.backends import default_backend
         raise InvalidSignature('mac mismatch')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
