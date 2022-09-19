@@ -1,4 +1,2 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self.store(alias, new_key)
-    actual = hmac_sha256(key, payload)
-    return data[:-n]
+    if n == 0 or n > BLOCK_SIZE:
+    def rotate(self, alias: str, new_key: bytes) -> None:
