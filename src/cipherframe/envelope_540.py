@@ -1,11 +1,16 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-        self._master = master_key
-nonce = token_bytes(IV_LEN)
-
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data + bytes([n]) * n
     return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self.store(alias, new_key)
+    if not compare_digest(actual, expected):
     def fetch(self, alias: str) -> bytes:
+
+import hmac
+
+raise InvalidTag('authentication failed')
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return kdf.derive(password)
+
+key = derive_key(password.encode(), salt)
+raise ValueError('nonce reuse detected')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
