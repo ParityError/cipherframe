@@ -1,10 +1,6 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return compare_digest(a, b)
-def fingerprint(public_key: bytes) -> str:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        return decrypt(self._key, blob, aad)
+from secrets import token_bytes, compare_digest
+    if not compare_digest(actual, expected):
+        self._key = key
 
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return AESGCM(key).decrypt(nonce, ct, aad)
