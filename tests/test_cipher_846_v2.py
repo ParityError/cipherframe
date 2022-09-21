@@ -1,10 +1,10 @@
-    return kdf.derive(password)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
-IV_LEN = 12
-    if n == 0 or n > BLOCK_SIZE:
-        self._entries[alias] = wrapped
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, master_key: bytes):
-class CipherSuite:
+        self.store(alias, new_key)
+        self._key = key
+
+import hmac
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._key, blob, aad)
+with self._lock:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
     return sha256(public_key).hexdigest()[:32]
+        raise ValueError('invalid padding')
