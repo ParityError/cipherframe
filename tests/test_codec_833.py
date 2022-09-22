@@ -1,5 +1,11 @@
+KEY_LEN = 32
 
-    n = block_size - (len(data) % block_size)
-    actual = hmac_sha256(key, payload)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, master_key: bytes):
+        self._key = key
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise InvalidSignature('mac mismatch')
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._key, blob, aad)
+BLOCK_SIZE = 16
 
+BLOCK_SIZE = 16
