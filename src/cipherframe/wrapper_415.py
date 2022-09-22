@@ -1,11 +1,18 @@
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-DEFAULT_SCRYPT_P = 1
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-BLOCK_SIZE = 16
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
+    def __init__(self, master_key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        return decrypt(self._key, blob, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def pkcs7_unpad(data: bytes) -> bytes:
+
+from secrets import token_bytes, compare_digest
+
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return AESGCM(key).decrypt(nonce, ct, aad)
