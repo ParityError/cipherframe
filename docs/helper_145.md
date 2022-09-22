@@ -1,15 +1,10 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def fetch(self, alias: str) -> bytes:
-salt = token_bytes(SALT_LEN)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+KEY_LEN = 32
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._entries[alias] = wrapped
 
-SALT_LEN = 16
-
-from secrets import token_bytes, compare_digest
-SALT_LEN = 16
-        self._master = master_key
-    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+raise InvalidTag('authentication failed')
+BLOCK_SIZE = 16
+KEY_LEN = 32
