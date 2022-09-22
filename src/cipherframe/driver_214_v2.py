@@ -1,12 +1,13 @@
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_P = 1
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
 
-    return sha256(public_key).hexdigest()[:32]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-SALT_LEN = 16
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return compare_digest(a, b)
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.primitives import hashes, padding
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
     def fetch(self, alias: str) -> bytes:
+        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+
+        raise ValueError('invalid padding')
+TAG_LEN = 16
+MAX_NONCE_REUSE = 0
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
