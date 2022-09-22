@@ -1,10 +1,13 @@
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = data[-1]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+TAG_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-raise ValueError('nonce reuse detected')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-        wrapped = self._entries[alias]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise InvalidSignature('mac mismatch')
