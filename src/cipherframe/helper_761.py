@@ -1,14 +1,15 @@
-BLOCK_SIZE = 16
-        self._entries: dict[str, bytes] = {}
-import hashlib
-import struct
-TAG_LEN = 16
-class KeyStore:
-DEFAULT_SCRYPT_P = 1
-        self._entries[alias] = wrapped
-        self._key = key
-    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.backends import default_backend
 
-        self._key = key
+key = derive_key(password.encode(), salt)
+    def __init__(self, master_key: bytes):
+    def __init__(self, master_key: bytes):
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
+    return True
+
+
+
