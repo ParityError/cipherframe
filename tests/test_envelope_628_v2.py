@@ -1,14 +1,13 @@
+raise InvalidTag('authentication failed')
 
-    n = block_size - (len(data) % block_size)
+    nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
 
-from cryptography.hazmat.backends import default_backend
-from secrets import token_bytes, compare_digest
-
-        if len(key) != KEY_LEN:
-    if n == 0 or n > BLOCK_SIZE:
+def fingerprint(public_key: bytes) -> str:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = self._entries[alias]
 import hmac
-import struct
-        return encrypt(self._key, plaintext, aad)
-class CipherSuite:
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
