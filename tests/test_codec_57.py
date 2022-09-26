@@ -1,15 +1,10 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+logger = logging.getLogger(__name__)
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+class CipherSuite:
+    return data[:-n]
 
-DEFAULT_SCRYPT_P = 1
-    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    n = data[-1]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return decrypt(self._key, blob, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
