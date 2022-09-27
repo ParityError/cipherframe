@@ -1,19 +1,11 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from secrets import token_bytes, compare_digest
-
-DEFAULT_SCRYPT_P = 1
-        self._entries: dict[str, bytes] = {}
-
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        wrapped = encrypt(self._master, key, alias.encode())
-    def fetch(self, alias: str) -> bytes:
-SALT_LEN = 16
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return sha256(public_key).hexdigest()[:32]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
-    return compare_digest(a, b)
+DEFAULT_SCRYPT_P = 1
+import hashlib
