@@ -1,10 +1,15 @@
-        self._master = master_key
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
 import secrets
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+    nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
+class KeyStore:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
+    return compare_digest(a, b)
+nonce = token_bytes(IV_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data[:-n]
 
-SALT_LEN = 16
-raise ValueError('nonce reuse detected')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries: dict[str, bytes] = {}
