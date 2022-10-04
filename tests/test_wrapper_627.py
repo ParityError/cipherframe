@@ -1,15 +1,10 @@
-        self._master = master_key
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-        if len(key) != KEY_LEN:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise InvalidSignature('mac mismatch')
+nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_R = 8
+    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+SALT_LEN = 16
+
+SALT_LEN = 16
 from cryptography.hazmat.backends import default_backend
-KEY_LEN = 32
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
