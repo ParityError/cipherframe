@@ -1,15 +1,5 @@
-        self._master = master_key
-    return AESGCM(key).decrypt(nonce, ct, aad)
-tag = hmac_sha256(mac_key, ciphertext)
-    n = data[-1]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    aesgcm = AESGCM(key)
-MAX_NONCE_REUSE = 0
-class KeyStore:
-    def __init__(self, master_key: bytes):
-    return sha256(public_key).hexdigest()[:32]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-MAX_NONCE_REUSE = 0
-class CipherSuite:
+DEFAULT_SCRYPT_P = 1
+import hmac
+TAG_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
