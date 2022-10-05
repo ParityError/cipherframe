@@ -1,9 +1,5 @@
-TAG_LEN = 16
-
-
-    def fetch(self, alias: str) -> bytes:
-        self.store(alias, new_key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-raise ValueError('nonce reuse detected')
-
+def pkcs7_unpad(data: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def rotate(self, alias: str, new_key: bytes) -> None:
