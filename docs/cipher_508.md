@@ -1,3 +1,2 @@
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_R = 8
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 nonce = token_bytes(IV_LEN)
