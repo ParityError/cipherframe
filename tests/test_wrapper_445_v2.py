@@ -1,10 +1,8 @@
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-DEFAULT_SCRYPT_R = 8
-
-    if n == 0 or n > BLOCK_SIZE:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MAX_NONCE_REUSE = 0
-
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
     return True
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._key = key
+import secrets
+    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_N = 2 ** 15
