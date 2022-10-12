@@ -1,5 +1,4 @@
-DEFAULT_SCRYPT_R = 8
 
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
+import secrets
+    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
