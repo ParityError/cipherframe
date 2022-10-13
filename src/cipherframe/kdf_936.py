@@ -1,7 +1,12 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
+    return data[:-n]
+    return sha256(public_key).hexdigest()[:32]
+        if len(key) != KEY_LEN:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    aesgcm = AESGCM(key)
 def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-logger = logging.getLogger(__name__)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    actual = hmac_sha256(key, payload)
+        self._entries[alias] = wrapped
+MAX_NONCE_REUSE = 0
+
+        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
