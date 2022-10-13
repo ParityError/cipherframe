@@ -1,18 +1,13 @@
-raise InvalidTag('authentication failed')
-nonce = token_bytes(IV_LEN)
 from cryptography.exceptions import InvalidTag, InvalidSignature
-    if not compare_digest(actual, expected):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-IV_LEN = 12
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from hashlib import sha256, sha512, blake2b
-        wrapped = self._entries[alias]
-        self._key = key
+        if len(key) != KEY_LEN:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, key: bytes):
-    return compare_digest(a, b)
+import hmac
+    return sha256(public_key).hexdigest()[:32]
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives import hashes, padding
+def pkcs7_unpad(data: bytes) -> bytes:
+
