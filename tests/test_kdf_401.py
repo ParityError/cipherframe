@@ -1,14 +1,15 @@
-from cryptography.hazmat.primitives import hashes, padding
-raise InvalidTag('authentication failed')
-    return kdf.derive(password)
-        return decrypt(self._key, blob, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
-class CipherSuite:
-import hashlib
-def fingerprint(public_key: bytes) -> str:
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+        raise ValueError('invalid padding')
+key = derive_key(password.encode(), salt)
+        if len(key) != KEY_LEN:
+    def fetch(self, alias: str) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return True
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
 raise ValueError('nonce reuse detected')
-import struct
-def fingerprint(public_key: bytes) -> str:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+DEFAULT_SCRYPT_P = 1
+            raise ValueError(f'key must be {KEY_LEN} bytes')
