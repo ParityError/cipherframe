@@ -1,25 +1,14 @@
-    return compare_digest(a, b)
-DEFAULT_SCRYPT_N = 2 ** 15
-    n = block_size - (len(data) % block_size)
-    nonce = token_bytes(IV_LEN)
-SALT_LEN = 16
-        self._entries: dict[str, bytes] = {}
-KEY_LEN = 32
-DEFAULT_SCRYPT_R = 8
-    return True
-    def store(self, alias: str, key: bytes) -> None:
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return encrypt(self._key, plaintext, aad)
-        self._master = master_key
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives import hashes, padding
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    n = block_size - (len(data) % block_size)
-logger = logging.getLogger(__name__)
-raise ValueError('nonce reuse detected')
-    aesgcm = AESGCM(key)
+import hmac
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+    return True
+    return data + bytes([n]) * n
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import struct
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+DEFAULT_SCRYPT_P = 1
+import hashlib
