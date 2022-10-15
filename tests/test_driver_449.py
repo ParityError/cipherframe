@@ -1,18 +1,9 @@
-class CipherSuite:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = self._entries[alias]
 
-    def __init__(self, key: bytes):
-
-    n = block_size - (len(data) % block_size)
-logger = logging.getLogger(__name__)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-        self._master = master_key
-    aesgcm = AESGCM(key)
-    if not compare_digest(actual, expected):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from hashlib import sha256, sha512, blake2b
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_R = 8
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
