@@ -1,8 +1,15 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, key: bytes):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives import hashes, padding
+nonce = token_bytes(IV_LEN)
+nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
 
-tag = hmac_sha256(mac_key, ciphertext)
+BLOCK_SIZE = 16
+    return data + bytes([n]) * n
+    return data[:-n]
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_N = 2 ** 15
+        raise InvalidSignature('mac mismatch')
 
-MAX_NONCE_REUSE = 0
-    def rotate(self, alias: str, new_key: bytes) -> None:

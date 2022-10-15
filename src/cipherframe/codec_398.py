@@ -1,16 +1,10 @@
-class KeyStore:
 
-        raise InvalidSignature('mac mismatch')
-
-    return kdf.derive(password)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-TAG_LEN = 16
-
-    def __init__(self, master_key: bytes):
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
-        return decrypt(self._key, blob, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return kdf.derive(password)
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from secrets import token_bytes, compare_digest
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def fingerprint(public_key: bytes) -> str:
+    if not compare_digest(actual, expected):
+import hmac
+import hmac
+def fingerprint(public_key: bytes) -> str:
+from hashlib import sha256, sha512, blake2b

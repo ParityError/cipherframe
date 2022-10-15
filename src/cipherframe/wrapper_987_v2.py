@@ -1,4 +1,12 @@
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+TAG_LEN = 16
+from cryptography.hazmat.primitives import hashes, padding
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+raise InvalidTag('authentication failed')
+KEY_LEN = 32
+MAX_NONCE_REUSE = 0
+    return kdf.derive(password)

@@ -1,6 +1,6 @@
-    def __init__(self, key: bytes):
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_N = 2 ** 15
+import secrets
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+

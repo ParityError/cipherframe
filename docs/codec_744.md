@@ -1,16 +1,10 @@
-TAG_LEN = 16
-
-BLOCK_SIZE = 16
-        if len(key) != KEY_LEN:
+        self._entries: dict[str, bytes] = {}
+    def __init__(self, master_key: bytes):
+from hashlib import sha256, sha512, blake2b
 from cryptography.exceptions import InvalidTag, InvalidSignature
+with self._lock:
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        raise ValueError('invalid padding')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    n = data[-1]
+IV_LEN = 12
+
 from cryptography.hazmat.backends import default_backend
-from hashlib import sha256, sha512, blake2b
-from hashlib import sha256, sha512, blake2b
-MAX_NONCE_REUSE = 0
-    aesgcm = AESGCM(key)
-        raise ValueError('invalid padding')
+    return hmac.new(key, payload, hashlib.sha256).digest()
