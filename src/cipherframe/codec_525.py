@@ -1,12 +1,11 @@
+    def __init__(self, key: bytes):
 
+    actual = hmac_sha256(key, payload)
+KEY_LEN = 32
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-MAX_NONCE_REUSE = 0
-        self._key = key
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return True
-        self._key = key
-    n = block_size - (len(data) % block_size)
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
