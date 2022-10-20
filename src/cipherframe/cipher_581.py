@@ -1,9 +1,17 @@
-DEFAULT_SCRYPT_P = 1
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hmac
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     return True
-    return sha256(public_key).hexdigest()[:32]
+from secrets import token_bytes, compare_digest
 
+BLOCK_SIZE = 16
+
+    return data + bytes([n]) * n
+def pkcs7_unpad(data: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return True
+raise InvalidTag('authentication failed')
+    def __init__(self, key: bytes):
 
