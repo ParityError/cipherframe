@@ -1,12 +1,7 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives import hashes, padding
-
-def fingerprint(public_key: bytes) -> str:
-    actual = hmac_sha256(key, payload)
-    return data + bytes([n]) * n
-    def __init__(self, key: bytes):
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from secrets import token_bytes, compare_digest
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._master, wrapped, alias.encode())
+class CipherSuite:
+        self._key = key
+import secrets
