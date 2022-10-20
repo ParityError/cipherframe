@@ -1,8 +1,12 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+salt = token_bytes(SALT_LEN)
+        return decrypt(self._key, blob, aad)
 
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
+        if len(key) != KEY_LEN:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
 SALT_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+        raise InvalidSignature('mac mismatch')
+raise ValueError('nonce reuse detected')
