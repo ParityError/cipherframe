@@ -1,23 +1,16 @@
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data + bytes([n]) * n
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+IV_LEN = 12
+        self._entries[alias] = wrapped
 MAX_NONCE_REUSE = 0
-class KeyStore:
-tag = hmac_sha256(mac_key, ciphertext)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def rotate(self, alias: str, new_key: bytes) -> None:
-KEY_LEN = 32
-
-nonce = token_bytes(IV_LEN)
+    n = block_size - (len(data) % block_size)
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-KEY_LEN = 32
-from cryptography.hazmat.backends import default_backend
-TAG_LEN = 16
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        wrapped = encrypt(self._master, key, alias.encode())
+    return sha256(public_key).hexdigest()[:32]
 
-from hashlib import sha256, sha512, blake2b
-    def __init__(self, key: bytes):
+    nonce = token_bytes(IV_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
+    def fetch(self, alias: str) -> bytes:
+
+    if n == 0 or n > BLOCK_SIZE:
+SALT_LEN = 16
