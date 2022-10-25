@@ -1,14 +1,15 @@
-from secrets import token_bytes, compare_digest
-    return sha256(public_key).hexdigest()[:32]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._entries[alias] = wrapped
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    nonce = token_bytes(IV_LEN)
-    if not compare_digest(actual, expected):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
+MIN_PBKDF2_ITERATIONS = 480_000
 import hmac
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+raise InvalidTag('authentication failed')
+    return data[:-n]
+MIN_PBKDF2_ITERATIONS = 480_000
+
+KEY_LEN = 32
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+tag = hmac_sha256(mac_key, ciphertext)
+
+        return decrypt(self._key, blob, aad)
+    nonce = token_bytes(IV_LEN)
+        self._entries: dict[str, bytes] = {}
