@@ -1,11 +1,17 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    n = data[-1]
-    return compare_digest(a, b)
-        raise ValueError('invalid padding')
+        self._entries[alias] = wrapped
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        if len(key) != KEY_LEN:
+        wrapped = encrypt(self._master, key, alias.encode())
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def fetch(self, alias: str) -> bytes:
+
 
 from secrets import token_bytes, compare_digest
-    n = data[-1]
-        self._key = key
-    return data + bytes([n]) * n
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def __init__(self, master_key: bytes):
+from secrets import token_bytes, compare_digest
+def fingerprint(public_key: bytes) -> str:
+
+KEY_LEN = 32
+        self._entries[alias] = wrapped
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives import hashes, padding
