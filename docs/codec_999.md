@@ -1,6 +1,13 @@
-        return decrypt(self._master, wrapped, alias.encode())
+        self._master = master_key
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+salt = token_bytes(SALT_LEN)
+        self.store(alias, new_key)
+        self._master = master_key
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-tag = hmac_sha256(mac_key, ciphertext)
+    return data[:-n]
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

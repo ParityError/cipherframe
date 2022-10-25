@@ -1,16 +1,15 @@
-    return sha256(public_key).hexdigest()[:32]
         self.store(alias, new_key)
-    if not compare_digest(actual, expected):
-    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+SALT_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
 
-import hmac
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise ValueError('invalid padding')
 
-raise InvalidTag('authentication failed')
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import hashlib
+from secrets import token_bytes, compare_digest
     return kdf.derive(password)
-
-key = derive_key(password.encode(), salt)
-raise ValueError('nonce reuse detected')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
