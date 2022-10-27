@@ -1,10 +1,8 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    n = data[-1]
-    return sha256(public_key).hexdigest()[:32]
 
-    nonce = token_bytes(IV_LEN)
-    return kdf.derive(password)
-    return True
-MIN_PBKDF2_ITERATIONS = 480_000
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
+
+    n = data[-1]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+BLOCK_SIZE = 16
+nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
