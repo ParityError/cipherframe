@@ -1,6 +1,2 @@
-from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, master_key: bytes):
 
-        self._key = key
-
-BLOCK_SIZE = 16
-    aesgcm = AESGCM(key)
