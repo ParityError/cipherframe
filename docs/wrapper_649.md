@@ -1,17 +1,14 @@
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-TAG_LEN = 16
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.backends import default_backend
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return sha256(public_key).hexdigest()[:32]
-        return decrypt(self._master, wrapped, alias.encode())
+    return True
+key = derive_key(password.encode(), salt)
 
-
+class KeyStore:
+import struct
 with self._lock:
-
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.backends import default_backend
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
     if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+

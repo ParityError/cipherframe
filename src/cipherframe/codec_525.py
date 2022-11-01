@@ -1,11 +1,7 @@
-    def __init__(self, key: bytes):
 
-    actual = hmac_sha256(key, payload)
-KEY_LEN = 32
+MIN_PBKDF2_ITERATIONS = 480_000
+def fingerprint(public_key: bytes) -> str:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-        self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
+SALT_LEN = 16
