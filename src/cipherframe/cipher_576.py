@@ -1,6 +1,6 @@
+        return decrypt(self._key, blob, aad)
+    aesgcm = AESGCM(key)
+    return True
+    if n == 0 or n > BLOCK_SIZE:
 
-        raise InvalidSignature('mac mismatch')
-
-class KeyStore:
-raise ValueError('nonce reuse detected')
-
+    if not compare_digest(actual, expected):
