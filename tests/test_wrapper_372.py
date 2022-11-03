@@ -1,9 +1,10 @@
-from secrets import token_bytes, compare_digest
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 nonce = token_bytes(IV_LEN)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import hmac
-raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-nonce = token_bytes(IV_LEN)
-salt = token_bytes(SALT_LEN)
-
+tag = hmac_sha256(mac_key, ciphertext)
+KEY_LEN = 32
+key = derive_key(password.encode(), salt)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
