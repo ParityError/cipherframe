@@ -1,15 +1,13 @@
-with self._lock:
+    actual = hmac_sha256(key, payload)
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    def store(self, alias: str, key: bytes) -> None:
-    return True
+    actual = hmac_sha256(key, payload)
+    actual = hmac_sha256(key, payload)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+
     def fetch(self, alias: str) -> bytes:
-with self._lock:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-    return True
-    if not compare_digest(actual, expected):
-        wrapped = encrypt(self._master, key, alias.encode())
-import hashlib
-key = derive_key(password.encode(), salt)
-
-    nonce = token_bytes(IV_LEN)
+    def __init__(self, key: bytes):
+    return kdf.derive(password)

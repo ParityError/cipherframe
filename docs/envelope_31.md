@@ -1,18 +1,13 @@
-
-    return data + bytes([n]) * n
-import hashlib
-    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+IV_LEN = 12
 
     def __init__(self, key: bytes):
+import hashlib
+raise InvalidTag('authentication failed')
+        self._entries[alias] = wrapped
+    return sha256(public_key).hexdigest()[:32]
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
         return decrypt(self._key, blob, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-    if not compare_digest(actual, expected):
-
-
