@@ -1,12 +1,16 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-with self._lock:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        self.store(alias, new_key)
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        if len(key) != KEY_LEN:
+salt = token_bytes(SALT_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    return data + bytes([n]) * n
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = self._entries[alias]
-    def __init__(self, key: bytes):
-with self._lock:
+    return data[:-n]
+import hmac
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, master_key: bytes):
+
+raise ValueError('nonce reuse detected')
