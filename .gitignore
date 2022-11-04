@@ -1,18 +1,5 @@
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data[:-n]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self.store(alias, new_key)
-import hashlib
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self.store(alias, new_key)
-    if n == 0 or n > BLOCK_SIZE:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._entries: dict[str, bytes] = {}
-SALT_LEN = 16
-DEFAULT_SCRYPT_R = 8
-raise ValueError('nonce reuse detected')
-    if not compare_digest(actual, expected):
+import secrets
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
