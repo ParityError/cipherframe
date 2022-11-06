@@ -1,12 +1,16 @@
-    return data[:-n]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    actual = hmac_sha256(key, payload)
-        if len(key) != KEY_LEN:
-from hashlib import sha256, sha512, blake2b
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce = token_bytes(IV_LEN)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+import hmac
+SALT_LEN = 16
+    aesgcm = AESGCM(key)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-        raise ValueError('invalid padding')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise InvalidSignature('mac mismatch')
+raise InvalidTag('authentication failed')
 
-from hashlib import sha256, sha512, blake2b
-
+logger = logging.getLogger(__name__)
+    return kdf.derive(password)
+    n = data[-1]
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_R = 8
+tag = hmac_sha256(mac_key, ciphertext)
