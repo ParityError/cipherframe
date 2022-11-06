@@ -1,6 +1,4 @@
 
-
-key = derive_key(password.encode(), salt)
-
-    n = block_size - (len(data) % block_size)
-        if len(key) != KEY_LEN:
+    def __init__(self, key: bytes):
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.backends import default_backend

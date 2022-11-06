@@ -1,10 +1,16 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    if n == 0 or n > BLOCK_SIZE:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-TAG_LEN = 16
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+MIN_PBKDF2_ITERATIONS = 480_000
+def fingerprint(public_key: bytes) -> str:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import hashlib
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
