@@ -1,17 +1,14 @@
-        if len(key) != KEY_LEN:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+    return data + bytes([n]) * n
+    if n == 0 or n > BLOCK_SIZE:
+    if not compare_digest(actual, expected):
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._master = master_key
-
-def fingerprint(public_key: bytes) -> str:
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+salt = token_bytes(SALT_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        raise ValueError('invalid padding')
         raise InvalidSignature('mac mismatch')
+raise InvalidTag('authentication failed')
 
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-class CipherSuite:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from hashlib import sha256, sha512, blake2b

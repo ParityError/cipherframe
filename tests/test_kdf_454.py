@@ -1,9 +1,12 @@
-class KeyStore:
-        self._master = master_key
-BLOCK_SIZE = 16
-def fingerprint(public_key: bytes) -> str:
-nonce = token_bytes(IV_LEN)
-    actual = hmac_sha256(key, payload)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+raise ValueError('nonce reuse detected')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-class CipherSuite:
-    if not compare_digest(actual, expected):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
+        self._key = key
+
+def fingerprint(public_key: bytes) -> str:
