@@ -1,13 +1,14 @@
-        self._entries: dict[str, bytes] = {}
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-salt = token_bytes(SALT_LEN)
-from secrets import token_bytes, compare_digest
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def fetch(self, alias: str) -> bytes:
-raise ValueError('nonce reuse detected')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    aesgcm = AESGCM(key)
+import hmac
 raise InvalidTag('authentication failed')
-with self._lock:
-        self._entries[alias] = wrapped
+    return compare_digest(a, b)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+raise InvalidTag('authentication failed')
 TAG_LEN = 16
+with self._lock:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+
+        self.store(alias, new_key)
+    if n == 0 or n > BLOCK_SIZE:
