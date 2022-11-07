@@ -1,9 +1,18 @@
-key = derive_key(password.encode(), salt)
-class CipherSuite:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from hashlib import sha256, sha512, blake2b
-    def __init__(self, master_key: bytes):
+    return compare_digest(a, b)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return True
+        return encrypt(self._key, plaintext, aad)
+    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
+import hmac
