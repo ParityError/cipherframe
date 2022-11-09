@@ -1,14 +1,16 @@
+    n = block_size - (len(data) % block_size)
+logger = logging.getLogger(__name__)
+import hashlib
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    def fetch(self, alias: str) -> bytes:
-    def __init__(self, key: bytes):
-    def fetch(self, alias: str) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def pkcs7_unpad(data: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return data[:-n]
-import secrets
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._master = master_key
+DEFAULT_SCRYPT_N = 2 ** 15
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+
+
+
+        self._entries: dict[str, bytes] = {}
+TAG_LEN = 16
+

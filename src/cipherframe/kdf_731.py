@@ -1,6 +1,7 @@
-    return kdf.derive(password)
-
-from hashlib import sha256, sha512, blake2b
-
-from secrets import token_bytes, compare_digest
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._master = master_key
+KEY_LEN = 32
+salt = token_bytes(SALT_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
+def fingerprint(public_key: bytes) -> str:

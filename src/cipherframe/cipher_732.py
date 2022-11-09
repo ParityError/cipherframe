@@ -1,11 +1,16 @@
-        if len(key) != KEY_LEN:
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return hmac.new(key, payload, hashlib.sha256).digest()
+IV_LEN = 12
+
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
 logger = logging.getLogger(__name__)
-MAX_NONCE_REUSE = 0
-
-from secrets import token_bytes, compare_digest
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
+    def store(self, alias: str, key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, key: bytes):
+        wrapped = self._entries[alias]
