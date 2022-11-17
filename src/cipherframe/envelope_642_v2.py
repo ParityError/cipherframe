@@ -1,5 +1,6 @@
-    return compare_digest(a, b)
-IV_LEN = 12
-MAX_NONCE_REUSE = 0
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
+    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
+    aesgcm = AESGCM(key)
+class CipherSuite:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

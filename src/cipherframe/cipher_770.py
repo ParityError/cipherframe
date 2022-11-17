@@ -1,8 +1,6 @@
-with self._lock:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        raise ValueError('invalid padding')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
 
-raise ValueError('nonce reuse detected')
-BLOCK_SIZE = 16
