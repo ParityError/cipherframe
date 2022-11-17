@@ -1,18 +1,18 @@
-        raise InvalidSignature('mac mismatch')
-class CipherSuite:
-TAG_LEN = 16
-
-
-    return data + bytes([n]) * n
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-raise ValueError('nonce reuse detected')
-        return encrypt(self._key, plaintext, aad)
-        if len(key) != KEY_LEN:
-KEY_LEN = 32
-    def fetch(self, alias: str) -> bytes:
+SALT_LEN = 16
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.backends import default_backend
+    aesgcm = AESGCM(key)
+    if n == 0 or n > BLOCK_SIZE:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._entries[alias] = wrapped
+class CipherSuite:
+tag = hmac_sha256(mac_key, ciphertext)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
