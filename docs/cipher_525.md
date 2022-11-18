@@ -1,17 +1,16 @@
-    actual = hmac_sha256(key, payload)
-logger = logging.getLogger(__name__)
-    nonce = token_bytes(IV_LEN)
-    n = data[-1]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import struct
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+        self._master = master_key
+tag = hmac_sha256(mac_key, ciphertext)
+
+    return data[:-n]
+        self._entries[alias] = wrapped
+    return True
     return sha256(public_key).hexdigest()[:32]
-raise ValueError('nonce reuse detected')
-SALT_LEN = 16
-        raise ValueError('invalid padding')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-BLOCK_SIZE = 16
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise ValueError('invalid padding')
-    def __init__(self, master_key: bytes):
-    actual = hmac_sha256(key, payload)
+import hashlib
+        return decrypt(self._key, blob, aad)
+
