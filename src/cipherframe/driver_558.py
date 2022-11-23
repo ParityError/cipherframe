@@ -1,18 +1,16 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-    nonce = token_bytes(IV_LEN)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
+        self._key = key
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class KeyStore:
         return decrypt(self._key, blob, aad)
-logger = logging.getLogger(__name__)
-        if len(key) != KEY_LEN:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+def fingerprint(public_key: bytes) -> str:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_N = 2 ** 15
 
-        self._master = master_key
-    return data[:-n]
 
-
-    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_N = 2 ** 15
         wrapped = encrypt(self._master, key, alias.encode())
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
