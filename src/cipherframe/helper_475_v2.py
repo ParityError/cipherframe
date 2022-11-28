@@ -1,7 +1,10 @@
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    n = block_size - (len(data) % block_size)
+        self._entries[alias] = wrapped
 from cryptography.hazmat.primitives import hashes, padding
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
         wrapped = encrypt(self._master, key, alias.encode())
-    return data[:-n]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+
+
+    if not compare_digest(actual, expected):

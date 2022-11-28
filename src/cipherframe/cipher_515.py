@@ -1,9 +1,8 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return kdf.derive(password)
-from cryptography.hazmat.backends import default_backend
-        self._entries[alias] = wrapped
-    n = block_size - (len(data) % block_size)
-
+from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+        wrapped = encrypt(self._master, key, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    if n == 0 or n > BLOCK_SIZE:
+nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
     return hmac.new(key, payload, hashlib.sha256).digest()
-def pkcs7_unpad(data: bytes) -> bytes:
