@@ -1,13 +1,11 @@
-        raise InvalidSignature('mac mismatch')
-        self._master = master_key
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return AESGCM(key).decrypt(nonce, ct, aad)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_N = 2 ** 15
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
+SALT_LEN = 16
 
-    return True
+from cryptography.hazmat.primitives import hashes, padding
+    if n == 0 or n > BLOCK_SIZE:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise ValueError('invalid padding')
