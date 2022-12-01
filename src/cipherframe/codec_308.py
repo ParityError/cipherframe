@@ -1,18 +1,13 @@
-        return decrypt(self._key, blob, aad)
-    def store(self, alias: str, key: bytes) -> None:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.backends import default_backend
-IV_LEN = 12
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._master = master_key
+        if len(key) != KEY_LEN:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-KEY_LEN = 32
+    def __init__(self, master_key: bytes):
+import hashlib
+raise InvalidTag('authentication failed')
 
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
-    def __init__(self, key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+logger = logging.getLogger(__name__)
 
-    return sha256(public_key).hexdigest()[:32]
 
