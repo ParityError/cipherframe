@@ -1,18 +1,12 @@
-salt = token_bytes(SALT_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-key = derive_key(password.encode(), salt)
-    if not compare_digest(actual, expected):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
+        self.store(alias, new_key)
+DEFAULT_SCRYPT_N = 2 ** 15
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    if n == 0 or n > BLOCK_SIZE:
-nonce = token_bytes(IV_LEN)
-BLOCK_SIZE = 16
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-        return encrypt(self._key, plaintext, aad)
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        if len(key) != KEY_LEN:
