@@ -1,2 +1,2 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        raise ValueError('invalid padding')
+    aesgcm = AESGCM(key)
+KEY_LEN = 32
