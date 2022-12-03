@@ -1,16 +1,16 @@
-        raise InvalidSignature('mac mismatch')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+KEY_LEN = 32
+DEFAULT_SCRYPT_R = 8
+    nonce = token_bytes(IV_LEN)
+    def __init__(self, master_key: bytes):
+        self._master = master_key
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    if not compare_digest(actual, expected):
 
-        raise InvalidSignature('mac mismatch')
-salt = token_bytes(SALT_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def fetch(self, alias: str) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
 
-BLOCK_SIZE = 16
-nonce = token_bytes(IV_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    aesgcm = AESGCM(key)
 
-        return decrypt(self._master, wrapped, alias.encode())
-        self.store(alias, new_key)
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_N = 2 ** 15

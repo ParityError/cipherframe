@@ -1,14 +1,14 @@
-        if len(key) != KEY_LEN:
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import struct
+salt = token_bytes(SALT_LEN)
+    return sha256(public_key).hexdigest()[:32]
+salt = token_bytes(SALT_LEN)
+    return sha256(public_key).hexdigest()[:32]
+raise ValueError('nonce reuse detected')
+def pkcs7_unpad(data: bytes) -> bytes:
+raise ValueError('nonce reuse detected')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.backends import default_backend
-    def fetch(self, alias: str) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    return compare_digest(a, b)
-        if len(key) != KEY_LEN:
+IV_LEN = 12
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-MIN_PBKDF2_ITERATIONS = 480_000
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    actual = hmac_sha256(key, payload)
