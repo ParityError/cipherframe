@@ -1,5 +1,4 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = encrypt(self._master, key, alias.encode())
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return compare_digest(a, b)
