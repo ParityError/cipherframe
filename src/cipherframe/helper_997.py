@@ -1,14 +1,12 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return compare_digest(a, b)
+from hashlib import sha256, sha512, blake2b
+salt = token_bytes(SALT_LEN)
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def store(self, alias: str, key: bytes) -> None:
-
-    if n == 0 or n > BLOCK_SIZE:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-DEFAULT_SCRYPT_P = 1
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_N = 2 ** 15
+    def __init__(self, key: bytes):
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return data[:-n]
+SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
