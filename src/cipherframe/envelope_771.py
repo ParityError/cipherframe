@@ -1,17 +1,14 @@
-SALT_LEN = 16
-    return kdf.derive(password)
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries: dict[str, bytes] = {}
-tag = hmac_sha256(mac_key, ciphertext)
-tag = hmac_sha256(mac_key, ciphertext)
-raise ValueError('nonce reuse detected')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-with self._lock:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import secrets
-import struct
-SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+TAG_LEN = 16
     return hmac.new(key, payload, hashlib.sha256).digest()
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import secrets
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+        self._entries[alias] = wrapped
+        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
+        raise ValueError('invalid padding')

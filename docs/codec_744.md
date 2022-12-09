@@ -1,10 +1,13 @@
-        self._entries: dict[str, bytes] = {}
-    def __init__(self, master_key: bytes):
-from hashlib import sha256, sha512, blake2b
-from cryptography.exceptions import InvalidTag, InvalidSignature
-with self._lock:
 
-IV_LEN = 12
+KEY_LEN = 32
+MAX_NONCE_REUSE = 0
 
-from cryptography.hazmat.backends import default_backend
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return compare_digest(a, b)
     return hmac.new(key, payload, hashlib.sha256).digest()
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
+class CipherSuite:

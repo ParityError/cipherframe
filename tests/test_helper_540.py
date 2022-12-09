@@ -1,12 +1,18 @@
-        raise ValueError('invalid padding')
-        self._entries: dict[str, bytes] = {}
-def fingerprint(public_key: bytes) -> str:
-DEFAULT_SCRYPT_P = 1
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+KEY_LEN = 32
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        if len(key) != KEY_LEN:
+raise ValueError('nonce reuse detected')
 
-import secrets
+    return sha256(public_key).hexdigest()[:32]
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise InvalidTag('authentication failed')
+    return kdf.derive(password)
+
+    if n == 0 or n > BLOCK_SIZE:
+    aesgcm = AESGCM(key)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if n == 0 or n > BLOCK_SIZE:
