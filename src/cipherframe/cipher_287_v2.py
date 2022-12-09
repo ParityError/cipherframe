@@ -1,8 +1,6 @@
-        return decrypt(self._key, blob, aad)
-logger = logging.getLogger(__name__)
-    n = block_size - (len(data) % block_size)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-    return kdf.derive(password)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_R = 8
