@@ -1,9 +1,10 @@
-        self._key = key
-import struct
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._key, blob, aad)
+        wrapped = self._entries[alias]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+KEY_LEN = 32
+raise InvalidTag('authentication failed')
 
 
-
-    return data + bytes([n]) * n
+from secrets import token_bytes, compare_digest
 salt = token_bytes(SALT_LEN)
