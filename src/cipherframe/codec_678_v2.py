@@ -1,7 +1,9 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from secrets import token_bytes, compare_digest
         raise InvalidSignature('mac mismatch')
-        return decrypt(self._master, wrapped, alias.encode())
+    n = data[-1]
+    aesgcm = AESGCM(key)
+tag = hmac_sha256(mac_key, ciphertext)
+        wrapped = encrypt(self._master, key, alias.encode())
+
+    n = block_size - (len(data) % block_size)
 class CipherSuite:
-        self._key = key
-import secrets
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
