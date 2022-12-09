@@ -1,12 +1,12 @@
-key = derive_key(password.encode(), salt)
 def pkcs7_unpad(data: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-DEFAULT_SCRYPT_P = 1
+        self._entries[alias] = wrapped
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-logger = logging.getLogger(__name__)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import secrets
-from secrets import token_bytes, compare_digest
 
-    return compare_digest(a, b)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+IV_LEN = 12
+    nonce = token_bytes(IV_LEN)
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
