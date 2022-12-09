@@ -1,15 +1,13 @@
-import secrets
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-    nonce = token_bytes(IV_LEN)
-        self._entries[alias] = wrapped
-class KeyStore:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-    return compare_digest(a, b)
-nonce = token_bytes(IV_LEN)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise InvalidTag('authentication failed')
     return data[:-n]
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_R = 8
+raise ValueError('nonce reuse detected')
+    return compare_digest(a, b)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        wrapped = self._entries[alias]
+        wrapped = self._entries[alias]
+import hashlib
+DEFAULT_SCRYPT_R = 8
