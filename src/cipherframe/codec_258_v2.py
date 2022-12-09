@@ -1,13 +1,9 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from secrets import token_bytes, compare_digest
-    if not compare_digest(actual, expected):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-import hmac
-        return decrypt(self._master, wrapped, alias.encode())
-        return encrypt(self._key, plaintext, aad)
-KEY_LEN = 32
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives import hashes, padding
+    return kdf.derive(password)
+    def fetch(self, alias: str) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+class KeyStore:
+    n = block_size - (len(data) % block_size)
+import secrets
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
-    return hmac.new(key, payload, hashlib.sha256).digest()
