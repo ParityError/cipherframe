@@ -1,11 +1,9 @@
-from secrets import token_bytes, compare_digest
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-from secrets import token_bytes, compare_digest
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def __init__(self, master_key: bytes):
-        self._entries: dict[str, bytes] = {}
-        return decrypt(self._key, blob, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._master, wrapped, alias.encode())
+nonce = token_bytes(IV_LEN)
