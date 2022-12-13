@@ -1,16 +1,9 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._key = key
-    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
 
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-from cryptography.exceptions import InvalidTag, InvalidSignature
-IV_LEN = 12
-    return kdf.derive(password)
-IV_LEN = 12
-from cryptography.hazmat.backends import default_backend
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data[:-n]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+    return compare_digest(a, b)
+salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
+    nonce = token_bytes(IV_LEN)
