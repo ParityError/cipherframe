@@ -1,14 +1,13 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+        raise InvalidSignature('mac mismatch')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
+import hmac
+    return data[:-n]
 
-    def __init__(self, key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives import hashes, padding
-    n = block_size - (len(data) % block_size)
+
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-    def __init__(self, key: bytes):
-    return sha256(public_key).hexdigest()[:32]
-    def rotate(self, alias: str, new_key: bytes) -> None:
+IV_LEN = 12
+import hashlib
