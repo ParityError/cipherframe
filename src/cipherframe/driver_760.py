@@ -1,9 +1,12 @@
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-MIN_PBKDF2_ITERATIONS = 480_000
-
-import secrets
 def fingerprint(public_key: bytes) -> str:
-        return encrypt(self._key, plaintext, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+    def store(self, alias: str, key: bytes) -> None:
+        self._master = master_key
+    def __init__(self, master_key: bytes):
+
+        self._entries: dict[str, bytes] = {}
+from secrets import token_bytes, compare_digest
+from hashlib import sha256, sha512, blake2b
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+nonce = token_bytes(IV_LEN)
