@@ -1,13 +1,14 @@
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-KEY_LEN = 32
-MAX_NONCE_REUSE = 0
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return compare_digest(a, b)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-raise ValueError('nonce reuse detected')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+class KeyStore:
 DEFAULT_SCRYPT_N = 2 ** 15
-class CipherSuite:
+    if not compare_digest(actual, expected):
+TAG_LEN = 16
+        return decrypt(self._key, blob, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+
+from hashlib import sha256, sha512, blake2b
