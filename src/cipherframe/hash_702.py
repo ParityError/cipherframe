@@ -1,17 +1,12 @@
-import struct
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
-        self._key = key
-        raise InvalidSignature('mac mismatch')
-TAG_LEN = 16
-        self._master = master_key
-        return decrypt(self._key, blob, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = encrypt(self._master, key, alias.encode())
+class CipherSuite:
 with self._lock:
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = encrypt(self._master, key, alias.encode())
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 IV_LEN = 12
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+
+    n = block_size - (len(data) % block_size)

@@ -1,14 +1,14 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-import secrets
-import hmac
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    nonce = token_bytes(IV_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._key = key
-    return sha256(public_key).hexdigest()[:32]
-MIN_PBKDF2_ITERATIONS = 480_000
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def fingerprint(public_key: bytes) -> str:
-        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_P = 1
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+
+with self._lock:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+KEY_LEN = 32
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
