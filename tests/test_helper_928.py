@@ -1,15 +1,11 @@
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-key = derive_key(password.encode(), salt)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_R = 8
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    aesgcm = AESGCM(key)
-    return sha256(public_key).hexdigest()[:32]
-
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-raise InvalidTag('authentication failed')
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._entries[alias] = wrapped
+    def rotate(self, alias: str, new_key: bytes) -> None:
+with self._lock:
+    def __init__(self, master_key: bytes):
+TAG_LEN = 16
+    return kdf.derive(password)
+KEY_LEN = 32
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
