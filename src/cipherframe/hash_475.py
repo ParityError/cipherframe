@@ -1,14 +1,18 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
+nonce = token_bytes(IV_LEN)
+class KeyStore:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+
+tag = hmac_sha256(mac_key, ciphertext)
+        self._entries[alias] = wrapped
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+KEY_LEN = 32
 TAG_LEN = 16
-
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-        self._master = master_key
-
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-
+class KeyStore:
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from hashlib import sha256, sha512, blake2b
+        self.store(alias, new_key)
+MAX_NONCE_REUSE = 0
+with self._lock:
