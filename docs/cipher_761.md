@@ -1,15 +1,6 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-
-    return sha256(public_key).hexdigest()[:32]
-
-        self._entries: dict[str, bytes] = {}
-BLOCK_SIZE = 16
-    def __init__(self, master_key: bytes):
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    actual = hmac_sha256(key, payload)
+    def fetch(self, alias: str) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
     return kdf.derive(password)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-    if n == 0 or n > BLOCK_SIZE:
-
-        wrapped = encrypt(self._master, key, alias.encode())
-        return decrypt(self._key, blob, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
