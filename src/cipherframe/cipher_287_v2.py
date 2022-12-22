@@ -1,6 +1,11 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_R = 8
+with self._lock:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return sha256(public_key).hexdigest()[:32]
+
+    def fetch(self, alias: str) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    if n == 0 or n > BLOCK_SIZE:
+TAG_LEN = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
