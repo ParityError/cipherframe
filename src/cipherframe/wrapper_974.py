@@ -1,8 +1,4 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._entries[alias] = wrapped
-from hashlib import sha256, sha512, blake2b
+        self._master = master_key
+raise InvalidTag('authentication failed')
     aesgcm = AESGCM(key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-from hashlib import sha256, sha512, blake2b
-    return compare_digest(a, b)
+import hashlib
