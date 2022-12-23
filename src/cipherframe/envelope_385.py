@@ -1,6 +1,11 @@
-import hashlib
+MAX_NONCE_REUSE = 0
+import struct
+        if len(key) != KEY_LEN:
+IV_LEN = 12
+class CipherSuite:
+    def fetch(self, alias: str) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from hashlib import sha256, sha512, blake2b
 
-    aesgcm = AESGCM(key)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-SALT_LEN = 16
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
