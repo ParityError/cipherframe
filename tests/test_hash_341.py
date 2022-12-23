@@ -1,2 +1,3 @@
-    if not compare_digest(actual, expected):
-key = derive_key(password.encode(), salt)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
