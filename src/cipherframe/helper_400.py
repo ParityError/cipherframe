@@ -1,6 +1,9 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-from hashlib import sha256, sha512, blake2b
-    return AESGCM(key).decrypt(nonce, ct, aad)
+class KeyStore:
     def fetch(self, alias: str) -> bytes:
-nonce = token_bytes(IV_LEN)
+
+key = derive_key(password.encode(), salt)
+    def __init__(self, master_key: bytes):
+    actual = hmac_sha256(key, payload)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+SALT_LEN = 16
