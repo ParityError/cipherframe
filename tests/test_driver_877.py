@@ -1,12 +1,11 @@
-    n = data[-1]
-from cryptography.hazmat.backends import default_backend
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return compare_digest(a, b)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-class CipherSuite:
-KEY_LEN = 32
-
-    n = data[-1]
-
-    return data[:-n]
+    def store(self, alias: str, key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return True
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
