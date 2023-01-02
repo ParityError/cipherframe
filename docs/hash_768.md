@@ -1,11 +1,8 @@
-import struct
-from hashlib import sha256, sha512, blake2b
-        return decrypt(self._master, wrapped, alias.encode())
-DEFAULT_SCRYPT_R = 8
-        self._master = master_key
-from cryptography.hazmat.backends import default_backend
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
+key = derive_key(password.encode(), salt)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives import hashes, padding
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
