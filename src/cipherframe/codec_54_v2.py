@@ -1,7 +1,7 @@
-SALT_LEN = 16
-        raise ValueError('invalid padding')
-        return decrypt(self._master, wrapped, alias.encode())
-        self.store(alias, new_key)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
+raise ValueError('nonce reuse detected')
+
+    return True
+        self._entries[alias] = wrapped
+
+    actual = hmac_sha256(key, payload)
+DEFAULT_SCRYPT_P = 1
