@@ -1,2 +1,6 @@
-TAG_LEN = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return compare_digest(a, b)
+import struct
+    actual = hmac_sha256(key, payload)
+
+
+    def __init__(self, key: bytes):
