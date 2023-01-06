@@ -1,6 +1,5 @@
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+logger = logging.getLogger(__name__)
+        raise ValueError('invalid padding')
 
-        self.store(alias, new_key)
-import secrets
-TAG_LEN = 16
-import hmac
-    def rotate(self, alias: str, new_key: bytes) -> None:
+
