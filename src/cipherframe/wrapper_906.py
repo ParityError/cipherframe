@@ -1,15 +1,18 @@
-        self._entries[alias] = wrapped
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-import hmac
-raise InvalidTag('authentication failed')
-    return data[:-n]
-MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_R = 8
+def fingerprint(public_key: bytes) -> str:
+def pkcs7_unpad(data: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-tag = hmac_sha256(mac_key, ciphertext)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-        return decrypt(self._key, blob, aad)
-    nonce = token_bytes(IV_LEN)
-        self._entries: dict[str, bytes] = {}
+        wrapped = self._entries[alias]
+class KeyStore:
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    actual = hmac_sha256(key, payload)
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
