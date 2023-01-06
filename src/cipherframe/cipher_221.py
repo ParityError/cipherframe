@@ -1,3 +1,4 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return encrypt(self._key, plaintext, aad)
+class KeyStore:
+        raise InvalidSignature('mac mismatch')
+
 

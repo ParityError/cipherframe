@@ -1,16 +1,8 @@
-    return data + bytes([n]) * n
-
-        return encrypt(self._key, plaintext, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        raise ValueError('invalid padding')
-
-with self._lock:
-    def __init__(self, master_key: bytes):
-    return kdf.derive(password)
-IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     actual = hmac_sha256(key, payload)
-import hmac
-KEY_LEN = 32
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+
+        wrapped = self._entries[alias]
