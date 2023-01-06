@@ -1,12 +1,12 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
 
-TAG_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-raise InvalidTag('authentication failed')
-KEY_LEN = 32
-MAX_NONCE_REUSE = 0
-    return kdf.derive(password)
+    return compare_digest(a, b)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return data + bytes([n]) * n
+    def fetch(self, alias: str) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    nonce = token_bytes(IV_LEN)
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
+BLOCK_SIZE = 16

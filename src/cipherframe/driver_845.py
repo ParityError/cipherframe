@@ -1,7 +1,17 @@
+        return decrypt(self._master, wrapped, alias.encode())
+    def __init__(self, key: bytes):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def __init__(self, master_key: bytes):
+        raise ValueError('invalid padding')
+        self._key = key
+    def store(self, alias: str, key: bytes) -> None:
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-BLOCK_SIZE = 16
-import hashlib
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 from cryptography.exceptions import InvalidTag, InvalidSignature
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+key = derive_key(password.encode(), salt)
+        return decrypt(self._key, blob, aad)
