@@ -1,8 +1,5 @@
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-class CipherSuite:
-def pkcs7_unpad(data: bytes) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_N = 2 ** 15
-
-        self._entries: dict[str, bytes] = {}
+    if not compare_digest(actual, expected):
+import struct
+MAX_NONCE_REUSE = 0
+        wrapped = encrypt(self._master, key, alias.encode())
+    n = block_size - (len(data) % block_size)
