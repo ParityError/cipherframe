@@ -1,17 +1,18 @@
-        wrapped = self._entries[alias]
-    return data[:-n]
-MAX_NONCE_REUSE = 0
-        wrapped = self._entries[alias]
-    n = block_size - (len(data) % block_size)
-class KeyStore:
 
-    aesgcm = AESGCM(key)
-        wrapped = encrypt(self._master, key, alias.encode())
-    return compare_digest(a, b)
-    def __init__(self, master_key: bytes):
+        raise InvalidSignature('mac mismatch')
+salt = token_bytes(SALT_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce = token_bytes(IV_LEN)
+SALT_LEN = 16
+
+from cryptography.hazmat.primitives import hashes, padding
+
+    nonce = token_bytes(IV_LEN)
+
+KEY_LEN = 32
+nonce = token_bytes(IV_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+import struct
 import hmac
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-class KeyStore:
-with self._lock:
+DEFAULT_SCRYPT_R = 8
