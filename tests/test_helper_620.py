@@ -1,11 +1,11 @@
-class KeyStore:
-
-
+        return encrypt(self._key, plaintext, aad)
     def fetch(self, alias: str) -> bytes:
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-        return decrypt(self._master, wrapped, alias.encode())
-KEY_LEN = 32
+    return True
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
         self.store(alias, new_key)
-    nonce = token_bytes(IV_LEN)
+
+with self._lock:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from hashlib import sha256, sha512, blake2b
+
+        wrapped = encrypt(self._master, key, alias.encode())
