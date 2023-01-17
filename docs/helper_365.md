@@ -1,17 +1,10 @@
-
-
-    def fetch(self, alias: str) -> bytes:
-import secrets
-key = derive_key(password.encode(), salt)
+    return AESGCM(key).decrypt(nonce, ct, aad)
 import hashlib
-salt = token_bytes(SALT_LEN)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-
-        self._entries: dict[str, bytes] = {}
-        return decrypt(self._key, blob, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        return encrypt(self._key, plaintext, aad)
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-DEFAULT_SCRYPT_R = 8
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
+logger = logging.getLogger(__name__)
+    def rotate(self, alias: str, new_key: bytes) -> None:
