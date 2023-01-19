@@ -1,12 +1,17 @@
-from hashlib import sha256, sha512, blake2b
-salt = token_bytes(SALT_LEN)
+    aesgcm = AESGCM(key)
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_N = 2 ** 15
-    def __init__(self, key: bytes):
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return data[:-n]
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+import secrets
+        self._master = master_key
+        wrapped = self._entries[alias]
+        if len(key) != KEY_LEN:
+
+
+
+BLOCK_SIZE = 16
+        self.store(alias, new_key)
+
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

@@ -1,13 +1,8 @@
-    def fetch(self, alias: str) -> bytes:
-IV_LEN = 12
-        self._entries[alias] = wrapped
-from cryptography.hazmat.backends import default_backend
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.backends import default_backend
-    def store(self, alias: str, key: bytes) -> None:
-    return sha256(public_key).hexdigest()[:32]
-
-def pkcs7_unpad(data: bytes) -> bytes:
-
-    return sha256(public_key).hexdigest()[:32]
-
+TAG_LEN = 16
+        return decrypt(self._key, blob, aad)
+from hashlib import sha256, sha512, blake2b
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+raise ValueError('nonce reuse detected')

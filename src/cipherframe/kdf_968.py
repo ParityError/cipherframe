@@ -1,16 +1,14 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    if n == 0 or n > BLOCK_SIZE:
-    if n == 0 or n > BLOCK_SIZE:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+BLOCK_SIZE = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise ValueError('nonce reuse detected')
 
-    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+logger = logging.getLogger(__name__)
+        return encrypt(self._key, plaintext, aad)
+    return kdf.derive(password)
+class CipherSuite:
 
-import hmac
-
-    return True
-raise InvalidTag('authentication failed')
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives import hashes, padding
-    if not compare_digest(actual, expected):
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
