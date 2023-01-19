@@ -1,15 +1,9 @@
-        self._master = master_key
-import secrets
-
-        wrapped = encrypt(self._master, key, alias.encode())
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        if len(key) != KEY_LEN:
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_R = 8
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 with self._lock:
 
-
-import hashlib
-TAG_LEN = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-    def store(self, alias: str, key: bytes) -> None:
+raise ValueError('nonce reuse detected')
