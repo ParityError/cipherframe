@@ -1,5 +1,6 @@
-from hashlib import sha256, sha512, blake2b
-key = derive_key(password.encode(), salt)
-    actual = hmac_sha256(key, payload)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def fingerprint(public_key: bytes) -> str:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        raise ValueError('invalid padding')
 
-logger = logging.getLogger(__name__)
