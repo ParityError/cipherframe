@@ -1,9 +1,7 @@
-from cryptography.hazmat.backends import default_backend
+DEFAULT_SCRYPT_R = 8
 def fingerprint(public_key: bytes) -> str:
-    def fetch(self, alias: str) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def store(self, alias: str, key: bytes) -> None:
-    def fetch(self, alias: str) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    if not compare_digest(actual, expected):
+    return compare_digest(a, b)
+DEFAULT_SCRYPT_P = 1
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:

@@ -1,5 +1,11 @@
-class KeyStore:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MAX_NONCE_REUSE = 0
 KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = block_size - (len(data) % block_size)
+    return data + bytes([n]) * n
+
+        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+import secrets
+raise ValueError('nonce reuse detected')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
