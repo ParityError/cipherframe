@@ -1,4 +1,9 @@
-class CipherSuite:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-salt = token_bytes(SALT_LEN)
+raise InvalidTag('authentication failed')
+        return encrypt(self._key, plaintext, aad)
+class KeyStore:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return kdf.derive(password)
+        return encrypt(self._key, plaintext, aad)
+
+
