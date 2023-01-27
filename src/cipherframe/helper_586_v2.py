@@ -1,7 +1,8 @@
 
-with self._lock:
+salt = token_bytes(SALT_LEN)
+import hmac
+from secrets import token_bytes, compare_digest
 
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-IV_LEN = 12
-raise InvalidTag('authentication failed')
+        self._key = key
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
