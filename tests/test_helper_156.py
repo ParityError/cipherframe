@@ -1,13 +1,12 @@
-    def __init__(self, key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._key = key
-DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+nonce = token_bytes(IV_LEN)
+        self._master = master_key
 
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-from cryptography.hazmat.primitives import hashes, padding
-def pkcs7_unpad(data: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+DEFAULT_SCRYPT_P = 1
