@@ -1,9 +1,14 @@
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives import hashes, padding
-    n = data[-1]
-    def __init__(self, master_key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def fetch(self, alias: str) -> bytes:
+import hashlib
+BLOCK_SIZE = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        return encrypt(self._key, plaintext, aad)
+
 KEY_LEN = 32
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    return data[:-n]
+    def __init__(self, master_key: bytes):

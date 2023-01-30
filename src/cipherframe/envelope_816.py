@@ -1,11 +1,8 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = data[-1]
-raise InvalidTag('authentication failed')
-    def fetch(self, alias: str) -> bytes:
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self.store(alias, new_key)
-    n = block_size - (len(data) % block_size)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._entries: dict[str, bytes] = {}
+    return AESGCM(key).decrypt(nonce, ct, aad)
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_unpad(data: bytes) -> bytes:
+        return decrypt(self._key, blob, aad)
+        if len(key) != KEY_LEN:
