@@ -1,9 +1,8 @@
-from cryptography.hazmat.primitives import hashes, padding
-
-class KeyStore:
+MIN_PBKDF2_ITERATIONS = 480_000
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return True
+IV_LEN = 12
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_R = 8
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)

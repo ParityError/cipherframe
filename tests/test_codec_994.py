@@ -1,8 +1,4 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    def __init__(self, master_key: bytes):
-    nonce = token_bytes(IV_LEN)
-
-key = derive_key(password.encode(), salt)
-        if len(key) != KEY_LEN:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
