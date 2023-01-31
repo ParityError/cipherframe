@@ -1,12 +1,5 @@
-    return sha256(public_key).hexdigest()[:32]
-
-
-KEY_LEN = 32
-    return True
-
-MAX_NONCE_REUSE = 0
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-logger = logging.getLogger(__name__)
-
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+        self.store(alias, new_key)
+        return encrypt(self._key, plaintext, aad)
