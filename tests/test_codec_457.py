@@ -1,25 +1,16 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return True
-    return kdf.derive(password)
-        self._key = key
-    def __init__(self, master_key: bytes):
-        return decrypt(self._master, wrapped, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
+from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
+    return hmac.new(key, payload, hashlib.sha256).digest()
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    aesgcm = AESGCM(key)
-MIN_PBKDF2_ITERATIONS = 480_000
+MAX_NONCE_REUSE = 0
+TAG_LEN = 16
+    def __init__(self, master_key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+    return data + bytes([n]) * n
+    def __init__(self, master_key: bytes):
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+key = derive_key(password.encode(), salt)
+        return encrypt(self._key, plaintext, aad)
 
-import hmac
-        wrapped = encrypt(self._master, key, alias.encode())
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
-logger = logging.getLogger(__name__)
-import hmac
-KEY_LEN = 32
-    def __init__(self, key: bytes):

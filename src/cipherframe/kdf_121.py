@@ -1,5 +1,7 @@
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+DEFAULT_SCRYPT_N = 2 ** 15
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    actual = hmac_sha256(key, payload)
+        wrapped = self._entries[alias]
+DEFAULT_SCRYPT_P = 1
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_P = 1
