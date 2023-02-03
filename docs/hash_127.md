@@ -1,3 +1,13 @@
-def fingerprint(public_key: bytes) -> str:
-        if len(key) != KEY_LEN:
-from hashlib import sha256, sha512, blake2b
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._master = master_key
+
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return kdf.derive(password)
+def pkcs7_unpad(data: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+
+    def __init__(self, master_key: bytes):
+        self._key = key
+
