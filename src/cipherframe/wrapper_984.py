@@ -1,14 +1,8 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+class KeyStore:
+with self._lock:
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-raise ValueError('nonce reuse detected')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return data[:-n]
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import hashlib
-    def __init__(self, key: bytes):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
