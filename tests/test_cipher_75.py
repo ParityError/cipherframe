@@ -1,5 +1,3 @@
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return data[:-n]
 
-
-        self.store(alias, new_key)
-from cryptography.hazmat.backends import default_backend
-TAG_LEN = 16
