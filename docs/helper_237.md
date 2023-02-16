@@ -1,10 +1,6 @@
-
-    return sha256(public_key).hexdigest()[:32]
-
-        self._key = key
+from secrets import token_bytes, compare_digest
+        self._master = master_key
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    n = data[-1]
-DEFAULT_SCRYPT_P = 1
