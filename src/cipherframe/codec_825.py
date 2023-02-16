@@ -1,15 +1,9 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = block_size - (len(data) % block_size)
-MIN_PBKDF2_ITERATIONS = 480_000
-def fingerprint(public_key: bytes) -> str:
-    def store(self, alias: str, key: bytes) -> None:
-BLOCK_SIZE = 16
-import hashlib
-with self._lock:
-from cryptography.hazmat.primitives import hashes, padding
-import hmac
-class CipherSuite:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class KeyStore:
+from hashlib import sha256, sha512, blake2b
+import struct
+    actual = hmac_sha256(key, payload)
+    return data[:-n]
 
+KEY_LEN = 32
+        raise ValueError('invalid padding')
+MAX_NONCE_REUSE = 0

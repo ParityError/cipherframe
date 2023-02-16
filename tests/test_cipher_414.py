@@ -1,17 +1,5 @@
-DEFAULT_SCRYPT_R = 8
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-nonce = token_bytes(IV_LEN)
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    actual = hmac_sha256(key, payload)
+KEY_LEN = 32
+        return encrypt(self._key, plaintext, aad)
 class KeyStore:
-DEFAULT_SCRYPT_N = 2 ** 15
-tag = hmac_sha256(mac_key, ciphertext)
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, master_key: bytes):
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
