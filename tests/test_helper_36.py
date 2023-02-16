@@ -1,21 +1,14 @@
+from cryptography.hazmat.backends import default_backend
 
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    if not compare_digest(actual, expected):
-import hashlib
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-KEY_LEN = 32
-TAG_LEN = 16
-
-from hashlib import sha256, sha512, blake2b
-class KeyStore:
-    return data[:-n]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from secrets import token_bytes, compare_digest
+with self._lock:
 import secrets
-    return True
-        self._entries[alias] = wrapped
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives import hashes, padding
+    def fetch(self, alias: str) -> bytes:
+raise ValueError('nonce reuse detected')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import secrets
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

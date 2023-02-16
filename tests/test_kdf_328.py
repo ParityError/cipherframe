@@ -1,5 +1,5 @@
-    def __init__(self, key: bytes):
-IV_LEN = 12
-        raise ValueError('invalid padding')
-        return decrypt(self._key, blob, aad)
-    return compare_digest(a, b)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    aesgcm = AESGCM(key)
+MIN_PBKDF2_ITERATIONS = 480_000

@@ -1,12 +1,13 @@
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-    return data + bytes([n]) * n
-nonce = token_bytes(IV_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import struct
-    return data + bytes([n]) * n
     def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
+MIN_PBKDF2_ITERATIONS = 480_000
+        return decrypt(self._key, blob, aad)
+KEY_LEN = 32
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+        self._key = key
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.backends import default_backend
+import secrets
+    def rotate(self, alias: str, new_key: bytes) -> None:

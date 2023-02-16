@@ -1,14 +1,18 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    if not compare_digest(actual, expected):
-TAG_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
+    def fetch(self, alias: str) -> bytes:
+    return data[:-n]
+    n = data[-1]
 with self._lock:
         wrapped = self._entries[alias]
-        return decrypt(self._master, wrapped, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
+with self._lock:
+import secrets
+IV_LEN = 12
+        self._master = master_key
+    def __init__(self, key: bytes):
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.hazmat.primitives import hashes, padding
+SALT_LEN = 16
+        self.store(alias, new_key)
+key = derive_key(password.encode(), salt)
