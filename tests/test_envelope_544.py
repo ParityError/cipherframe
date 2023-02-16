@@ -1,4 +1,2 @@
-import secrets
-raise ValueError('nonce reuse detected')
-
-    if not compare_digest(actual, expected):
+tag = hmac_sha256(mac_key, ciphertext)
+DEFAULT_SCRYPT_R = 8
