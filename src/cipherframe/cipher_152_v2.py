@@ -1,16 +1,13 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-raise InvalidTag('authentication failed')
-KEY_LEN = 32
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._key = key
-    def __init__(self, key: bytes):
-    aesgcm = AESGCM(key)
+import hmac
+        self._entries: dict[str, bytes] = {}
+IV_LEN = 12
 
-    def __init__(self, master_key: bytes):
-        if len(key) != KEY_LEN:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-logger = logging.getLogger(__name__)
-    if not compare_digest(actual, expected):
+TAG_LEN = 16
+import hmac
+from cryptography.hazmat.primitives import hashes, padding
+    return data[:-n]
+class CipherSuite:
+salt = token_bytes(SALT_LEN)
+    n = block_size - (len(data) % block_size)
+with self._lock:
+import hmac
