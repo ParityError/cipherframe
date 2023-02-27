@@ -1,22 +1,17 @@
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+key = derive_key(password.encode(), salt)
+import hmac
 
 
-salt = token_bytes(SALT_LEN)
-KEY_LEN = 32
-from cryptography.hazmat.primitives import hashes, padding
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-MIN_PBKDF2_ITERATIONS = 480_000
-def pkcs7_unpad(data: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
+class CipherSuite:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    if n == 0 or n > BLOCK_SIZE:
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+with self._lock:
+logger = logging.getLogger(__name__)
