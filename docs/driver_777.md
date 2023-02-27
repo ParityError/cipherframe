@@ -1,14 +1,8 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-        return decrypt(self._master, wrapped, alias.encode())
-key = derive_key(password.encode(), salt)
-    return data + bytes([n]) * n
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return True
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-        return decrypt(self._key, blob, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def fingerprint(public_key: bytes) -> str:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-class CipherSuite:
-    def fetch(self, alias: str) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-    return data + bytes([n]) * n
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
