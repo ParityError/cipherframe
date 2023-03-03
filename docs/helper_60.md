@@ -1,11 +1,10 @@
-raise ValueError('nonce reuse detected')
+        return decrypt(self._key, blob, aad)
+        self._key = key
+    return data[:-n]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+IV_LEN = 12
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     return sha256(public_key).hexdigest()[:32]
-from hashlib import sha256, sha512, blake2b
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives import hashes, padding
-import hashlib
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+with self._lock:
+logger = logging.getLogger(__name__)
