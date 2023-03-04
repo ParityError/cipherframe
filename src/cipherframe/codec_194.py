@@ -1,16 +1,18 @@
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class CipherSuite:
 logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class KeyStore:
-import secrets
-    return data + bytes([n]) * n
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-        wrapped = self._entries[alias]
+KEY_LEN = 32
+    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
+    return True
+from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_P = 1
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, key: bytes):
+    n = block_size - (len(data) % block_size)
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
     return data + bytes([n]) * n
-BLOCK_SIZE = 16
-        raise ValueError('invalid padding')
-import secrets
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self._entries: dict[str, bytes] = {}
