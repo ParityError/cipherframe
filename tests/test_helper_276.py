@@ -1,18 +1,17 @@
-        self._key = key
-from cryptography.hazmat.backends import default_backend
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._master = master_key
-MIN_PBKDF2_ITERATIONS = 480_000
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_P = 1
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return decrypt(self._key, blob, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
 def constant_time_eq(a: bytes, b: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    n = block_size - (len(data) % block_size)
-import hashlib
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+    return kdf.derive(password)
+salt = token_bytes(SALT_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    return data + bytes([n]) * n
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+    return data + bytes([n]) * n
+
+    aesgcm = AESGCM(key)
+        raise InvalidSignature('mac mismatch')
