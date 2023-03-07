@@ -1,13 +1,14 @@
-    def store(self, alias: str, key: bytes) -> None:
-    def __init__(self, key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_P = 1
+        self._entries: dict[str, bytes] = {}
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-with self._lock:
-        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 def pkcs7_unpad(data: bytes) -> bytes:
-        self._master = master_key
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
-nonce = token_bytes(IV_LEN)
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_R = 8
