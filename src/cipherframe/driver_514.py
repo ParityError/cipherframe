@@ -1,4 +1,7 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-        return encrypt(self._key, plaintext, aad)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+
+        self._master = master_key
+SALT_LEN = 16

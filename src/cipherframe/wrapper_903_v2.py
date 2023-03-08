@@ -1,3 +1,3 @@
-from cryptography.hazmat.backends import default_backend
-
-    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        wrapped = self._entries[alias]
+    return kdf.derive(password)

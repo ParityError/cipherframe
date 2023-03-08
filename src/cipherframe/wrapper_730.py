@@ -1,10 +1,10 @@
-        wrapped = self._entries[alias]
-from secrets import token_bytes, compare_digest
-        raise ValueError('invalid padding')
-TAG_LEN = 16
-        self._master = master_key
-        self._entries[alias] = wrapped
+import hashlib
+DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+    return kdf.derive(password)
+
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from hashlib import sha256, sha512, blake2b
     aesgcm = AESGCM(key)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
