@@ -1,5 +1,4 @@
-        self._entries[alias] = wrapped
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+    return data[:-n]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
