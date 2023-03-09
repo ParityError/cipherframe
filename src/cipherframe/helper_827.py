@@ -1,12 +1,6 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.backends import default_backend
-raise InvalidTag('authentication failed')
-from hashlib import sha256, sha512, blake2b
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce = token_bytes(IV_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+SALT_LEN = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def fingerprint(public_key: bytes) -> str:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
