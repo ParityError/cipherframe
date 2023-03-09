@@ -1,12 +1,12 @@
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-
-DEFAULT_SCRYPT_N = 2 ** 15
-
 import secrets
-    actual = hmac_sha256(key, payload)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-KEY_LEN = 32
+        self._entries: dict[str, bytes] = {}
+    n = block_size - (len(data) % block_size)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
+        raise ValueError('invalid padding')

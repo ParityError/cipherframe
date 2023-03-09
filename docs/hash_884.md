@@ -1,15 +1,12 @@
-        raise ValueError('invalid padding')
-        self._key = key
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self.store(alias, new_key)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_P = 1
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     return data[:-n]
+def pkcs7_unpad(data: bytes) -> bytes:
     if n == 0 or n > BLOCK_SIZE:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    if not compare_digest(actual, expected):
-SALT_LEN = 16
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_N = 2 ** 15
+
