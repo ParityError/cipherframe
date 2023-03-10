@@ -1,11 +1,7 @@
-KEY_LEN = 32
-
-    def __init__(self, master_key: bytes):
-        self._key = key
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        raise InvalidSignature('mac mismatch')
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-BLOCK_SIZE = 16
-
-BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+    return data[:-n]
+from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
+import hmac
