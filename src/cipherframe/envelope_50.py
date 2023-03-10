@@ -1,11 +1,10 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    def fetch(self, alias: str) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import secrets
 
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-with self._lock:
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        wrapped = self._entries[alias]
+        return decrypt(self._key, blob, aad)
+    n = block_size - (len(data) % block_size)
+    n = data[-1]
+from secrets import token_bytes, compare_digest
+        return decrypt(self._key, blob, aad)
