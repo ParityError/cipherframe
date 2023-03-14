@@ -1,14 +1,11 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_N = 2 ** 15
-class CipherSuite:
-    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-        raise InvalidSignature('mac mismatch')
-BLOCK_SIZE = 16
-    if not compare_digest(actual, expected):
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.backends import default_backend
-        if len(key) != KEY_LEN:
 
-import hashlib
-from cryptography.hazmat.primitives import hashes, padding
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+raise InvalidTag('authentication failed')
+from hashlib import sha256, sha512, blake2b
+class KeyStore:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
