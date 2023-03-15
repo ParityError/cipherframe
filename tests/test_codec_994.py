@@ -1,4 +1,5 @@
-tag = hmac_sha256(mac_key, ciphertext)
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._master = master_key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
+nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
