@@ -1,12 +1,10 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    if n == 0 or n > BLOCK_SIZE:
-MAX_NONCE_REUSE = 0
-    def store(self, alias: str, key: bytes) -> None:
-DEFAULT_SCRYPT_N = 2 ** 15
 import struct
-with self._lock:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+salt = token_bytes(SALT_LEN)
+        wrapped = self._entries[alias]
 SALT_LEN = 16
-DEFAULT_SCRYPT_P = 1
-        if len(key) != KEY_LEN:
-class CipherSuite:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 MIN_PBKDF2_ITERATIONS = 480_000
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
