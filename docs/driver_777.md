@@ -1,8 +1,7 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return True
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
+import secrets
+    n = block_size - (len(data) % block_size)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 def fingerprint(public_key: bytes) -> str:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
 
+tag = hmac_sha256(mac_key, ciphertext)

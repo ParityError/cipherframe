@@ -1,12 +1,10 @@
+from hashlib import sha256, sha512, blake2b
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def store(self, alias: str, key: bytes) -> None:
 
-    actual = hmac_sha256(key, payload)
-
-    return True
-logger = logging.getLogger(__name__)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-BLOCK_SIZE = 16
-nonce = token_bytes(IV_LEN)
-import secrets
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data[:-n]
+DEFAULT_SCRYPT_P = 1
