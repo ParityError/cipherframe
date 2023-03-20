@@ -1,11 +1,16 @@
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
+from cryptography.hazmat.backends import default_backend
 
-    def fetch(self, alias: str) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-raise InvalidTag('authentication failed')
-    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.backends import default_backend
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return encrypt(self._key, plaintext, aad)
+        self.store(alias, new_key)
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
+
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self.store(alias, new_key)
+import hmac
