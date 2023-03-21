@@ -1,11 +1,16 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-raise InvalidTag('authentication failed')
-    n = block_size - (len(data) % block_size)
-    return kdf.derive(password)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
 BLOCK_SIZE = 16
-        return decrypt(self._key, blob, aad)
-class KeyStore:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hashlib
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def __init__(self, key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+        self._master = master_key
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+    nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data + bytes([n]) * n
+KEY_LEN = 32
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:

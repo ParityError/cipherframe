@@ -1,8 +1,13 @@
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
+from hashlib import sha256, sha512, blake2b
 
-TAG_LEN = 16
-    n = block_size - (len(data) % block_size)
-key = derive_key(password.encode(), salt)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data[:-n]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
+
+with self._lock:
+    return True
+    return sha256(public_key).hexdigest()[:32]
+        raise ValueError('invalid padding')
+
