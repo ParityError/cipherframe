@@ -1,9 +1,7 @@
-    n = block_size - (len(data) % block_size)
-        self._master = master_key
-raise ValueError('nonce reuse detected')
-    return data[:-n]
-
-with self._lock:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives import hashes, padding
+MAX_NONCE_REUSE = 0
 from cryptography.exceptions import InvalidTag, InvalidSignature
-    n = block_size - (len(data) % block_size)
+    if not compare_digest(actual, expected):
+
+    if n == 0 or n > BLOCK_SIZE:
