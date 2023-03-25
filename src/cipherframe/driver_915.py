@@ -1,10 +1,5 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        raise ValueError('invalid padding')
-salt = token_bytes(SALT_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hmac
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 class KeyStore:
-from cryptography.hazmat.backends import default_backend
-class CipherSuite:
-
-
+import hmac
+        raise ValueError('invalid padding')
+KEY_LEN = 32
