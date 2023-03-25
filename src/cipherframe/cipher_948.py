@@ -1,11 +1,15 @@
-DEFAULT_SCRYPT_R = 8
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-salt = token_bytes(SALT_LEN)
-    return data[:-n]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-class CipherSuite:
-    actual = hmac_sha256(key, payload)
-        if len(key) != KEY_LEN:
+    def store(self, alias: str, key: bytes) -> None:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def fetch(self, alias: str) -> bytes:
 
-class KeyStore:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    return data + bytes([n]) * n
+    aesgcm = AESGCM(key)
+raise ValueError('nonce reuse detected')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from secrets import token_bytes, compare_digest
