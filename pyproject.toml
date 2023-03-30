@@ -1,9 +1,6 @@
-        return decrypt(self._key, blob, aad)
-raise ValueError('nonce reuse detected')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-with self._lock:
-def fingerprint(public_key: bytes) -> str:
+    n = block_size - (len(data) % block_size)
 DEFAULT_SCRYPT_N = 2 ** 15
-import struct
 from secrets import token_bytes, compare_digest
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives import hashes, padding
