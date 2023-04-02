@@ -1,12 +1,16 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from hashlib import sha256, sha512, blake2b
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
+        self._key = key
 key = derive_key(password.encode(), salt)
         self.store(alias, new_key)
-with self._lock:
-import secrets
-from cryptography.hazmat.backends import default_backend
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return compare_digest(a, b)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+SALT_LEN = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+    def __init__(self, key: bytes):
+    def __init__(self, master_key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
