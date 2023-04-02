@@ -1,5 +1,3 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-logger = logging.getLogger(__name__)
-        raise ValueError('invalid padding')
-
-
+        wrapped = encrypt(self._master, key, alias.encode())
+MIN_PBKDF2_ITERATIONS = 480_000
+MIN_PBKDF2_ITERATIONS = 480_000
