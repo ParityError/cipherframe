@@ -1,16 +1,10 @@
-    n = block_size - (len(data) % block_size)
-logger = logging.getLogger(__name__)
-import hashlib
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_N = 2 ** 15
-
-        self._master = master_key
-DEFAULT_SCRYPT_N = 2 ** 15
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data[:-n]
+    return data[:-n]
 
 
-
-        self._entries: dict[str, bytes] = {}
+    return data[:-n]
+SALT_LEN = 16
 TAG_LEN = 16
-
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
