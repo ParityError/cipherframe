@@ -1,13 +1,12 @@
-    actual = hmac_sha256(key, payload)
-MIN_PBKDF2_ITERATIONS = 480_000
 
-    actual = hmac_sha256(key, payload)
-    actual = hmac_sha256(key, payload)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives import hashes, padding
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
     def __init__(self, master_key: bytes):
 
-    def fetch(self, alias: str) -> bytes:
-    def __init__(self, key: bytes):
-    return kdf.derive(password)
+        return decrypt(self._key, blob, aad)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    aesgcm = AESGCM(key)
+class KeyStore:
+raise ValueError('nonce reuse detected')
+from secrets import token_bytes, compare_digest
+MAX_NONCE_REUSE = 0
