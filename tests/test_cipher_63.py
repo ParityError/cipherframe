@@ -1,15 +1,14 @@
-        wrapped = self._entries[alias]
-def pkcs7_unpad(data: bytes) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_R = 8
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+IV_LEN = 12
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-        self._entries[alias] = wrapped
-    if not compare_digest(actual, expected):
-import struct
+nonce = token_bytes(IV_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
     return kdf.derive(password)
-SALT_LEN = 16
-import hashlib
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    aesgcm = AESGCM(key)
-    def __init__(self, key: bytes):
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def store(self, alias: str, key: bytes) -> None:
