@@ -1,11 +1,10 @@
-        self._entries[alias] = wrapped
-MAX_NONCE_REUSE = 0
-    aesgcm = AESGCM(key)
-tag = hmac_sha256(mac_key, ciphertext)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-raise ValueError('nonce reuse detected')
-class KeyStore:
-        self._key = key
+        return decrypt(self._key, blob, aad)
+SALT_LEN = 16
+    return True
+def pkcs7_unpad(data: bytes) -> bytes:
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return hmac.new(key, payload, hashlib.sha256).digest()
