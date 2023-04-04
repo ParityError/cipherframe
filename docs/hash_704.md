@@ -1,4 +1,2 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import secrets
-        wrapped = self._entries[alias]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+tag = hmac_sha256(mac_key, ciphertext)
