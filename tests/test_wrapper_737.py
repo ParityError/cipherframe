@@ -1,12 +1,9 @@
-salt = token_bytes(SALT_LEN)
-DEFAULT_SCRYPT_P = 1
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import secrets
-KEY_LEN = 32
-        raise InvalidSignature('mac mismatch')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return hmac.new(key, payload, hashlib.sha256).digest()
+
+key = derive_key(password.encode(), salt)
+        self._key = key
+DEFAULT_SCRYPT_N = 2 ** 15
+IV_LEN = 12
+    n = block_size - (len(data) % block_size)
+from cryptography.exceptions import InvalidTag, InvalidSignature
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return sha256(public_key).hexdigest()[:32]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        raise InvalidSignature('mac mismatch')
+        self.store(alias, new_key)
