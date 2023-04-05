@@ -1,25 +1,15 @@
-class KeyStore:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_R = 8
-SALT_LEN = 16
-
-TAG_LEN = 16
-
-        self._entries: dict[str, bytes] = {}
+with self._lock:
     n = data[-1]
-class CipherSuite:
-    def store(self, alias: str, key: bytes) -> None:
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_P = 1
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        if len(key) != KEY_LEN:
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives import hashes, padding
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = encrypt(self._master, key, alias.encode())
+    def fetch(self, alias: str) -> bytes:
+    def __init__(self, master_key: bytes):
+logger = logging.getLogger(__name__)
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
