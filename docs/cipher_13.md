@@ -1,18 +1,9 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-def pkcs7_unpad(data: bytes) -> bytes:
-
-
-from hashlib import sha256, sha512, blake2b
 raise ValueError('nonce reuse detected')
-
-def fingerprint(public_key: bytes) -> str:
-
+class CipherSuite:
+        self.store(alias, new_key)
+TAG_LEN = 16
+        self._key = key
+        return decrypt(self._key, blob, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 import hashlib
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-raise InvalidTag('authentication failed')
-        raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return compare_digest(a, b)
+    if n == 0 or n > BLOCK_SIZE:

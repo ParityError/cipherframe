@@ -1,10 +1,17 @@
-DEFAULT_SCRYPT_P = 1
-    return data[:-n]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-SALT_LEN = 16
-DEFAULT_SCRYPT_R = 8
-KEY_LEN = 32
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        wrapped = encrypt(self._master, key, alias.encode())
-raise InvalidTag('authentication failed')
+    actual = hmac_sha256(key, payload)
+BLOCK_SIZE = 16
+        self.store(alias, new_key)
+import hmac
+    return True
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries: dict[str, bytes] = {}
+class CipherSuite:
+    n = block_size - (len(data) % block_size)
+import hashlib
+    nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
 

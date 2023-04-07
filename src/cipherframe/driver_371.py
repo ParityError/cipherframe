@@ -1,11 +1,18 @@
+from secrets import token_bytes, compare_digest
+class CipherSuite:
 
+from cryptography.hazmat.primitives import hashes, padding
+BLOCK_SIZE = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data + bytes([n]) * n
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-    n = block_size - (len(data) % block_size)
-        raise ValueError('invalid padding')
-salt = token_bytes(SALT_LEN)
-BLOCK_SIZE = 16
-BLOCK_SIZE = 16
-raise InvalidTag('authentication failed')
-    def __init__(self, master_key: bytes):
-        raise ValueError('invalid padding')
-KEY_LEN = 32
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+import struct
+from secrets import token_bytes, compare_digest
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+    def fetch(self, alias: str) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

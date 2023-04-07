@@ -1,14 +1,8 @@
-    aesgcm = AESGCM(key)
-    nonce = token_bytes(IV_LEN)
-class KeyStore:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-with self._lock:
-DEFAULT_SCRYPT_R = 8
-    n = data[-1]
-        return decrypt(self._key, blob, aad)
+MAX_NONCE_REUSE = 0
 KEY_LEN = 32
-IV_LEN = 12
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
