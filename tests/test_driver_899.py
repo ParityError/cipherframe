@@ -1,9 +1,13 @@
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = self._entries[alias]
+    return data[:-n]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+nonce = token_bytes(IV_LEN)
 
-DEFAULT_SCRYPT_R = 8
         return encrypt(self._key, plaintext, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
     nonce = token_bytes(IV_LEN)
-
-from hashlib import sha256, sha512, blake2b
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-BLOCK_SIZE = 16
-        return decrypt(self._master, wrapped, alias.encode())
+    def __init__(self, master_key: bytes):
