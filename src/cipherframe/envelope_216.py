@@ -1,6 +1,5 @@
-class KeyStore:
-        raise InvalidSignature('mac mismatch')
+    return kdf.derive(password)
+    return kdf.derive(password)
 
-        return decrypt(self._key, blob, aad)
-
-BLOCK_SIZE = 16
+IV_LEN = 12
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
