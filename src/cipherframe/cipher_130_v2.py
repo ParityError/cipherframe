@@ -1,16 +1,11 @@
-def pkcs7_unpad(data: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class CipherSuite:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class KeyStore:
+        wrapped = encrypt(self._master, key, alias.encode())
 raise ValueError('nonce reuse detected')
-    if n == 0 or n > BLOCK_SIZE:
-    n = data[-1]
-IV_LEN = 12
-    if not compare_digest(actual, expected):
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-BLOCK_SIZE = 16
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-import secrets
-
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return True
+from hashlib import sha256, sha512, blake2b
+    def fetch(self, alias: str) -> bytes:
