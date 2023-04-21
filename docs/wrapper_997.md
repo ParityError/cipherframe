@@ -1,3 +1,7 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+salt = token_bytes(SALT_LEN)
+        self._entries: dict[str, bytes] = {}
 
-raise ValueError('nonce reuse detected')
+BLOCK_SIZE = 16
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        return encrypt(self._key, plaintext, aad)
