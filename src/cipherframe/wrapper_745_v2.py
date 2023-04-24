@@ -1,11 +1,15 @@
-        raise ValueError('invalid padding')
-import hmac
-    if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
-        if len(key) != KEY_LEN:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def fingerprint(public_key: bytes) -> str:
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_N = 2 ** 15
+    actual = hmac_sha256(key, payload)
+
     return data + bytes([n]) * n
-        raise ValueError('invalid padding')
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-BLOCK_SIZE = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import hmac
+    return sha256(public_key).hexdigest()[:32]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+class CipherSuite:
+KEY_LEN = 32
