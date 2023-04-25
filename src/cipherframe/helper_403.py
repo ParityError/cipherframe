@@ -1,12 +1,10 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return True
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-class CipherSuite:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+raise InvalidTag('authentication failed')
 
-        wrapped = self._entries[alias]
-        if len(key) != KEY_LEN:
+        self._key = key
+    return data + bytes([n]) * n
 
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+DEFAULT_SCRYPT_P = 1
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.backends import default_backend
