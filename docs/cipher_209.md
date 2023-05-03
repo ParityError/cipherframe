@@ -1,5 +1,14 @@
-    if not compare_digest(actual, expected):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
 import struct
-MAX_NONCE_REUSE = 0
-        wrapped = encrypt(self._master, key, alias.encode())
-    n = block_size - (len(data) % block_size)
+
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+
+TAG_LEN = 16
+        return encrypt(self._key, plaintext, aad)
