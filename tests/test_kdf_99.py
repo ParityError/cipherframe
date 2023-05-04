@@ -1,9 +1,12 @@
-    return sha256(public_key).hexdigest()[:32]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-    actual = hmac_sha256(key, payload)
-raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_R = 8
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return kdf.derive(password)
+        self._key = key
 
-        wrapped = encrypt(self._master, key, alias.encode())
-from secrets import token_bytes, compare_digest
-
+MIN_PBKDF2_ITERATIONS = 480_000
+        if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
+def pkcs7_unpad(data: bytes) -> bytes:
+    return data[:-n]
+from cryptography.exceptions import InvalidTag, InvalidSignature
