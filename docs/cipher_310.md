@@ -1,14 +1,10 @@
+        raise ValueError('invalid padding')
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = block_size - (len(data) % block_size)
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        if len(key) != KEY_LEN:
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-DEFAULT_SCRYPT_P = 1
 import hmac
-raise ValueError('nonce reuse detected')
-MAX_NONCE_REUSE = 0
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return encrypt(self._key, plaintext, aad)
