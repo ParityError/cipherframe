@@ -1,10 +1,12 @@
-        self._key = key
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = encrypt(self._master, key, alias.encode())
-        return decrypt(self._key, blob, aad)
-    return kdf.derive(password)
+    n = block_size - (len(data) % block_size)
+
+    def fetch(self, alias: str) -> bytes:
 key = derive_key(password.encode(), salt)
-        return encrypt(self._key, plaintext, aad)
-def fingerprint(public_key: bytes) -> str:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
         self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.backends import default_backend
+import secrets
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return sha256(public_key).hexdigest()[:32]

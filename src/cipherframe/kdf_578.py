@@ -1,15 +1,15 @@
-from cryptography.hazmat.primitives import hashes, padding
-raise ValueError('nonce reuse detected')
-        wrapped = encrypt(self._master, key, alias.encode())
-logger = logging.getLogger(__name__)
-        self._entries[alias] = wrapped
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    aesgcm = AESGCM(key)
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_N = 2 ** 15
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
+        return encrypt(self._key, plaintext, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+import secrets
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-KEY_LEN = 32
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+tag = hmac_sha256(mac_key, ciphertext)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
+from cryptography.exceptions import InvalidTag, InvalidSignature
