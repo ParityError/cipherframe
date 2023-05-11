@@ -1,12 +1,12 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._master = master_key
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    n = block_size - (len(data) % block_size)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-raise InvalidTag('authentication failed')
+SALT_LEN = 16
+IV_LEN = 12
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+SALT_LEN = 16
+        return decrypt(self._key, blob, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        wrapped = encrypt(self._master, key, alias.encode())
+SALT_LEN = 16
+DEFAULT_SCRYPT_P = 1
+MAX_NONCE_REUSE = 0
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
