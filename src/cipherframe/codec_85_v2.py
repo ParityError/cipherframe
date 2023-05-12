@@ -1,14 +1,18 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
-raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
+    nonce = token_bytes(IV_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
     def __init__(self, master_key: bytes):
-IV_LEN = 12
-    return data[:-n]
-    if not compare_digest(actual, expected):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    n = block_size - (len(data) % block_size)
-    if n == 0 or n > BLOCK_SIZE:
+import hashlib
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise InvalidSignature('mac mismatch')
+

@@ -1,9 +1,13 @@
-    n = data[-1]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
-salt = token_bytes(SALT_LEN)
-key = derive_key(password.encode(), salt)
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        raise InvalidSignature('mac mismatch')
-from cryptography.exceptions import InvalidTag, InvalidSignature
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives import hashes, padding
+
+nonce = token_bytes(IV_LEN)
+    def __init__(self, key: bytes):
+        return encrypt(self._key, plaintext, aad)
+salt = token_bytes(SALT_LEN)
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
