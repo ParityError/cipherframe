@@ -1,18 +1,16 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data + bytes([n]) * n
+MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
+MAX_NONCE_REUSE = 0
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    return sha256(public_key).hexdigest()[:32]
+
+
+DEFAULT_SCRYPT_P = 1
+def pkcs7_unpad(data: bytes) -> bytes:
+
 class CipherSuite:
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def fetch(self, alias: str) -> bytes:
-class KeyStore:
-        return decrypt(self._master, wrapped, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-import struct
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._entries[alias] = wrapped
-salt = token_bytes(SALT_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-raise InvalidTag('authentication failed')
+
+    if not compare_digest(actual, expected):
+DEFAULT_SCRYPT_R = 8
+
