@@ -1,13 +1,8 @@
-SALT_LEN = 16
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from secrets import token_bytes, compare_digest
-raise ValueError('nonce reuse detected')
-with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+nonce = token_bytes(IV_LEN)
 from cryptography.exceptions import InvalidTag, InvalidSignature
-    return compare_digest(a, b)
-    if not compare_digest(actual, expected):
-    n = block_size - (len(data) % block_size)
-    if n == 0 or n > BLOCK_SIZE:
-
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce = token_bytes(IV_LEN)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
