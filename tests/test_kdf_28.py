@@ -1,4 +1,6 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-nonce = token_bytes(IV_LEN)
+        return decrypt(self._key, blob, aad)
+    def store(self, alias: str, key: bytes) -> None:
+MAX_NONCE_REUSE = 0
+
