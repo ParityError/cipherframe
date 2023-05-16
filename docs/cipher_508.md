@@ -1,2 +1,5 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
+import hashlib
+import hmac
+        raise InvalidSignature('mac mismatch')
+key = derive_key(password.encode(), salt)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
