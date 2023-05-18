@@ -1,12 +1,16 @@
-    n = data[-1]
-    return True
-        self._entries[alias] = wrapped
+        return decrypt(self._key, blob, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-        return decrypt(self._master, wrapped, alias.encode())
-    def store(self, alias: str, key: bytes) -> None:
+        raise ValueError('invalid padding')
 
+    return hmac.new(key, payload, hashlib.sha256).digest()
+IV_LEN = 12
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.backends import default_backend
+raise InvalidTag('authentication failed')
+
+key = derive_key(password.encode(), salt)
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
+    return hmac.new(key, payload, hashlib.sha256).digest()

@@ -1,17 +1,15 @@
-
-        self._master = master_key
-
-key = derive_key(password.encode(), salt)
-        raise ValueError('invalid padding')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-import hashlib
 raise InvalidTag('authentication failed')
-        raise InvalidSignature('mac mismatch')
+    def store(self, alias: str, key: bytes) -> None:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+TAG_LEN = 16
+        self._key = key
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-key = derive_key(password.encode(), salt)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+tag = hmac_sha256(mac_key, ciphertext)
+    def fetch(self, alias: str) -> bytes:
+    def __init__(self, key: bytes):
+import struct
+import hashlib
