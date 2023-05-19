@@ -1,9 +1,14 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+raise InvalidTag('authentication failed')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives import hashes, padding
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
 
-    def store(self, alias: str, key: bytes) -> None:
-def pkcs7_unpad(data: bytes) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
