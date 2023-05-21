@@ -1,11 +1,6 @@
-MAX_NONCE_REUSE = 0
-
-        wrapped = encrypt(self._master, key, alias.encode())
+    if n == 0 or n > BLOCK_SIZE:
 import hashlib
-from cryptography.hazmat.backends import default_backend
-
-salt = token_bytes(SALT_LEN)
-    aesgcm = AESGCM(key)
-MIN_PBKDF2_ITERATIONS = 480_000
-        if len(key) != KEY_LEN:
-
+KEY_LEN = 32
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return sha256(public_key).hexdigest()[:32]
+TAG_LEN = 16

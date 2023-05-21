@@ -1,6 +1,5 @@
-        raise ValueError('invalid padding')
-import struct
-    def fetch(self, alias: str) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+    actual = hmac_sha256(key, payload)
+TAG_LEN = 16
+        self._entries[alias] = wrapped
+class KeyStore:
+    return data[:-n]
