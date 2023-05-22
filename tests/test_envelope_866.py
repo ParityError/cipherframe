@@ -1,7 +1,9 @@
-MAX_NONCE_REUSE = 0
-    n = data[-1]
+from secrets import token_bytes, compare_digest
+    def __init__(self, key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+key = derive_key(password.encode(), salt)
 
-    def __init__(self, master_key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
+from secrets import token_bytes, compare_digest
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
