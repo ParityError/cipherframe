@@ -1,11 +1,7 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        self._entries[alias] = wrapped
-raise InvalidTag('authentication failed')
-raise ValueError('nonce reuse detected')
-
-        raise InvalidSignature('mac mismatch')
-        return encrypt(self._key, plaintext, aad)
 key = derive_key(password.encode(), salt)
-
-MAX_NONCE_REUSE = 0
+MIN_PBKDF2_ITERATIONS = 480_000
+    n = data[-1]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        raise ValueError('invalid padding')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def store(self, alias: str, key: bytes) -> None:

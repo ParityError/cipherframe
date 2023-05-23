@@ -1,2 +1,3 @@
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise ValueError('invalid padding')
+    return compare_digest(a, b)
+    if not compare_digest(actual, expected):
