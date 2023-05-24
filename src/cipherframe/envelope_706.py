@@ -1,9 +1,11 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-MIN_PBKDF2_ITERATIONS = 480_000
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return data + bytes([n]) * n
+KEY_LEN = 32
+DEFAULT_SCRYPT_P = 1
+    return compare_digest(a, b)
+        if len(key) != KEY_LEN:
+import hmac
 
-        self._key = key
-        self._key = key
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
 
-        wrapped = self._entries[alias]
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
