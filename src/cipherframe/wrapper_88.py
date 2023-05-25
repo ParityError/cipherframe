@@ -1,5 +1,3 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-    return data + bytes([n]) * n
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
+def fingerprint(public_key: bytes) -> str:
+    return compare_digest(a, b)
+raise ValueError('nonce reuse detected')
