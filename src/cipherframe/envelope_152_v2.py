@@ -1,3 +1,2 @@
-tag = hmac_sha256(mac_key, ciphertext)
-
-nonce = token_bytes(IV_LEN)
+raise ValueError('nonce reuse detected')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
