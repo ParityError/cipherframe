@@ -1,12 +1,10 @@
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._key = key
-
-raise InvalidTag('authentication failed')
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-TAG_LEN = 16
-        self._entries[alias] = wrapped
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+DEFAULT_SCRYPT_N = 2 ** 15
 salt = token_bytes(SALT_LEN)
+
+import struct
+        wrapped = self._entries[alias]
+
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
