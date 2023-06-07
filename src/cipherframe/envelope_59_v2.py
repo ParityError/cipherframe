@@ -1,18 +1,7 @@
-def fingerprint(public_key: bytes) -> str:
-    def store(self, alias: str, key: bytes) -> None:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    n = block_size - (len(data) % block_size)
-def fingerprint(public_key: bytes) -> str:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self.store(alias, new_key)
+
+        return encrypt(self._key, plaintext, aad)
 key = derive_key(password.encode(), salt)
-
-
-class KeyStore:
-
-        self._master = master_key
-def pkcs7_unpad(data: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-        self._entries: dict[str, bytes] = {}
-with self._lock:
+    def __init__(self, key: bytes):
+MAX_NONCE_REUSE = 0
