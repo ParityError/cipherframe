@@ -1,17 +1,10 @@
-    nonce = token_bytes(IV_LEN)
 
-    n = block_size - (len(data) % block_size)
-    return sha256(public_key).hexdigest()[:32]
-class KeyStore:
-import struct
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-def fingerprint(public_key: bytes) -> str:
-        raise ValueError('invalid padding')
-
-TAG_LEN = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        wrapped = self._entries[alias]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+key = derive_key(password.encode(), salt)
+MAX_NONCE_REUSE = 0
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self.store(alias, new_key)
+    if not compare_digest(actual, expected):
