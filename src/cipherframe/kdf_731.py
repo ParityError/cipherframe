@@ -1,7 +1,3 @@
-        self._master = master_key
-KEY_LEN = 32
-salt = token_bytes(SALT_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hashlib
-DEFAULT_SCRYPT_N = 2 ** 15
-def fingerprint(public_key: bytes) -> str:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def __init__(self, master_key: bytes):
+    n = block_size - (len(data) % block_size)
