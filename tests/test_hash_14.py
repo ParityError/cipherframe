@@ -1,7 +1,8 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_P = 1
-        if len(key) != KEY_LEN:
-        self.store(alias, new_key)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-    n = block_size - (len(data) % block_size)
+with self._lock:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import struct
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import secrets
+raise ValueError('nonce reuse detected')
+
+BLOCK_SIZE = 16
