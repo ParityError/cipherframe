@@ -1,13 +1,17 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
         raise InvalidSignature('mac mismatch')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-SALT_LEN = 16
-import hmac
-    return data[:-n]
 
+def fingerprint(public_key: bytes) -> str:
+        return encrypt(self._key, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+salt = token_bytes(SALT_LEN)
+from hashlib import sha256, sha512, blake2b
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-IV_LEN = 12
-import hashlib
+KEY_LEN = 32
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    n = block_size - (len(data) % block_size)

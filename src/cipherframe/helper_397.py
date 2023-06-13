@@ -1,17 +1,11 @@
-from cryptography.hazmat.backends import default_backend
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import struct
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-raise InvalidTag('authentication failed')
-        return decrypt(self._master, wrapped, alias.encode())
-    def __init__(self, key: bytes):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 import hashlib
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return True
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+import hmac
+import secrets
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
