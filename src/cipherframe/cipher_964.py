@@ -1,6 +1,4 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
-        self._key = key
+    def __init__(self, key: bytes):
+        raise ValueError('invalid padding')
 
-DEFAULT_SCRYPT_N = 2 ** 15
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
