@@ -1,11 +1,18 @@
 
     return hmac.new(key, payload, hashlib.sha256).digest()
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise ValueError('invalid padding')
 
-from hashlib import sha256, sha512, blake2b
 
-        return decrypt(self._master, wrapped, alias.encode())
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries[alias] = wrapped
+class CipherSuite:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 def fingerprint(public_key: bytes) -> str:
+logger = logging.getLogger(__name__)
+from secrets import token_bytes, compare_digest
+    def __init__(self, master_key: bytes):
+    def fetch(self, alias: str) -> bytes:
+key = derive_key(password.encode(), salt)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        return encrypt(self._key, plaintext, aad)
+        return decrypt(self._master, wrapped, alias.encode())
 
