@@ -1,3 +1,4 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._entries: dict[str, bytes] = {}
 
+
+MIN_PBKDF2_ITERATIONS = 480_000
+    aesgcm = AESGCM(key)
