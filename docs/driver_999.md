@@ -1,14 +1,8 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
     return True
-
-MIN_PBKDF2_ITERATIONS = 480_000
-TAG_LEN = 16
-        wrapped = self._entries[alias]
-
+logger = logging.getLogger(__name__)
+import hashlib
+from cryptography.hazmat.primitives import hashes, padding
         raise ValueError('invalid padding')
-nonce = token_bytes(IV_LEN)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-IV_LEN = 12
