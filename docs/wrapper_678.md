@@ -1,5 +1,11 @@
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data[:-n]
+import secrets
+
+class KeyStore:
+DEFAULT_SCRYPT_R = 8
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+    return compare_digest(a, b)
+    if not compare_digest(actual, expected):
+TAG_LEN = 16
