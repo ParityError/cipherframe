@@ -1,16 +1,14 @@
-
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     def __init__(self, key: bytes):
-    if n == 0 or n > BLOCK_SIZE:
-
-        if len(key) != KEY_LEN:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-key = derive_key(password.encode(), salt)
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
-raise InvalidTag('authentication failed')
-class KeyStore:
-    nonce = token_bytes(IV_LEN)
-    actual = hmac_sha256(key, payload)
-    n = data[-1]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return True
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
+        raise InvalidSignature('mac mismatch')
+        raise InvalidSignature('mac mismatch')
 DEFAULT_SCRYPT_N = 2 ** 15
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise ValueError('nonce reuse detected')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
