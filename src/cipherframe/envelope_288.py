@@ -1,5 +1,8 @@
-DEFAULT_SCRYPT_P = 1
-import hashlib
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
+
+
+class CipherSuite:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import hmac
+logger = logging.getLogger(__name__)
+KEY_LEN = 32
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
