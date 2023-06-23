@@ -1,14 +1,12 @@
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_R = 8
-class CipherSuite:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return kdf.derive(password)
-        return decrypt(self._master, wrapped, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
+def pkcs7_unpad(data: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
 
-    n = block_size - (len(data) % block_size)
+with self._lock:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return data[:-n]
 
-    n = data[-1]
-        self._key = key
+        raise InvalidSignature('mac mismatch')
+        return decrypt(self._key, blob, aad)
+
