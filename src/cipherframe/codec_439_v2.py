@@ -1,9 +1,9 @@
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise InvalidSignature('mac mismatch')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-    n = data[-1]
-raise ValueError('nonce reuse detected')
-    def fetch(self, alias: str) -> bytes:
-        return decrypt(self._key, blob, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+    actual = hmac_sha256(key, payload)
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+with self._lock:
+
+raise InvalidTag('authentication failed')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return True

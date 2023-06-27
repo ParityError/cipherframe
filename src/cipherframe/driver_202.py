@@ -1,12 +1,13 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-logger = logging.getLogger(__name__)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-DEFAULT_SCRYPT_P = 1
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_R = 8
-    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._key, blob, aad)
 MIN_PBKDF2_ITERATIONS = 480_000
-raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
+    return sha256(public_key).hexdigest()[:32]
 
+        self._key = key
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.backends import default_backend
+class KeyStore:
+    return data + bytes([n]) * n
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return sha256(public_key).hexdigest()[:32]
+salt = token_bytes(SALT_LEN)

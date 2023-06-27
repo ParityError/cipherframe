@@ -1,8 +1,3 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-class CipherSuite:
-DEFAULT_SCRYPT_N = 2 ** 15
-        wrapped = self._entries[alias]
-        self._master = master_key
-logger = logging.getLogger(__name__)
-salt = token_bytes(SALT_LEN)
-salt = token_bytes(SALT_LEN)
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
