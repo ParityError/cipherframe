@@ -1,9 +1,16 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-salt = token_bytes(SALT_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
     return kdf.derive(password)
 
-    return sha256(public_key).hexdigest()[:32]
-        self._entries[alias] = wrapped
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class KeyStore:
+        return decrypt(self._master, wrapped, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+        wrapped = encrypt(self._master, key, alias.encode())
+import secrets
+class KeyStore:
+tag = hmac_sha256(mac_key, ciphertext)
+import hmac
+KEY_LEN = 32
