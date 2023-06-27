@@ -1,18 +1,13 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-key = derive_key(password.encode(), salt)
+    return data + bytes([n]) * n
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+
     return kdf.derive(password)
-
-
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+import hmac
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
-    n = data[-1]
-raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    aesgcm = AESGCM(key)
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-with self._lock:
-
-from cryptography.hazmat.primitives import hashes, padding
-raise InvalidTag('authentication failed')
