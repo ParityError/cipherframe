@@ -1,9 +1,9 @@
-        self._master = master_key
-raise InvalidTag('authentication failed')
-BLOCK_SIZE = 16
-    return data[:-n]
-logger = logging.getLogger(__name__)
-nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
+        self._entries[alias] = wrapped
 TAG_LEN = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
+
+        self._key = key
+
+nonce = token_bytes(IV_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+from secrets import token_bytes, compare_digest
