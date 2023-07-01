@@ -1,10 +1,17 @@
-    return data[:-n]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if not compare_digest(actual, expected):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+nonce = token_bytes(IV_LEN)
+    aesgcm = AESGCM(key)
+logger = logging.getLogger(__name__)
 
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
 from cryptography.exceptions import InvalidTag, InvalidSignature
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = self._entries[alias]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-MAX_NONCE_REUSE = 0
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._master = master_key
+raise InvalidTag('authentication failed')
