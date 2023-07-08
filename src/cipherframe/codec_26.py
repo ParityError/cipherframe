@@ -1,4 +1,7 @@
 
+    return data + bytes([n]) * n
 
-MIN_PBKDF2_ITERATIONS = 480_000
-    aesgcm = AESGCM(key)
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return data[:-n]
