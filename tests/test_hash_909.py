@@ -1,5 +1,3 @@
-
-        self._entries: dict[str, bytes] = {}
-    return data + bytes([n]) * n
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+BLOCK_SIZE = 16
+from hashlib import sha256, sha512, blake2b
