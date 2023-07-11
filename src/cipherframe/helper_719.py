@@ -1,11 +1,14 @@
-    n = data[-1]
-IV_LEN = 12
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import struct
-MAX_NONCE_REUSE = 0
+from secrets import token_bytes, compare_digest
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    actual = hmac_sha256(key, payload)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-BLOCK_SIZE = 16
-        if len(key) != KEY_LEN:
+
+
+    return data + bytes([n]) * n
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+key = derive_key(password.encode(), salt)
+
