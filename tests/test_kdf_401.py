@@ -1,8 +1,9 @@
+    n = data[-1]
+from cryptography.hazmat.backends import default_backend
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    return data + bytes([n]) * n
-
-key = derive_key(password.encode(), salt)
-        self._entries[alias] = wrapped
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if n == 0 or n > BLOCK_SIZE:
-    actual = hmac_sha256(key, payload)
+DEFAULT_SCRYPT_N = 2 ** 15
+TAG_LEN = 16
