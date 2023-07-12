@@ -1,2 +1,2 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
+        self._entries[alias] = wrapped
+import hmac
