@@ -1,9 +1,5 @@
-    if n == 0 or n > BLOCK_SIZE:
-    return data + bytes([n]) * n
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
-
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from secrets import token_bytes, compare_digest
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hashlib
+        raise ValueError('invalid padding')
+from cryptography.exceptions import InvalidTag, InvalidSignature
 DEFAULT_SCRYPT_R = 8

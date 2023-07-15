@@ -1,14 +1,17 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+TAG_LEN = 16
     def __init__(self, key: bytes):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if not compare_digest(actual, expected):
+KEY_LEN = 32
+    if n == 0 or n > BLOCK_SIZE:
+tag = hmac_sha256(mac_key, ciphertext)
+        wrapped = self._entries[alias]
+    actual = hmac_sha256(key, payload)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
     return True
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-nonce = token_bytes(IV_LEN)
-        raise InvalidSignature('mac mismatch')
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_N = 2 ** 15
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-raise ValueError('nonce reuse detected')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+with self._lock:
