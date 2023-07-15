@@ -1,18 +1,17 @@
-        self._entries[alias] = wrapped
-
-    def fetch(self, alias: str) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._master = master_key
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-with self._lock:
-from secrets import token_bytes, compare_digest
-raise InvalidTag('authentication failed')
-    return compare_digest(a, b)
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-        return decrypt(self._master, wrapped, alias.encode())
+    if not compare_digest(actual, expected):
+    def store(self, alias: str, key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+MIN_PBKDF2_ITERATIONS = 480_000
+        self.store(alias, new_key)
+    n = data[-1]
+        wrapped = self._entries[alias]
+nonce = token_bytes(IV_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
         wrapped = encrypt(self._master, key, alias.encode())
-
+        if len(key) != KEY_LEN:
+    def __init__(self, master_key: bytes):
+class KeyStore:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self.store(alias, new_key)
