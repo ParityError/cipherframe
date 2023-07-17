@@ -1,9 +1,15 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        wrapped = self._entries[alias]
 
-from hashlib import sha256, sha512, blake2b
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_R = 8
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        if len(key) != KEY_LEN:
+        return decrypt(self._master, wrapped, alias.encode())
+    n = block_size - (len(data) % block_size)
+TAG_LEN = 16
+
+
+    nonce = token_bytes(IV_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import hmac
+

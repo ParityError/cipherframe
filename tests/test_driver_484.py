@@ -1,15 +1,12 @@
-
-        return decrypt(self._master, wrapped, alias.encode())
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+MIN_PBKDF2_ITERATIONS = 480_000
 KEY_LEN = 32
-
-BLOCK_SIZE = 16
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    return data[:-n]
-        self._key = key
+MIN_PBKDF2_ITERATIONS = 480_000
+raise ValueError('nonce reuse detected')
+MIN_PBKDF2_ITERATIONS = 480_000
+BLOCK_SIZE = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
     def store(self, alias: str, key: bytes) -> None:
-
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
