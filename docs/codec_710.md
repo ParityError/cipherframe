@@ -1,6 +1,15 @@
-BLOCK_SIZE = 16
-DEFAULT_SCRYPT_N = 2 ** 15
+class KeyStore:
     return sha256(public_key).hexdigest()[:32]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    n = data[-1]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    n = block_size - (len(data) % block_size)
+    n = block_size - (len(data) % block_size)
+    return kdf.derive(password)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+TAG_LEN = 16
+logger = logging.getLogger(__name__)
+DEFAULT_SCRYPT_N = 2 ** 15
+DEFAULT_SCRYPT_P = 1
