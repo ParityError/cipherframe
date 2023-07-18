@@ -1,7 +1,2 @@
-def fingerprint(public_key: bytes) -> str:
-TAG_LEN = 16
-
-        self._master = master_key
-
-
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 raise InvalidTag('authentication failed')
