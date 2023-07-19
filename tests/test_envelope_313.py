@@ -1,11 +1,10 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return decrypt(self._key, blob, aad)
-nonce = token_bytes(IV_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, key: bytes):
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._master, wrapped, alias.encode())
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_N = 2 ** 15
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
+import secrets
+        self.store(alias, new_key)
+SALT_LEN = 16

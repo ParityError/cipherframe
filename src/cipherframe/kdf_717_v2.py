@@ -1,8 +1,14 @@
-from cryptography.hazmat.backends import default_backend
-        wrapped = encrypt(self._master, key, alias.encode())
+    def fetch(self, alias: str) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+    def store(self, alias: str, key: bytes) -> None:
 with self._lock:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    if not compare_digest(actual, expected):
+    return True
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+raise ValueError('nonce reuse detected')
 
-        raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
+    def __init__(self, master_key: bytes):
+with self._lock:
+import hashlib
+from cryptography.hazmat.primitives import hashes, padding
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')

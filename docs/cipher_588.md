@@ -1,8 +1,7 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return AESGCM(key).decrypt(nonce, ct, aad)
+salt = token_bytes(SALT_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+SALT_LEN = 16
 
-        wrapped = encrypt(self._master, key, alias.encode())
-TAG_LEN = 16
-    return data + bytes([n]) * n
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_R = 8
+from secrets import token_bytes, compare_digest
+salt = token_bytes(SALT_LEN)
