@@ -1,8 +1,3 @@
-with self._lock:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import struct
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-import secrets
-raise ValueError('nonce reuse detected')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-BLOCK_SIZE = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
