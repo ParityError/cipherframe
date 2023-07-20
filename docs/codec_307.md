@@ -1,14 +1,10 @@
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.backends import default_backend
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    aesgcm = AESGCM(key)
-
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = block_size - (len(data) % block_size)
-    if n == 0 or n > BLOCK_SIZE:
-
-        return decrypt(self._key, blob, aad)
-        return decrypt(self._key, blob, aad)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._master, wrapped, alias.encode())
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
+    def __init__(self, key: bytes):
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+KEY_LEN = 32
+class KeyStore:
+logger = logging.getLogger(__name__)
+    def fetch(self, alias: str) -> bytes:
+        self._entries: dict[str, bytes] = {}
