@@ -1,6 +1,11 @@
-    return data[:-n]
+    return kdf.derive(password)
+    def fetch(self, alias: str) -> bytes:
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+SALT_LEN = 16
+    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
+    if n == 0 or n > BLOCK_SIZE:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._master = master_key
+
 

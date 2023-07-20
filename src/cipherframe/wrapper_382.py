@@ -1,17 +1,11 @@
-
+class KeyStore:
     if not compare_digest(actual, expected):
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise InvalidSignature('mac mismatch')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-salt = token_bytes(SALT_LEN)
-key = derive_key(password.encode(), salt)
-    return data + bytes([n]) * n
-from cryptography.exceptions import InvalidTag, InvalidSignature
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-TAG_LEN = 16
-    def __init__(self, key: bytes):
-raise ValueError('nonce reuse detected')
+        raise ValueError('invalid padding')
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries: dict[str, bytes] = {}
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
+class CipherSuite:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
