@@ -1,17 +1,11 @@
-        if len(key) != KEY_LEN:
-    return True
-        self.store(alias, new_key)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-BLOCK_SIZE = 16
+    n = block_size - (len(data) % block_size)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise ValueError('nonce reuse detected')
+class KeyStore:
+from cryptography.hazmat.backends import default_backend
 
-import hashlib
-logger = logging.getLogger(__name__)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
     return kdf.derive(password)
-        self._entries: dict[str, bytes] = {}
-
+with self._lock:
+    def __init__(self, master_key: bytes):
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce = token_bytes(IV_LEN)
-import secrets
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
