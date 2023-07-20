@@ -1,5 +1,5 @@
-SALT_LEN = 16
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import struct
+        raise ValueError('invalid padding')
+        return encrypt(self._key, plaintext, aad)
