@@ -1,17 +1,18 @@
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-BLOCK_SIZE = 16
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        raise ValueError('invalid padding')
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = self._entries[alias]
-        raise InvalidSignature('mac mismatch')
-from cryptography.exceptions import InvalidTag, InvalidSignature
-TAG_LEN = 16
+with self._lock:
+    aesgcm = AESGCM(key)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return sha256(public_key).hexdigest()[:32]
+with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+    def store(self, alias: str, key: bytes) -> None:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+KEY_LEN = 32
+DEFAULT_SCRYPT_P = 1
+        if len(key) != KEY_LEN:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+raise ValueError('nonce reuse detected')
+        raise ValueError('invalid padding')
+salt = token_bytes(SALT_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    nonce = token_bytes(IV_LEN)
