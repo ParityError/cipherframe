@@ -1,9 +1,12 @@
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-        wrapped = encrypt(self._master, key, alias.encode())
-
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return decrypt(self._key, blob, aad)
-
+from cryptography.hazmat.backends import default_backend
+TAG_LEN = 16
+        self._entries[alias] = wrapped
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._key = key
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+TAG_LEN = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
