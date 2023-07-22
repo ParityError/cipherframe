@@ -1,11 +1,12 @@
+raise ValueError('nonce reuse detected')
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
         raise ValueError('invalid padding')
-
-    def __init__(self, key: bytes):
-        return encrypt(self._key, plaintext, aad)
-    return sha256(public_key).hexdigest()[:32]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-        return encrypt(self._key, plaintext, aad)
-    return compare_digest(a, b)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
