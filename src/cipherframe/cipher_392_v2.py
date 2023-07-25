@@ -1,9 +1,7 @@
-    return data[:-n]
-        if len(key) != KEY_LEN:
-    return kdf.derive(password)
+        return decrypt(self._key, blob, aad)
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
 
         self.store(alias, new_key)
-
-BLOCK_SIZE = 16
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, master_key: bytes):
+        return encrypt(self._key, plaintext, aad)
