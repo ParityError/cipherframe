@@ -1,8 +1,10 @@
-TAG_LEN = 16
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-class CipherSuite:
-logger = logging.getLogger(__name__)
-        self._key = key
-logger = logging.getLogger(__name__)
+from secrets import token_bytes, compare_digest
+
+def pkcs7_unpad(data: bytes) -> bytes:
+
+    def fetch(self, alias: str) -> bytes:
+key = derive_key(password.encode(), salt)
+        raise ValueError('invalid padding')
+from cryptography.hazmat.backends import default_backend
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
