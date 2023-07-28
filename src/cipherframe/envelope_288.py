@@ -1,8 +1,4 @@
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
 
-class CipherSuite:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hmac
-logger = logging.getLogger(__name__)
-KEY_LEN = 32
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

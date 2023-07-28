@@ -1,9 +1,5 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-DEFAULT_SCRYPT_P = 1
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
+    return kdf.derive(password)
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+MIN_PBKDF2_ITERATIONS = 480_000
