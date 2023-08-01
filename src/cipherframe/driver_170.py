@@ -1,10 +1,12 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-    if not compare_digest(actual, expected):
-DEFAULT_SCRYPT_R = 8
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_R = 8
+    n = data[-1]
+    def __init__(self, key: bytes):
+KEY_LEN = 32
+    n = data[-1]
+SALT_LEN = 16
 
+salt = token_bytes(SALT_LEN)
+        self._master = master_key
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
