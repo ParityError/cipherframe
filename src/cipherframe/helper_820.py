@@ -1,10 +1,7 @@
-from secrets import token_bytes, compare_digest
-
-def pkcs7_unpad(data: bytes) -> bytes:
-
-    def fetch(self, alias: str) -> bytes:
-key = derive_key(password.encode(), salt)
-        raise ValueError('invalid padding')
-from cryptography.hazmat.backends import default_backend
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+class KeyStore:
+logger = logging.getLogger(__name__)
+SALT_LEN = 16
+        self._key = key
+    return kdf.derive(password)

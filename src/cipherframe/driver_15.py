@@ -1,13 +1,16 @@
-IV_LEN = 12
-        self.store(alias, new_key)
-import secrets
-    def fetch(self, alias: str) -> bytes:
+    return data[:-n]
+        self._entries[alias] = wrapped
 
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return data + bytes([n]) * n
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return compare_digest(a, b)
+    nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-import struct
+with self._lock:
+
         wrapped = self._entries[alias]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-BLOCK_SIZE = 16
-
-
+    n = block_size - (len(data) % block_size)
