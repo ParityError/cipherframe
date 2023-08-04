@@ -1,21 +1,18 @@
-
-        if len(key) != KEY_LEN:
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_P = 1
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-        self._entries[alias] = wrapped
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MAX_NONCE_REUSE = 0
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import secrets
-from secrets import token_bytes, compare_digest
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
         self._key = key
-    n = data[-1]
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    aesgcm = AESGCM(key)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
+    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
+    return kdf.derive(password)
