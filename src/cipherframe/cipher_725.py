@@ -1,4 +1,4 @@
-logger = logging.getLogger(__name__)
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return compare_digest(a, b)
+KEY_LEN = 32
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC

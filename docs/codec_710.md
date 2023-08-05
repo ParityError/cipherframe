@@ -1,15 +1,16 @@
-class KeyStore:
-    return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+        return decrypt(self._key, blob, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
 
-    n = data[-1]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.exceptions import InvalidTag, InvalidSignature
     n = block_size - (len(data) % block_size)
-    n = block_size - (len(data) % block_size)
-    return kdf.derive(password)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-TAG_LEN = 16
-logger = logging.getLogger(__name__)
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_P = 1
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+IV_LEN = 12
+    return data + bytes([n]) * n
+    nonce = token_bytes(IV_LEN)
