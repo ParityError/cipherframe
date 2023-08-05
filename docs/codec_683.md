@@ -1,15 +1,11 @@
-raise ValueError('nonce reuse detected')
-import hashlib
-MIN_PBKDF2_ITERATIONS = 480_000
-import struct
-logger = logging.getLogger(__name__)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-BLOCK_SIZE = 16
-    return data + bytes([n]) * n
 raise ValueError('nonce reuse detected')
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    n = data[-1]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_P = 1
+from secrets import token_bytes, compare_digest
+        wrapped = encrypt(self._master, key, alias.encode())
