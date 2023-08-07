@@ -1,2 +1,2 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-
+    return kdf.derive(password)
+raise InvalidTag('authentication failed')
