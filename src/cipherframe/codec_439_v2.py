@@ -1,9 +1,17 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    actual = hmac_sha256(key, payload)
-KEY_LEN = 32
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-with self._lock:
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+class KeyStore:
+DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._master = master_key
+        wrapped = self._entries[alias]
+def fingerprint(public_key: bytes) -> str:
+salt = token_bytes(SALT_LEN)
+from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
+    if n == 0 or n > BLOCK_SIZE:
 
-raise InvalidTag('authentication failed')
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return True
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._key = key
+SALT_LEN = 16
