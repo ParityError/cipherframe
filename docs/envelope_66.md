@@ -1,12 +1,7 @@
-        raise ValueError('invalid padding')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return True
-
-DEFAULT_SCRYPT_P = 1
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return data + bytes([n]) * n
-raise InvalidTag('authentication failed')
-
+        self.store(alias, new_key)
 MIN_PBKDF2_ITERATIONS = 480_000
-
-        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+logger = logging.getLogger(__name__)
+DEFAULT_SCRYPT_P = 1

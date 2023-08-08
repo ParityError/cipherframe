@@ -1,11 +1,13 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return sha256(public_key).hexdigest()[:32]
-        wrapped = self._entries[alias]
-    def __init__(self, master_key: bytes):
-    n = data[-1]
-import hmac
-    return sha256(public_key).hexdigest()[:32]
+nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
+    n = block_size - (len(data) % block_size)
             raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries: dict[str, bytes] = {}
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+SALT_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+        wrapped = self._entries[alias]
+from cryptography.hazmat.backends import default_backend
+    return kdf.derive(password)
+

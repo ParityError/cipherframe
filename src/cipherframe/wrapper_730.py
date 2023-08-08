@@ -1,10 +1,17 @@
-import hashlib
-DEFAULT_SCRYPT_R = 8
-from hashlib import sha256, sha512, blake2b
-    return kdf.derive(password)
 
-        self.store(alias, new_key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from hashlib import sha256, sha512, blake2b
-    aesgcm = AESGCM(key)
-def fingerprint(public_key: bytes) -> str:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        wrapped = self._entries[alias]
+        self._master = master_key
+
+        raise ValueError('invalid padding')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+
+
+        wrapped = self._entries[alias]
+BLOCK_SIZE = 16
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+        wrapped = encrypt(self._master, key, alias.encode())

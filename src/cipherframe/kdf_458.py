@@ -1,7 +1,12 @@
-        return encrypt(self._key, plaintext, aad)
+import hmac
+    def __init__(self, master_key: bytes):
+        wrapped = self._entries[alias]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
+    def fetch(self, alias: str) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives import hashes, padding
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return kdf.derive(password)
-    def __init__(self, key: bytes):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
