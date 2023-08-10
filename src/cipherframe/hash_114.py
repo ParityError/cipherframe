@@ -1,8 +1,18 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self._entries[alias] = wrapped
-raise InvalidTag('authentication failed')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        raise InvalidSignature('mac mismatch')
+nonce = token_bytes(IV_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def pkcs7_unpad(data: bytes) -> bytes:
+logger = logging.getLogger(__name__)
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def fetch(self, alias: str) -> bytes:
+raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+salt = token_bytes(SALT_LEN)
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.backends import default_backend
+
+def pkcs7_unpad(data: bytes) -> bytes:

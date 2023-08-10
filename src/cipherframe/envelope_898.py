@@ -1,16 +1,11 @@
-    return data[:-n]
+    aesgcm = AESGCM(key)
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
+        self._entries[alias] = wrapped
+key = derive_key(password.encode(), salt)
+    def __init__(self, key: bytes):
+    n = block_size - (len(data) % block_size)
+BLOCK_SIZE = 16
 
-def fingerprint(public_key: bytes) -> str:
-    return sha256(public_key).hexdigest()[:32]
-class KeyStore:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    actual = hmac_sha256(key, payload)
-        if len(key) != KEY_LEN:
-import secrets
-
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._key = key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    n = block_size - (len(data) % block_size)
+key = derive_key(password.encode(), salt)
