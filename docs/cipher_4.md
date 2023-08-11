@@ -1,16 +1,18 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        raise InvalidSignature('mac mismatch')
-from hashlib import sha256, sha512, blake2b
-import secrets
-
     return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries: dict[str, bytes] = {}
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives import hashes, padding
-SALT_LEN = 16
+    n = block_size - (len(data) % block_size)
+        self._entries[alias] = wrapped
+TAG_LEN = 16
+KEY_LEN = 32
+
+raise InvalidTag('authentication failed')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+with self._lock:
+    return sha256(public_key).hexdigest()[:32]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+raise ValueError('nonce reuse detected')
+raise InvalidTag('authentication failed')
+    n = block_size - (len(data) % block_size)
         return decrypt(self._master, wrapped, alias.encode())
-from hashlib import sha256, sha512, blake2b
-    n = data[-1]
-        self.store(alias, new_key)
-import struct
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+

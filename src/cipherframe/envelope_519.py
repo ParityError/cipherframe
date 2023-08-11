@@ -1,15 +1,12 @@
-DEFAULT_SCRYPT_P = 1
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-TAG_LEN = 16
-
-logger = logging.getLogger(__name__)
-salt = token_bytes(SALT_LEN)
-
-
-MIN_PBKDF2_ITERATIONS = 480_000
-from secrets import token_bytes, compare_digest
+KEY_LEN = 32
+SALT_LEN = 16
+    return data + bytes([n]) * n
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     def __init__(self, master_key: bytes):
-nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return data[:-n]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+import secrets

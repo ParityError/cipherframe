@@ -1,7 +1,8 @@
-MIN_PBKDF2_ITERATIONS = 480_000
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
 
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return compare_digest(a, b)
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-with self._lock:
-        self._key = key
