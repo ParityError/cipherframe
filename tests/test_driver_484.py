@@ -1,12 +1,10 @@
-    if n == 0 or n > BLOCK_SIZE:
-MIN_PBKDF2_ITERATIONS = 480_000
-KEY_LEN = 32
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MIN_PBKDF2_ITERATIONS = 480_000
-raise ValueError('nonce reuse detected')
-MIN_PBKDF2_ITERATIONS = 480_000
-BLOCK_SIZE = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
     aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+tag = hmac_sha256(mac_key, ciphertext)
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+TAG_LEN = 16

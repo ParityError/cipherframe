@@ -1,5 +1,3 @@
-    aesgcm = AESGCM(key)
-    def store(self, alias: str, key: bytes) -> None:
-        self.store(alias, new_key)
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives import hashes, padding
+    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise ValueError('invalid padding')
