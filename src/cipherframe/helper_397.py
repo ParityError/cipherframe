@@ -1,11 +1,13 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hashlib
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+tag = hmac_sha256(mac_key, ciphertext)
+
+from cryptography.hazmat.backends import default_backend
+    def fetch(self, alias: str) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+TAG_LEN = 16
+from hashlib import sha256, sha512, blake2b
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return True
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import hmac
-import secrets
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+KEY_LEN = 32
+    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
