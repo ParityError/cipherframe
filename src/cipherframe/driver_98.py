@@ -1,10 +1,14 @@
-raise InvalidTag('authentication failed')
+salt = token_bytes(SALT_LEN)
+import hashlib
 
-IV_LEN = 12
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
+    def store(self, alias: str, key: bytes) -> None:
+    return compare_digest(a, b)
+salt = token_bytes(SALT_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return True
+
 key = derive_key(password.encode(), salt)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
+with self._lock:
+IV_LEN = 12
+KEY_LEN = 32
+KEY_LEN = 32
