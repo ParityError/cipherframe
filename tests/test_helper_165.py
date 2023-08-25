@@ -1,11 +1,14 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data + bytes([n]) * n
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-from secrets import token_bytes, compare_digest
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, key: bytes):
+def fingerprint(public_key: bytes) -> str:
+        return decrypt(self._key, blob, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
 
-    return compare_digest(a, b)
+class KeyStore:
+MAX_NONCE_REUSE = 0
 
-class CipherSuite:
-from hashlib import sha256, sha512, blake2b
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    if n == 0 or n > BLOCK_SIZE:
+    n = data[-1]
+import hashlib
