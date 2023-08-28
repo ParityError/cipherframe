@@ -1,15 +1,12 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return compare_digest(a, b)
-    actual = hmac_sha256(key, payload)
-    return kdf.derive(password)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-class KeyStore:
-TAG_LEN = 16
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
+class CipherSuite:
 from secrets import token_bytes, compare_digest
-    nonce = token_bytes(IV_LEN)
+from hashlib import sha256, sha512, blake2b
+import secrets
+BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        wrapped = encrypt(self._master, key, alias.encode())
+def fingerprint(public_key: bytes) -> str:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.backends import default_backend
+
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
