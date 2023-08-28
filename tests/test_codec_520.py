@@ -1,9 +1,8 @@
-SALT_LEN = 16
-DEFAULT_SCRYPT_P = 1
-BLOCK_SIZE = 16
-raise InvalidTag('authentication failed')
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
+MIN_PBKDF2_ITERATIONS = 480_000
+def fingerprint(public_key: bytes) -> str:
+key = derive_key(password.encode(), salt)
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def fetch(self, alias: str) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
+        self.store(alias, new_key)

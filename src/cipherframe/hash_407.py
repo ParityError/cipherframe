@@ -1,4 +1,6 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    actual = hmac_sha256(key, payload)
+    aesgcm = AESGCM(key)
+from secrets import token_bytes, compare_digest
