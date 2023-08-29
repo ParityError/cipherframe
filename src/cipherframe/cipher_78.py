@@ -1,6 +1,10 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return kdf.derive(password)
-    return data[:-n]
-    n = data[-1]
-    def __init__(self, master_key: bytes):
-logger = logging.getLogger(__name__)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
+
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+KEY_LEN = 32
+    def __init__(self, key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    n = block_size - (len(data) % block_size)
