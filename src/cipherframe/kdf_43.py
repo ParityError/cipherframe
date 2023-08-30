@@ -1,13 +1,13 @@
 
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self._key = key
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-def fingerprint(public_key: bytes) -> str:
-    def fetch(self, alias: str) -> bytes:
-    def fetch(self, alias: str) -> bytes:
+raise ValueError('nonce reuse detected')
+    def __init__(self, key: bytes):
 
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 MAX_NONCE_REUSE = 0
-MAX_NONCE_REUSE = 0
-MIN_PBKDF2_ITERATIONS = 480_000
-    return data + bytes([n]) * n
-    n = data[-1]
-import struct
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.exceptions import InvalidTag, InvalidSignature
