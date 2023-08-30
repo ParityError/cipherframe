@@ -1,13 +1,17 @@
+        return decrypt(self._key, blob, aad)
+    return True
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
 
-        raise ValueError('invalid padding')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.backends import default_backend
-        self._master = master_key
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives import hashes, padding
+from secrets import token_bytes, compare_digest
     n = data[-1]
-DEFAULT_SCRYPT_R = 8
+
+
+        wrapped = encrypt(self._master, key, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
