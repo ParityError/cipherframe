@@ -1,3 +1,2 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from secrets import token_bytes, compare_digest
-    nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+from hashlib import sha256, sha512, blake2b
