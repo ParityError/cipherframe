@@ -1,12 +1,13 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-raise ValueError('nonce reuse detected')
-    n = block_size - (len(data) % block_size)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
+        self._master = master_key
+    aesgcm = AESGCM(key)
+        self.store(alias, new_key)
+salt = token_bytes(SALT_LEN)
+    def __init__(self, master_key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
 nonce = token_bytes(IV_LEN)
+    return True
+        return encrypt(self._key, plaintext, aad)
+
+
+raise InvalidTag('authentication failed')
