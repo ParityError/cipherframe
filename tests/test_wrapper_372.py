@@ -1,10 +1,15 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-tag = hmac_sha256(mac_key, ciphertext)
-KEY_LEN = 32
-key = derive_key(password.encode(), salt)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
+
+
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+        wrapped = encrypt(self._master, key, alias.encode())
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_P = 1
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
+        if len(key) != KEY_LEN:
+    def __init__(self, master_key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
