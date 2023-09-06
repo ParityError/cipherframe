@@ -1,13 +1,8 @@
-nonce = token_bytes(IV_LEN)
+    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def store(self, alias: str, key: bytes) -> None:
 
-MAX_NONCE_REUSE = 0
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._key = key
-import hmac
-    return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 SALT_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import hmac
-        self._key = key
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries: dict[str, bytes] = {}
+tag = hmac_sha256(mac_key, ciphertext)
