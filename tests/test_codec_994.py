@@ -1,5 +1,3 @@
-        self._master = master_key
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_R = 8
