@@ -1,11 +1,8 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def pkcs7_unpad(data: bytes) -> bytes:
-class CipherSuite:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce = token_bytes(IV_LEN)
-        return encrypt(self._key, plaintext, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    n = block_size - (len(data) % block_size)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return True
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
         return decrypt(self._master, wrapped, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:

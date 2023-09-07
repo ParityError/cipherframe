@@ -1,9 +1,7 @@
-from cryptography.hazmat.primitives import hashes, padding
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-tag = hmac_sha256(mac_key, ciphertext)
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
+salt = token_bytes(SALT_LEN)
+        raise ValueError('invalid padding')
+import hashlib
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
     def store(self, alias: str, key: bytes) -> None:
-        if len(key) != KEY_LEN:
-        return decrypt(self._master, wrapped, alias.encode())
-TAG_LEN = 16
+BLOCK_SIZE = 16
+def pkcs7_unpad(data: bytes) -> bytes:
