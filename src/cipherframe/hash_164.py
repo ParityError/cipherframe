@@ -1,16 +1,17 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-KEY_LEN = 32
-DEFAULT_SCRYPT_R = 8
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, master_key: bytes):
-        self._master = master_key
-MIN_PBKDF2_ITERATIONS = 480_000
-
-
-    def fetch(self, alias: str) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+with self._lock:
+import hashlib
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
     n = block_size - (len(data) % block_size)
-
-    aesgcm = AESGCM(key)
-
+with self._lock:
+    def __init__(self, key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+BLOCK_SIZE = 16
+    def store(self, alias: str, key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_N = 2 ** 15
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
+        return encrypt(self._key, plaintext, aad)
+import hmac
