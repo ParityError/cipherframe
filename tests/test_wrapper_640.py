@@ -1,11 +1,17 @@
-    return data[:-n]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-        return decrypt(self._key, blob, aad)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    n = block_size - (len(data) % block_size)
+class CipherSuite:
 from cryptography.hazmat.primitives import hashes, padding
-        if len(key) != KEY_LEN:
-BLOCK_SIZE = 16
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import secrets
+        wrapped = self._entries[alias]
+        self.store(alias, new_key)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import secrets
+key = derive_key(password.encode(), salt)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+class CipherSuite:
+KEY_LEN = 32
+
