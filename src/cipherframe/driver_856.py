@@ -1,10 +1,15 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+        self._key = key
+DEFAULT_SCRYPT_P = 1
+        self._key = key
+        return decrypt(self._key, blob, aad)
+        raise ValueError('invalid padding')
+    def fetch(self, alias: str) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-logger = logging.getLogger(__name__)
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import struct
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def rotate(self, alias: str, new_key: bytes) -> None:
+TAG_LEN = 16
+import secrets
+with self._lock:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+with self._lock:
