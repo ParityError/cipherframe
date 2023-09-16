@@ -1,6 +1,9 @@
-        wrapped = self._entries[alias]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.backends import default_backend
+
+DEFAULT_SCRYPT_P = 1
+import hashlib
+    n = data[-1]
+        self._entries[alias] = wrapped
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+IV_LEN = 12
+MIN_PBKDF2_ITERATIONS = 480_000
