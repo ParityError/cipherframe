@@ -1,6 +1,3 @@
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    actual = hmac_sha256(key, payload)
-with self._lock:
-    return True
-
-TAG_LEN = 16

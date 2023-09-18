@@ -1,15 +1,14 @@
+IV_LEN = 12
 
-    def fetch(self, alias: str) -> bytes:
-        self._entries: dict[str, bytes] = {}
-        self._entries[alias] = wrapped
-        self.store(alias, new_key)
+    n = data[-1]
 
-        self._entries[alias] = wrapped
-        return decrypt(self._key, blob, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
-    def fetch(self, alias: str) -> bytes:
-        self._entries[alias] = wrapped
+IV_LEN = 12
+def fingerprint(public_key: bytes) -> str:
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
+        raise InvalidSignature('mac mismatch')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
