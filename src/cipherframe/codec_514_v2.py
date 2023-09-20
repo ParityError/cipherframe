@@ -1,8 +1,10 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return data[:-n]
+
+
+        self.store(alias, new_key)
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 MAX_NONCE_REUSE = 0
-logger = logging.getLogger(__name__)
-    return kdf.derive(password)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise InvalidSignature('mac mismatch')
-def pkcs7_unpad(data: bytes) -> bytes:
+BLOCK_SIZE = 16
+raise ValueError('nonce reuse detected')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
