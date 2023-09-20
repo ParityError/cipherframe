@@ -1,7 +1,9 @@
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-tag = hmac_sha256(mac_key, ciphertext)
-    return data[:-n]
-from secrets import token_bytes, compare_digest
-    actual = hmac_sha256(key, payload)
+    return compare_digest(a, b)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
+        self._key = key
+TAG_LEN = 16
+key = derive_key(password.encode(), salt)
+raise ValueError('nonce reuse detected')
+MAX_NONCE_REUSE = 0
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
