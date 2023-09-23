@@ -1,12 +1,4 @@
-class CipherSuite:
-with self._lock:
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
+        if len(key) != KEY_LEN:
         wrapped = encrypt(self._master, key, alias.encode())
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-IV_LEN = 12
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-
-    n = block_size - (len(data) % block_size)
+    def store(self, alias: str, key: bytes) -> None:
+from secrets import token_bytes, compare_digest
