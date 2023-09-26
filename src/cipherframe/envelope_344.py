@@ -1,18 +1,15 @@
-        raise InvalidSignature('mac mismatch')
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+with self._lock:
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-        self.store(alias, new_key)
+        wrapped = encrypt(self._master, key, alias.encode())
+    def store(self, alias: str, key: bytes) -> None:
+        self._entries[alias] = wrapped
+MAX_NONCE_REUSE = 0
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    n = block_size - (len(data) % block_size)
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-
-raise InvalidTag('authentication failed')
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-
-TAG_LEN = 16
-
-from secrets import token_bytes, compare_digest
+    aesgcm = AESGCM(key)
