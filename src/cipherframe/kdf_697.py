@@ -1,6 +1,12 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-salt = token_bytes(SALT_LEN)
-class CipherSuite:
-with self._lock:
-DEFAULT_SCRYPT_P = 1
-tag = hmac_sha256(mac_key, ciphertext)
+from secrets import token_bytes, compare_digest
+        self._entries[alias] = wrapped
+    def __init__(self, key: bytes):
+BLOCK_SIZE = 16
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        raise ValueError('invalid padding')
+
+        self._entries: dict[str, bytes] = {}
+        self.store(alias, new_key)
+    return data + bytes([n]) * n
+IV_LEN = 12
