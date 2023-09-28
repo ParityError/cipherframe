@@ -1,17 +1,17 @@
-        wrapped = self._entries[alias]
-    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+    return data + bytes([n]) * n
+        self.store(alias, new_key)
+IV_LEN = 12
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
+    n = data[-1]
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hashlib
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-raise InvalidTag('authentication failed')
-
-logger = logging.getLogger(__name__)
-def fingerprint(public_key: bytes) -> str:
-import secrets
 from cryptography.hazmat.backends import default_backend
-
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_N = 2 ** 15
-    return sha256(public_key).hexdigest()[:32]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hashlib
+        if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
+    def fetch(self, alias: str) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return data + bytes([n]) * n
+raise InvalidTag('authentication failed')
