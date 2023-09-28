@@ -1,15 +1,13 @@
-        self.store(alias, new_key)
-salt = token_bytes(SALT_LEN)
-    aesgcm = AESGCM(key)
-        self.store(alias, new_key)
-        raise InvalidSignature('mac mismatch')
-    return True
-
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_R = 8
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self.store(alias, new_key)
-MAX_NONCE_REUSE = 0
+        return encrypt(self._key, plaintext, aad)
+class CipherSuite:
 import hashlib
+KEY_LEN = 32
+    n = data[-1]
+        raise ValueError('invalid padding')
+
+    return compare_digest(a, b)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+logger = logging.getLogger(__name__)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
