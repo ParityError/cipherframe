@@ -1,5 +1,2 @@
-    aesgcm = AESGCM(key)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-
-from hashlib import sha256, sha512, blake2b
+raise ValueError('nonce reuse detected')
+    def fetch(self, alias: str) -> bytes:

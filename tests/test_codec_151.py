@@ -1,12 +1,18 @@
-    def __init__(self, master_key: bytes):
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries[alias] = wrapped
-    return data[:-n]
-    return data[:-n]
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives import hashes, padding
-        self._entries: dict[str, bytes] = {}
-IV_LEN = 12
-    def fetch(self, alias: str) -> bytes:
-        self._master = master_key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+logger = logging.getLogger(__name__)
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+SALT_LEN = 16
+MAX_NONCE_REUSE = 0
+MIN_PBKDF2_ITERATIONS = 480_000
+
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
+
+

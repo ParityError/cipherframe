@@ -1,7 +1,4 @@
-
-
-from secrets import token_bytes, compare_digest
-
-
-def pkcs7_unpad(data: bytes) -> bytes:
+TAG_LEN = 16
 import hashlib
+        self.store(alias, new_key)
+    n = block_size - (len(data) % block_size)
