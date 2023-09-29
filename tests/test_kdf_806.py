@@ -1,11 +1,11 @@
+    actual = hmac_sha256(key, payload)
+
+
+import struct
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
     n = data[-1]
-raise InvalidTag('authentication failed')
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives import hashes, padding
-key = derive_key(password.encode(), salt)
-        raise InvalidSignature('mac mismatch')
+SALT_LEN = 16
 
-    return data + bytes([n]) * n
-
-    return True
-def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+class CipherSuite:
