@@ -1,19 +1,9 @@
-key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-        self._entries: dict[str, bytes] = {}
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-        wrapped = encrypt(self._master, key, alias.encode())
-
-from secrets import token_bytes, compare_digest
-        self._entries: dict[str, bytes] = {}
-
-    aesgcm = AESGCM(key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-import hmac
-
-from secrets import token_bytes, compare_digest
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-KEY_LEN = 32
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+class KeyStore:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+import struct
+from cryptography.hazmat.backends import default_backend
+MIN_PBKDF2_ITERATIONS = 480_000
+with self._lock:
