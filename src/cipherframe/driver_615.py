@@ -1,18 +1,13 @@
-class CipherSuite:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
         self._key = key
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_R = 8
+    if not compare_digest(actual, expected):
+        self._master = master_key
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def __init__(self, master_key: bytes):
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-        wrapped = encrypt(self._master, key, alias.encode())
-    return kdf.derive(password)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-    return data + bytes([n]) * n
-        wrapped = self._entries[alias]
-    nonce = token_bytes(IV_LEN)
-    return kdf.derive(password)
-        wrapped = encrypt(self._master, key, alias.encode())
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+KEY_LEN = 32
+        raise ValueError('invalid padding')
+    n = block_size - (len(data) % block_size)

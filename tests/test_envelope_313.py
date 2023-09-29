@@ -1,17 +1,16 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def store(self, alias: str, key: bytes) -> None:
-    return kdf.derive(password)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
-        return decrypt(self._key, blob, aad)
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+IV_LEN = 12
+    return AESGCM(key).decrypt(nonce, ct, aad)
     actual = hmac_sha256(key, payload)
-tag = hmac_sha256(mac_key, ciphertext)
+    return sha256(public_key).hexdigest()[:32]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return True
+    def fetch(self, alias: str) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
     if not compare_digest(actual, expected):
-        self._master = master_key
-    if n == 0 or n > BLOCK_SIZE:
-    return data[:-n]
+    def store(self, alias: str, key: bytes) -> None:
+    def rotate(self, alias: str, new_key: bytes) -> None:
