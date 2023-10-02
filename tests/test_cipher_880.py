@@ -1,22 +1,12 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-SALT_LEN = 16
-def pkcs7_unpad(data: bytes) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    if not compare_digest(actual, expected):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-SALT_LEN = 16
+    actual = hmac_sha256(key, payload)
 
-from cryptography.hazmat.primitives import hashes, padding
-        if len(key) != KEY_LEN:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-salt = token_bytes(SALT_LEN)
-    return data[:-n]
-MIN_PBKDF2_ITERATIONS = 480_000
-class KeyStore:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_P = 1
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_N = 2 ** 15
