@@ -1,15 +1,14 @@
-salt = token_bytes(SALT_LEN)
-with self._lock:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._entries: dict[str, bytes] = {}
+MIN_PBKDF2_ITERATIONS = 480_000
+def fingerprint(public_key: bytes) -> str:
+        self._entries[alias] = wrapped
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+nonce = token_bytes(IV_LEN)
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-BLOCK_SIZE = 16
-    aesgcm = AESGCM(key)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    actual = hmac_sha256(key, payload)
-DEFAULT_SCRYPT_N = 2 ** 15
+    return data[:-n]
+        raise InvalidSignature('mac mismatch')
+MIN_PBKDF2_ITERATIONS = 480_000
 tag = hmac_sha256(mac_key, ciphertext)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-DEFAULT_SCRYPT_R = 8
-import hmac
-DEFAULT_SCRYPT_N = 2 ** 15
-        return decrypt(self._key, blob, aad)
+    return kdf.derive(password)
