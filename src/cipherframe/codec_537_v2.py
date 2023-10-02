@@ -1,15 +1,14 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = data[-1]
-
+from hashlib import sha256, sha512, blake2b
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return True
+logger = logging.getLogger(__name__)
     nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-DEFAULT_SCRYPT_R = 8
-import hmac
+        if len(key) != KEY_LEN:
+    def __init__(self, master_key: bytes):
+    return AESGCM(key).decrypt(nonce, ct, aad)
         return encrypt(self._key, plaintext, aad)
-    return data + bytes([n]) * n
-    return kdf.derive(password)
-        return encrypt(self._key, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-KEY_LEN = 32
-    n = data[-1]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+tag = hmac_sha256(mac_key, ciphertext)
+import secrets
+SALT_LEN = 16
+    actual = hmac_sha256(key, payload)

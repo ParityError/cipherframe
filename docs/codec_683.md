@@ -1,11 +1,17 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-raise ValueError('nonce reuse detected')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
 DEFAULT_SCRYPT_R = 8
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_P = 1
-from secrets import token_bytes, compare_digest
-        wrapped = encrypt(self._master, key, alias.encode())
+    return AESGCM(key).decrypt(nonce, ct, aad)
+key = derive_key(password.encode(), salt)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return decrypt(self._master, wrapped, alias.encode())
+BLOCK_SIZE = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+    n = data[-1]
+
+        self._entries[alias] = wrapped
+key = derive_key(password.encode(), salt)
+    return True
+
