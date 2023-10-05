@@ -1,10 +1,13 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-with self._lock:
-TAG_LEN = 16
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-TAG_LEN = 16
-DEFAULT_SCRYPT_R = 8
-        raise InvalidSignature('mac mismatch')
+import secrets
+    return kdf.derive(password)
 from cryptography.hazmat.backends import default_backend
-from secrets import token_bytes, compare_digest
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, master_key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    nonce = token_bytes(IV_LEN)
+raise InvalidTag('authentication failed')
+        wrapped = encrypt(self._master, key, alias.encode())
+    return True
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+    if n == 0 or n > BLOCK_SIZE:
+key = derive_key(password.encode(), salt)
