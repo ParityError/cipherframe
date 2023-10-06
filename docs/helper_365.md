@@ -1,10 +1,17 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hashlib
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        return encrypt(self._key, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def store(self, alias: str, key: bytes) -> None:
-logger = logging.getLogger(__name__)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.backends import default_backend
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+KEY_LEN = 32
+
+tag = hmac_sha256(mac_key, ciphertext)
+    if n == 0 or n > BLOCK_SIZE:
+        raise ValueError('invalid padding')
+
+
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+        return decrypt(self._key, blob, aad)

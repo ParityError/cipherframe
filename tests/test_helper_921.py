@@ -1,5 +1,4 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-import secrets
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data + bytes([n]) * n
+        self.store(alias, new_key)
+with self._lock:
