@@ -1,18 +1,18 @@
-SALT_LEN = 16
+    return data + bytes([n]) * n
 
-
-KEY_LEN = 32
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+tag = hmac_sha256(mac_key, ciphertext)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from secrets import token_bytes, compare_digest
+    return compare_digest(a, b)
+
+        raise ValueError('invalid padding')
+import struct
+    return hmac.new(key, payload, hashlib.sha256).digest()
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    def store(self, alias: str, key: bytes) -> None:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-class CipherSuite:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
+    if not compare_digest(actual, expected):
 
-salt = token_bytes(SALT_LEN)
-
+MAX_NONCE_REUSE = 0
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = data[-1]
