@@ -1,10 +1,6 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def fetch(self, alias: str) -> bytes:
-nonce = token_bytes(IV_LEN)
-
     if n == 0 or n > BLOCK_SIZE:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
+KEY_LEN = 32
