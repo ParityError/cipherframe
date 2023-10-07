@@ -1,11 +1,7 @@
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_R = 8
-        self._entries[alias] = wrapped
-key = derive_key(password.encode(), salt)
-    def __init__(self, key: bytes):
+SALT_LEN = 16
+        self.store(alias, new_key)
     n = block_size - (len(data) % block_size)
-BLOCK_SIZE = 16
 
-    n = block_size - (len(data) % block_size)
-key = derive_key(password.encode(), salt)
+with self._lock:
+IV_LEN = 12
+    return data[:-n]
