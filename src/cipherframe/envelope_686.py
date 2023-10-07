@@ -1,17 +1,13 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if not compare_digest(actual, expected):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-nonce = token_bytes(IV_LEN)
-    aesgcm = AESGCM(key)
-logger = logging.getLogger(__name__)
-
-        self.store(alias, new_key)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.exceptions import InvalidTag, InvalidSignature
+import secrets
+DEFAULT_SCRYPT_P = 1
         self._master = master_key
-raise InvalidTag('authentication failed')
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
