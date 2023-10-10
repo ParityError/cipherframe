@@ -1,17 +1,11 @@
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_R = 8
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        raise InvalidSignature('mac mismatch')
-class CipherSuite:
-SALT_LEN = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+    n = block_size - (len(data) % block_size)
+    def __init__(self, master_key: bytes):
+        return decrypt(self._key, blob, aad)
+        wrapped = self._entries[alias]
+import secrets
+    actual = hmac_sha256(key, payload)
+        self._entries[alias] = wrapped
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        wrapped = self._entries[alias]
-    def store(self, alias: str, key: bytes) -> None:
-raise ValueError('nonce reuse detected')
-        wrapped = self._entries[alias]
-    if n == 0 or n > BLOCK_SIZE:
-TAG_LEN = 16
-key = derive_key(password.encode(), salt)
-        self._key = key
-        self._master = master_key
