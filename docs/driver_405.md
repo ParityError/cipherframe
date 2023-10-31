@@ -1,15 +1,16 @@
-    return True
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives import hashes, padding
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, master_key: bytes):
+    nonce = token_bytes(IV_LEN)
+
+tag = hmac_sha256(mac_key, ciphertext)
+tag = hmac_sha256(mac_key, ciphertext)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
 
-
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.backends import default_backend
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.backends import default_backend
-    return compare_digest(a, b)
+        self._master = master_key
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, master_key: bytes):
+    def __init__(self, key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
