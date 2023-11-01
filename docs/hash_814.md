@@ -1,15 +1,10 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+SALT_LEN = 16
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-import hashlib
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_R = 8
 
-class KeyStore:
-tag = hmac_sha256(mac_key, ciphertext)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    n = data[-1]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
