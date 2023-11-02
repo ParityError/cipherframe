@@ -1,16 +1,16 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return True
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+        if len(key) != KEY_LEN:
 KEY_LEN = 32
-import hashlib
-    return True
+import secrets
+DEFAULT_SCRYPT_P = 1
+        wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return data + bytes([n]) * n
+    n = data[-1]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
