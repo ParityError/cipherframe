@@ -1,5 +1,16 @@
-        wrapped = encrypt(self._master, key, alias.encode())
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+salt = token_bytes(SALT_LEN)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = self._entries[alias]
+    return True
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+KEY_LEN = 32
+
 with self._lock:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    n = data[-1]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
