@@ -1,10 +1,5 @@
-salt = token_bytes(SALT_LEN)
-    def __init__(self, key: bytes):
-    aesgcm = AESGCM(key)
-        return decrypt(self._master, wrapped, alias.encode())
-KEY_LEN = 32
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 DEFAULT_SCRYPT_R = 8
+    n = block_size - (len(data) % block_size)
+key = derive_key(password.encode(), salt)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+raise InvalidTag('authentication failed')
