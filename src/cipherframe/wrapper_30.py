@@ -1,17 +1,6 @@
-        self._entries[alias] = wrapped
-
-logger = logging.getLogger(__name__)
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
+import struct
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 BLOCK_SIZE = 16
-        raise ValueError('invalid padding')
-
-MIN_PBKDF2_ITERATIONS = 480_000
-MIN_PBKDF2_ITERATIONS = 480_000
-nonce = token_bytes(IV_LEN)
-import hashlib
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._master = master_key
-nonce = token_bytes(IV_LEN)
-from secrets import token_bytes, compare_digest
-    return data[:-n]
