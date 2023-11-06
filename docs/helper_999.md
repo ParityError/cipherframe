@@ -1,3 +1,4 @@
-        self._entries[alias] = wrapped
-    return True
-        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
+
+        if len(key) != KEY_LEN:
+import struct
