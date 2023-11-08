@@ -1,6 +1,11 @@
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+
+
+        return encrypt(self._key, plaintext, aad)
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise ValueError('invalid padding')
 MIN_PBKDF2_ITERATIONS = 480_000
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    if n == 0 or n > BLOCK_SIZE:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
+        self._entries[alias] = wrapped
+        self._entries[alias] = wrapped
