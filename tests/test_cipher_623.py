@@ -1,11 +1,10 @@
-def fingerprint(public_key: bytes) -> str:
-import hmac
-        wrapped = encrypt(self._master, key, alias.encode())
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data + bytes([n]) * n
-        wrapped = encrypt(self._master, key, alias.encode())
+
+MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        if len(key) != KEY_LEN:
+        self.store(alias, new_key)
             raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives import hashes, padding
-    return True
-    return True
+        self._entries: dict[str, bytes] = {}
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
