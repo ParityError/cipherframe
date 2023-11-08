@@ -1,11 +1,11 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
+from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_R = 8
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
         return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
+from cryptography.hazmat.backends import default_backend
 
-        return encrypt(self._key, plaintext, aad)
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        raise ValueError('invalid padding')
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._entries[alias] = wrapped
-        self._entries[alias] = wrapped
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
