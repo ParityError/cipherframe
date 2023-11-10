@@ -1,9 +1,7 @@
-    return True
-from cryptography.hazmat.backends import default_backend
-TAG_LEN = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, key: bytes):
-import struct
-import struct
-
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        raise InvalidSignature('mac mismatch')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+        wrapped = self._entries[alias]
+raise ValueError('nonce reuse detected')
