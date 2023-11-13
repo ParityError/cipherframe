@@ -1,4 +1,2 @@
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
-
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._key = key
