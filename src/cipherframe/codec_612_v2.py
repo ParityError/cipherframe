@@ -1,12 +1,13 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-    return kdf.derive(password)
-def pkcs7_unpad(data: bytes) -> bytes:
-import hmac
-
-TAG_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-tag = hmac_sha256(mac_key, ciphertext)
-    return data[:-n]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
+        if len(key) != KEY_LEN:
+        wrapped = encrypt(self._master, key, alias.encode())
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+nonce = token_bytes(IV_LEN)
+raise ValueError('nonce reuse detected')
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+with self._lock:
 
