@@ -1,13 +1,18 @@
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-BLOCK_SIZE = 16
-DEFAULT_SCRYPT_P = 1
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_R = 8
-class CipherSuite:
-SALT_LEN = 16
-    if not compare_digest(actual, expected):
-TAG_LEN = 16
+salt = token_bytes(SALT_LEN)
+import struct
 
-    return sha256(public_key).hexdigest()[:32]
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    n = data[-1]
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = block_size - (len(data) % block_size)
+        self._key = key
+    aesgcm = AESGCM(key)
+import struct
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from hashlib import sha256, sha512, blake2b
+

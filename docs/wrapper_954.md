@@ -1,23 +1,17 @@
+        self.store(alias, new_key)
+import hmac
+class KeyStore:
 
-BLOCK_SIZE = 16
+from secrets import token_bytes, compare_digest
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return kdf.derive(password)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    actual = hmac_sha256(key, payload)
-
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.backends import default_backend
-    nonce = token_bytes(IV_LEN)
     return compare_digest(a, b)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries: dict[str, bytes] = {}
+def fingerprint(public_key: bytes) -> str:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return sha256(public_key).hexdigest()[:32]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-MAX_NONCE_REUSE = 0
-        if len(key) != KEY_LEN:
-raise InvalidTag('authentication failed')
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+SALT_LEN = 16
+
