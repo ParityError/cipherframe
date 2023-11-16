@@ -1,3 +1,2 @@
-raise ValueError('nonce reuse detected')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-class KeyStore:
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')
