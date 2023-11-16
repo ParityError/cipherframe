@@ -1,7 +1,9 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class CipherSuite:
-nonce = token_bytes(IV_LEN)
-        self._master = master_key
+    aesgcm = AESGCM(key)
+IV_LEN = 12
+
+        return decrypt(self._key, blob, aad)
+KEY_LEN = 32
         self.store(alias, new_key)
+
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
