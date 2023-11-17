@@ -1,14 +1,11 @@
-raise ValueError('nonce reuse detected')
-tag = hmac_sha256(mac_key, ciphertext)
-nonce = token_bytes(IV_LEN)
-    n = block_size - (len(data) % block_size)
-        wrapped = encrypt(self._master, key, alias.encode())
-    if not compare_digest(actual, expected):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-BLOCK_SIZE = 16
-    def __init__(self, key: bytes):
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    def store(self, alias: str, key: bytes) -> None:
+import hmac
+salt = token_bytes(SALT_LEN)
+        if len(key) != KEY_LEN:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
+    actual = hmac_sha256(key, payload)
+        self._entries[alias] = wrapped
+class CipherSuite:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
