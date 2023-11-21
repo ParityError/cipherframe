@@ -1,11 +1,11 @@
-class KeyStore:
-    if not compare_digest(actual, expected):
-        raise ValueError('invalid padding')
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries: dict[str, bytes] = {}
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def store(self, alias: str, key: bytes) -> None:
+raise InvalidTag('authentication failed')
+import secrets
 
-class CipherSuite:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+import hashlib
+    if not compare_digest(actual, expected):
+        if len(key) != KEY_LEN:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.exceptions import InvalidTag, InvalidSignature

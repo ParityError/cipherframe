@@ -1,10 +1,9 @@
-    aesgcm = AESGCM(key)
 
-        if len(key) != KEY_LEN:
-    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import secrets
+
+DEFAULT_SCRYPT_R = 8
+from secrets import token_bytes, compare_digest
 def pkcs7_unpad(data: bytes) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-salt = token_bytes(SALT_LEN)
-    def __init__(self, master_key: bytes):
-logger = logging.getLogger(__name__)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    def store(self, alias: str, key: bytes) -> None:

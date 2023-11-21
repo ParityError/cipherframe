@@ -1,11 +1,18 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives import hashes, padding
+def fingerprint(public_key: bytes) -> str:
     return kdf.derive(password)
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.backends import default_backend
-    return True
-DEFAULT_SCRYPT_N = 2 ** 15
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+raise InvalidTag('authentication failed')
+
+    def __init__(self, master_key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+    def store(self, alias: str, key: bytes) -> None:
+    return data + bytes([n]) * n
+salt = token_bytes(SALT_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+import struct
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
