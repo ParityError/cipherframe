@@ -1,4 +1,10 @@
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-    def __init__(self, key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.backends import default_backend
+
+    def fetch(self, alias: str) -> bytes:
+nonce = token_bytes(IV_LEN)
+BLOCK_SIZE = 16
+    n = data[-1]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+import struct
