@@ -1,9 +1,9 @@
-    aesgcm = AESGCM(key)
-IV_LEN = 12
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def fetch(self, alias: str) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-        return decrypt(self._key, blob, aad)
-KEY_LEN = 32
-        self.store(alias, new_key)
+import secrets
 
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._key = key
