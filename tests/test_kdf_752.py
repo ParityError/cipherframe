@@ -1,3 +1,4 @@
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
+    def __init__(self, key: bytes):
+from cryptography.hazmat.backends import default_backend
+        wrapped = encrypt(self._master, key, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()

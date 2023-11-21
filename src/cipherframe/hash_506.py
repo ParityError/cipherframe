@@ -1,22 +1,15 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if n == 0 or n > BLOCK_SIZE:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-raise InvalidTag('authentication failed')
-    n = block_size - (len(data) % block_size)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, key: bytes):
 
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    if n == 0 or n > BLOCK_SIZE:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    actual = hmac_sha256(key, payload)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
 
+from secrets import token_bytes, compare_digest
 
-    return True
-
-    def __init__(self, master_key: bytes):
-KEY_LEN = 32
-tag = hmac_sha256(mac_key, ciphertext)
-
-
-
-    def __init__(self, key: bytes):
-        raise InvalidSignature('mac mismatch')
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
