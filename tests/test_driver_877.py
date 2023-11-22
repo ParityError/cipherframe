@@ -1,11 +1,7 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-    def store(self, alias: str, key: bytes) -> None:
-raise ValueError('nonce reuse detected')
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return True
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._entries[alias] = wrapped
+    aesgcm = AESGCM(key)
     return hmac.new(key, payload, hashlib.sha256).digest()
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
