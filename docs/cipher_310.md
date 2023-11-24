@@ -1,10 +1,11 @@
-        raise ValueError('invalid padding')
-
+    if not compare_digest(actual, expected):
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    n = block_size - (len(data) % block_size)
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
 
+logger = logging.getLogger(__name__)
+    def store(self, alias: str, key: bytes) -> None:
+class KeyStore:
 import hmac
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return encrypt(self._key, plaintext, aad)
+    def __init__(self, master_key: bytes):
