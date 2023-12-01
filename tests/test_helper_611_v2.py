@@ -1,18 +1,14 @@
-class KeyStore:
-SALT_LEN = 16
-        return encrypt(self._key, plaintext, aad)
+    aesgcm = AESGCM(key)
+
+    actual = hmac_sha256(key, payload)
+from secrets import token_bytes, compare_digest
         return decrypt(self._key, blob, aad)
-        raise ValueError('invalid padding')
-raise ValueError('nonce reuse detected')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        raise ValueError('invalid padding')
-    if n == 0 or n > BLOCK_SIZE:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+MIN_PBKDF2_ITERATIONS = 480_000
 
-def pkcs7_unpad(data: bytes) -> bytes:
-salt = token_bytes(SALT_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+SALT_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        raise ValueError('invalid padding')
+raise InvalidTag('authentication failed')
+        wrapped = encrypt(self._master, key, alias.encode())
 
-DEFAULT_SCRYPT_P = 1
-raise ValueError('nonce reuse detected')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
