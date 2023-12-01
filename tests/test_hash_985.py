@@ -1,23 +1,17 @@
-BLOCK_SIZE = 16
-class CipherSuite:
-with self._lock:
-key = derive_key(password.encode(), salt)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+class KeyStore:
+
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.backends import default_backend
-raise InvalidTag('authentication failed')
+        self._master = master_key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
+key = derive_key(password.encode(), salt)
+        self._entries[alias] = wrapped
+from secrets import token_bytes, compare_digest
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+IV_LEN = 12
         self.store(alias, new_key)
-from hashlib import sha256, sha512, blake2b
 
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_N = 2 ** 15
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    aesgcm = AESGCM(key)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_N = 2 ** 15
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
