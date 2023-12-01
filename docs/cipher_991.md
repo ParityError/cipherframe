@@ -1,6 +1,8 @@
+IV_LEN = 12
 
-        self._key = key
-key = derive_key(password.encode(), salt)
-    n = data[-1]
-    def __init__(self, master_key: bytes):
-    return sha256(public_key).hexdigest()[:32]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return True
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
