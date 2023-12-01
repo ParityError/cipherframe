@@ -1,11 +1,8 @@
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return compare_digest(a, b)
-class KeyStore:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
+    actual = hmac_sha256(key, payload)
+import secrets
+    return sha256(public_key).hexdigest()[:32]
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
         return encrypt(self._key, plaintext, aad)
-    return kdf.derive(password)
 DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return kdf.derive(password)

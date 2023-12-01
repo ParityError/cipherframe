@@ -1,17 +1,18 @@
-        self.store(alias, new_key)
-    return compare_digest(a, b)
-DEFAULT_SCRYPT_N = 2 ** 15
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    return kdf.derive(password)
-import secrets
-
-    def store(self, alias: str, key: bytes) -> None:
-SALT_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise ValueError('nonce reuse detected')
+class KeyStore:
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-with self._lock:
+
+import hashlib
+nonce = token_bytes(IV_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+MAX_NONCE_REUSE = 0
+
+
+    n = block_size - (len(data) % block_size)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.backends import default_backend
+def pkcs7_unpad(data: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
