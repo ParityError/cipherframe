@@ -1,11 +1,9 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-raise InvalidTag('authentication failed')
-MAX_NONCE_REUSE = 0
-class KeyStore:
-raise ValueError('nonce reuse detected')
-        self._master = master_key
 
-        self._master = master_key
-DEFAULT_SCRYPT_P = 1
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import struct
+        wrapped = encrypt(self._master, key, alias.encode())
+
+    nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
         wrapped = self._entries[alias]
-from secrets import token_bytes, compare_digest

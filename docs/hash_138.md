@@ -1,7 +1,8 @@
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+nonce = token_bytes(IV_LEN)
             raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries: dict[str, bytes] = {}
+    def fetch(self, alias: str) -> bytes:
 
-DEFAULT_SCRYPT_P = 1
-        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return sha256(public_key).hexdigest()[:32]
+class KeyStore:
+    nonce = token_bytes(IV_LEN)
