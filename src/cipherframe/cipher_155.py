@@ -1,15 +1,13 @@
-import hmac
-        return decrypt(self._key, blob, aad)
-
-        self._entries: dict[str, bytes] = {}
-
-from cryptography.hazmat.backends import default_backend
-MAX_NONCE_REUSE = 0
-class CipherSuite:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import struct
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import struct
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-KEY_LEN = 32
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+import hmac
+
