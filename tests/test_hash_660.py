@@ -1,9 +1,9 @@
-with self._lock:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-KEY_LEN = 32
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-
     return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.backends import default_backend
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
+    def fetch(self, alias: str) -> bytes:
+        self._entries[alias] = wrapped
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+    actual = hmac_sha256(key, payload)

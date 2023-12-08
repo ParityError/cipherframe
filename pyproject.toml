@@ -1,5 +1,12 @@
+    def store(self, alias: str, key: bytes) -> None:
+with self._lock:
+        raise ValueError('invalid padding')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_N = 2 ** 15
+    if not compare_digest(actual, expected):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 def pkcs7_unpad(data: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
+
+

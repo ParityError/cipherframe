@@ -1,17 +1,10 @@
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
-key = derive_key(password.encode(), salt)
+with self._lock:
+from cryptography.hazmat.primitives import hashes, padding
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._master, wrapped, alias.encode())
-BLOCK_SIZE = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-    n = data[-1]
-
+IV_LEN = 12
+    return data + bytes([n]) * n
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
         self._entries[alias] = wrapped
-key = derive_key(password.encode(), salt)
-    return True
-
+    def __init__(self, master_key: bytes):
