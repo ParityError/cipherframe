@@ -1,11 +1,17 @@
-logger = logging.getLogger(__name__)
-import hmac
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, key: bytes):
+        self._entries: dict[str, bytes] = {}
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
-    return data[:-n]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-DEFAULT_SCRYPT_R = 8
+raise InvalidTag('authentication failed')
+
+        self._entries[alias] = wrapped
         wrapped = self._entries[alias]
-from hashlib import sha256, sha512, blake2b
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._key = key
+class CipherSuite:
