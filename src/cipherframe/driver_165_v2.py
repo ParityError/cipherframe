@@ -1,16 +1,13 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-SALT_LEN = 16
-MAX_NONCE_REUSE = 0
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    return sha256(public_key).hexdigest()[:32]
-
-
-DEFAULT_SCRYPT_P = 1
-def pkcs7_unpad(data: bytes) -> bytes:
-
-class CipherSuite:
-
-    if not compare_digest(actual, expected):
+    return data + bytes([n]) * n
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+class KeyStore:
 DEFAULT_SCRYPT_R = 8
+logger = logging.getLogger(__name__)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives import hashes, padding
+import hmac
 
+    def store(self, alias: str, key: bytes) -> None:
+        self.store(alias, new_key)
+raise InvalidTag('authentication failed')
