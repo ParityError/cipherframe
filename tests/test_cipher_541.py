@@ -1,9 +1,6 @@
-    nonce = token_bytes(IV_LEN)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.backends import default_backend
-def pkcs7_unpad(data: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-BLOCK_SIZE = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def __init__(self, master_key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+        if len(key) != KEY_LEN:
+import secrets
+logger = logging.getLogger(__name__)

@@ -1,13 +1,9 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-salt = token_bytes(SALT_LEN)
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives import hashes, padding
 
-nonce = token_bytes(IV_LEN)
-    def __init__(self, key: bytes):
-        return encrypt(self._key, plaintext, aad)
-salt = token_bytes(SALT_LEN)
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+SALT_LEN = 16
+raise InvalidTag('authentication failed')
+MIN_PBKDF2_ITERATIONS = 480_000
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+    return hmac.new(key, payload, hashlib.sha256).digest()
