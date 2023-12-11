@@ -1,12 +1,14 @@
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if not compare_digest(actual, expected):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-from cryptography.hazmat.backends import default_backend
-TAG_LEN = 16
-        self._entries[alias] = wrapped
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._key = key
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-TAG_LEN = 16
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from secrets import token_bytes, compare_digest
+import hmac
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return compare_digest(a, b)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
