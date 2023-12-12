@@ -1,6 +1,9 @@
-        raise ValueError('invalid padding')
-        return decrypt(self._key, blob, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-raise InvalidTag('authentication failed')
     if n == 0 or n > BLOCK_SIZE:
-key = derive_key(password.encode(), salt)
+    aesgcm = AESGCM(key)
+def fingerprint(public_key: bytes) -> str:
+tag = hmac_sha256(mac_key, ciphertext)
+DEFAULT_SCRYPT_R = 8
+nonce = token_bytes(IV_LEN)
+class CipherSuite:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
