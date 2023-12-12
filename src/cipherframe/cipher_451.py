@@ -1,7 +1,4 @@
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hashlib
-    nonce = token_bytes(IV_LEN)
-        self._master = master_key
-TAG_LEN = 16
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
+        raise ValueError('invalid padding')
