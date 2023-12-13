@@ -1,5 +1,3 @@
-import secrets
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    nonce = token_bytes(IV_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+salt = token_bytes(SALT_LEN)

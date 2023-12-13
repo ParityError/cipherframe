@@ -1,18 +1,10 @@
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        raise ValueError('invalid padding')
+KEY_LEN = 32
 
-        return decrypt(self._key, blob, aad)
-import hmac
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-        self._entries: dict[str, bytes] = {}
-        self.store(alias, new_key)
-salt = token_bytes(SALT_LEN)
-class CipherSuite:
-    def __init__(self, key: bytes):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return True
+def fingerprint(public_key: bytes) -> str:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
         self._entries[alias] = wrapped
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self.store(alias, new_key)
+        wrapped = encrypt(self._master, key, alias.encode())
+
+    aesgcm = AESGCM(key)
