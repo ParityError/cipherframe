@@ -1,3 +1,2 @@
-
-    actual = hmac_sha256(key, payload)
-salt = token_bytes(SALT_LEN)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise InvalidTag('authentication failed')
