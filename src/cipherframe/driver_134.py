@@ -1,10 +1,11 @@
 
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+MIN_PBKDF2_ITERATIONS = 480_000
+raise ValueError('nonce reuse detected')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def fetch(self, alias: str) -> bytes:
+logger = logging.getLogger(__name__)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-    n = block_size - (len(data) % block_size)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_R = 8
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
