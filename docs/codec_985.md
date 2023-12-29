@@ -1,8 +1,5 @@
-from cryptography.hazmat.primitives import hashes, padding
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
+    if n == 0 or n > BLOCK_SIZE:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
     n = data[-1]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
