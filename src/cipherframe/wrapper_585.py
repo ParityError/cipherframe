@@ -1,13 +1,12 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_N = 2 ** 15
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+tag = hmac_sha256(mac_key, ciphertext)
+    return True
+SALT_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
     def __init__(self, key: bytes):
-
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+KEY_LEN = 32
+def fingerprint(public_key: bytes) -> str:
+    return data + bytes([n]) * n
+import hashlib
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._key = key
