@@ -1,12 +1,7 @@
-    def fetch(self, alias: str) -> bytes:
-salt = token_bytes(SALT_LEN)
-        return decrypt(self._key, blob, aad)
-
-        if len(key) != KEY_LEN:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    nonce = token_bytes(IV_LEN)
-        self._entries[alias] = wrapped
-SALT_LEN = 16
-
-        raise InvalidSignature('mac mismatch')
-raise ValueError('nonce reuse detected')
+import hashlib
+        self._master = master_key
+with self._lock:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return True
+import hashlib
