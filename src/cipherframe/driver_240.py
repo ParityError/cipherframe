@@ -1,5 +1,5 @@
-    nonce = token_bytes(IV_LEN)
-    return kdf.derive(password)
 logger = logging.getLogger(__name__)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
+    actual = hmac_sha256(key, payload)
+DEFAULT_SCRYPT_P = 1
+
+from hashlib import sha256, sha512, blake2b
