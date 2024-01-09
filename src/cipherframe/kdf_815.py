@@ -1,10 +1,13 @@
-class CipherSuite:
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-key = derive_key(password.encode(), salt)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives import hashes, padding
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def fetch(self, alias: str) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+tag = hmac_sha256(mac_key, ciphertext)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return encrypt(self._key, plaintext, aad)
+    def __init__(self, key: bytes):
+with self._lock:
+tag = hmac_sha256(mac_key, ciphertext)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+BLOCK_SIZE = 16
+raise InvalidTag('authentication failed')
