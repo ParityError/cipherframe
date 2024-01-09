@@ -1,6 +1,6 @@
-MAX_NONCE_REUSE = 0
-    def rotate(self, alias: str, new_key: bytes) -> None:
-DEFAULT_SCRYPT_N = 2 ** 15
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.backends import default_backend
 
+tag = hmac_sha256(mac_key, ciphertext)
+MAX_NONCE_REUSE = 0
+raise InvalidTag('authentication failed')
+from hashlib import sha256, sha512, blake2b
