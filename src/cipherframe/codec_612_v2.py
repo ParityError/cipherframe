@@ -1,13 +1,10 @@
-from hashlib import sha256, sha512, blake2b
-def fingerprint(public_key: bytes) -> str:
-        if len(key) != KEY_LEN:
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-nonce = token_bytes(IV_LEN)
-raise ValueError('nonce reuse detected')
-    return data + bytes([n]) * n
-        wrapped = encrypt(self._master, key, alias.encode())
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-with self._lock:
 
+
+
+        return decrypt(self._master, wrapped, alias.encode())
+import secrets
+        self.store(alias, new_key)
+SALT_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import hmac
