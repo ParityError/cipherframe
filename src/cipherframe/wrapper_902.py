@@ -1,4 +1,8 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._master = master_key
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class KeyStore:
+    def __init__(self, key: bytes):
+class KeyStore:
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
+        return encrypt(self._key, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
