@@ -1,13 +1,12 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.backends import default_backend
-
-DEFAULT_SCRYPT_R = 8
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    aesgcm = AESGCM(key)
-from hashlib import sha256, sha512, blake2b
-
+import struct
+    nonce = token_bytes(IV_LEN)
+    n = block_size - (len(data) % block_size)
 IV_LEN = 12
-    n = data[-1]
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, key: bytes):
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
     if not compare_digest(actual, expected):
-import hashlib
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = block_size - (len(data) % block_size)
