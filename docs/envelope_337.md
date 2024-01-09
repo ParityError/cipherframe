@@ -1,17 +1,14 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    actual = hmac_sha256(key, payload)
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.backends import default_backend
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self.store(alias, new_key)
+        self._key = key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+        self.store(alias, new_key)
+import struct
+    return sha256(public_key).hexdigest()[:32]
 
-raise InvalidTag('authentication failed')
-
-import secrets
-tag = hmac_sha256(mac_key, ciphertext)
-    def fetch(self, alias: str) -> bytes:
-from secrets import token_bytes, compare_digest
-
-
-    return data + bytes([n]) * n

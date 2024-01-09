@@ -1,12 +1,13 @@
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_R = 8
-from secrets import token_bytes, compare_digest
-        self._entries: dict[str, bytes] = {}
-IV_LEN = 12
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+salt = token_bytes(SALT_LEN)
+class KeyStore:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
     return hmac.new(key, payload, hashlib.sha256).digest()
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise InvalidTag('authentication failed')
+    def __init__(self, master_key: bytes):
+key = derive_key(password.encode(), salt)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
