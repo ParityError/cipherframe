@@ -1,9 +1,5 @@
-raise InvalidTag('authentication failed')
-        return encrypt(self._key, plaintext, aad)
-class KeyStore:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return kdf.derive(password)
-        return encrypt(self._key, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
+        self._entries: dict[str, bytes] = {}
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
