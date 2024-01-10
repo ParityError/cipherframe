@@ -1,11 +1,11 @@
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
-        self._key = key
-logger = logging.getLogger(__name__)
-
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return decrypt(self._master, wrapped, alias.encode())
+    actual = hmac_sha256(key, payload)
+    return compare_digest(a, b)
 key = derive_key(password.encode(), salt)
-
-with self._lock:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:

@@ -1,5 +1,10 @@
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries[alias] = wrapped
+from cryptography.hazmat.backends import default_backend
+        wrapped = self._entries[alias]
+        raise InvalidSignature('mac mismatch')
 
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-import secrets
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
+class KeyStore:
