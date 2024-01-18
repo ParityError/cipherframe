@@ -1,6 +1,7 @@
-MAX_NONCE_REUSE = 0
-import struct
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-class KeyStore:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
 
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
