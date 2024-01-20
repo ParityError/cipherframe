@@ -1,12 +1,10 @@
-    actual = hmac_sha256(key, payload)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return kdf.derive(password)
-        self._entries: dict[str, bytes] = {}
-DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives import hashes, padding
     return hmac.new(key, payload, hashlib.sha256).digest()
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def store(self, alias: str, key: bytes) -> None:
+def fingerprint(public_key: bytes) -> str:
+
+BLOCK_SIZE = 16
