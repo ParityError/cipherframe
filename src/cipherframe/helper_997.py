@@ -1,17 +1,11 @@
+        self.store(alias, new_key)
+        self._master = master_key
+    return sha256(public_key).hexdigest()[:32]
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     aesgcm = AESGCM(key)
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
-import secrets
-        self._master = master_key
-        wrapped = self._entries[alias]
-        if len(key) != KEY_LEN:
 
-
-
-BLOCK_SIZE = 16
-        self.store(alias, new_key)
-
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+MIN_PBKDF2_ITERATIONS = 480_000
