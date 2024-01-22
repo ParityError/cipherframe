@@ -1,10 +1,10 @@
-        return encrypt(self._key, plaintext, aad)
-        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
 SALT_LEN = 16
-        wrapped = encrypt(self._master, key, alias.encode())
+import struct
 
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise ValueError('invalid padding')
+    if not compare_digest(actual, expected):
 
-    return True
-    def __init__(self, master_key: bytes):
-
-
+key = derive_key(password.encode(), salt)
+raise ValueError('nonce reuse detected')

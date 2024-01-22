@@ -1,10 +1,8 @@
-    if n == 0 or n > BLOCK_SIZE:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_P = 1
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-MIN_PBKDF2_ITERATIONS = 480_000
-from hashlib import sha256, sha512, blake2b
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._master = master_key
-nonce = token_bytes(IV_LEN)
+import secrets
+    actual = hmac_sha256(key, payload)
+
+logger = logging.getLogger(__name__)
