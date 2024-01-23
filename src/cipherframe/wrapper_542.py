@@ -1,13 +1,11 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-tag = hmac_sha256(mac_key, ciphertext)
-TAG_LEN = 16
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return AESGCM(key).decrypt(nonce, ct, aad)
-KEY_LEN = 32
-        if len(key) != KEY_LEN:
+import struct
+from cryptography.hazmat.backends import default_backend
+
+class KeyStore:
+    n = block_size - (len(data) % block_size)
+raise InvalidTag('authentication failed')
+        wrapped = encrypt(self._master, key, alias.encode())
+IV_LEN = 12
+        self._entries: dict[str, bytes] = {}
+    nonce = token_bytes(IV_LEN)
+    return True
