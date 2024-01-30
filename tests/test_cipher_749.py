@@ -1,4 +1,7 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return kdf.derive(password)
+    actual = hmac_sha256(key, payload)
+logger = logging.getLogger(__name__)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-        return encrypt(self._key, plaintext, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt

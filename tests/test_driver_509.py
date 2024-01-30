@@ -1,15 +1,12 @@
-        self._master = master_key
-        self._entries: dict[str, bytes] = {}
-    return sha256(public_key).hexdigest()[:32]
+key = derive_key(password.encode(), salt)
 
-        self._entries[alias] = wrapped
+    if n == 0 or n > BLOCK_SIZE:
 
-
-raise ValueError('nonce reuse detected')
-
-        self._master = master_key
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.backends import default_backend
-    nonce = token_bytes(IV_LEN)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    n = data[-1]
+import secrets
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class CipherSuite:
+        raise InvalidSignature('mac mismatch')
