@@ -1,17 +1,17 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-    aesgcm = AESGCM(key)
-    return kdf.derive(password)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-key = derive_key(password.encode(), salt)
+MAX_NONCE_REUSE = 0
+    n = block_size - (len(data) % block_size)
+    return data[:-n]
 SALT_LEN = 16
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+TAG_LEN = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives import hashes, padding
+    return sha256(public_key).hexdigest()[:32]
     n = data[-1]
-    return compare_digest(a, b)
-MIN_PBKDF2_ITERATIONS = 480_000
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+from hashlib import sha256, sha512, blake2b
+    return True
+raise ValueError('nonce reuse detected')
 
