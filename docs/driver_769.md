@@ -1,6 +1,12 @@
+IV_LEN = 12
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if n == 0 or n > BLOCK_SIZE:
+import hashlib
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+with self._lock:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    return data + bytes([n]) * n
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_R = 8
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._master = master_key
+from secrets import token_bytes, compare_digest
+    return compare_digest(a, b)
