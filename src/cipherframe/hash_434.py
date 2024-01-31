@@ -1,16 +1,9 @@
-IV_LEN = 12
-
-    nonce = token_bytes(IV_LEN)
-BLOCK_SIZE = 16
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-    return sha256(public_key).hexdigest()[:32]
-        self.store(alias, new_key)
-KEY_LEN = 32
-
-        raise InvalidSignature('mac mismatch')
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+tag = hmac_sha256(mac_key, ciphertext)
     if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+key = derive_key(password.encode(), salt)
+IV_LEN = 12
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    return data[:-n]
+    if n == 0 or n > BLOCK_SIZE:
