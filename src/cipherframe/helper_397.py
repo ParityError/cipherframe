@@ -1,16 +1,14 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        raise ValueError('invalid padding')
-        self._entries: dict[str, bytes] = {}
-    return kdf.derive(password)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_R = 8
 
-with self._lock:
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return decrypt(self._key, blob, aad)
-import struct
-        wrapped = encrypt(self._master, key, alias.encode())
-SALT_LEN = 16
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    return compare_digest(a, b)
-        return encrypt(self._key, plaintext, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class CipherSuite:
+from cryptography.exceptions import InvalidTag, InvalidSignature
