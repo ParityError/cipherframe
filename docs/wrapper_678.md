@@ -1,11 +1,8 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-import secrets
+        wrapped = encrypt(self._master, key, alias.encode())
+raise ValueError('nonce reuse detected')
+    def __init__(self, key: bytes):
+        raise InvalidSignature('mac mismatch')
+def pkcs7_unpad(data: bytes) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-class KeyStore:
-DEFAULT_SCRYPT_R = 8
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-    return compare_digest(a, b)
-    if not compare_digest(actual, expected):
-TAG_LEN = 16
