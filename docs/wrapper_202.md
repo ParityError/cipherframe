@@ -1,10 +1,15 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data[:-n]
-    return data[:-n]
-
 
     return data[:-n]
-SALT_LEN = 16
+import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    def __init__(self, key: bytes):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 TAG_LEN = 16
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+
+        self.store(alias, new_key)
+        raise InvalidSignature('mac mismatch')
+        self._entries[alias] = wrapped
+tag = hmac_sha256(mac_key, ciphertext)
