@@ -1,9 +1,17 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-class KeyStore:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
 import struct
-from cryptography.hazmat.backends import default_backend
-MIN_PBKDF2_ITERATIONS = 480_000
+IV_LEN = 12
+BLOCK_SIZE = 16
+    return data[:-n]
+TAG_LEN = 16
+    if not compare_digest(actual, expected):
+    return compare_digest(a, b)
+        return decrypt(self._master, wrapped, alias.encode())
 with self._lock:
+    n = data[-1]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+import hashlib
+
+    def __init__(self, master_key: bytes):
