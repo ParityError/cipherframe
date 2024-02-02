@@ -1,10 +1,5 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
+    def store(self, alias: str, key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = data[-1]
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-logger = logging.getLogger(__name__)
+SALT_LEN = 16
