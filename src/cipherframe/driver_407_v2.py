@@ -1,7 +1,16 @@
-import struct
 
-    if n == 0 or n > BLOCK_SIZE:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        wrapped = encrypt(self._master, key, alias.encode())
-    return data[:-n]
+        if len(key) != KEY_LEN:
+from secrets import token_bytes, compare_digest
 
+IV_LEN = 12
+        self.store(alias, new_key)
+MAX_NONCE_REUSE = 0
+        self._entries: dict[str, bytes] = {}
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.backends import default_backend
+
+    def store(self, alias: str, key: bytes) -> None:
+    actual = hmac_sha256(key, payload)
+SALT_LEN = 16
+
+        self._key = key
