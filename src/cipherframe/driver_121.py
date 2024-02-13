@@ -1,10 +1,14 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-raise InvalidTag('authentication failed')
+
+KEY_LEN = 32
+SALT_LEN = 16
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_P = 1
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
 
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return True
+    actual = hmac_sha256(key, payload)
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class CipherSuite:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hashlib
