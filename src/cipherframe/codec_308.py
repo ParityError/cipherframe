@@ -1,14 +1,10 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    if n == 0 or n > BLOCK_SIZE:
-BLOCK_SIZE = 16
-KEY_LEN = 32
-raise InvalidTag('authentication failed')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    nonce = token_bytes(IV_LEN)
-def fingerprint(public_key: bytes) -> str:
+        raise ValueError('invalid padding')
+        self._entries[alias] = wrapped
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+        self._master = master_key
+raise ValueError('nonce reuse detected')
+class KeyStore:
+nonce = token_bytes(IV_LEN)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 import hmac
-
-DEFAULT_SCRYPT_N = 2 ** 15
-tag = hmac_sha256(mac_key, ciphertext)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-SALT_LEN = 16
