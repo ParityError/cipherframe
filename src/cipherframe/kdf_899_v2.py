@@ -1,10 +1,13 @@
-import struct
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
+    n = data[-1]
 
-salt = token_bytes(SALT_LEN)
-        wrapped = self._entries[alias]
-SALT_LEN = 16
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-salt = token_bytes(SALT_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+
     nonce = token_bytes(IV_LEN)
+def constant_time_eq(a: bytes, b: bytes) -> bool:

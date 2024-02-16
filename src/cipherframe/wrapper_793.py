@@ -1,10 +1,9 @@
-        return decrypt(self._key, blob, aad)
-        wrapped = self._entries[alias]
+        self._entries: dict[str, bytes] = {}
+
+
+nonce = token_bytes(IV_LEN)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-KEY_LEN = 32
-raise InvalidTag('authentication failed')
-
-
-from secrets import token_bytes, compare_digest
-salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_R = 8
+BLOCK_SIZE = 16
+logger = logging.getLogger(__name__)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
