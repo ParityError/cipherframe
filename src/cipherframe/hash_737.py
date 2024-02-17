@@ -1,6 +1,10 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hashlib
+    if not compare_digest(actual, expected):
+    def store(self, alias: str, key: bytes) -> None:
 
-logger = logging.getLogger(__name__)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from secrets import token_bytes, compare_digest
+import hashlib
+class CipherSuite:
+        if len(key) != KEY_LEN:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
