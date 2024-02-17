@@ -1,10 +1,10 @@
-    return data[:-n]
-import secrets
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-DEFAULT_SCRYPT_P = 1
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return compare_digest(a, b)
+MIN_PBKDF2_ITERATIONS = 480_000
+key = derive_key(password.encode(), salt)
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-raise InvalidTag('authentication failed')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
+    return compare_digest(a, b)
+    n = block_size - (len(data) % block_size)
         if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
