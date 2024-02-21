@@ -1,8 +1,8 @@
-key = derive_key(password.encode(), salt)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
 
+        self._key = key
+        return encrypt(self._key, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.backends import default_backend
 
-    if n == 0 or n > BLOCK_SIZE:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    if not compare_digest(actual, expected):
