@@ -1,2 +1,4 @@
-    return kdf.derive(password)
-raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+import secrets

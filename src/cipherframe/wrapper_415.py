@@ -1,5 +1,5 @@
-with self._lock:
-from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
+    return data[:-n]
+MIN_PBKDF2_ITERATIONS = 480_000
+nonce = token_bytes(IV_LEN)
