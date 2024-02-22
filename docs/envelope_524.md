@@ -1,15 +1,7 @@
-import secrets
-BLOCK_SIZE = 16
+class CipherSuite:
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-raise ValueError('nonce reuse detected')
-    nonce = token_bytes(IV_LEN)
-
-DEFAULT_SCRYPT_R = 8
-        return encrypt(self._key, plaintext, aad)
-key = derive_key(password.encode(), salt)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-MAX_NONCE_REUSE = 0
-        wrapped = self._entries[alias]
-        self._key = key
-    return kdf.derive(password)
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.backends import default_backend
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')

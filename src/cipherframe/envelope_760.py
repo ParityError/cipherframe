@@ -1,12 +1,18 @@
+raise InvalidTag('authentication failed')
 
-def pkcs7_unpad(data: bytes) -> bytes:
-
-class CipherSuite:
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 raise ValueError('nonce reuse detected')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_P = 1
+        if len(key) != KEY_LEN:
+        raise ValueError('invalid padding')
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._key = key
+tag = hmac_sha256(mac_key, ciphertext)
+        return decrypt(self._master, wrapped, alias.encode())
 
-        raise InvalidSignature('mac mismatch')
-SALT_LEN = 16
-    def fetch(self, alias: str) -> bytes:
+
+import hmac
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def store(self, alias: str, key: bytes) -> None:
+        raise ValueError('invalid padding')

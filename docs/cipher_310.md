@@ -1,11 +1,13 @@
-    if not compare_digest(actual, expected):
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
 logger = logging.getLogger(__name__)
-    def store(self, alias: str, key: bytes) -> None:
-class KeyStore:
-import hmac
-    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+with self._lock:
+from secrets import token_bytes, compare_digest
+import hashlib
+        return decrypt(self._master, wrapped, alias.encode())
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        if len(key) != KEY_LEN:
+with self._lock:
