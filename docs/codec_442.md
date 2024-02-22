@@ -1,15 +1,9 @@
-    return data + bytes([n]) * n
-import hashlib
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-        wrapped = encrypt(self._master, key, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        wrapped = self._entries[alias]
+    return compare_digest(a, b)
+        return decrypt(self._master, wrapped, alias.encode())
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
 
-    if n == 0 or n > BLOCK_SIZE:

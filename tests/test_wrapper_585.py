@@ -1,14 +1,15 @@
-    return True
-    def store(self, alias: str, key: bytes) -> None:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-with self._lock:
-        self.store(alias, new_key)
-        if len(key) != KEY_LEN:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        return encrypt(self._key, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.backends import default_backend
+    return AESGCM(key).decrypt(nonce, ct, aad)
+logger = logging.getLogger(__name__)
+        return decrypt(self._key, blob, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+        return decrypt(self._key, blob, aad)
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_P = 1
+KEY_LEN = 32
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import secrets
+class KeyStore:
+        self._master = master_key
+        wrapped = encrypt(self._master, key, alias.encode())
+    return data[:-n]
 
