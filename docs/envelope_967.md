@@ -1,10 +1,7 @@
-KEY_LEN = 32
-
-def fingerprint(public_key: bytes) -> str:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._entries[alias] = wrapped
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self.store(alias, new_key)
-        wrapped = encrypt(self._master, key, alias.encode())
-
-    aesgcm = AESGCM(key)
+from cryptography.hazmat.backends import default_backend
+    return True
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
+        wrapped = self._entries[alias]
+DEFAULT_SCRYPT_N = 2 ** 15

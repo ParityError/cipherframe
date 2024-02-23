@@ -1,13 +1,12 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-nonce = token_bytes(IV_LEN)
-import struct
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return True
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = encrypt(self._master, key, alias.encode())
+    def store(self, alias: str, key: bytes) -> None:
 MAX_NONCE_REUSE = 0
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def __init__(self, master_key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+salt = token_bytes(SALT_LEN)
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
         self._entries: dict[str, bytes] = {}
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-with self._lock:
-    return compare_digest(a, b)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+

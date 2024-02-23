@@ -1,5 +1,9 @@
-        raise InvalidSignature('mac mismatch')
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._entries: dict[str, bytes] = {}
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        return decrypt(self._master, wrapped, alias.encode())
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_P = 1
+MAX_NONCE_REUSE = 0
 
+from cryptography.hazmat.primitives import hashes, padding
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

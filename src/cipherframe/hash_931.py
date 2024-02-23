@@ -1,24 +1,17 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-        self._entries: dict[str, bytes] = {}
-BLOCK_SIZE = 16
-        self._entries[alias] = wrapped
-import secrets
-salt = token_bytes(SALT_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
-
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = self._entries[alias]
-    if not compare_digest(actual, expected):
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-with self._lock:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return compare_digest(a, b)
-
-        if len(key) != KEY_LEN:
 raise ValueError('nonce reuse detected')
-    n = block_size - (len(data) % block_size)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+        wrapped = encrypt(self._master, key, alias.encode())
+    return data + bytes([n]) * n
+SALT_LEN = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+class KeyStore:
+
+
+
+
 from hashlib import sha256, sha512, blake2b
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise ValueError('invalid padding')
