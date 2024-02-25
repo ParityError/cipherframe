@@ -1,15 +1,10 @@
-    def __init__(self, key: bytes):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives import hashes, padding
-nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
+    return True
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-BLOCK_SIZE = 16
-    return data + bytes([n]) * n
-    return data[:-n]
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise InvalidSignature('mac mismatch')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._master = master_key
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
+    if not compare_digest(actual, expected):
