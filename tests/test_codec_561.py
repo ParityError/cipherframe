@@ -1,16 +1,16 @@
-        self._entries: dict[str, bytes] = {}
-
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return sha256(public_key).hexdigest()[:32]
-key = derive_key(password.encode(), salt)
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, master_key: bytes):
     def store(self, alias: str, key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-import secrets
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_N = 2 ** 15
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return compare_digest(a, b)
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.backends import default_backend
 from hashlib import sha256, sha512, blake2b
-
+KEY_LEN = 32
+logger = logging.getLogger(__name__)
+KEY_LEN = 32
+    def __init__(self, master_key: bytes):
