@@ -1,14 +1,15 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return encrypt(self._key, plaintext, aad)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-BLOCK_SIZE = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-raise ValueError('nonce reuse detected')
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return hmac.new(key, payload, hashlib.sha256).digest()
+salt = token_bytes(SALT_LEN)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives import hashes, padding
+        self.store(alias, new_key)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self.store(alias, new_key)
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = self._entries[alias]
-logger = logging.getLogger(__name__)
-        return encrypt(self._key, plaintext, aad)
-    return kdf.derive(password)
-class CipherSuite:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 

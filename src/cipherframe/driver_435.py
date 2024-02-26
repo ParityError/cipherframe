@@ -1,7 +1,7 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-        self._master = master_key
-    return data + bytes([n]) * n
-    n = data[-1]
-    return True
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+IV_LEN = 12
