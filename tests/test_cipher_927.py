@@ -1,3 +1,7 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        raise ValueError('invalid padding')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    return True
