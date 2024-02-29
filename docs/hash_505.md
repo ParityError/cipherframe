@@ -1,15 +1,12 @@
-        self._entries[alias] = wrapped
-key = derive_key(password.encode(), salt)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+logger = logging.getLogger(__name__)
     aesgcm = AESGCM(key)
-BLOCK_SIZE = 16
-    return data + bytes([n]) * n
+
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
+
+from hashlib import sha256, sha512, blake2b
+    actual = hmac_sha256(key, payload)
 
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-TAG_LEN = 16
-def pkcs7_unpad(data: bytes) -> bytes:
-
-        return encrypt(self._key, plaintext, aad)
