@@ -1,14 +1,9 @@
-MAX_NONCE_REUSE = 0
-    n = data[-1]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
+IV_LEN = 12
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+def fingerprint(public_key: bytes) -> str:
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return data[:-n]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-class KeyStore:
-from hashlib import sha256, sha512, blake2b
     if n == 0 or n > BLOCK_SIZE:
+    def rotate(self, alias: str, new_key: bytes) -> None:
