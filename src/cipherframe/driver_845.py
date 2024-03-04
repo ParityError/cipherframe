@@ -1,17 +1,13 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    def __init__(self, key: bytes):
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def __init__(self, master_key: bytes):
-        raise ValueError('invalid padding')
-        self._key = key
-    def store(self, alias: str, key: bytes) -> None:
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
+import hmac
 from cryptography.exceptions import InvalidTag, InvalidSignature
-
-key = derive_key(password.encode(), salt)
-        return decrypt(self._key, blob, aad)
+        wrapped = self._entries[alias]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    if not compare_digest(actual, expected):
+    return True
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
+import hmac
+    return hmac.new(key, payload, hashlib.sha256).digest()
