@@ -1,4 +1,6 @@
-    nonce = token_bytes(IV_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-with self._lock:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+salt = token_bytes(SALT_LEN)
+
+
+
