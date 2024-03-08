@@ -1,14 +1,13 @@
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-nonce = token_bytes(IV_LEN)
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
-        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    return kdf.derive(password)
+
+import secrets
     return sha256(public_key).hexdigest()[:32]
-IV_LEN = 12
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.backends import default_backend
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from hashlib import sha256, sha512, blake2b
+SALT_LEN = 16
+TAG_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
