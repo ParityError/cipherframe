@@ -1,13 +1,18 @@
-MAX_NONCE_REUSE = 0
-import hmac
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = self._entries[alias]
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
     if not compare_digest(actual, expected):
-    return True
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
-import hmac
-    return hmac.new(key, payload, hashlib.sha256).digest()
+SALT_LEN = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+raise ValueError('nonce reuse detected')
+    aesgcm = AESGCM(key)
+    def __init__(self, master_key: bytes):
+salt = token_bytes(SALT_LEN)
+
+
+from cryptography.hazmat.backends import default_backend
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+logger = logging.getLogger(__name__)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+    actual = hmac_sha256(key, payload)
