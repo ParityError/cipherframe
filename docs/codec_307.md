@@ -1,10 +1,16 @@
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries[alias] = wrapped
-    actual = hmac_sha256(key, payload)
-    def __init__(self, key: bytes):
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-KEY_LEN = 32
+    aesgcm = AESGCM(key)
+MIN_PBKDF2_ITERATIONS = 480_000
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce = token_bytes(IV_LEN)
 class KeyStore:
-logger = logging.getLogger(__name__)
-    def fetch(self, alias: str) -> bytes:
-        self._entries: dict[str, bytes] = {}
+nonce = token_bytes(IV_LEN)
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+class CipherSuite:
+class KeyStore:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+        raise InvalidSignature('mac mismatch')
+raise InvalidTag('authentication failed')
