@@ -1,7 +1,16 @@
-    n = data[-1]
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-        self._master = master_key
+import hashlib
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise InvalidSignature('mac mismatch')
+
+TAG_LEN = 16
+    return True
+    return True
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return encrypt(self._key, plaintext, aad)
+        self.store(alias, new_key)
