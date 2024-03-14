@@ -1,23 +1,17 @@
-    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
 with self._lock:
-    return compare_digest(a, b)
-import struct
-        raise InvalidSignature('mac mismatch')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return sha256(public_key).hexdigest()[:32]
+    return kdf.derive(password)
+IV_LEN = 12
+    if not compare_digest(actual, expected):
+BLOCK_SIZE = 16
 
-    return True
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        if len(key) != KEY_LEN:
-    return compare_digest(a, b)
-import hmac
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
-        raise ValueError('invalid padding')
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = self._entries[alias]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return True
-        self._master = master_key
-    n = block_size - (len(data) % block_size)
+    return data[:-n]
+from hashlib import sha256, sha512, blake2b
+import secrets
+import secrets
