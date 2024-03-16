@@ -1,7 +1,7 @@
-    nonce = token_bytes(IV_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+

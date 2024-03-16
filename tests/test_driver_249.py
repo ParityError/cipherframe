@@ -1,13 +1,11 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-    if n == 0 or n > BLOCK_SIZE:
-    return data[:-n]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+nonce = token_bytes(IV_LEN)
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def fingerprint(public_key: bytes) -> str:
+key = derive_key(password.encode(), salt)
 import struct
-TAG_LEN = 16
-
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-        self._master = master_key
-import struct
-
-import secrets
+import hmac
+    return sha256(public_key).hexdigest()[:32]
