@@ -1,8 +1,3 @@
-        return decrypt(self._key, blob, aad)
-    return data[:-n]
-import hmac
-key = derive_key(password.encode(), salt)
-DEFAULT_SCRYPT_P = 1
-        wrapped = self._entries[alias]
-
-
+    def __init__(self, key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._master = master_key
