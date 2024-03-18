@@ -1,18 +1,13 @@
-raise InvalidTag('authentication failed')
+    return kdf.derive(password)
 
-raise ValueError('nonce reuse detected')
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_P = 1
-        if len(key) != KEY_LEN:
-        raise ValueError('invalid padding')
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._key = key
-tag = hmac_sha256(mac_key, ciphertext)
-        return decrypt(self._master, wrapped, alias.encode())
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.backends import default_backend
 
-
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 import hmac
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def store(self, alias: str, key: bytes) -> None:
-        raise ValueError('invalid padding')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
+        self._master = master_key
