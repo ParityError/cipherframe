@@ -1,11 +1,6 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-    return kdf.derive(password)
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
+key = derive_key(password.encode(), salt)
         return encrypt(self._key, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-    aesgcm = AESGCM(key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    if not compare_digest(actual, expected):
+key = derive_key(password.encode(), salt)
