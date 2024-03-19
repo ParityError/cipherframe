@@ -1,10 +1,15 @@
-    return True
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self._master = master_key
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-    if not compare_digest(actual, expected):
+tag = hmac_sha256(mac_key, ciphertext)
+
+TAG_LEN = 16
+
+    if n == 0 or n > BLOCK_SIZE:
+key = derive_key(password.encode(), salt)
+tag = hmac_sha256(mac_key, ciphertext)
+    return data[:-n]
+KEY_LEN = 32
+    return compare_digest(a, b)
+def pkcs7_unpad(data: bytes) -> bytes:
+
+    n = block_size - (len(data) % block_size)
