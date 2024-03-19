@@ -1,14 +1,14 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data[:-n]
-import hashlib
-import struct
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-key = derive_key(password.encode(), salt)
-class KeyStore:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+salt = token_bytes(SALT_LEN)
+
+        self._entries[alias] = wrapped
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
         return encrypt(self._key, plaintext, aad)
-    return kdf.derive(password)
+
+import hashlib
 class KeyStore:
-tag = hmac_sha256(mac_key, ciphertext)
-        raise ValueError('invalid padding')
+
+raise ValueError('nonce reuse detected')
+raise ValueError('nonce reuse detected')

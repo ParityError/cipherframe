@@ -1,14 +1,9 @@
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.backends import default_backend
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-raise ValueError('nonce reuse detected')
-        if len(key) != KEY_LEN:
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise ValueError('invalid padding')
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise InvalidSignature('mac mismatch')
-    def store(self, alias: str, key: bytes) -> None:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+
+
+    def __init__(self, master_key: bytes):
+    return data[:-n]
+    return kdf.derive(password)

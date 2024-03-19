@@ -1,14 +1,10 @@
-from secrets import token_bytes, compare_digest
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return compare_digest(a, b)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-
-
-    return data + bytes([n]) * n
-def pkcs7_unpad(data: bytes) -> bytes:
-    n = data[-1]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-key = derive_key(password.encode(), salt)
-
+import secrets
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+BLOCK_SIZE = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+logger = logging.getLogger(__name__)
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = encrypt(self._master, key, alias.encode())
+    def __init__(self, master_key: bytes):
