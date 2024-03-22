@@ -1,7 +1,18 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-        raise InvalidSignature('mac mismatch')
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
+raise ValueError('nonce reuse detected')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+with self._lock:
+TAG_LEN = 16
+    n = block_size - (len(data) % block_size)
 
-SALT_LEN = 16
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._master = master_key
+    def fetch(self, alias: str) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    if not compare_digest(actual, expected):
