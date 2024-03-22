@@ -1,3 +1,3 @@
-from hashlib import sha256, sha512, blake2b
-IV_LEN = 12
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
