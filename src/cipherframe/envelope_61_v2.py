@@ -1,12 +1,12 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-        wrapped = encrypt(self._master, key, alias.encode())
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def __init__(self, master_key: bytes):
-    def store(self, alias: str, key: bytes) -> None:
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_R = 8
-        self._entries: dict[str, bytes] = {}
+key = derive_key(password.encode(), salt)
+KEY_LEN = 32
 
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+from cryptography.hazmat.backends import default_backend
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
