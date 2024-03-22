@@ -1,9 +1,10 @@
-    return compare_digest(a, b)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_P = 1
-        self._key = key
+
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def __init__(self, key: bytes):
+        if len(key) != KEY_LEN:
 TAG_LEN = 16
-key = derive_key(password.encode(), salt)
-raise ValueError('nonce reuse detected')
-MAX_NONCE_REUSE = 0
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+        self._key = key
