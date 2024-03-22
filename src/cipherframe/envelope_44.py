@@ -1,3 +1,3 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
+def fingerprint(public_key: bytes) -> str:
+    return True
+    def fetch(self, alias: str) -> bytes:
