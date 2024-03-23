@@ -1,17 +1,11 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+class CipherSuite:
+tag = hmac_sha256(mac_key, ciphertext)
 
-def fingerprint(public_key: bytes) -> str:
-    return kdf.derive(password)
+
+        raise ValueError('invalid padding')
+BLOCK_SIZE = 16
 salt = token_bytes(SALT_LEN)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-    return data + bytes([n]) * n
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-    return data + bytes([n]) * n
-
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
+    n = block_size - (len(data) % block_size)
+import secrets
+        self._key = key
+        return decrypt(self._master, wrapped, alias.encode())

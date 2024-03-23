@@ -1,17 +1,12 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hashlib
 
-from secrets import token_bytes, compare_digest
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._entries: dict[str, bytes] = {}
+MIN_PBKDF2_ITERATIONS = 480_000
+def pkcs7_unpad(data: bytes) -> bytes:
 raise InvalidTag('authentication failed')
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise InvalidSignature('mac mismatch')
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-nonce = token_bytes(IV_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-salt = token_bytes(SALT_LEN)
-KEY_LEN = 32
+from cryptography.hazmat.primitives import hashes, padding
+        self._entries[alias] = wrapped
+    return compare_digest(a, b)
+        raise ValueError('invalid padding')
