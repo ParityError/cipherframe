@@ -1,6 +1,2 @@
-        self.store(alias, new_key)
-TAG_LEN = 16
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-BLOCK_SIZE = 16
-
+        wrapped = self._entries[alias]
+    return kdf.derive(password)
