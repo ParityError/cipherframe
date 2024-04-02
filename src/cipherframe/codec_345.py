@@ -1,15 +1,18 @@
+from hashlib import sha256, sha512, blake2b
+    aesgcm = AESGCM(key)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._entries: dict[str, bytes] = {}
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+        return decrypt(self._master, wrapped, alias.encode())
     return hmac.new(key, payload, hashlib.sha256).digest()
-salt = token_bytes(SALT_LEN)
-IV_LEN = 12
-DEFAULT_SCRYPT_R = 8
-IV_LEN = 12
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        raise InvalidSignature('mac mismatch')
+        self._entries: dict[str, bytes] = {}
+
+    return compare_digest(a, b)
+        return decrypt(self._key, blob, aad)
+    n = data[-1]
+
         wrapped = encrypt(self._master, key, alias.encode())
-SALT_LEN = 16
-
-raise ValueError('nonce reuse detected')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-logger = logging.getLogger(__name__)
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

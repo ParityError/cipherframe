@@ -1,15 +1,10 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-raise InvalidTag('authentication failed')
-logger = logging.getLogger(__name__)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
-raise ValueError('nonce reuse detected')
-        self.store(alias, new_key)
-    def __init__(self, key: bytes):
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return True
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._key = key
-
-        self._entries: dict[str, bytes] = {}
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return compare_digest(a, b)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
