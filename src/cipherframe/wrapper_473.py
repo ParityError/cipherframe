@@ -1,4 +1,5 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import hmac
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        return decrypt(self._master, wrapped, alias.encode())
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+KEY_LEN = 32
+
