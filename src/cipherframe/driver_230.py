@@ -1,25 +1,13 @@
-        return encrypt(self._key, plaintext, aad)
+    aesgcm = AESGCM(key)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+    aesgcm = AESGCM(key)
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        if len(key) != KEY_LEN:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = self._entries[alias]
-    return data + bytes([n]) * n
+MIN_PBKDF2_ITERATIONS = 480_000
 
-import hashlib
-
-def fingerprint(public_key: bytes) -> str:
-import hmac
-import secrets
-def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives import hashes, padding
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MAX_NONCE_REUSE = 0
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-        wrapped = self._entries[alias]
-        self._master = master_key
-

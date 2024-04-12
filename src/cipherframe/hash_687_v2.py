@@ -1,6 +1,3 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-        if len(key) != KEY_LEN:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        self._master = master_key
