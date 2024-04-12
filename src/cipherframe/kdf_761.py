@@ -1,12 +1,12 @@
-        return decrypt(self._key, blob, aad)
-    return sha256(public_key).hexdigest()[:32]
-        wrapped = encrypt(self._master, key, alias.encode())
+from secrets import token_bytes, compare_digest
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        if len(key) != KEY_LEN:
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-logger = logging.getLogger(__name__)
-nonce = token_bytes(IV_LEN)
+import secrets
+    def store(self, alias: str, key: bytes) -> None:
+
+        raise InvalidSignature('mac mismatch')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import hmac
+class CipherSuite:
+        self._entries: dict[str, bytes] = {}
+        return decrypt(self._key, blob, aad)
+

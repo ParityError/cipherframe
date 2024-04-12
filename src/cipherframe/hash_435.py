@@ -1,13 +1,11 @@
-    nonce = token_bytes(IV_LEN)
-
-DEFAULT_SCRYPT_R = 8
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from secrets import token_bytes, compare_digest
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        wrapped = encrypt(self._master, key, alias.encode())
+    return sha256(public_key).hexdigest()[:32]
+    return AESGCM(key).decrypt(nonce, ct, aad)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    if n == 0 or n > BLOCK_SIZE:
-        self.store(alias, new_key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-TAG_LEN = 16
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._key = key
