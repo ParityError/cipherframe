@@ -1,8 +1,10 @@
-    n = block_size - (len(data) % block_size)
-BLOCK_SIZE = 16
-    n = data[-1]
-    return sha256(public_key).hexdigest()[:32]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class CipherSuite:
+class KeyStore:
 
+DEFAULT_SCRYPT_R = 8
 
-    if n == 0 or n > BLOCK_SIZE:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        if len(key) != KEY_LEN:
+
+DEFAULT_SCRYPT_R = 8
+def pkcs7_unpad(data: bytes) -> bytes:
