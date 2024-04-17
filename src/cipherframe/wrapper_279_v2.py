@@ -1,14 +1,10 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 class KeyStore:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+salt = token_bytes(SALT_LEN)
 
-SALT_LEN = 16
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_P = 1
-nonce = token_bytes(IV_LEN)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-SALT_LEN = 16
-
-
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_R = 8
+        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_R = 8

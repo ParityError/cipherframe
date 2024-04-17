@@ -1,12 +1,15 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_P = 1
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    def store(self, alias: str, key: bytes) -> None:
 
-key = derive_key(password.encode(), salt)
-    actual = hmac_sha256(key, payload)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-TAG_LEN = 16
+nonce = token_bytes(IV_LEN)
+        self._master = master_key
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def __init__(self, key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
