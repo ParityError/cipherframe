@@ -1,18 +1,10 @@
-        wrapped = self._entries[alias]
-    return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._entries[alias] = wrapped
+from hashlib import sha256, sha512, blake2b
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from cryptography.hazmat.primitives import hashes, padding
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-DEFAULT_SCRYPT_R = 8
-    def store(self, alias: str, key: bytes) -> None:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_P = 1
-    return True
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data + bytes([n]) * n
-raise ValueError('nonce reuse detected')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return encrypt(self._key, plaintext, aad)
+    def __init__(self, key: bytes):
+raise InvalidTag('authentication failed')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
