@@ -1,18 +1,12 @@
-        self._entries[alias] = wrapped
-    nonce = token_bytes(IV_LEN)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self.store(alias, new_key)
-    def __init__(self, master_key: bytes):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-import hashlib
+TAG_LEN = 16
+    return data[:-n]
+    return True
 from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    actual = hmac_sha256(key, payload)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
 
