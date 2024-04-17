@@ -1,10 +1,12 @@
+SALT_LEN = 16
+    def __init__(self, key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def __init__(self, master_key: bytes):
 
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        if len(key) != KEY_LEN:
-        self.store(alias, new_key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries: dict[str, bytes] = {}
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if n == 0 or n > BLOCK_SIZE:
+    return data + bytes([n]) * n
+    n = data[-1]
+
