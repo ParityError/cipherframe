@@ -1,8 +1,10 @@
+    return compare_digest(a, b)
 
-from cryptography.hazmat.backends import default_backend
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-IV_LEN = 12
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return decrypt(self._key, blob, aad)
+import hmac
+from hashlib import sha256, sha512, blake2b
+
+        return encrypt(self._key, plaintext, aad)
+salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
+
+
