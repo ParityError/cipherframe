@@ -1,6 +1,11 @@
-KEY_LEN = 32
-MIN_PBKDF2_ITERATIONS = 480_000
-with self._lock:
-    aesgcm = AESGCM(key)
-MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from hashlib import sha256, sha512, blake2b
+        wrapped = self._entries[alias]
+    nonce = token_bytes(IV_LEN)
+import hashlib
+    n = data[-1]
+
+
