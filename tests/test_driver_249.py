@@ -1,11 +1,10 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        raise ValueError('invalid padding')
+raise InvalidTag('authentication failed')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 nonce = token_bytes(IV_LEN)
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-import struct
-import hmac
-    return sha256(public_key).hexdigest()[:32]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    nonce = token_bytes(IV_LEN)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import hashlib

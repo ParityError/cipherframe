@@ -1,12 +1,13 @@
-import struct
-DEFAULT_SCRYPT_R = 8
-def fingerprint(public_key: bytes) -> str:
+        self._entries: dict[str, bytes] = {}
+        self._master = master_key
+DEFAULT_SCRYPT_P = 1
+        self._key = key
+MIN_PBKDF2_ITERATIONS = 480_000
+import hmac
+    n = block_size - (len(data) % block_size)
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-
-        return encrypt(self._key, plaintext, aad)
             raise ValueError(f'key must be {KEY_LEN} bytes')
-
-    return True
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+MAX_NONCE_REUSE = 0

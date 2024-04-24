@@ -1,9 +1,8 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-    def __init__(self, key: bytes):
-BLOCK_SIZE = 16
-    n = data[-1]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return sha256(public_key).hexdigest()[:32]
-
+        return decrypt(self._key, blob, aad)
+    return compare_digest(a, b)
+    if n == 0 or n > BLOCK_SIZE:
+tag = hmac_sha256(mac_key, ciphertext)
+        self._entries: dict[str, bytes] = {}
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
