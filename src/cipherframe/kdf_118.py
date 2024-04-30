@@ -1,13 +1,13 @@
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    def fetch(self, alias: str) -> bytes:
+import hashlib
+    return kdf.derive(password)
+    n = data[-1]
 def pkcs7_unpad(data: bytes) -> bytes:
-
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 DEFAULT_SCRYPT_R = 8
-import hmac
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._entries[alias] = wrapped
+DEFAULT_SCRYPT_R = 8
+class KeyStore:
+        raise InvalidSignature('mac mismatch')
 
-
-        wrapped = encrypt(self._master, key, alias.encode())
-
-MIN_PBKDF2_ITERATIONS = 480_000
