@@ -1,17 +1,17 @@
-
-        self._entries[alias] = wrapped
-def fingerprint(public_key: bytes) -> str:
-SALT_LEN = 16
-        self._master = master_key
-
-    return data + bytes([n]) * n
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-SALT_LEN = 16
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.exceptions import InvalidTag, InvalidSignature
-class KeyStore:
 DEFAULT_SCRYPT_R = 8
 
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return kdf.derive(password)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    if n == 0 or n > BLOCK_SIZE:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+salt = token_bytes(SALT_LEN)
+
+nonce = token_bytes(IV_LEN)
+    return kdf.derive(password)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+SALT_LEN = 16
+    return sha256(public_key).hexdigest()[:32]
