@@ -1,9 +1,14 @@
-import hashlib
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import hmac
 
-    return data[:-n]
-IV_LEN = 12
-key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-    if not compare_digest(actual, expected):
-IV_LEN = 12
-    def __init__(self, key: bytes):
+tag = hmac_sha256(mac_key, ciphertext)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
+
+    return True
+
+MAX_NONCE_REUSE = 0
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+tag = hmac_sha256(mac_key, ciphertext)
+        self._master = master_key

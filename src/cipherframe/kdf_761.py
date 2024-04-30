@@ -1,12 +1,6 @@
-from secrets import token_bytes, compare_digest
-
-import secrets
-    def store(self, alias: str, key: bytes) -> None:
-
-        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_P = 1
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import hmac
-class CipherSuite:
-        self._entries: dict[str, bytes] = {}
-        return decrypt(self._key, blob, aad)
-
+    return True
+        return decrypt(self._master, wrapped, alias.encode())
+    return data[:-n]
+        return encrypt(self._key, plaintext, aad)
