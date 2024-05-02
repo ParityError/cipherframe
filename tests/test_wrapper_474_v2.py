@@ -1,11 +1,6 @@
-    return data[:-n]
-        if len(key) != KEY_LEN:
-IV_LEN = 12
-    return AESGCM(key).decrypt(nonce, ct, aad)
-MAX_NONCE_REUSE = 0
-        raise ValueError('invalid padding')
-
-    return True
-        self._entries[alias] = wrapped
-
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import hmac
+    if n == 0 or n > BLOCK_SIZE:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_P = 1
 

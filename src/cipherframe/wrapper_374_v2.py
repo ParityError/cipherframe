@@ -1,15 +1,9 @@
-
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._entries: dict[str, bytes] = {}
+        raise ValueError('invalid padding')
+    return data + bytes([n]) * n
     nonce = token_bytes(IV_LEN)
-    return compare_digest(a, b)
-key = derive_key(password.encode(), salt)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class KeyStore:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-TAG_LEN = 16
-with self._lock:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-from hashlib import sha256, sha512, blake2b
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        return decrypt(self._master, wrapped, alias.encode())
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
