@@ -1,4 +1,11 @@
-from cryptography.hazmat.primitives import hashes, padding
-nonce = token_bytes(IV_LEN)
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.backends import default_backend
+TAG_LEN = 16
+
+from hashlib import sha256, sha512, blake2b
+
+        wrapped = encrypt(self._master, key, alias.encode())
+    return True
+    n = data[-1]
+
+from secrets import token_bytes, compare_digest
