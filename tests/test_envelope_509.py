@@ -1,22 +1,11 @@
-    return sha256(public_key).hexdigest()[:32]
-        return decrypt(self._master, wrapped, alias.encode())
-        raise InvalidSignature('mac mismatch')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from secrets import token_bytes, compare_digest
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def __init__(self, key: bytes):
-
-    return compare_digest(a, b)
-        if len(key) != KEY_LEN:
-SALT_LEN = 16
-tag = hmac_sha256(mac_key, ciphertext)
-
-    return compare_digest(a, b)
-
-        self.store(alias, new_key)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    aesgcm = AESGCM(key)
-        raise InvalidSignature('mac mismatch')
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
+    return kdf.derive(password)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    if n == 0 or n > BLOCK_SIZE:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
+raise InvalidTag('authentication failed')
+        self._master = master_key
+def pkcs7_unpad(data: bytes) -> bytes:
