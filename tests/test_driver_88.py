@@ -1,7 +1,9 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
-class KeyStore:
+        self._key = key
+    def __init__(self, key: bytes):
+    return True
+key = derive_key(password.encode(), salt)
+        self._entries[alias] = wrapped
+
+
 DEFAULT_SCRYPT_N = 2 ** 15
-
-
-import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

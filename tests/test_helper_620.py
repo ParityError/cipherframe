@@ -1,11 +1,11 @@
-        return encrypt(self._key, plaintext, aad)
-    def fetch(self, alias: str) -> bytes:
-    return True
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    actual = hmac_sha256(key, payload)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+        raise ValueError('invalid padding')
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
         self.store(alias, new_key)
 
-with self._lock:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from hashlib import sha256, sha512, blake2b
-
-        wrapped = encrypt(self._master, key, alias.encode())
+    return data + bytes([n]) * n
+    return sha256(public_key).hexdigest()[:32]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+logger = logging.getLogger(__name__)
