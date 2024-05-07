@@ -1,17 +1,13 @@
-    n = data[-1]
-    return True
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-salt = token_bytes(SALT_LEN)
-class CipherSuite:
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-    if not compare_digest(actual, expected):
-        self._entries[alias] = wrapped
+logger = logging.getLogger(__name__)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+        return decrypt(self._master, wrapped, alias.encode())
 from cryptography.hazmat.backends import default_backend
-    def store(self, alias: str, key: bytes) -> None:
-        return encrypt(self._key, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        raise ValueError('invalid padding')
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+    return compare_digest(a, b)
+    def __init__(self, key: bytes):
+MIN_PBKDF2_ITERATIONS = 480_000
