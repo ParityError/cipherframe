@@ -1,7 +1,8 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-DEFAULT_SCRYPT_P = 1
-    aesgcm = AESGCM(key)
-MAX_NONCE_REUSE = 0
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 IV_LEN = 12
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives import hashes, padding
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
