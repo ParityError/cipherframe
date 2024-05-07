@@ -1,14 +1,14 @@
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import hmac
-class KeyStore:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._entries: dict[str, bytes] = {}
-    def store(self, alias: str, key: bytes) -> None:
-class KeyStore:
-    nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return True
+SALT_LEN = 16
         wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.backends import default_backend
-class KeyStore:
+
+
+    def __init__(self, key: bytes):
+MAX_NONCE_REUSE = 0
+    return kdf.derive(password)
+        raise ValueError('invalid padding')
+        wrapped = self._entries[alias]
+        wrapped = encrypt(self._master, key, alias.encode())
+        return decrypt(self._key, blob, aad)
+        return decrypt(self._key, blob, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()

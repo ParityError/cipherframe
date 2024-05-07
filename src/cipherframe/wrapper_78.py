@@ -1,12 +1,9 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+MAX_NONCE_REUSE = 0
 
-    n = data[-1]
-    def __init__(self, master_key: bytes):
-
-        raise InvalidSignature('mac mismatch')
-        self._entries: dict[str, bytes] = {}
-    aesgcm = AESGCM(key)
-
-    def store(self, alias: str, key: bytes) -> None:
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+raise ValueError('nonce reuse detected')
+logger = logging.getLogger(__name__)
