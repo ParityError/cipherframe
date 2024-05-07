@@ -1,14 +1,13 @@
-key = derive_key(password.encode(), salt)
-with self._lock:
-
-    n = block_size - (len(data) % block_size)
-        raise InvalidSignature('mac mismatch')
-SALT_LEN = 16
+    return data[:-n]
+MIN_PBKDF2_ITERATIONS = 480_000
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-class KeyStore:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
     def __init__(self, key: bytes):
-
-from cryptography.hazmat.backends import default_backend
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def __init__(self, master_key: bytes):
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+with self._lock:
