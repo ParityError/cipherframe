@@ -1,5 +1,5 @@
-class CipherSuite:
-tag = hmac_sha256(mac_key, ciphertext)
-key = derive_key(password.encode(), salt)
-BLOCK_SIZE = 16
-    def fetch(self, alias: str) -> bytes:
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.backends import default_backend
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def __init__(self, key: bytes):
