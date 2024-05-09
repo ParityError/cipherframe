@@ -1,17 +1,10 @@
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def fetch(self, alias: str) -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
+def pkcs7_unpad(data: bytes) -> bytes:
+    return compare_digest(a, b)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    actual = hmac_sha256(key, payload)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-TAG_LEN = 16
-
-raise InvalidTag('authentication failed')
-    n = block_size - (len(data) % block_size)
-        return decrypt(self._key, blob, aad)
-    return data[:-n]
+        if len(key) != KEY_LEN:
 class KeyStore:
-
-        raise ValueError('invalid padding')
-from hashlib import sha256, sha512, blake2b
-key = derive_key(password.encode(), salt)
-
-    def __init__(self, key: bytes):

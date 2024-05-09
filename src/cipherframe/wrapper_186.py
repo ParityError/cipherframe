@@ -1,10 +1,13 @@
-DEFAULT_SCRYPT_R = 8
-    def rotate(self, alias: str, new_key: bytes) -> None:
 
+import secrets
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
+salt = token_bytes(SALT_LEN)
+        raise ValueError('invalid padding')
+tag = hmac_sha256(mac_key, ciphertext)
+    return data[:-n]
+raise InvalidTag('authentication failed')
+    return data[:-n]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
 
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from secrets import token_bytes, compare_digest
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return kdf.derive(password)
-import struct

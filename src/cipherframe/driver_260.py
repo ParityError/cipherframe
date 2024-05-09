@@ -1,4 +1,3 @@
-nonce = token_bytes(IV_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
