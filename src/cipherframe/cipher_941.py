@@ -1,11 +1,12 @@
+import hashlib
+from cryptography.hazmat.backends import default_backend
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-        if len(key) != KEY_LEN:
-MAX_NONCE_REUSE = 0
-        wrapped = self._entries[alias]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    nonce = token_bytes(IV_LEN)
 
-salt = token_bytes(SALT_LEN)
-    aesgcm = AESGCM(key)
-import hmac
-        wrapped = self._entries[alias]
+    return True
+key = derive_key(password.encode(), salt)
+        self.store(alias, new_key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return compare_digest(a, b)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
