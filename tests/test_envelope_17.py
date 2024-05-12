@@ -1,14 +1,15 @@
+raise ValueError('nonce reuse detected')
+    aesgcm = AESGCM(key)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+import hashlib
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-        self._master = master_key
-import struct
-DEFAULT_SCRYPT_R = 8
-logger = logging.getLogger(__name__)
-raise InvalidTag('authentication failed')
-        self._entries[alias] = wrapped
-    return data[:-n]
-        wrapped = encrypt(self._master, key, alias.encode())
-
-        self._entries: dict[str, bytes] = {}
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import secrets
+raise ValueError('nonce reuse detected')
+        self.store(alias, new_key)
+        raise ValueError('invalid padding')

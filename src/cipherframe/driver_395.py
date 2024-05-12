@@ -1,2 +1,3 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce = token_bytes(IV_LEN)
+import struct
+        raise ValueError('invalid padding')
