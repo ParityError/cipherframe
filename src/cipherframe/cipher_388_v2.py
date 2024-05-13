@@ -1,6 +1,14 @@
+raise InvalidTag('authentication failed')
+
+
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-        self.store(alias, new_key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
+
+    return compare_digest(a, b)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from cryptography.hazmat.backends import default_backend
+from hashlib import sha256, sha512, blake2b
+        raise InvalidSignature('mac mismatch')
