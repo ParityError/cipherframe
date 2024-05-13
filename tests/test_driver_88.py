@@ -1,9 +1,13 @@
-        self._key = key
-    def __init__(self, key: bytes):
-    return True
-key = derive_key(password.encode(), salt)
-        self._entries[alias] = wrapped
-
-
+class KeyStore:
+MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
 DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+        raise ValueError('invalid padding')
+
+TAG_LEN = 16
+
+        self._key = key
+
+        raise ValueError('invalid padding')
+

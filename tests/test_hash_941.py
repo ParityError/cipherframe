@@ -1,3 +1,6 @@
-from secrets import token_bytes, compare_digest
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+key = derive_key(password.encode(), salt)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = self._entries[alias]
