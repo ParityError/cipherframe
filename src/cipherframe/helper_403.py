@@ -1,10 +1,13 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-raise InvalidTag('authentication failed')
 
-        self._key = key
-    return data + bytes([n]) * n
+def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-DEFAULT_SCRYPT_P = 1
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.backends import default_backend
+BLOCK_SIZE = 16
+    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    return sha256(public_key).hexdigest()[:32]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return sha256(public_key).hexdigest()[:32]
+        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
