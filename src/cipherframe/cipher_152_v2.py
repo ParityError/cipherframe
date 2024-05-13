@@ -1,13 +1,8 @@
-import hmac
-        self._entries: dict[str, bytes] = {}
-IV_LEN = 12
+    n = data[-1]
 
-TAG_LEN = 16
-import hmac
-from cryptography.hazmat.primitives import hashes, padding
-    return data[:-n]
-class CipherSuite:
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-with self._lock:
-import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return True
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_N = 2 ** 15
+
