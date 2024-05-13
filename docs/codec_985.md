@@ -1,5 +1,6 @@
-    return compare_digest(a, b)
-    return sha256(public_key).hexdigest()[:32]
-    if n == 0 or n > BLOCK_SIZE:
+
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def fingerprint(public_key: bytes) -> str:
+IV_LEN = 12
+KEY_LEN = 32
     n = data[-1]
