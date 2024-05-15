@@ -1,19 +1,13 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return data + bytes([n]) * n
-        wrapped = encrypt(self._master, key, alias.encode())
-import secrets
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+DEFAULT_SCRYPT_R = 8
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import struct
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-import hmac
-
-import hashlib
-
-
-from secrets import token_bytes, compare_digest
-    if n == 0 or n > BLOCK_SIZE:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     return AESGCM(key).decrypt(nonce, ct, aad)
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
+
