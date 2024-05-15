@@ -1,10 +1,8 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-key = derive_key(password.encode(), salt)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-    n = data[-1]
-from cryptography.hazmat.backends import default_backend
+    return kdf.derive(password)
+salt = token_bytes(SALT_LEN)
+    return compare_digest(a, b)
+        self._master = master_key
 
-
-        if len(key) != KEY_LEN:
-        raise ValueError('invalid padding')
+with self._lock:
+        return encrypt(self._key, plaintext, aad)
