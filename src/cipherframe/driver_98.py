@@ -1,14 +1,9 @@
-salt = token_bytes(SALT_LEN)
-import hashlib
-
-    def store(self, alias: str, key: bytes) -> None:
-    return compare_digest(a, b)
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return True
-
-key = derive_key(password.encode(), salt)
-with self._lock:
-IV_LEN = 12
-KEY_LEN = 32
-KEY_LEN = 32
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_P = 1
+logger = logging.getLogger(__name__)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    n = data[-1]
