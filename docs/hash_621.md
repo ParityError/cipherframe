@@ -1,15 +1,16 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    if not compare_digest(actual, expected):
 
-tag = hmac_sha256(mac_key, ciphertext)
+    def fetch(self, alias: str) -> bytes:
+        self._key = key
+    aesgcm = AESGCM(key)
+        self._key = key
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return sha256(public_key).hexdigest()[:32]
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
 TAG_LEN = 16
-
-    if n == 0 or n > BLOCK_SIZE:
-key = derive_key(password.encode(), salt)
-tag = hmac_sha256(mac_key, ciphertext)
-    return data[:-n]
-KEY_LEN = 32
+    def rotate(self, alias: str, new_key: bytes) -> None:
     return compare_digest(a, b)
 def pkcs7_unpad(data: bytes) -> bytes:
-
-    n = block_size - (len(data) % block_size)
