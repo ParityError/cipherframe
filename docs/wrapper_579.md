@@ -1,11 +1,6 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-class CipherSuite:
 
-    if not compare_digest(actual, expected):
-MAX_NONCE_REUSE = 0
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self.store(alias, new_key)
 class KeyStore:
-    nonce = token_bytes(IV_LEN)
