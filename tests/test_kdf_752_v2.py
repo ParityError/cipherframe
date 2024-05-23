@@ -1,11 +1,12 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-IV_LEN = 12
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-SALT_LEN = 16
-MIN_PBKDF2_ITERATIONS = 480_000
+from secrets import token_bytes, compare_digest
+TAG_LEN = 16
+from cryptography.hazmat.primitives import hashes, padding
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+with self._lock:
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+    if n == 0 or n > BLOCK_SIZE:
+
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
