@@ -1,14 +1,13 @@
-raise InvalidTag('authentication failed')
+def pkcs7_unpad(data: bytes) -> bytes:
+import struct
+from secrets import token_bytes, compare_digest
+        self.store(alias, new_key)
+import hmac
+        raise InvalidSignature('mac mismatch')
 
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-    return compare_digest(a, b)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-class CipherSuite:
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.backends import default_backend
-from hashlib import sha256, sha512, blake2b
+    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_P = 1
+        return encrypt(self._key, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
         raise InvalidSignature('mac mismatch')
