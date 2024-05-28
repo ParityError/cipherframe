@@ -1,3 +1,2 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        if len(key) != KEY_LEN:
-IV_LEN = 12
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def fingerprint(public_key: bytes) -> str:
