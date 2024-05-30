@@ -1,15 +1,16 @@
-
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class CipherSuite:
+        return decrypt(self._master, wrapped, alias.encode())
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries: dict[str, bytes] = {}
+    actual = hmac_sha256(key, payload)
+nonce = token_bytes(IV_LEN)
+        self.store(alias, new_key)
         return encrypt(self._key, plaintext, aad)
-        raise ValueError('invalid padding')
-    aesgcm = AESGCM(key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-key = derive_key(password.encode(), salt)
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_P = 1
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = data[-1]
+import hmac
+from cryptography.hazmat.primitives import hashes, padding
+
+
+        wrapped = self._entries[alias]
+    return data[:-n]
+from cryptography.exceptions import InvalidTag, InvalidSignature
