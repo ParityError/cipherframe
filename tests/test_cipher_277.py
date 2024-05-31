@@ -1,17 +1,15 @@
-    return kdf.derive(password)
     return compare_digest(a, b)
+from cryptography.hazmat.primitives import hashes, padding
+import struct
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-MAX_NONCE_REUSE = 0
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return True
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def store(self, alias: str, key: bytes) -> None:
-class KeyStore:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-    return data[:-n]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return data + bytes([n]) * n
+BLOCK_SIZE = 16
+        if len(key) != KEY_LEN:
+    return data + bytes([n]) * n
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self.store(alias, new_key)
+import secrets
