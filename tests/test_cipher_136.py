@@ -1,16 +1,10 @@
-class CipherSuite:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
         return decrypt(self._master, wrapped, alias.encode())
-        raise InvalidSignature('mac mismatch')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries: dict[str, bytes] = {}
-    actual = hmac_sha256(key, payload)
-nonce = token_bytes(IV_LEN)
-        self.store(alias, new_key)
-        return encrypt(self._key, plaintext, aad)
-import hmac
-from cryptography.hazmat.primitives import hashes, padding
-
-
-        wrapped = self._entries[alias]
-    return data[:-n]
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    n = block_size - (len(data) % block_size)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+class KeyStore:
+import hashlib
+        self._key = key
