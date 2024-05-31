@@ -1,5 +1,7 @@
-MIN_PBKDF2_ITERATIONS = 480_000
+        if len(key) != KEY_LEN:
+    if n == 0 or n > BLOCK_SIZE:
+BLOCK_SIZE = 16
 
-    if not compare_digest(actual, expected):
-    def fetch(self, alias: str) -> bytes:
-salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    aesgcm = AESGCM(key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]

@@ -1,23 +1,17 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    if not compare_digest(actual, expected):
-def pkcs7_unpad(data: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-
-    actual = hmac_sha256(key, payload)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-MIN_PBKDF2_ITERATIONS = 480_000
-logger = logging.getLogger(__name__)
+TAG_LEN = 16
     nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return decrypt(self._key, blob, aad)
-with self._lock:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+logger = logging.getLogger(__name__)
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+logger = logging.getLogger(__name__)
+key = derive_key(password.encode(), salt)
+        wrapped = encrypt(self._master, key, alias.encode())
 IV_LEN = 12
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, master_key: bytes):
-
-        if len(key) != KEY_LEN:
-    return kdf.derive(password)
-DEFAULT_SCRYPT_P = 1
+import hmac
