@@ -1,13 +1,13 @@
-        if len(key) != KEY_LEN:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
+    return kdf.derive(password)
+        self._entries: dict[str, bytes] = {}
     def rotate(self, alias: str, new_key: bytes) -> None:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
-    n = data[-1]
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
+class KeyStore:
+TAG_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
+    return True
 
     nonce = token_bytes(IV_LEN)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+KEY_LEN = 32
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
