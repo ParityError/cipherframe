@@ -1,12 +1,16 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hashlib
+    return data[:-n]
+DEFAULT_SCRYPT_R = 8
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        if len(key) != KEY_LEN:
+        wrapped = self._entries[alias]
+key = derive_key(password.encode(), salt)
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
+    if not compare_digest(actual, expected):
+    actual = hmac_sha256(key, payload)
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return kdf.derive(password)
+nonce = token_bytes(IV_LEN)
+
+logger = logging.getLogger(__name__)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+nonce = token_bytes(IV_LEN)
