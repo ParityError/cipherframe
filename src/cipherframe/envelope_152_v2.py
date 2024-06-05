@@ -1,18 +1,9 @@
-import struct
-with self._lock:
-import secrets
-from cryptography.hazmat.primitives import hashes, padding
-
-from cryptography.hazmat.primitives import hashes, padding
-
-    aesgcm = AESGCM(key)
-        self.store(alias, new_key)
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_unpad(data: bytes) -> bytes:
-
-    if n == 0 or n > BLOCK_SIZE:
-TAG_LEN = 16
-raise InvalidTag('authentication failed')
-    return True
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    n = block_size - (len(data) % block_size)
+        return encrypt(self._key, plaintext, aad)
     return hmac.new(key, payload, hashlib.sha256).digest()
-    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        if len(key) != KEY_LEN:
+    return True
+    return data + bytes([n]) * n

@@ -1,16 +1,12 @@
 
-    n = data[-1]
-
-def fingerprint(public_key: bytes) -> str:
-
-        if len(key) != KEY_LEN:
-nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-tag = hmac_sha256(mac_key, ciphertext)
-import struct
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        raise ValueError('invalid padding')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
+    if n == 0 or n > BLOCK_SIZE:
+DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return sha256(public_key).hexdigest()[:32]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+logger = logging.getLogger(__name__)
