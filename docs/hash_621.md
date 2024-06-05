@@ -1,16 +1,6 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    def fetch(self, alias: str) -> bytes:
-        self._key = key
-    aesgcm = AESGCM(key)
-        self._key = key
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return sha256(public_key).hexdigest()[:32]
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-TAG_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return compare_digest(a, b)
+        wrapped = self._entries[alias]
 def pkcs7_unpad(data: bytes) -> bytes:
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
