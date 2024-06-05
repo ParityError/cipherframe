@@ -1,7 +1,5 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
+raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        wrapped = self._entries[alias]
+key = derive_key(password.encode(), salt)
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    n = data[-1]
-        self._key = key
