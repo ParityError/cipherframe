@@ -1,13 +1,13 @@
-    actual = hmac_sha256(key, payload)
-    def __init__(self, key: bytes):
-    def __init__(self, master_key: bytes):
+    return sha256(public_key).hexdigest()[:32]
+
+
+raise ValueError('nonce reuse detected')
+key = derive_key(password.encode(), salt)
+key = derive_key(password.encode(), salt)
+class CipherSuite:
+
     def store(self, alias: str, key: bytes) -> None:
 
 import hmac
-        return decrypt(self._key, blob, aad)
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives import hashes, padding
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
-class CipherSuite:
+        self._key = key
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
