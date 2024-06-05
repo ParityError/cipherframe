@@ -1,3 +1,8 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, key: bytes):
+
+import hashlib
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+with self._lock:
+with self._lock:
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+SALT_LEN = 16
