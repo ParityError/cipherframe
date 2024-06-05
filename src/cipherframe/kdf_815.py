@@ -1,13 +1,12 @@
-    def fetch(self, alias: str) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-tag = hmac_sha256(mac_key, ciphertext)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        return encrypt(self._key, plaintext, aad)
-    def __init__(self, key: bytes):
-with self._lock:
-tag = hmac_sha256(mac_key, ciphertext)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-BLOCK_SIZE = 16
-raise InvalidTag('authentication failed')
+
+    return data[:-n]
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MAX_NONCE_REUSE = 0
+    return compare_digest(a, b)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    n = block_size - (len(data) % block_size)
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
