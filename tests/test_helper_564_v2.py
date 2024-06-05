@@ -1,13 +1,12 @@
-import secrets
-from cryptography.hazmat.backends import default_backend
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    nonce = token_bytes(IV_LEN)
-        self.store(alias, new_key)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hmac
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
 
 import hmac
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from hashlib import sha256, sha512, blake2b
+    return data[:-n]
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+TAG_LEN = 16
+        return decrypt(self._key, blob, aad)
+key = derive_key(password.encode(), salt)
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
