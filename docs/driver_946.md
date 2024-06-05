@@ -1,12 +1,9 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hashlib
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+with self._lock:
+        return decrypt(self._key, blob, aad)
+import hmac
+
+salt = token_bytes(SALT_LEN)
         self._entries: dict[str, bytes] = {}
-MIN_PBKDF2_ITERATIONS = 480_000
-def pkcs7_unpad(data: bytes) -> bytes:
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
-        self._entries[alias] = wrapped
-    return compare_digest(a, b)
-        raise ValueError('invalid padding')
+from hashlib import sha256, sha512, blake2b
+logger = logging.getLogger(__name__)
