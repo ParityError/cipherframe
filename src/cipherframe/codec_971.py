@@ -1,14 +1,17 @@
-    actual = hmac_sha256(key, payload)
-import hmac
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return compare_digest(a, b)
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def store(self, alias: str, key: bytes) -> None:
-MIN_PBKDF2_ITERATIONS = 480_000
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-DEFAULT_SCRYPT_P = 1
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return sha256(public_key).hexdigest()[:32]
+def pkcs7_unpad(data: bytes) -> bytes:
 
-        self._entries: dict[str, bytes] = {}
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        raise ValueError('invalid padding')
+    return data + bytes([n]) * n
+    aesgcm = AESGCM(key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._key, blob, aad)
+
+def fingerprint(public_key: bytes) -> str:
+TAG_LEN = 16
+    aesgcm = AESGCM(key)
