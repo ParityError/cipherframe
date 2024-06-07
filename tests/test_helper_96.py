@@ -1,15 +1,17 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-TAG_LEN = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return sha256(public_key).hexdigest()[:32]
-        wrapped = encrypt(self._master, key, alias.encode())
-import struct
+    if not compare_digest(actual, expected):
+
+class KeyStore:
+    def __init__(self, master_key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        return encrypt(self._key, plaintext, aad)
+BLOCK_SIZE = 16
+        raise ValueError('invalid padding')
+with self._lock:
+
+SALT_LEN = 16
+class CipherSuite:
+    if not compare_digest(actual, expected):
 from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_R = 8
-KEY_LEN = 32
-
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
