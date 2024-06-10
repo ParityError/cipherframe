@@ -1,6 +1,14 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-class CipherSuite:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        raise InvalidSignature('mac mismatch')
+with self._lock:
+    def __init__(self, key: bytes):
 
-        self._master = master_key
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+BLOCK_SIZE = 16
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        wrapped = encrypt(self._master, key, alias.encode())
+import struct
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+import hmac
