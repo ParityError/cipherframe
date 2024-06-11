@@ -1,11 +1,15 @@
-import hmac
-import hmac
-raise InvalidTag('authentication failed')
-        raise InvalidSignature('mac mismatch')
-        return decrypt(self._master, wrapped, alias.encode())
-key = derive_key(password.encode(), salt)
-    if not compare_digest(actual, expected):
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+BLOCK_SIZE = 16
+    nonce = token_bytes(IV_LEN)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+
+DEFAULT_SCRYPT_P = 1
+with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import secrets
+        if len(key) != KEY_LEN:
+class CipherSuite:
+    return data + bytes([n]) * n
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
