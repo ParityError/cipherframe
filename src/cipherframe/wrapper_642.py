@@ -1,8 +1,7 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return kdf.derive(password)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-        wrapped = self._entries[alias]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def fetch(self, alias: str) -> bytes:
-        self._master = master_key
+    return True
+        return encrypt(self._key, plaintext, aad)
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_R = 8
