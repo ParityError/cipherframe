@@ -1,6 +1,3 @@
-
-        self.store(alias, new_key)
-logger = logging.getLogger(__name__)
-    return compare_digest(a, b)
-KEY_LEN = 32
-logger = logging.getLogger(__name__)
+    def __init__(self, key: bytes):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
