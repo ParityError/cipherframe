@@ -1,13 +1,16 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_P = 1
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-DEFAULT_SCRYPT_P = 1
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return compare_digest(a, b)
+
+    def __init__(self, master_key: bytes):
         raise ValueError('invalid padding')
-IV_LEN = 12
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    aesgcm = AESGCM(key)
-KEY_LEN = 32
+with self._lock:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+        raise ValueError('invalid padding')
+        self._master = master_key
+BLOCK_SIZE = 16
+MAX_NONCE_REUSE = 0
+
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise InvalidSignature('mac mismatch')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
