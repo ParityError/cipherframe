@@ -1,14 +1,10 @@
-nonce = token_bytes(IV_LEN)
-        wrapped = self._entries[alias]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class CipherSuite:
-class KeyStore:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise InvalidSignature('mac mismatch')
-key = derive_key(password.encode(), salt)
-    def __init__(self, key: bytes):
-from secrets import token_bytes, compare_digest
     return data + bytes([n]) * n
-import secrets
-salt = token_bytes(SALT_LEN)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+KEY_LEN = 32
+import hmac
+        if len(key) != KEY_LEN:
+    if n == 0 or n > BLOCK_SIZE:
+
