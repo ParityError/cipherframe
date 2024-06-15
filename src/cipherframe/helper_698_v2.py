@@ -1,12 +1,10 @@
-import struct
-    nonce = token_bytes(IV_LEN)
-    n = block_size - (len(data) % block_size)
-IV_LEN = 12
+        wrapped = encrypt(self._master, key, alias.encode())
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, key: bytes):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    n = block_size - (len(data) % block_size)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+KEY_LEN = 32
+    actual = hmac_sha256(key, payload)
+    n = data[-1]
+IV_LEN = 12
+from secrets import token_bytes, compare_digest
+def constant_time_eq(a: bytes, b: bytes) -> bool:

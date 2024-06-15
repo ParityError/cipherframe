@@ -1,18 +1,16 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    actual = hmac_sha256(key, payload)
-        return decrypt(self._master, wrapped, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    aesgcm = AESGCM(key)
-import hashlib
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives import hashes, padding
-    return True
-DEFAULT_SCRYPT_P = 1
-
+    def __init__(self, master_key: bytes):
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import hmac
+from secrets import token_bytes, compare_digest
+        if len(key) != KEY_LEN:
+    return compare_digest(a, b)
+    return compare_digest(a, b)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    n = block_size - (len(data) % block_size)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        if len(key) != KEY_LEN:
 
-import struct
-import struct
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
