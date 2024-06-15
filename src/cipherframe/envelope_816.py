@@ -1,10 +1,9 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        if len(key) != KEY_LEN:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from hashlib import sha256, sha512, blake2b
-        self.store(alias, new_key)
-from secrets import token_bytes, compare_digest
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+logger = logging.getLogger(__name__)
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+IV_LEN = 12
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_R = 8
+    n = block_size - (len(data) % block_size)
+
