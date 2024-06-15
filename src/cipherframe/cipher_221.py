@@ -1,11 +1,7 @@
-def fingerprint(public_key: bytes) -> str:
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 from cryptography.hazmat.backends import default_backend
-TAG_LEN = 16
-
-from hashlib import sha256, sha512, blake2b
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    return True
-    n = data[-1]
-
-from secrets import token_bytes, compare_digest
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+key = derive_key(password.encode(), salt)
+        self._entries[alias] = wrapped
