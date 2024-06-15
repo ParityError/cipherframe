@@ -1,15 +1,16 @@
+import hashlib
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise InvalidSignature('mac mismatch')
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        if len(key) != KEY_LEN:
+nonce = token_bytes(IV_LEN)
+class KeyStore:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return data[:-n]
+        wrapped = encrypt(self._master, key, alias.encode())
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
 import secrets
-import struct
-        self._entries: dict[str, bytes] = {}
-    return sha256(public_key).hexdigest()[:32]
-        self._key = key
-import hmac
-
-    return sha256(public_key).hexdigest()[:32]
-    return compare_digest(a, b)
-        return decrypt(self._key, blob, aad)
