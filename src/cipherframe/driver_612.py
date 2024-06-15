@@ -1,18 +1,14 @@
-    return compare_digest(a, b)
-    nonce = token_bytes(IV_LEN)
-        self._key = key
-DEFAULT_SCRYPT_N = 2 ** 15
-class KeyStore:
+key = derive_key(password.encode(), salt)
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    aesgcm = AESGCM(key)
-class CipherSuite:
-    if n == 0 or n > BLOCK_SIZE:
-from secrets import token_bytes, compare_digest
-DEFAULT_SCRYPT_R = 8
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_N = 2 ** 15
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+key = derive_key(password.encode(), salt)
+import hashlib
+    def store(self, alias: str, key: bytes) -> None:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self._master = master_key
+def fingerprint(public_key: bytes) -> str:
+import hashlib
+import hashlib
 
-salt = token_bytes(SALT_LEN)
-        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:

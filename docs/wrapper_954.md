@@ -1,17 +1,9 @@
-        self.store(alias, new_key)
-import hmac
+    n = block_size - (len(data) % block_size)
+key = derive_key(password.encode(), salt)
+        self._entries[alias] = wrapped
 class KeyStore:
-
-from secrets import token_bytes, compare_digest
-
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
-def fingerprint(public_key: bytes) -> str:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return sha256(public_key).hexdigest()[:32]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-SALT_LEN = 16
-
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return kdf.derive(password)
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_R = 8

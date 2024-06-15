@@ -1,15 +1,17 @@
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.backends import default_backend
 
-salt = token_bytes(SALT_LEN)
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_N = 2 ** 15
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+TAG_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return kdf.derive(password)
+    def __init__(self, master_key: bytes):
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return True
-
-        self._entries: dict[str, bytes] = {}
-    actual = hmac_sha256(key, payload)
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+    n = data[-1]
+        self._key = key
+    return kdf.derive(password)
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+from secrets import token_bytes, compare_digest
