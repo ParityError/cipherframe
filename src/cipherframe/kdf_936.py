@@ -1,8 +1,6 @@
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_N = 2 ** 15
-        raise InvalidSignature('mac mismatch')
-tag = hmac_sha256(mac_key, ciphertext)
-    n = data[-1]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
