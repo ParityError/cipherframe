@@ -1,16 +1,15 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-    return True
-        self.store(alias, new_key)
-    return compare_digest(a, b)
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = self._entries[alias]
 KEY_LEN = 32
+import hashlib
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-        self._key = key
-SALT_LEN = 16
-logger = logging.getLogger(__name__)
-class CipherSuite:
-        return decrypt(self._master, wrapped, alias.encode())
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self.store(alias, new_key)
+IV_LEN = 12

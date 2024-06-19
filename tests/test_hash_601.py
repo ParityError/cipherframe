@@ -1,18 +1,10 @@
-    return data[:-n]
-from cryptography.hazmat.primitives import hashes, padding
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_R = 8
-
-import struct
-        raise ValueError('invalid padding')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.backends import default_backend
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives import hashes, padding
         return decrypt(self._key, blob, aad)
-        raise InvalidSignature('mac mismatch')
-    return data + bytes([n]) * n
-    return compare_digest(a, b)
-DEFAULT_SCRYPT_P = 1
+    def store(self, alias: str, key: bytes) -> None:
+BLOCK_SIZE = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+raise ValueError('nonce reuse detected')
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+nonce = token_bytes(IV_LEN)
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
