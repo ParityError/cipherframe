@@ -1,12 +1,10 @@
 
-MIN_PBKDF2_ITERATIONS = 480_000
-from hashlib import sha256, sha512, blake2b
-        self._master = master_key
-    return data[:-n]
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.backends import default_backend
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
 
-
-        wrapped = self._entries[alias]
+import hmac
+BLOCK_SIZE = 16

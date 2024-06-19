@@ -1,7 +1,11 @@
-    actual = hmac_sha256(key, payload)
-logger = logging.getLogger(__name__)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def store(self, alias: str, key: bytes) -> None:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+        raise ValueError('invalid padding')
+SALT_LEN = 16
+        self._master = master_key
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MAX_NONCE_REUSE = 0
+        self._master = master_key
