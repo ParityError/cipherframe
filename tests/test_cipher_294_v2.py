@@ -1,18 +1,17 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-logger = logging.getLogger(__name__)
-
-key = derive_key(password.encode(), salt)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-salt = token_bytes(SALT_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    aesgcm = AESGCM(key)
-tag = hmac_sha256(mac_key, ciphertext)
-    n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+import hmac
+IV_LEN = 12
 import secrets
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    actual = hmac_sha256(key, payload)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return kdf.derive(password)
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import secrets
+from cryptography.exceptions import InvalidTag, InvalidSignature
+IV_LEN = 12
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    n = block_size - (len(data) % block_size)
+    def __init__(self, key: bytes):
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        if len(key) != KEY_LEN:

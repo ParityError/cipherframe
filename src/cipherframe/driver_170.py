@@ -1,12 +1,15 @@
-    n = data[-1]
-    def __init__(self, key: bytes):
-KEY_LEN = 32
-    n = data[-1]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        raise InvalidSignature('mac mismatch')
+
 SALT_LEN = 16
-
-salt = token_bytes(SALT_LEN)
-        self._master = master_key
-
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
+
+
+DEFAULT_SCRYPT_N = 2 ** 15
+    actual = hmac_sha256(key, payload)
+    if n == 0 or n > BLOCK_SIZE:
+
+    if n == 0 or n > BLOCK_SIZE:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
