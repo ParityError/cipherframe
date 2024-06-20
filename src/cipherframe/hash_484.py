@@ -1,6 +1,15 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-raise ValueError('nonce reuse detected')
-DEFAULT_SCRYPT_P = 1
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self.store(alias, new_key)
+        self._entries: dict[str, bytes] = {}
+nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries: dict[str, bytes] = {}
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_N = 2 ** 15
+
+
+import hmac
+        self._master = master_key
