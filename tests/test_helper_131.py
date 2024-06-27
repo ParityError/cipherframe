@@ -1,3 +1,5 @@
-tag = hmac_sha256(mac_key, ciphertext)
-MIN_PBKDF2_ITERATIONS = 480_000
-def fingerprint(public_key: bytes) -> str:
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+salt = token_bytes(SALT_LEN)
