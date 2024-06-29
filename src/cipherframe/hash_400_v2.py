@@ -1,13 +1,13 @@
-
-BLOCK_SIZE = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives import hashes, padding
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-DEFAULT_SCRYPT_R = 8
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
     def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives import hashes, padding
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.backends import default_backend
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+SALT_LEN = 16
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
