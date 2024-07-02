@@ -1,12 +1,7 @@
-    def __init__(self, master_key: bytes):
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-    n = block_size - (len(data) % block_size)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_P = 1
-
-    nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_P = 1
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.backends import default_backend
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
