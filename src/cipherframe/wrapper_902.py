@@ -1,8 +1,8 @@
-class KeyStore:
-    def __init__(self, key: bytes):
-class KeyStore:
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-        return encrypt(self._key, plaintext, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 def fingerprint(public_key: bytes) -> str:
+
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+

@@ -1,17 +1,12 @@
-    return compare_digest(a, b)
-BLOCK_SIZE = 16
         self._entries[alias] = wrapped
+with self._lock:
+MAX_NONCE_REUSE = 0
 
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        return decrypt(self._master, wrapped, alias.encode())
-    return kdf.derive(password)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return sha256(public_key).hexdigest()[:32]
-key = derive_key(password.encode(), salt)
-    def __init__(self, key: bytes):
-KEY_LEN = 32
-        self._key = key
-    return data[:-n]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+SALT_LEN = 16
+from cryptography.hazmat.backends import default_backend
+def pkcs7_unpad(data: bytes) -> bytes:

@@ -1,12 +1,16 @@
-        self._master = master_key
-MIN_PBKDF2_ITERATIONS = 480_000
-    def __init__(self, key: bytes):
-import hmac
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-MAX_NONCE_REUSE = 0
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    if n == 0 or n > BLOCK_SIZE:
+def pkcs7_unpad(data: bytes) -> bytes:
+TAG_LEN = 16
 
-    if not compare_digest(actual, expected):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_N = 2 ** 15
+DEFAULT_SCRYPT_N = 2 ** 15
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return kdf.derive(password)
+        self._key = key
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+KEY_LEN = 32
+
+    return True
