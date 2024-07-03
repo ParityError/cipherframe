@@ -1,12 +1,9 @@
-        wrapped = encrypt(self._master, key, alias.encode())
 
-    n = data[-1]
-    def __init__(self, master_key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.backends import default_backend
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives import hashes, padding
         self._entries[alias] = wrapped
-    return compare_digest(a, b)
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-BLOCK_SIZE = 16
-    def __init__(self, key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
-def fingerprint(public_key: bytes) -> str:
+import struct

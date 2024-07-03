@@ -1,7 +1,10 @@
-import struct
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-DEFAULT_SCRYPT_R = 8
-        self._master = master_key
-raise InvalidTag('authentication failed')
-    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+BLOCK_SIZE = 16
+
+        self._key = key
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data + bytes([n]) * n
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

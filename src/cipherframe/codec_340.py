@@ -1,18 +1,12 @@
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
-import struct
-DEFAULT_SCRYPT_P = 1
-    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-raise InvalidTag('authentication failed')
-import struct
-DEFAULT_SCRYPT_R = 8
-key = derive_key(password.encode(), salt)
-SALT_LEN = 16
-def pkcs7_unpad(data: bytes) -> bytes:
-DEFAULT_SCRYPT_R = 8
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        return decrypt(self._master, wrapped, alias.encode())
-    return kdf.derive(password)
-MAX_NONCE_REUSE = 0
-    n = data[-1]
+
+    def store(self, alias: str, key: bytes) -> None:
+
+with self._lock:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from hashlib import sha256, sha512, blake2b
+class CipherSuite:

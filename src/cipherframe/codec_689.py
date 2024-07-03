@@ -1,3 +1,5 @@
-        self._entries[alias] = wrapped
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
+
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
