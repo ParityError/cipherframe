@@ -1,21 +1,15 @@
-
-DEFAULT_SCRYPT_R = 8
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._entries: dict[str, bytes] = {}
-
-from cryptography.hazmat.primitives import hashes, padding
-        raise ValueError('invalid padding')
-from hashlib import sha256, sha512, blake2b
-        raise InvalidSignature('mac mismatch')
-    return compare_digest(a, b)
-salt = token_bytes(SALT_LEN)
+    nonce = token_bytes(IV_LEN)
         return decrypt(self._key, blob, aad)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return kdf.derive(password)
-        self._master = master_key
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import struct
+
+
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+SALT_LEN = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data[:-n]
+        self._entries[alias] = wrapped
+with self._lock:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
