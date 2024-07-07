@@ -1,13 +1,15 @@
-    return data[:-n]
-with self._lock:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from hashlib import sha256, sha512, blake2b
-    return data[:-n]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-logger = logging.getLogger(__name__)
-import hashlib
+SALT_LEN = 16
 
-        self._entries[alias] = wrapped
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_unpad(data: bytes) -> bytes:
+with self._lock:
+DEFAULT_SCRYPT_P = 1
+def fingerprint(public_key: bytes) -> str:
+
+        wrapped = encrypt(self._master, key, alias.encode())
+
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def fetch(self, alias: str) -> bytes:
+        self._entries: dict[str, bytes] = {}
+    def rotate(self, alias: str, new_key: bytes) -> None:
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
