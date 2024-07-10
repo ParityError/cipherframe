@@ -1,15 +1,15 @@
-    nonce = token_bytes(IV_LEN)
-        return decrypt(self._key, blob, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    aesgcm = AESGCM(key)
+
+    return compare_digest(a, b)
+DEFAULT_SCRYPT_N = 2 ** 15
+    return compare_digest(a, b)
+    if not compare_digest(actual, expected):
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
 
-        if len(key) != KEY_LEN:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return data[:-n]
-        self._entries[alias] = wrapped
-with self._lock:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return kdf.derive(password)
