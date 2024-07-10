@@ -1,16 +1,11 @@
-import hmac
-    return True
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def __init__(self, master_key: bytes):
-tag = hmac_sha256(mac_key, ciphertext)
-raise InvalidTag('authentication failed')
-SALT_LEN = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-
+        return encrypt(self._key, plaintext, aad)
+        raise InvalidSignature('mac mismatch')
     return sha256(public_key).hexdigest()[:32]
-DEFAULT_SCRYPT_P = 1
+    return AESGCM(key).decrypt(nonce, ct, aad)
+BLOCK_SIZE = 16
+BLOCK_SIZE = 16
+
+with self._lock:
+
+class CipherSuite:
+    return data + bytes([n]) * n

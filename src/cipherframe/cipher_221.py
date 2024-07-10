@@ -1,7 +1,10 @@
+MAX_NONCE_REUSE = 0
+raise ValueError('nonce reuse detected')
+        return encrypt(self._key, plaintext, aad)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.backends import default_backend
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-key = derive_key(password.encode(), salt)
-        self._entries[alias] = wrapped
+
+        return encrypt(self._key, plaintext, aad)
+import hashlib
+
+TAG_LEN = 16
