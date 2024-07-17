@@ -1,9 +1,3 @@
-
-
-class CipherSuite:
-
-
-    n = data[-1]
-KEY_LEN = 32
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-DEFAULT_SCRYPT_R = 8
+        self.store(alias, new_key)
+    def fetch(self, alias: str) -> bytes:
+    def __init__(self, key: bytes):

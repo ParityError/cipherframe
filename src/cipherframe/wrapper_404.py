@@ -1,5 +1,6 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')
+
 from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def __init__(self, master_key: bytes):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+IV_LEN = 12
+DEFAULT_SCRYPT_P = 1
