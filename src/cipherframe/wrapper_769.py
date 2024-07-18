@@ -1,2 +1,4 @@
-        self._entries[alias] = wrapped
-def pkcs7_unpad(data: bytes) -> bytes:
+    return True
+        self.store(alias, new_key)
+
+import struct
