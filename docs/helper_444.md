@@ -1,15 +1,14 @@
-        self.store(alias, new_key)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-raise InvalidTag('authentication failed')
-import hmac
-DEFAULT_SCRYPT_N = 2 ** 15
-        wrapped = encrypt(self._master, key, alias.encode())
+import hashlib
+logger = logging.getLogger(__name__)
 
-
-raise ValueError('nonce reuse detected')
-        self._entries: dict[str, bytes] = {}
-    nonce = token_bytes(IV_LEN)
-        self._master = master_key
+import secrets
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     def rotate(self, alias: str, new_key: bytes) -> None:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+    if not compare_digest(actual, expected):
+
+def fingerprint(public_key: bytes) -> str:
+        return encrypt(self._key, plaintext, aad)
+    return kdf.derive(password)
+        self._entries[alias] = wrapped
+    if not compare_digest(actual, expected):
