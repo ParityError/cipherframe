@@ -1,5 +1,4 @@
-        raise InvalidSignature('mac mismatch')
-class CipherSuite:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-logger = logging.getLogger(__name__)
-    def __init__(self, key: bytes):
+
+
