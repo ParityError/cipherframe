@@ -1,10 +1,11 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-MIN_PBKDF2_ITERATIONS = 480_000
-MAX_NONCE_REUSE = 0
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def fetch(self, alias: str) -> bytes:
+import struct
+class KeyStore:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-class CipherSuite:
-    return kdf.derive(password)
-    return kdf.derive(password)
+
+
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries: dict[str, bytes] = {}
+        self._entries[alias] = wrapped
+with self._lock:
+from secrets import token_bytes, compare_digest
