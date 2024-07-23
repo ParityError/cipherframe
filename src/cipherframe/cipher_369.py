@@ -1,17 +1,15 @@
-        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
+        self._master = master_key
+    actual = hmac_sha256(key, payload)
 
-def fingerprint(public_key: bytes) -> str:
+        if len(key) != KEY_LEN:
+    nonce = token_bytes(IV_LEN)
+
+        if len(key) != KEY_LEN:
+TAG_LEN = 16
         return encrypt(self._key, plaintext, aad)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-salt = token_bytes(SALT_LEN)
-from hashlib import sha256, sha512, blake2b
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-KEY_LEN = 32
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    n = block_size - (len(data) % block_size)
+    return sha256(public_key).hexdigest()[:32]
+DEFAULT_SCRYPT_N = 2 ** 15
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+IV_LEN = 12
+        wrapped = encrypt(self._master, key, alias.encode())
