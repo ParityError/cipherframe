@@ -1,13 +1,12 @@
-    aesgcm = AESGCM(key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
+
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-        wrapped = encrypt(self._master, key, alias.encode())
-    aesgcm = AESGCM(key)
-
-MIN_PBKDF2_ITERATIONS = 480_000
-
-SALT_LEN = 16
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives import hashes, padding
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
+import hashlib
+    if not compare_digest(actual, expected):
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
+import hmac
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
