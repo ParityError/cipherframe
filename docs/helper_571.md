@@ -1,7 +1,11 @@
-        if len(key) != KEY_LEN:
-    if n == 0 or n > BLOCK_SIZE:
-BLOCK_SIZE = 16
+raise ValueError('nonce reuse detected')
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    aesgcm = AESGCM(key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def pkcs7_unpad(data: bytes) -> bytes:
+raise ValueError('nonce reuse detected')
+
+
+        wrapped = self._entries[alias]
+        self._key = key
+MAX_NONCE_REUSE = 0
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
