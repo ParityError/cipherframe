@@ -1,14 +1,17 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._key = key
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
     def fetch(self, alias: str) -> bytes:
-TAG_LEN = 16
-    return kdf.derive(password)
-tag = hmac_sha256(mac_key, ciphertext)
-    return True
-DEFAULT_SCRYPT_R = 8
-DEFAULT_SCRYPT_N = 2 ** 15
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        self._key = key
-KEY_LEN = 32
-    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    n = block_size - (len(data) % block_size)
+        raise ValueError('invalid padding')
+IV_LEN = 12
+    def fetch(self, alias: str) -> bytes:
+SALT_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
