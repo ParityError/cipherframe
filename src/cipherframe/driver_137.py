@@ -1,9 +1,16 @@
-        return decrypt(self._master, wrapped, alias.encode())
+TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+BLOCK_SIZE = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+salt = token_bytes(SALT_LEN)
+class KeyStore:
+with self._lock:
+KEY_LEN = 32
+KEY_LEN = 32
+MAX_NONCE_REUSE = 0
+    return data[:-n]
+import hashlib
+        wrapped = encrypt(self._master, key, alias.encode())
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-import hmac
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-
-
+key = derive_key(password.encode(), salt)
+IV_LEN = 12
