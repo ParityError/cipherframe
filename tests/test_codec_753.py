@@ -1,16 +1,14 @@
-    if not compare_digest(actual, expected):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-KEY_LEN = 32
-    def __init__(self, key: bytes):
-MAX_NONCE_REUSE = 0
-MIN_PBKDF2_ITERATIONS = 480_000
+key = derive_key(password.encode(), salt)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+DEFAULT_SCRYPT_R = 8
+    def rotate(self, alias: str, new_key: bytes) -> None:
+SALT_LEN = 16
+        raise ValueError('invalid padding')
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, master_key: bytes):
-    if not compare_digest(actual, expected):
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise ValueError('invalid padding')
+IV_LEN = 12
 
-        wrapped = self._entries[alias]
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        raise InvalidSignature('mac mismatch')
