@@ -1,16 +1,10 @@
-import hashlib
-from cryptography.hazmat.primitives import hashes, padding
-    nonce = token_bytes(IV_LEN)
+salt = token_bytes(SALT_LEN)
+        self._key = key
 
-    n = block_size - (len(data) % block_size)
-
-with self._lock:
-
-
-
-        wrapped = self._entries[alias]
-
-
-        wrapped = encrypt(self._master, key, alias.encode())
-        self.store(alias, new_key)
-from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
+        self._key = key
+class CipherSuite:
+MIN_PBKDF2_ITERATIONS = 480_000
+import secrets
+    return compare_digest(a, b)
+class CipherSuite:
