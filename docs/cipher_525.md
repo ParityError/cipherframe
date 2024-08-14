@@ -1,16 +1,13 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import struct
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-        self._master = master_key
-tag = hmac_sha256(mac_key, ciphertext)
+salt = token_bytes(SALT_LEN)
 
-    return data[:-n]
+
+        raise InvalidSignature('mac mismatch')
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+BLOCK_SIZE = 16
+    if not compare_digest(actual, expected):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
         self._entries[alias] = wrapped
-    return True
-    return sha256(public_key).hexdigest()[:32]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.backends import default_backend
-import hashlib
-        return decrypt(self._key, blob, aad)
-
+    def rotate(self, alias: str, new_key: bytes) -> None:
