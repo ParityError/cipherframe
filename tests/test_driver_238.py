@@ -1,13 +1,18 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data + bytes([n]) * n
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        raise ValueError('invalid padding')
-class KeyStore:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-    def __init__(self, key: bytes):
+MAX_NONCE_REUSE = 0
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from hashlib import sha256, sha512, blake2b
+import struct
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    n = data[-1]
+SALT_LEN = 16
 TAG_LEN = 16
-        raise ValueError('invalid padding')
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        return decrypt(self._master, wrapped, alias.encode())
+        return decrypt(self._master, wrapped, alias.encode())
+    return True
+
+
