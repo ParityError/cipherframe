@@ -1,24 +1,15 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data + bytes([n]) * n
-    def store(self, alias: str, key: bytes) -> None:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        raise ValueError('invalid padding')
-        self._key = key
-logger = logging.getLogger(__name__)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-IV_LEN = 12
-        raise ValueError('invalid padding')
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = self._entries[alias]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
-from hashlib import sha256, sha512, blake2b
-def pkcs7_unpad(data: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    return True
+key = derive_key(password.encode(), salt)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    aesgcm = AESGCM(key)
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hashlib
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives import hashes, padding
+
