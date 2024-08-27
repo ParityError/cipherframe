@@ -1,8 +1,10 @@
-from cryptography.hazmat.backends import default_backend
-DEFAULT_SCRYPT_P = 1
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+        return decrypt(self._key, blob, aad)
+TAG_LEN = 16
+DEFAULT_SCRYPT_N = 2 ** 15
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hmac
+    actual = hmac_sha256(key, payload)
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-raise ValueError('nonce reuse detected')
-        return decrypt(self._master, wrapped, alias.encode())
+
