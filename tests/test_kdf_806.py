@@ -1,11 +1,6 @@
-    actual = hmac_sha256(key, payload)
+logger = logging.getLogger(__name__)
+        self.store(alias, new_key)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+key = derive_key(password.encode(), salt)
 
-
-import struct
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    n = data[-1]
-SALT_LEN = 16
-
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class CipherSuite:
