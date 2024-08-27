@@ -1,15 +1,15 @@
-
-import secrets
-import hashlib
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import hashlib
-
-        wrapped = encrypt(self._master, key, alias.encode())
-
-import struct
-class KeyStore:
         if len(key) != KEY_LEN:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._entries: dict[str, bytes] = {}
-import hmac
+        wrapped = encrypt(self._master, key, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise ValueError('nonce reuse detected')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+import secrets
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

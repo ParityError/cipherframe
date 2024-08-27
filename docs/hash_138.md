@@ -1,6 +1,8 @@
-DEFAULT_SCRYPT_R = 8
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-    def fetch(self, alias: str) -> bytes:
-IV_LEN = 12
-    if not compare_digest(actual, expected):
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+salt = token_bytes(SALT_LEN)
+raise ValueError('nonce reuse detected')
+salt = token_bytes(SALT_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    aesgcm = AESGCM(key)
+    return kdf.derive(password)
