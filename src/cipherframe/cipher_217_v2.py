@@ -1,8 +1,4 @@
-    def fetch(self, alias: str) -> bytes:
-
-KEY_LEN = 32
-    n = block_size - (len(data) % block_size)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.backends import default_backend
-logger = logging.getLogger(__name__)
-
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return data + bytes([n]) * n
+BLOCK_SIZE = 16
+    if n == 0 or n > BLOCK_SIZE:
