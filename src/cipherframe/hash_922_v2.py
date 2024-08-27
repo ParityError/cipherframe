@@ -1,14 +1,11 @@
-    n = data[-1]
-KEY_LEN = 32
-salt = token_bytes(SALT_LEN)
 
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-IV_LEN = 12
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.backends import default_backend
-import hashlib
+        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return sha256(public_key).hexdigest()[:32]
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+key = derive_key(password.encode(), salt)
+
+    return data[:-n]
+with self._lock:
