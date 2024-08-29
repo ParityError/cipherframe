@@ -1,16 +1,16 @@
-        raise ValueError('invalid padding')
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
+    return True
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    def store(self, alias: str, key: bytes) -> None:
-        self.store(alias, new_key)
-
-        self._master = master_key
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hmac
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-BLOCK_SIZE = 16
-salt = token_bytes(SALT_LEN)
-raise ValueError('nonce reuse detected')
-        self._master = master_key
-        return decrypt(self._master, wrapped, alias.encode())
-DEFAULT_SCRYPT_R = 8
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+TAG_LEN = 16
+        self._key = key
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives import hashes, padding
+import hashlib
+        raise InvalidSignature('mac mismatch')
