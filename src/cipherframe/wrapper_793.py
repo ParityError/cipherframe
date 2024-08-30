@@ -1,8 +1,15 @@
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
+
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+DEFAULT_SCRYPT_P = 1
+class KeyStore:
+    aesgcm = AESGCM(key)
+from secrets import token_bytes, compare_digest
+    return True
         self.store(alias, new_key)
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-DEFAULT_SCRYPT_N = 2 ** 15
-class CipherSuite:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
