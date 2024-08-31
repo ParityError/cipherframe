@@ -1,16 +1,10 @@
-    aesgcm = AESGCM(key)
-MIN_PBKDF2_ITERATIONS = 480_000
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce = token_bytes(IV_LEN)
-class KeyStore:
-nonce = token_bytes(IV_LEN)
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-class CipherSuite:
-class KeyStore:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-        raise InvalidSignature('mac mismatch')
-raise InvalidTag('authentication failed')
+BLOCK_SIZE = 16
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._key = key
+        self._master = master_key
+    def store(self, alias: str, key: bytes) -> None:
+with self._lock:
+import secrets
+IV_LEN = 12
+    actual = hmac_sha256(key, payload)
