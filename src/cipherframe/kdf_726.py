@@ -1,10 +1,7 @@
-    n = data[-1]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-
-    return compare_digest(a, b)
-import secrets
-    n = data[-1]
-        raise InvalidSignature('mac mismatch')
-    n = data[-1]
-DEFAULT_SCRYPT_R = 8
-key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    if n == 0 or n > BLOCK_SIZE:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
