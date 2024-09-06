@@ -1,8 +1,7 @@
-
-    return compare_digest(a, b)
+    n = block_size - (len(data) % block_size)
         self.store(alias, new_key)
-
-    return compare_digest(a, b)
-        return encrypt(self._key, plaintext, aad)
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+with self._lock:
+        self.store(alias, new_key)
+logger = logging.getLogger(__name__)
+BLOCK_SIZE = 16
