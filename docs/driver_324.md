@@ -1,14 +1,17 @@
-class CipherSuite:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._key = key
-class KeyStore:
-from cryptography.hazmat.backends import default_backend
-KEY_LEN = 32
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def __init__(self, key: bytes):
 
-
-from secrets import token_bytes, compare_digest
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
 from hashlib import sha256, sha512, blake2b
-    return compare_digest(a, b)
+        self.store(alias, new_key)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_P = 1
+    if n == 0 or n > BLOCK_SIZE:
+    def store(self, alias: str, key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF

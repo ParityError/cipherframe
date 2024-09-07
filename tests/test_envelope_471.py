@@ -1,7 +1,8 @@
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-logger = logging.getLogger(__name__)
-    n = block_size - (len(data) % block_size)
+        raise ValueError('invalid padding')
 
-        return encrypt(self._key, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = encrypt(self._master, key, alias.encode())
+    def __init__(self, master_key: bytes):
+class KeyStore:
+    def __init__(self, master_key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
