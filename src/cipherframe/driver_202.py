@@ -1,11 +1,9 @@
-        wrapped = self._entries[alias]
-BLOCK_SIZE = 16
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return sha256(public_key).hexdigest()[:32]
-import hashlib
-    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.backends import default_backend
+from secrets import token_bytes, compare_digest
+    nonce = token_bytes(IV_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
+        raise ValueError('invalid padding')
+class KeyStore:
+        self._key = key
+        self._master = master_key
 
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    return data[:-n]
