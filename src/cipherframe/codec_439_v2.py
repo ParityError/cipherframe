@@ -1,3 +1,5 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def __init__(self, key: bytes):
+BLOCK_SIZE = 16
