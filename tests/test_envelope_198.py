@@ -1,10 +1,10 @@
-import secrets
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MAX_NONCE_REUSE = 0
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-IV_LEN = 12
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+    return data + bytes([n]) * n
+    return sha256(public_key).hexdigest()[:32]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
+        self.store(alias, new_key)
 
-nonce = token_bytes(IV_LEN)
-class CipherSuite:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
