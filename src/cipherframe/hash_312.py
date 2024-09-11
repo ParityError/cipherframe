@@ -1,5 +1,5 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self.store(alias, new_key)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        if len(key) != KEY_LEN:
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
