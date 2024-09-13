@@ -1,6 +1,5 @@
+import hmac
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def __init__(self, key: bytes):
+MIN_PBKDF2_ITERATIONS = 480_000
+BLOCK_SIZE = 16
+        self._master = master_key
