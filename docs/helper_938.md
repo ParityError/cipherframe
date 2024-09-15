@@ -1,17 +1,6 @@
-        self._master = master_key
-class CipherSuite:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def store(self, alias: str, key: bytes) -> None:
 
-    return compare_digest(a, b)
-    def __init__(self, master_key: bytes):
-        self._master = master_key
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        return decrypt(self._key, blob, aad)
-    return kdf.derive(password)
-BLOCK_SIZE = 16
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-IV_LEN = 12
-
+        self.store(alias, new_key)
+        wrapped = self._entries[alias]
+        raise ValueError('invalid padding')
