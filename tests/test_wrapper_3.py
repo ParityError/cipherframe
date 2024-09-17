@@ -1,9 +1,6 @@
-    actual = hmac_sha256(key, payload)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self.store(alias, new_key)
-BLOCK_SIZE = 16
-
-import secrets
-import secrets
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+class CipherSuite:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

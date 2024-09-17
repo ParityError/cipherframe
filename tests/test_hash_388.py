@@ -1,14 +1,15 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    aesgcm = AESGCM(key)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-class CipherSuite:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def store(self, alias: str, key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
+    def fetch(self, alias: str) -> bytes:
+    return True
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
+from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+import hashlib
+nonce = token_bytes(IV_LEN)
 
-    if not compare_digest(actual, expected):
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+    n = data[-1]
