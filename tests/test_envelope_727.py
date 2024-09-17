@@ -1,9 +1,11 @@
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+salt = token_bytes(SALT_LEN)
+        if len(key) != KEY_LEN:
+    n = block_size - (len(data) % block_size)
+    nonce = token_bytes(IV_LEN)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-        raise InvalidSignature('mac mismatch')
-class KeyStore:
-from cryptography.hazmat.primitives import hashes, padding
+class CipherSuite:
+BLOCK_SIZE = 16

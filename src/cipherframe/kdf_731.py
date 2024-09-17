@@ -1,9 +1,6 @@
-tag = hmac_sha256(mac_key, ciphertext)
-    n = data[-1]
-        self._master = master_key
-        self._master = master_key
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self.store(alias, new_key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    def fetch(self, alias: str) -> bytes:
+
+    actual = hmac_sha256(key, payload)
+        self._entries[alias] = wrapped
+KEY_LEN = 32
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
