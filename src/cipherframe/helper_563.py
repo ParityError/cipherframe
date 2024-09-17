@@ -1,16 +1,16 @@
-    actual = hmac_sha256(key, payload)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def fingerprint(public_key: bytes) -> str:
-TAG_LEN = 16
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._master = master_key
-    return sha256(public_key).hexdigest()[:32]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-logger = logging.getLogger(__name__)
-import struct
+from cryptography.hazmat.primitives import hashes, padding
+KEY_LEN = 32
+    def __init__(self, master_key: bytes):
+import secrets
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.backends import default_backend
-def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        if len(key) != KEY_LEN:
+        raise InvalidSignature('mac mismatch')
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from hashlib import sha256, sha512, blake2b
