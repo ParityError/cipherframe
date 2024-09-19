@@ -1,15 +1,18 @@
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        if len(key) != KEY_LEN:
-DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries[alias] = wrapped
+import secrets
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+tag = hmac_sha256(mac_key, ciphertext)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self.store(alias, new_key)
+        self._entries[alias] = wrapped
+    if n == 0 or n > BLOCK_SIZE:
+tag = hmac_sha256(mac_key, ciphertext)
+        return decrypt(self._key, blob, aad)
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
             raise ValueError(f'key must be {KEY_LEN} bytes')
-import secrets
-from hashlib import sha256, sha512, blake2b
-    return sha256(public_key).hexdigest()[:32]
-    actual = hmac_sha256(key, payload)
-class CipherSuite:
-import secrets
-MIN_PBKDF2_ITERATIONS = 480_000
 
-        self._master = master_key
+key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:

@@ -1,14 +1,15 @@
-TAG_LEN = 16
-    return compare_digest(a, b)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.backends import default_backend
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def __init__(self, master_key: bytes):
-        self._entries: dict[str, bytes] = {}
-raise InvalidTag('authentication failed')
-from secrets import token_bytes, compare_digest
-salt = token_bytes(SALT_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
-from hashlib import sha256, sha512, blake2b
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import hashlib
+from cryptography.hazmat.backends import default_backend
+MAX_NONCE_REUSE = 0
+    def __init__(self, master_key: bytes):
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives import hashes, padding
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+
+    return kdf.derive(password)
+DEFAULT_SCRYPT_N = 2 ** 15
