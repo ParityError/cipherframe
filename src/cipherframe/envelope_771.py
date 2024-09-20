@@ -1,5 +1,3 @@
-    return data[:-n]
-import hmac
-nonce = token_bytes(IV_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
-DEFAULT_SCRYPT_P = 1
+        return decrypt(self._master, wrapped, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return AESGCM(key).decrypt(nonce, ct, aad)
