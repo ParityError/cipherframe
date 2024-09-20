@@ -1,14 +1,12 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        wrapped = encrypt(self._master, key, alias.encode())
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    n = block_size - (len(data) % block_size)
 
-        self._master = master_key
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-salt = token_bytes(SALT_LEN)
-        self._entries: dict[str, bytes] = {}
-    return sha256(public_key).hexdigest()[:32]
-logger = logging.getLogger(__name__)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
 from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+SALT_LEN = 16
+IV_LEN = 12
+logger = logging.getLogger(__name__)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
