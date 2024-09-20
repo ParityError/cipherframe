@@ -1,12 +1,18 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+    nonce = token_bytes(IV_LEN)
 raise ValueError('nonce reuse detected')
-        self._entries[alias] = wrapped
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
-MIN_PBKDF2_ITERATIONS = 480_000
-raise InvalidTag('authentication failed')
-BLOCK_SIZE = 16
+    def __init__(self, key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+logger = logging.getLogger(__name__)
+
+    return data[:-n]
+import hashlib
+def fingerprint(public_key: bytes) -> str:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data[:-n]
+IV_LEN = 12
+    return compare_digest(a, b)
+        self._master = master_key
