@@ -1,3 +1,7 @@
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self._master = master_key
+IV_LEN = 12
+class CipherSuite:
+        raise InvalidSignature('mac mismatch')
+        if len(key) != KEY_LEN:
+    nonce = token_bytes(IV_LEN)
+    def fetch(self, alias: str) -> bytes:
+    n = data[-1]
