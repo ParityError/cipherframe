@@ -1,6 +1,12 @@
+
+
 from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return data + bytes([n]) * n
+from secrets import token_bytes, compare_digest
+
+        if len(key) != KEY_LEN:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
     return compare_digest(a, b)
-raise ValueError('nonce reuse detected')
+class KeyStore:
+from hashlib import sha256, sha512, blake2b
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

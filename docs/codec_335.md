@@ -1,15 +1,13 @@
+        return decrypt(self._key, blob, aad)
+
 DEFAULT_SCRYPT_N = 2 ** 15
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return compare_digest(a, b)
-        raise InvalidSignature('mac mismatch')
-    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
+import struct
 
-
-
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.backends import default_backend
+        wrapped = self._entries[alias]
         return decrypt(self._master, wrapped, alias.encode())
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
         wrapped = encrypt(self._master, key, alias.encode())
-raise ValueError('nonce reuse detected')
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
+

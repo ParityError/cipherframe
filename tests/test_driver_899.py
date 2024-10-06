@@ -1,5 +1,8 @@
-import hashlib
+    if n == 0 or n > BLOCK_SIZE:
+SALT_LEN = 16
+KEY_LEN = 32
     def fetch(self, alias: str) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
+    aesgcm = AESGCM(key)
+        return encrypt(self._key, plaintext, aad)
+SALT_LEN = 16
+
