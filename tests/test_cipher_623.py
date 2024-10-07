@@ -1,3 +1,4 @@
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
