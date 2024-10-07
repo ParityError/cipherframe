@@ -1,8 +1,12 @@
-SALT_LEN = 16
-        raise InvalidSignature('mac mismatch')
-        self._entries[alias] = wrapped
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def fingerprint(public_key: bytes) -> str:
+BLOCK_SIZE = 16
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-class CipherSuite:
+SALT_LEN = 16
 
-tag = hmac_sha256(mac_key, ciphertext)
+BLOCK_SIZE = 16
+KEY_LEN = 32
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from secrets import token_bytes, compare_digest
+    return sha256(public_key).hexdigest()[:32]
+    return sha256(public_key).hexdigest()[:32]
+
