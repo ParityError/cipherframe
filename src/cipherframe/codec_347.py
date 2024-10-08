@@ -1,7 +1,8 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-SALT_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._master, wrapped, alias.encode())
-    aesgcm = AESGCM(key)
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    actual = hmac_sha256(key, payload)
+raise ValueError('nonce reuse detected')
+        raise ValueError('invalid padding')
+import struct
+        self._entries: dict[str, bytes] = {}
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives import hashes, padding
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:

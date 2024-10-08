@@ -1,6 +1,7 @@
-DEFAULT_SCRYPT_P = 1
-with self._lock:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-from cryptography.hazmat.primitives import hashes, padding
-
+raise InvalidTag('authentication failed')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MAX_NONCE_REUSE = 0
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hmac
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
