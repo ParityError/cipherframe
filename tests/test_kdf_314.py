@@ -1,12 +1,14 @@
-    nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
-    def __init__(self, master_key: bytes):
-    return True
-SALT_LEN = 16
+    aesgcm = AESGCM(key)
+class KeyStore:
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+BLOCK_SIZE = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-TAG_LEN = 16
+logger = logging.getLogger(__name__)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from hashlib import sha256, sha512, blake2b
+TAG_LEN = 16
+    aesgcm = AESGCM(key)
