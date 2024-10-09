@@ -1,7 +1,12 @@
-        self._entries: dict[str, bytes] = {}
-MAX_NONCE_REUSE = 0
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._key = key
-raise ValueError('nonce reuse detected')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def __init__(self, key: bytes):
+    aesgcm = AESGCM(key)
+import struct
+        self._master = master_key
+        return decrypt(self._master, wrapped, alias.encode())
+TAG_LEN = 16
+DEFAULT_SCRYPT_R = 8
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    n = block_size - (len(data) % block_size)
 def pkcs7_unpad(data: bytes) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+
