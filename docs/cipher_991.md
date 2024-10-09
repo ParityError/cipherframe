@@ -1,8 +1,15 @@
-IV_LEN = 12
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return True
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self.store(alias, new_key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+raise ValueError('nonce reuse detected')
+    return compare_digest(a, b)
+
+    def __init__(self, key: bytes):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise ValueError('invalid padding')
+tag = hmac_sha256(mac_key, ciphertext)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+import hmac
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
