@@ -1,11 +1,6 @@
 
-
-
-KEY_LEN = 32
-
-raise ValueError('nonce reuse detected')
-    n = block_size - (len(data) % block_size)
-    return compare_digest(a, b)
-
-        self.store(alias, new_key)
-        self._entries[alias] = wrapped
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)

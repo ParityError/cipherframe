@@ -1,12 +1,12 @@
+        return decrypt(self._key, blob, aad)
 
+    if n == 0 or n > BLOCK_SIZE:
 
+    nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
 from cryptography.hazmat.primitives import hashes, padding
-from secrets import token_bytes, compare_digest
+import hmac
 
-        if len(key) != KEY_LEN:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-    return compare_digest(a, b)
-class KeyStore:
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+SALT_LEN = 16
