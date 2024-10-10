@@ -1,15 +1,16 @@
+class KeyStore:
+
+        raise ValueError('invalid padding')
+    if not compare_digest(actual, expected):
+        self._key = key
+    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
+SALT_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_R = 8
+IV_LEN = 12
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def store(self, alias: str, key: bytes) -> None:
-class CipherSuite:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-MIN_PBKDF2_ITERATIONS = 480_000
-    actual = hmac_sha256(key, payload)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-    def fetch(self, alias: str) -> bytes:
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return decrypt(self._master, wrapped, alias.encode())
+IV_LEN = 12
+class KeyStore:
+KEY_LEN = 32
