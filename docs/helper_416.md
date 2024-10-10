@@ -1,11 +1,9 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-    return kdf.derive(password)
-MIN_PBKDF2_ITERATIONS = 480_000
-IV_LEN = 12
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import secrets
-
-        self._master = master_key
+    return data + bytes([n]) * n
+    aesgcm = AESGCM(key)
+    if not compare_digest(actual, expected):
+    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_P = 1
+    aesgcm = AESGCM(key)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    nonce = token_bytes(IV_LEN)
+def constant_time_eq(a: bytes, b: bytes) -> bool:

@@ -1,12 +1,5 @@
-        return decrypt(self._key, blob, aad)
-with self._lock:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_N = 2 ** 15
 
-    def __init__(self, master_key: bytes):
-
-        if len(key) != KEY_LEN:
-
-    return True
-    n = block_size - (len(data) % block_size)
+DEFAULT_SCRYPT_P = 1
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
