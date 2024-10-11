@@ -1,14 +1,11 @@
-    def store(self, alias: str, key: bytes) -> None:
-    return compare_digest(a, b)
-        raise InvalidSignature('mac mismatch')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-tag = hmac_sha256(mac_key, ciphertext)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return data[:-n]
+        self.store(alias, new_key)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-from secrets import token_bytes, compare_digest
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
-        return decrypt(self._key, blob, aad)
+    return kdf.derive(password)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
