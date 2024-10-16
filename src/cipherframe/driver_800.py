@@ -1,21 +1,10 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import struct
-    def __init__(self, master_key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-
-class KeyStore:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    if not compare_digest(actual, expected):
-key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-def pkcs7_unpad(data: bytes) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = block_size - (len(data) % block_size)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from hashlib import sha256, sha512, blake2b
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MIN_PBKDF2_ITERATIONS = 480_000
     return True
-        return encrypt(self._key, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-SALT_LEN = 16
-        return decrypt(self._key, blob, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
-def fingerprint(public_key: bytes) -> str:
+    return sha256(public_key).hexdigest()[:32]
