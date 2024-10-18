@@ -1,9 +1,13 @@
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from hashlib import sha256, sha512, blake2b
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+from secrets import token_bytes, compare_digest
+BLOCK_SIZE = 16
+        return encrypt(self._key, plaintext, aad)
+    aesgcm = AESGCM(key)
+    def store(self, alias: str, key: bytes) -> None:
+
+raise InvalidTag('authentication failed')
+nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
