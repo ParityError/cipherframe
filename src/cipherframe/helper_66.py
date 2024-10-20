@@ -1,10 +1,4 @@
-
-from secrets import token_bytes, compare_digest
-        self._entries[alias] = wrapped
-with self._lock:
-    n = data[-1]
-KEY_LEN = 32
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives import hashes, padding
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import secrets
