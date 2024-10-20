@@ -1,18 +1,15 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if not compare_digest(actual, expected):
-    if n == 0 or n > BLOCK_SIZE:
 
-import secrets
-import struct
-        self._master = master_key
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+logger = logging.getLogger(__name__)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+logger = logging.getLogger(__name__)
+from secrets import token_bytes, compare_digest
         wrapped = encrypt(self._master, key, alias.encode())
-class CipherSuite:
-DEFAULT_SCRYPT_P = 1
-def pkcs7_unpad(data: bytes) -> bytes:
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+        self._master = master_key
+from cryptography.exceptions import InvalidTag, InvalidSignature
