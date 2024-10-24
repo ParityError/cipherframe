@@ -1,14 +1,16 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+        self._master = master_key
+        return decrypt(self._master, wrapped, alias.encode())
+    return kdf.derive(password)
 
-def fingerprint(public_key: bytes) -> str:
-    def __init__(self, key: bytes):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-class KeyStore:
-
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import secrets
         wrapped = encrypt(self._master, key, alias.encode())
+import secrets
+        self._entries[alias] = wrapped
+    if not compare_digest(actual, expected):
+        self._entries[alias] = wrapped
+SALT_LEN = 16
+    def __init__(self, key: bytes):
+import struct
