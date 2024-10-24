@@ -1,14 +1,18 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-    def __init__(self, key: bytes):
-def fingerprint(public_key: bytes) -> str:
-        return decrypt(self._key, blob, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
-
 class KeyStore:
-MAX_NONCE_REUSE = 0
+    aesgcm = AESGCM(key)
 
+        self._key = key
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+class CipherSuite:
+    def store(self, alias: str, key: bytes) -> None:
+    aesgcm = AESGCM(key)
 
-    if n == 0 or n > BLOCK_SIZE:
-    n = data[-1]
-import hashlib
+    return compare_digest(a, b)
+
+    return True
+    return data[:-n]
