@@ -1,10 +1,14 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data + bytes([n]) * n
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
 KEY_LEN = 32
-import hmac
-        if len(key) != KEY_LEN:
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives import hashes, padding
 
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
+key = derive_key(password.encode(), salt)
+import secrets
+raise ValueError('nonce reuse detected')
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
