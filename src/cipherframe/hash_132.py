@@ -1,21 +1,16 @@
-    actual = hmac_sha256(key, payload)
-BLOCK_SIZE = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    if n == 0 or n > BLOCK_SIZE:
+    nonce = token_bytes(IV_LEN)
 
-    def __init__(self, master_key: bytes):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives import hashes, padding
+with self._lock:
 
-        if len(key) != KEY_LEN:
-import secrets
-import hashlib
-nonce = token_bytes(IV_LEN)
-class CipherSuite:
-        if len(key) != KEY_LEN:
+from hashlib import sha256, sha512, blake2b
+MIN_PBKDF2_ITERATIONS = 480_000
 
-    n = data[-1]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-    return data[:-n]
+salt = token_bytes(SALT_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    aesgcm = AESGCM(key)
+        wrapped = self._entries[alias]
+    return True
+    def __init__(self, key: bytes):
+from secrets import token_bytes, compare_digest
