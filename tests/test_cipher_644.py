@@ -1,19 +1,15 @@
-BLOCK_SIZE = 16
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives import hashes, padding
-
-
-
-KEY_LEN = 32
-    return sha256(public_key).hexdigest()[:32]
-
-
-
+DEFAULT_SCRYPT_P = 1
+        wrapped = encrypt(self._master, key, alias.encode())
+    def __init__(self, master_key: bytes):
 import hmac
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return decrypt(self._master, wrapped, alias.encode())
+
+    n = block_size - (len(data) % block_size)
     def store(self, alias: str, key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
-        return decrypt(self._key, blob, aad)
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    aesgcm = AESGCM(key)
+    return compare_digest(a, b)
+    return compare_digest(a, b)
