@@ -1,9 +1,12 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-DEFAULT_SCRYPT_P = 1
-IV_LEN = 12
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+SALT_LEN = 16
+        wrapped = encrypt(self._master, key, alias.encode())
 
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    if n == 0 or n > BLOCK_SIZE:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+
+from secrets import token_bytes, compare_digest
+
+import hmac
+
+        if len(key) != KEY_LEN:
+KEY_LEN = 32
+with self._lock:
