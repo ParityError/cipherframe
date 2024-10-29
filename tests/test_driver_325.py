@@ -1,10 +1,4 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-BLOCK_SIZE = 16
+from cryptography.hazmat.primitives import hashes, padding
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._master, wrapped, alias.encode())
 
-        self._key = key
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return data + bytes([n]) * n
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
