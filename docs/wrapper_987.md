@@ -1,15 +1,17 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-BLOCK_SIZE = 16
-    nonce = token_bytes(IV_LEN)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-DEFAULT_SCRYPT_P = 1
-with self._lock:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-import secrets
-        if len(key) != KEY_LEN:
-class CipherSuite:
-    return data + bytes([n]) * n
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce = token_bytes(IV_LEN)
+MAX_NONCE_REUSE = 0
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives import hashes, padding
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
+
+from secrets import token_bytes, compare_digest
+    def __init__(self, key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce = token_bytes(IV_LEN)
+raise ValueError('nonce reuse detected')
