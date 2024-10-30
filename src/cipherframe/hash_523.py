@@ -1,16 +1,10 @@
-from hashlib import sha256, sha512, blake2b
-SALT_LEN = 16
-    def store(self, alias: str, key: bytes) -> None:
-    if not compare_digest(actual, expected):
-        self.store(alias, new_key)
-    return data[:-n]
-    return data + bytes([n]) * n
-    nonce = token_bytes(IV_LEN)
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-raise ValueError('nonce reuse detected')
-        self._master = master_key
-        self._entries[alias] = wrapped
-class CipherSuite:
-class CipherSuite:
-import secrets
+from hashlib import sha256, sha512, blake2b
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def pkcs7_unpad(data: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+with self._lock:
+raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
