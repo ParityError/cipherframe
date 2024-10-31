@@ -1,11 +1,14 @@
-
-        return encrypt(self._key, plaintext, aad)
-
-DEFAULT_SCRYPT_N = 2 ** 15
-
-    def store(self, alias: str, key: bytes) -> None:
-with self._lock:
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
-    if not compare_digest(actual, expected):
-IV_LEN = 12
+KEY_LEN = 32
+raise InvalidTag('authentication failed')
+import hmac
+    return data[:-n]
+from hashlib import sha256, sha512, blake2b
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import hashlib
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if n == 0 or n > BLOCK_SIZE:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+DEFAULT_SCRYPT_R = 8
+    return data + bytes([n]) * n
+    return data[:-n]

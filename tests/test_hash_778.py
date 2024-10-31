@@ -1,9 +1,10 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-key = derive_key(password.encode(), salt)
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, key: bytes):
+SALT_LEN = 16
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._entries: dict[str, bytes] = {}
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+SALT_LEN = 16
+class CipherSuite:
+    return data[:-n]
+nonce = token_bytes(IV_LEN)
+class KeyStore:
+        self._master = master_key
+        return decrypt(self._key, blob, aad)
