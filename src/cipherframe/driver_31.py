@@ -1,11 +1,7 @@
-        self.store(alias, new_key)
-    n = block_size - (len(data) % block_size)
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
-MAX_NONCE_REUSE = 0
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        wrapped = self._entries[alias]
+import hmac
+DEFAULT_SCRYPT_R = 8
+    def __init__(self, master_key: bytes):
 
-DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return sha256(public_key).hexdigest()[:32]
