@@ -1,15 +1,5 @@
-
-
-raise ValueError('nonce reuse detected')
-    return compare_digest(a, b)
-
-    def __init__(self, key: bytes):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        raise ValueError('invalid padding')
-tag = hmac_sha256(mac_key, ciphertext)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-import hmac
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+    return data + bytes([n]) * n
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+logger = logging.getLogger(__name__)
+from hashlib import sha256, sha512, blake2b
