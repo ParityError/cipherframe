@@ -1,11 +1,14 @@
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.backends import default_backend
-        self._entries[alias] = wrapped
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_N = 2 ** 15
+from secrets import token_bytes, compare_digest
 
-        return decrypt(self._master, wrapped, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives import hashes, padding
+    if n == 0 or n > BLOCK_SIZE:
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+    def store(self, alias: str, key: bytes) -> None:
+
+        self._key = key
+    return AESGCM(key).decrypt(nonce, ct, aad)
