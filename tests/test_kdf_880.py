@@ -1,16 +1,14 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import secrets
+DEFAULT_SCRYPT_N = 2 ** 15
+def pkcs7_unpad(data: bytes) -> bytes:
             raise ValueError(f'key must be {KEY_LEN} bytes')
-SALT_LEN = 16
-DEFAULT_SCRYPT_P = 1
-with self._lock:
-        return decrypt(self._master, wrapped, alias.encode())
-    return kdf.derive(password)
-MAX_NONCE_REUSE = 0
-    def fetch(self, alias: str) -> bytes:
+        wrapped = self._entries[alias]
+    if not compare_digest(actual, expected):
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+BLOCK_SIZE = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+    return data + bytes([n]) * n
+    n = data[-1]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
     def __init__(self, key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    aesgcm = AESGCM(key)

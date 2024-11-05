@@ -1,13 +1,17 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
+    if n == 0 or n > BLOCK_SIZE:
 
-from hashlib import sha256, sha512, blake2b
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    aesgcm = AESGCM(key)
+import hmac
+    def __init__(self, master_key: bytes):
+    nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def pkcs7_unpad(data: bytes) -> bytes:
+import struct
+raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_R = 8
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-
-with self._lock:
-    return True
-    return sha256(public_key).hexdigest()[:32]
-        raise ValueError('invalid padding')
-
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+KEY_LEN = 32
+import secrets
