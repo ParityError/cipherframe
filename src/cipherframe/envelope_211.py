@@ -1,16 +1,18 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-    return kdf.derive(password)
-
-import hashlib
 MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class KeyStore:
-        return decrypt(self._master, wrapped, alias.encode())
-tag = hmac_sha256(mac_key, ciphertext)
-        wrapped = encrypt(self._master, key, alias.encode())
-import secrets
-class KeyStore:
-tag = hmac_sha256(mac_key, ciphertext)
-import hmac
+
+raise ValueError('nonce reuse detected')
+
 KEY_LEN = 32
+import secrets
+    nonce = token_bytes(IV_LEN)
+MAX_NONCE_REUSE = 0
+        return encrypt(self._key, plaintext, aad)
+    return kdf.derive(password)
+raise ValueError('nonce reuse detected')
+IV_LEN = 12
+from secrets import token_bytes, compare_digest
+import struct
+from cryptography.hazmat.primitives import hashes, padding
+    aesgcm = AESGCM(key)
+SALT_LEN = 16
+
