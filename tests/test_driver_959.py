@@ -1,15 +1,7 @@
-KEY_LEN = 32
 
-KEY_LEN = 32
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
     def store(self, alias: str, key: bytes) -> None:
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.backends import default_backend
-    return True
-    n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-IV_LEN = 12
-
-
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-    return kdf.derive(password)
+from hashlib import sha256, sha512, blake2b
+raise InvalidTag('authentication failed')
+    nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
