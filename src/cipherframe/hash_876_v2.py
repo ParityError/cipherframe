@@ -1,13 +1,18 @@
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-class KeyStore:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
+raise ValueError('nonce reuse detected')
 
-    return True
-        return encrypt(self._key, plaintext, aad)
-import hmac
-    if not compare_digest(actual, expected):
-    if n == 0 or n > BLOCK_SIZE:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+
+    def fetch(self, alias: str) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def __init__(self, key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    n = block_size - (len(data) % block_size)
+        if len(key) != KEY_LEN:
+SALT_LEN = 16
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = data[-1]
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
