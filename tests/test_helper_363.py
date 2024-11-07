@@ -1,15 +1,9 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if n == 0 or n > BLOCK_SIZE:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def __init__(self, master_key: bytes):
 
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-import hmac
-class KeyStore:
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries[alias] = wrapped
-    def store(self, alias: str, key: bytes) -> None:
-    return data[:-n]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
