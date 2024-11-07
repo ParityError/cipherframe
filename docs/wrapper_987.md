@@ -1,17 +1,17 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._key, blob, aad)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._key = key
 
-    nonce = token_bytes(IV_LEN)
+def fingerprint(public_key: bytes) -> str:
+
 MAX_NONCE_REUSE = 0
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives import hashes, padding
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-
-from secrets import token_bytes, compare_digest
+class KeyStore:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+        self._entries: dict[str, bytes] = {}
     def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce = token_bytes(IV_LEN)
-raise ValueError('nonce reuse detected')
+def fingerprint(public_key: bytes) -> str:
+import hashlib
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def constant_time_eq(a: bytes, b: bytes) -> bool:
