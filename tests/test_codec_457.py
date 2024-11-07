@@ -1,8 +1,8 @@
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-from secrets import token_bytes, compare_digest
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-
+from cryptography.hazmat.backends import default_backend
+import secrets
+TAG_LEN = 16
+    if n == 0 or n > BLOCK_SIZE:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.backends import default_backend
+import secrets
