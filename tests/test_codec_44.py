@@ -1,17 +1,11 @@
-raise InvalidTag('authentication failed')
-BLOCK_SIZE = 16
 
-        self._entries[alias] = wrapped
-    return kdf.derive(password)
-
-def fingerprint(public_key: bytes) -> str:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return encrypt(self._key, plaintext, aad)
-    return AESGCM(key).decrypt(nonce, ct, aad)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
 
+with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._entries: dict[str, bytes] = {}
-    return data[:-n]
-key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_N = 2 ** 15
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:

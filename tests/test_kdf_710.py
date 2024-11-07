@@ -1,8 +1,14 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return True
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        return encrypt(self._key, plaintext, aad)
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+BLOCK_SIZE = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MIN_PBKDF2_ITERATIONS = 480_000
+class CipherSuite:
+    if n == 0 or n > BLOCK_SIZE:
+import secrets
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
