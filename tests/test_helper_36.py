@@ -1,14 +1,17 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._key = key
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 import hmac
+with self._lock:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._key = key
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-tag = hmac_sha256(mac_key, ciphertext)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from hashlib import sha256, sha512, blake2b
-def fingerprint(public_key: bytes) -> str:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise InvalidTag('authentication failed')
 
-    return True
-
-MAX_NONCE_REUSE = 0
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-tag = hmac_sha256(mac_key, ciphertext)
-        self._master = master_key
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce = token_bytes(IV_LEN)

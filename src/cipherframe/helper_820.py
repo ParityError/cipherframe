@@ -1,9 +1,13 @@
+        wrapped = encrypt(self._master, key, alias.encode())
+salt = token_bytes(SALT_LEN)
+    return data[:-n]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
 
+    if n == 0 or n > BLOCK_SIZE:
 raise ValueError('nonce reuse detected')
-DEFAULT_SCRYPT_P = 1
-        return encrypt(self._key, plaintext, aad)
+        self._master = master_key
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import hashlib
-DEFAULT_SCRYPT_P = 1
+    def store(self, alias: str, key: bytes) -> None:
