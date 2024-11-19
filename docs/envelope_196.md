@@ -1,7 +1,7 @@
-        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_R = 8
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    if not compare_digest(actual, expected):
-import struct
-        raise InvalidSignature('mac mismatch')
+        return decrypt(self._master, wrapped, alias.encode())
+        self._master = master_key
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+raise ValueError('nonce reuse detected')
+

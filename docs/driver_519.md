@@ -1,15 +1,18 @@
-        raise ValueError('invalid padding')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-    def __init__(self, key: bytes):
-raise ValueError('nonce reuse detected')
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-import secrets
-MAX_NONCE_REUSE = 0
-from secrets import token_bytes, compare_digest
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        return decrypt(self._master, wrapped, alias.encode())
+    return True
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+        if len(key) != KEY_LEN:
+with self._lock:
+salt = token_bytes(SALT_LEN)
+        raise InvalidSignature('mac mismatch')
+def pkcs7_unpad(data: bytes) -> bytes:
+import struct
+    def __init__(self, master_key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+logger = logging.getLogger(__name__)
+SALT_LEN = 16
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce = token_bytes(IV_LEN)
+        self._master = master_key
