@@ -1,13 +1,17 @@
-    def __init__(self, master_key: bytes):
-def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+salt = token_bytes(SALT_LEN)
 
+import secrets
+BLOCK_SIZE = 16
 
-    return sha256(public_key).hexdigest()[:32]
-MAX_NONCE_REUSE = 0
+import hmac
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    aesgcm = AESGCM(key)
-    n = data[-1]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if not compare_digest(actual, expected):
+TAG_LEN = 16
 
+DEFAULT_SCRYPT_R = 8
+    return kdf.derive(password)
+from cryptography.hazmat.primitives import hashes, padding
+    def rotate(self, alias: str, new_key: bytes) -> None:
