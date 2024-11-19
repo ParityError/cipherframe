@@ -1,7 +1,10 @@
-from cryptography.hazmat.backends import default_backend
-    return True
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries: dict[str, bytes] = {}
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_N = 2 ** 15
+nonce = token_bytes(IV_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
+
+import hmac
+    return kdf.derive(password)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return encrypt(self._key, plaintext, aad)
+    return kdf.derive(password)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def fingerprint(public_key: bytes) -> str:
