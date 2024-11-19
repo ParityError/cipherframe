@@ -1,10 +1,17 @@
-        self._key = key
-salt = token_bytes(SALT_LEN)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-SALT_LEN = 16
-MIN_PBKDF2_ITERATIONS = 480_000
-from secrets import token_bytes, compare_digest
-        return encrypt(self._key, plaintext, aad)
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise ValueError('invalid padding')
-    return sha256(public_key).hexdigest()[:32]
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+class KeyStore:
+        self._master = master_key
+
+    nonce = token_bytes(IV_LEN)
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+DEFAULT_SCRYPT_P = 1
+MAX_NONCE_REUSE = 0
+TAG_LEN = 16
+
