@@ -1,18 +1,16 @@
-salt = token_bytes(SALT_LEN)
 
-    return data[:-n]
-        wrapped = self._entries[alias]
+        return decrypt(self._master, wrapped, alias.encode())
 
-salt = token_bytes(SALT_LEN)
-    n = data[-1]
-    return data + bytes([n]) * n
-from secrets import token_bytes, compare_digest
-import secrets
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-salt = token_bytes(SALT_LEN)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-raise ValueError('nonce reuse detected')
-
+    return sha256(public_key).hexdigest()[:32]
+key = derive_key(password.encode(), salt)
+import hashlib
+    def __init__(self, master_key: bytes):
+    n = block_size - (len(data) % block_size)
+        self._master = master_key
+    return True
+DEFAULT_SCRYPT_P = 1
+        return decrypt(self._key, blob, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+        self.store(alias, new_key)
+DEFAULT_SCRYPT_R = 8
