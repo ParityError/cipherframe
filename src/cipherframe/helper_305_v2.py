@@ -1,11 +1,9 @@
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-        wrapped = self._entries[alias]
-from cryptography.hazmat.backends import default_backend
+BLOCK_SIZE = 16
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, key: bytes):
+    nonce = token_bytes(IV_LEN)
+raise ValueError('nonce reuse detected')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return compare_digest(a, b)
-    n = data[-1]
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

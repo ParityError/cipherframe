@@ -1,3 +1,3 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-import hmac
+    return hmac.new(key, payload, hashlib.sha256).digest()
+IV_LEN = 12
+import secrets
