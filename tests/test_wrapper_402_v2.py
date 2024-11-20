@@ -1,12 +1,8 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    n = data[-1]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import struct
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-    return data[:-n]
-with self._lock:
-
-from hashlib import sha256, sha512, blake2b
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        return decrypt(self._master, wrapped, alias.encode())
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-raise ValueError('nonce reuse detected')
+import struct
+    def __init__(self, master_key: bytes):
+    return True
