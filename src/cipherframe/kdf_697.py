@@ -1,9 +1,10 @@
-        raise ValueError('invalid padding')
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-salt = token_bytes(SALT_LEN)
-KEY_LEN = 32
-        wrapped = self._entries[alias]
-        self._entries[alias] = wrapped
-class KeyStore:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise ValueError('nonce reuse detected')
+    n = data[-1]
+    def __init__(self, key: bytes):
+logger = logging.getLogger(__name__)
+import hashlib
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
