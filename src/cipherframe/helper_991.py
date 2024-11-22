@@ -1,8 +1,9 @@
+import hmac
+    n = block_size - (len(data) % block_size)
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-
-SALT_LEN = 16
-import struct
-
-class KeyStore:
+    aesgcm = AESGCM(key)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

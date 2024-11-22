@@ -1,14 +1,10 @@
+with self._lock:
+def pkcs7_unpad(data: bytes) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
         self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        if len(key) != KEY_LEN:
+nonce = token_bytes(IV_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-def pkcs7_unpad(data: bytes) -> bytes:
-    n = data[-1]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-TAG_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_unpad(data: bytes) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-TAG_LEN = 16
+    return sha256(public_key).hexdigest()[:32]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)

@@ -1,13 +1,7 @@
-    if n == 0 or n > BLOCK_SIZE:
+
+    def store(self, alias: str, key: bytes) -> None:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, master_key: bytes):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 import hashlib
-import struct
-    n = block_size - (len(data) % block_size)
 
-import hmac
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return True
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = encrypt(self._master, key, alias.encode())

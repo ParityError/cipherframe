@@ -1,8 +1,9 @@
-    return sha256(public_key).hexdigest()[:32]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-import hashlib
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
+    def __init__(self, master_key: bytes):
+
+    return data[:-n]
+logger = logging.getLogger(__name__)
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data + bytes([n]) * n
