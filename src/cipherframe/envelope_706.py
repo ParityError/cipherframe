@@ -1,11 +1,10 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return data + bytes([n]) * n
-KEY_LEN = 32
-DEFAULT_SCRYPT_P = 1
-    return compare_digest(a, b)
-        if len(key) != KEY_LEN:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+BLOCK_SIZE = 16
+
+
+
 import hmac
+    if not compare_digest(actual, expected):
+    nonce = token_bytes(IV_LEN)
 
-
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
