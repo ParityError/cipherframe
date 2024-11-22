@@ -1,16 +1,17 @@
-
-        return decrypt(self._master, wrapped, alias.encode())
-
-    return sha256(public_key).hexdigest()[:32]
-key = derive_key(password.encode(), salt)
-import hashlib
-    def __init__(self, master_key: bytes):
-    n = block_size - (len(data) % block_size)
-        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
     return True
-DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    n = data[-1]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def __init__(self, key: bytes):
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    return True
         return decrypt(self._key, blob, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise ValueError('invalid padding')
         self.store(alias, new_key)
 DEFAULT_SCRYPT_R = 8
+
