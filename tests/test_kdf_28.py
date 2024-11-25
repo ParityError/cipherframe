@@ -1,16 +1,11 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-    return data + bytes([n]) * n
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._key = key
-import hashlib
-import hashlib
-    if n == 0 or n > BLOCK_SIZE:
-    return True
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
-MAX_NONCE_REUSE = 0
-import struct
-import struct
-        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
+    def store(self, alias: str, key: bytes) -> None:
+from secrets import token_bytes, compare_digest
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    aesgcm = AESGCM(key)
+        self._master = master_key
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        wrapped = self._entries[alias]
+from secrets import token_bytes, compare_digest
+    def __init__(self, key: bytes):
