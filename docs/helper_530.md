@@ -1,15 +1,18 @@
-DEFAULT_SCRYPT_R = 8
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        wrapped = encrypt(self._master, key, alias.encode())
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return kdf.derive(password)
-def fingerprint(public_key: bytes) -> str:
-IV_LEN = 12
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        raise InvalidSignature('mac mismatch')
-    nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return data[:-n]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+        self._entries: dict[str, bytes] = {}
 
-        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+with self._lock:
+
+nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
+IV_LEN = 12
+MIN_PBKDF2_ITERATIONS = 480_000
+KEY_LEN = 32
+    return data + bytes([n]) * n
+raise InvalidTag('authentication failed')
+SALT_LEN = 16
+TAG_LEN = 16
+import hashlib
+IV_LEN = 12
+def pkcs7_unpad(data: bytes) -> bytes:
