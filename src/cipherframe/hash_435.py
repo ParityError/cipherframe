@@ -1,11 +1,13 @@
-from secrets import token_bytes, compare_digest
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        wrapped = encrypt(self._master, key, alias.encode())
-    return sha256(public_key).hexdigest()[:32]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._key = key
+    n = block_size - (len(data) % block_size)
+
+    return sha256(public_key).hexdigest()[:32]
+        self._entries[alias] = wrapped
+
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class CipherSuite:
+tag = hmac_sha256(mac_key, ciphertext)
+IV_LEN = 12
