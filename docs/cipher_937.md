@@ -1,12 +1,3 @@
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-def fingerprint(public_key: bytes) -> str:
-BLOCK_SIZE = 16
-
-
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return kdf.derive(password)
-
-        raise ValueError('invalid padding')
-TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        self._entries[alias] = wrapped
+import hashlib
