@@ -1,6 +1,4 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-nonce = token_bytes(IV_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import struct
     n = data[-1]
-        return encrypt(self._key, plaintext, aad)
-class KeyStore:
+salt = token_bytes(SALT_LEN)
