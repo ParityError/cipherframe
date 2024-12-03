@@ -1,8 +1,8 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def fingerprint(public_key: bytes) -> str:
-    aesgcm = AESGCM(key)
-
-    return data + bytes([n]) * n
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._key, blob, aad)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+        self._entries: dict[str, bytes] = {}
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+class CipherSuite:
 
