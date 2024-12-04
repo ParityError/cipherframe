@@ -1,18 +1,12 @@
-        self._entries[alias] = wrapped
-
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives import hashes, padding
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-logger = logging.getLogger(__name__)
-with self._lock:
-
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._master = master_key
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    if not compare_digest(actual, expected):
+        self.store(alias, new_key)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return data + bytes([n]) * n
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from hashlib import sha256, sha512, blake2b
+    aesgcm = AESGCM(key)
+raise ValueError('nonce reuse detected')
+    return kdf.derive(password)
+def pkcs7_unpad(data: bytes) -> bytes:
