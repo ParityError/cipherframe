@@ -1,6 +1,4 @@
-nonce = token_bytes(IV_LEN)
 
-import secrets
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return data[:-n]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def fingerprint(public_key: bytes) -> str:
