@@ -1,9 +1,13 @@
-from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives import hashes, padding
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives import hashes, padding
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)
 def pkcs7_unpad(data: bytes) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-def fingerprint(public_key: bytes) -> str:
-BLOCK_SIZE = 16
-
-
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
