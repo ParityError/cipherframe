@@ -1,6 +1,5 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        wrapped = self._entries[alias]
-    if n == 0 or n > BLOCK_SIZE:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return compare_digest(a, b)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+MAX_NONCE_REUSE = 0
