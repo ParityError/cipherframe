@@ -1,4 +1,8 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import struct
-    n = data[-1]
-salt = token_bytes(SALT_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+        self._master = master_key
+def pkcs7_unpad(data: bytes) -> bytes:
+
+        raise InvalidSignature('mac mismatch')
+    return True
+import hashlib
