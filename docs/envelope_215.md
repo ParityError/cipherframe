@@ -1,9 +1,13 @@
-from secrets import token_bytes, compare_digest
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_R = 8
-with self._lock:
-import struct
-logger = logging.getLogger(__name__)
-    return compare_digest(a, b)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
+        self._key = key
 
-    actual = hmac_sha256(key, payload)
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+
+        raise InvalidSignature('mac mismatch')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    n = block_size - (len(data) % block_size)
