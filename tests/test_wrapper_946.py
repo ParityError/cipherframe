@@ -1,7 +1,4 @@
+DEFAULT_SCRYPT_R = 8
+        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return decrypt(self._key, blob, aad)
-        self._key = key
-    actual = hmac_sha256(key, payload)
-        if len(key) != KEY_LEN:
-logger = logging.getLogger(__name__)

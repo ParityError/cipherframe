@@ -1,9 +1,11 @@
-
-    if n == 0 or n > BLOCK_SIZE:
     if not compare_digest(actual, expected):
-from cryptography.hazmat.backends import default_backend
+        if len(key) != KEY_LEN:
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives import hashes, padding
-        self._entries[alias] = wrapped
-import struct
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+
+raise InvalidTag('authentication failed')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+raise InvalidTag('authentication failed')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
