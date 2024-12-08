@@ -1,9 +1,13 @@
-def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-MIN_PBKDF2_ITERATIONS = 480_000
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+SALT_LEN = 16
+import hmac
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+class CipherSuite:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    aesgcm = AESGCM(key)
 
+with self._lock:
 
+nonce = token_bytes(IV_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
     if not compare_digest(actual, expected):
+class CipherSuite:
