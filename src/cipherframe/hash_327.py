@@ -1,5 +1,12 @@
+    return True
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import hmac
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+        self._key = key
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+raise ValueError('nonce reuse detected')
+tag = hmac_sha256(mac_key, ciphertext)
+KEY_LEN = 32
+    def fetch(self, alias: str) -> bytes:
+class CipherSuite:
