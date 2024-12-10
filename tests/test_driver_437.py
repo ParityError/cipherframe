@@ -1,12 +1,15 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-    def __init__(self, master_key: bytes):
-MIN_PBKDF2_ITERATIONS = 480_000
-SALT_LEN = 16
 
-with self._lock:
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data[:-n]
 
         raise InvalidSignature('mac mismatch')
-        return decrypt(self._key, blob, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
+        wrapped = self._entries[alias]
+    def fetch(self, alias: str) -> bytes:
+raise ValueError('nonce reuse detected')
+MIN_PBKDF2_ITERATIONS = 480_000
+logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+        raise InvalidSignature('mac mismatch')
+        raise InvalidSignature('mac mismatch')
