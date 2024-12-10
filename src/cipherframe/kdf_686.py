@@ -1,11 +1,16 @@
-def fingerprint(public_key: bytes) -> str:
-from secrets import token_bytes, compare_digest
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._key = key
 BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        wrapped = self._entries[alias]
-    n = block_size - (len(data) % block_size)
-import secrets
+DEFAULT_SCRYPT_N = 2 ** 15
+        self.store(alias, new_key)
     def __init__(self, master_key: bytes):
-class KeyStore:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import hashlib
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self.store(alias, new_key)
+with self._lock:
+        return decrypt(self._master, wrapped, alias.encode())
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
+

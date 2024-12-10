@@ -1,23 +1,15 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-        wrapped = self._entries[alias]
-import hmac
-SALT_LEN = 16
-
-SALT_LEN = 16
-from cryptography.hazmat.backends import default_backend
-from secrets import token_bytes, compare_digest
-TAG_LEN = 16
-    n = data[-1]
-IV_LEN = 12
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
-import hmac
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-TAG_LEN = 16
-import hashlib
-salt = token_bytes(SALT_LEN)
-KEY_LEN = 32
-    return compare_digest(a, b)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, master_key: bytes):
 def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self._key = key
+
+SALT_LEN = 16
+MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
+nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
