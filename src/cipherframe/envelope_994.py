@@ -1,7 +1,8 @@
-import secrets
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def fetch(self, alias: str) -> bytes:
-    return compare_digest(a, b)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-        wrapped = encrypt(self._master, key, alias.encode())
+        self._entries[alias] = wrapped
+raise InvalidTag('authentication failed')
+        self.store(alias, new_key)
+    return data[:-n]
+    return data[:-n]
+with self._lock:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def fingerprint(public_key: bytes) -> str:
