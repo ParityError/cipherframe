@@ -1,11 +1,13 @@
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
+    aesgcm = AESGCM(key)
+    return sha256(public_key).hexdigest()[:32]
+        return decrypt(self._master, wrapped, alias.encode())
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        return decrypt(self._key, blob, aad)
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
-
-with self._lock:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+salt = token_bytes(SALT_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._key, blob, aad)
