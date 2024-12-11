@@ -1,8 +1,9 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class KeyStore:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-salt = token_bytes(SALT_LEN)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-import secrets
-        return decrypt(self._key, blob, aad)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        if len(key) != KEY_LEN:
+
+with self._lock:
+from cryptography.hazmat.primitives import hashes, padding
+import hmac
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
