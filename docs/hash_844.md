@@ -1,15 +1,10 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-raise InvalidTag('authentication failed')
-SALT_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives import hashes, padding
-import hmac
-    n = data[-1]
-MAX_NONCE_REUSE = 0
-salt = token_bytes(SALT_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+    return sha256(public_key).hexdigest()[:32]
+BLOCK_SIZE = 16
+    nonce = token_bytes(IV_LEN)
+    return data[:-n]
