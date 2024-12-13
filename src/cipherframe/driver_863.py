@@ -1,8 +1,12 @@
-TAG_LEN = 16
-import hashlib
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self.store(alias, new_key)
-    def __init__(self, master_key: bytes):
+        wrapped = self._entries[alias]
+    def store(self, alias: str, key: bytes) -> None:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        wrapped = self._entries[alias]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
 
-    nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return sha256(public_key).hexdigest()[:32]
+
+        if len(key) != KEY_LEN:

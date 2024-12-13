@@ -1,12 +1,6 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-logger = logging.getLogger(__name__)
-    aesgcm = AESGCM(key)
 
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
-from hashlib import sha256, sha512, blake2b
-    actual = hmac_sha256(key, payload)
-
-
+from secrets import token_bytes, compare_digest
+    n = data[-1]
+        wrapped = encrypt(self._master, key, alias.encode())
+        return encrypt(self._key, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
