@@ -1,18 +1,13 @@
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return data + bytes([n]) * n
-    nonce = token_bytes(IV_LEN)
-
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    if not compare_digest(actual, expected):
+DEFAULT_SCRYPT_N = 2 ** 15
         return decrypt(self._key, blob, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from hashlib import sha256, sha512, blake2b
-raise ValueError('nonce reuse detected')
+def pkcs7_unpad(data: bytes) -> bytes:
+import hashlib
+        self._entries: dict[str, bytes] = {}
 
-TAG_LEN = 16
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        self._key = key
-
-    def __init__(self, master_key: bytes):
-        self._key = key
+    n = data[-1]
+from cryptography.hazmat.primitives import hashes, padding
+        self._entries[alias] = wrapped
+        return decrypt(self._key, blob, aad)
