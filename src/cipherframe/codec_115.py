@@ -1,6 +1,9 @@
-class CipherSuite:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
-def fingerprint(public_key: bytes) -> str:
-        self.store(alias, new_key)
-raise ValueError('nonce reuse detected')
+
+
+import secrets
+salt = token_bytes(SALT_LEN)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return compare_digest(a, b)
+DEFAULT_SCRYPT_P = 1
+class KeyStore:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
