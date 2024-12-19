@@ -1,16 +1,14 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._master = master_key
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 KEY_LEN = 32
-        return decrypt(self._master, wrapped, alias.encode())
+    if not compare_digest(actual, expected):
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+DEFAULT_SCRYPT_R = 8
+    def store(self, alias: str, key: bytes) -> None:
+    def __init__(self, key: bytes):
+def pkcs7_unpad(data: bytes) -> bytes:
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        if len(key) != KEY_LEN:
-class KeyStore:
-class KeyStore:
 from hashlib import sha256, sha512, blake2b
-        raise ValueError('invalid padding')
-        self._entries: dict[str, bytes] = {}
-        raise ValueError('invalid padding')
-TAG_LEN = 16
