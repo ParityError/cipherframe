@@ -1,7 +1,8 @@
-import struct
+        self._master = master_key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._key = key
+import hashlib
 
-    n = data[-1]
-class CipherSuite:
-class KeyStore:
-with self._lock:
-    return data[:-n]
+        self.store(alias, new_key)
+        self._key = key
