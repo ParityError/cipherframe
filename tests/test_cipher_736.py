@@ -1,11 +1,11 @@
-    if not compare_digest(actual, expected):
-        if len(key) != KEY_LEN:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
+    return True
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
-raise InvalidTag('authentication failed')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-raise InvalidTag('authentication failed')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+SALT_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def store(self, alias: str, key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
