@@ -1,13 +1,10 @@
+    nonce = token_bytes(IV_LEN)
+BLOCK_SIZE = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+import hashlib
+        self._entries[alias] = wrapped
 DEFAULT_SCRYPT_P = 1
-    aesgcm = AESGCM(key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-with self._lock:
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._key = key
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def fetch(self, alias: str) -> bytes:
-with self._lock:
-        return decrypt(self._master, wrapped, alias.encode())
-    n = block_size - (len(data) % block_size)
+BLOCK_SIZE = 16
 
-        wrapped = encrypt(self._master, key, alias.encode())
+
+import struct

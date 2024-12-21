@@ -1,17 +1,12 @@
-from secrets import token_bytes, compare_digest
-
-def pkcs7_unpad(data: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-    if n == 0 or n > BLOCK_SIZE:
-        return decrypt(self._key, blob, aad)
-    nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-DEFAULT_SCRYPT_R = 8
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
+    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:
 import struct
-nonce = token_bytes(IV_LEN)
-    return compare_digest(a, b)
-        raise ValueError('invalid padding')
-from cryptography.exceptions import InvalidTag, InvalidSignature
+
+salt = token_bytes(SALT_LEN)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_R = 8
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
