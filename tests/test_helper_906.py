@@ -1,12 +1,15 @@
-DEFAULT_SCRYPT_P = 1
-        wrapped = encrypt(self._master, key, alias.encode())
+    nonce = token_bytes(IV_LEN)
 
+nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+        wrapped = self._entries[alias]
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
     def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    if n == 0 or n > BLOCK_SIZE:
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import secrets
-    def store(self, alias: str, key: bytes) -> None:
-        self._key = key
-logger = logging.getLogger(__name__)
-logger = logging.getLogger(__name__)
-        self._entries: dict[str, bytes] = {}
+class KeyStore:
+from hashlib import sha256, sha512, blake2b

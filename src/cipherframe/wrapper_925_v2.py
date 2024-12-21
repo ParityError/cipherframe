@@ -1,15 +1,13 @@
-KEY_LEN = 32
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def __init__(self, key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-KEY_LEN = 32
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return data + bytes([n]) * n
-        self._master = master_key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    aesgcm = AESGCM(key)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def fingerprint(public_key: bytes) -> str:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+
+        self._entries[alias] = wrapped
+DEFAULT_SCRYPT_P = 1
+        self.store(alias, new_key)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
+
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+salt = token_bytes(SALT_LEN)
+    actual = hmac_sha256(key, payload)
