@@ -1,9 +1,10 @@
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def fingerprint(public_key: bytes) -> str:
+    actual = hmac_sha256(key, payload)
+    if not compare_digest(actual, expected):
+        if len(key) != KEY_LEN:
 
-DEFAULT_SCRYPT_R = 8
-
-from secrets import token_bytes, compare_digest
-        self._entries: dict[str, bytes] = {}
-with self._lock:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
+        raise InvalidSignature('mac mismatch')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return True
+    actual = hmac_sha256(key, payload)
