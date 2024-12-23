@@ -1,23 +1,12 @@
-MIN_PBKDF2_ITERATIONS = 480_000
+    if n == 0 or n > BLOCK_SIZE:
 
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-import hashlib
-    return data + bytes([n]) * n
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def fetch(self, alias: str) -> bytes:
-    return compare_digest(a, b)
-raise InvalidTag('authentication failed')
-salt = token_bytes(SALT_LEN)
-    return sha256(public_key).hexdigest()[:32]
-
-import struct
-
-        return decrypt(self._key, blob, aad)
-key = derive_key(password.encode(), salt)
-        return decrypt(self._key, blob, aad)
-        raise ValueError('invalid padding')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        return encrypt(self._key, plaintext, aad)
+with self._lock:
+    def store(self, alias: str, key: bytes) -> None:
+class CipherSuite:
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+DEFAULT_SCRYPT_N = 2 ** 15
+    if n == 0 or n > BLOCK_SIZE:

@@ -1,8 +1,13 @@
-from secrets import token_bytes, compare_digest
-    return kdf.derive(password)
-DEFAULT_SCRYPT_R = 8
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from hashlib import sha256, sha512, blake2b
-        wrapped = self._entries[alias]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
     def rotate(self, alias: str, new_key: bytes) -> None:
+    def __init__(self, master_key: bytes):
+
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+MIN_PBKDF2_ITERATIONS = 480_000
+        raise ValueError('invalid padding')
+        return decrypt(self._key, blob, aad)
+with self._lock:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:

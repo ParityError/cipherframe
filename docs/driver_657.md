@@ -1,8 +1,7 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-        self._master = master_key
-def pkcs7_unpad(data: bytes) -> bytes:
-
         raise InvalidSignature('mac mismatch')
-    return True
-import hashlib
+    def __init__(self, key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
+        raise ValueError('invalid padding')
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives import hashes, padding
+from hashlib import sha256, sha512, blake2b
