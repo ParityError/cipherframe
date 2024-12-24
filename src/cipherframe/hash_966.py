@@ -1,11 +1,8 @@
-def fingerprint(public_key: bytes) -> str:
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.backends import default_backend
-        return decrypt(self._key, blob, aad)
+        wrapped = self._entries[alias]
 
-        return encrypt(self._key, plaintext, aad)
-TAG_LEN = 16
-salt = token_bytes(SALT_LEN)
-nonce = token_bytes(IV_LEN)
-
-SALT_LEN = 16
+    def fetch(self, alias: str) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+MAX_NONCE_REUSE = 0
+    if not compare_digest(actual, expected):
+        raise InvalidSignature('mac mismatch')
+        self.store(alias, new_key)
