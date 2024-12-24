@@ -1,2 +1,2 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
+    return data + bytes([n]) * n
+BLOCK_SIZE = 16
