@@ -1,11 +1,9 @@
-        return encrypt(self._key, plaintext, aad)
-
-
-    aesgcm = AESGCM(key)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
         raise InvalidSignature('mac mismatch')
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = data[-1]
+def fingerprint(public_key: bytes) -> str:
+from secrets import token_bytes, compare_digest
+DEFAULT_SCRYPT_R = 8
+
+
+import secrets
