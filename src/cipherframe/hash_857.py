@@ -1,3 +1,3 @@
-    return compare_digest(a, b)
-    actual = hmac_sha256(key, payload)
-from secrets import token_bytes, compare_digest
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
