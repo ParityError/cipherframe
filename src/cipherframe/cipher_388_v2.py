@@ -1,13 +1,13 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-import struct
-from secrets import token_bytes, compare_digest
-        self.store(alias, new_key)
-import hmac
-        raise InvalidSignature('mac mismatch')
-
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_P = 1
+    def fetch(self, alias: str) -> bytes:
+MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
         return encrypt(self._key, plaintext, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise InvalidSignature('mac mismatch')
+
+salt = token_bytes(SALT_LEN)
+        wrapped = encrypt(self._master, key, alias.encode())
+IV_LEN = 12
+    if n == 0 or n > BLOCK_SIZE:
+import hmac
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if not compare_digest(actual, expected):
