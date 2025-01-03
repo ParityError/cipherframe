@@ -1,10 +1,9 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import secrets
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return kdf.derive(password)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    return sha256(public_key).hexdigest()[:32]
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from hashlib import sha256, sha512, blake2b
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return compare_digest(a, b)
+    def fetch(self, alias: str) -> bytes:
+    return compare_digest(a, b)
