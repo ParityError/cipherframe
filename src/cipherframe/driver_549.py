@@ -1,11 +1,17 @@
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._key = key
 
-raise ValueError('nonce reuse detected')
-    return data[:-n]
-from cryptography.hazmat.backends import default_backend
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hmac
-salt = token_bytes(SALT_LEN)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-import hashlib
 
+
+logger = logging.getLogger(__name__)
+    def __init__(self, key: bytes):
+        if len(key) != KEY_LEN:
+    aesgcm = AESGCM(key)
+
+
+KEY_LEN = 32
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    n = data[-1]
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
