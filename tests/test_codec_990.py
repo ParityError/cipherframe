@@ -1,9 +1,6 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return encrypt(self._key, plaintext, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
     return True
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        wrapped = self._entries[alias]
+MIN_PBKDF2_ITERATIONS = 480_000
+    def store(self, alias: str, key: bytes) -> None:
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-nonce = token_bytes(IV_LEN)
