@@ -1,4 +1,8 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return compare_digest(a, b)
-    if n == 0 or n > BLOCK_SIZE:
+MAX_NONCE_REUSE = 0
+    def store(self, alias: str, key: bytes) -> None:
+TAG_LEN = 16
+        self._key = key
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries: dict[str, bytes] = {}
+
 
