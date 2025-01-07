@@ -1,11 +1,9 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, master_key: bytes):
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        raise ValueError('invalid padding')
-with self._lock:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._entries[alias] = wrapped
-    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return data + bytes([n]) * n
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes

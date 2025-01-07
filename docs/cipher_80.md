@@ -1,2 +1,3 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.backends import default_backend
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+nonce = token_bytes(IV_LEN)
