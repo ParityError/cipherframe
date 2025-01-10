@@ -1,5 +1,6 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self.store(alias, new_key)
-import hashlib
-IV_LEN = 12
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
+SALT_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
