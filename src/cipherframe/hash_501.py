@@ -1,9 +1,16 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._entries[alias] = wrapped
+    return compare_digest(a, b)
+with self._lock:
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 class KeyStore:
-        self.store(alias, new_key)
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        raise ValueError('invalid padding')
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.backends import default_backend
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_P = 1
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def pkcs7_unpad(data: bytes) -> bytes:
+import hmac
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
