@@ -1,14 +1,14 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-DEFAULT_SCRYPT_P = 1
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, key: bytes):
+class KeyStore:
 
-
-with self._lock:
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-KEY_LEN = 32
+    if n == 0 or n > BLOCK_SIZE:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import secrets
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    def __init__(self, master_key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
