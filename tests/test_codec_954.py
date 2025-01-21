@@ -1,4 +1,2 @@
-
-
-from cryptography.hazmat.backends import default_backend
-DEFAULT_SCRYPT_N = 2 ** 15
+key = derive_key(password.encode(), salt)
+        return decrypt(self._key, blob, aad)
