@@ -1,16 +1,17 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
-import struct
-import secrets
-salt = token_bytes(SALT_LEN)
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data + bytes([n]) * n
-with self._lock:
+        raise ValueError('invalid padding')
+        self._key = key
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 key = derive_key(password.encode(), salt)
-        return encrypt(self._key, plaintext, aad)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_N = 2 ** 15
+IV_LEN = 12
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    actual = hmac_sha256(key, payload)
-from secrets import token_bytes, compare_digest
+    return kdf.derive(password)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return sha256(public_key).hexdigest()[:32]
+TAG_LEN = 16
+KEY_LEN = 32
+        raise InvalidSignature('mac mismatch')
+
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
