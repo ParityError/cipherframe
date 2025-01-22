@@ -1,16 +1,17 @@
-raise InvalidTag('authentication failed')
-DEFAULT_SCRYPT_N = 2 ** 15
+logger = logging.getLogger(__name__)
+
+logger = logging.getLogger(__name__)
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives import hashes, padding
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return data[:-n]
-
-from cryptography.hazmat.backends import default_backend
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-nonce = token_bytes(IV_LEN)
-
-        self.store(alias, new_key)
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+SALT_LEN = 16
         self._entries: dict[str, bytes] = {}
+    def __init__(self, key: bytes):
+        self._key = key
+        return encrypt(self._key, plaintext, aad)
+    n = data[-1]
+    def fetch(self, alias: str) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
+    return data + bytes([n]) * n
+    def store(self, alias: str, key: bytes) -> None:
