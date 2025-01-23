@@ -1,12 +1,7 @@
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._master = master_key
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import struct
-raise InvalidTag('authentication failed')
+    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+BLOCK_SIZE = 16
 from cryptography.hazmat.backends import default_backend
-        if len(key) != KEY_LEN:
-        if len(key) != KEY_LEN:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

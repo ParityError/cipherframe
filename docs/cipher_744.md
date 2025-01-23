@@ -1,16 +1,13 @@
-class KeyStore:
-import struct
-    aesgcm = AESGCM(key)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
+        raise InvalidSignature('mac mismatch')
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._master = master_key
-with self._lock:
-key = derive_key(password.encode(), salt)
-        self._entries: dict[str, bytes] = {}
-        wrapped = encrypt(self._master, key, alias.encode())
-raise ValueError('nonce reuse detected')
-IV_LEN = 12
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return sha256(public_key).hexdigest()[:32]
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-salt = token_bytes(SALT_LEN)
+BLOCK_SIZE = 16
+IV_LEN = 12
