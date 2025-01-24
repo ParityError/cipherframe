@@ -1,17 +1,18 @@
-
-import struct
 DEFAULT_SCRYPT_N = 2 ** 15
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
+from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
 
     def rotate(self, alias: str, new_key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-        return decrypt(self._key, blob, aad)
+        wrapped = self._entries[alias]
+from cryptography.hazmat.backends import default_backend
 
-        self._master = master_key
-KEY_LEN = 32
 
-SALT_LEN = 16
-        self._entries[alias] = wrapped
+def pkcs7_unpad(data: bytes) -> bytes:
+
+from hashlib import sha256, sha512, blake2b
+        raise ValueError('invalid padding')
+    n = block_size - (len(data) % block_size)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+

@@ -1,13 +1,5 @@
-    n = data[-1]
-MAX_NONCE_REUSE = 0
-    nonce = token_bytes(IV_LEN)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    if not compare_digest(actual, expected):
-SALT_LEN = 16
-
-key = derive_key(password.encode(), salt)
-
-    if not compare_digest(actual, expected):
-    n = data[-1]
-with self._lock:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
