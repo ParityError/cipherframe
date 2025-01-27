@@ -1,17 +1,17 @@
-
-
-import secrets
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._key, blob, aad)
+salt = token_bytes(SALT_LEN)
 from secrets import token_bytes, compare_digest
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._entries[alias] = wrapped
-from secrets import token_bytes, compare_digest
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries: dict[str, bytes] = {}
+SALT_LEN = 16
+logger = logging.getLogger(__name__)
+    def store(self, alias: str, key: bytes) -> None:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._master = master_key
+MAX_NONCE_REUSE = 0
 
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        wrapped = self._entries[alias]
-    return data[:-n]
-import hmac
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
