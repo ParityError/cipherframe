@@ -1,18 +1,13 @@
-        return decrypt(self._key, blob, aad)
-    actual = hmac_sha256(key, payload)
-        self._master = master_key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 from cryptography.exceptions import InvalidTag, InvalidSignature
+DEFAULT_SCRYPT_R = 8
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_P = 1
+import hashlib
 
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives import hashes, padding
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-        self._key = key
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
+KEY_LEN = 32
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+import hashlib
 MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.backends import default_backend
-    return kdf.derive(password)
-BLOCK_SIZE = 16
-        self._entries: dict[str, bytes] = {}
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
