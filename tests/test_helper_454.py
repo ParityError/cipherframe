@@ -1,3 +1,5 @@
         self._master = master_key
-MAX_NONCE_REUSE = 0
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    nonce = token_bytes(IV_LEN)
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return compare_digest(a, b)
