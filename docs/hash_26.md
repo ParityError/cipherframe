@@ -1,9 +1,16 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-MAX_NONCE_REUSE = 0
-class CipherSuite:
+KEY_LEN = 32
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise InvalidSignature('mac mismatch')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    actual = hmac_sha256(key, payload)
+    return data[:-n]
+        return decrypt(self._master, wrapped, alias.encode())
+
 key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-import secrets
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+DEFAULT_SCRYPT_P = 1
