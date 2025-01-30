@@ -1,11 +1,12 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return compare_digest(a, b)
-
         self._master = master_key
-key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hmac
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_unpad(data: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        wrapped = self._entries[alias]
+    return data[:-n]
+    return compare_digest(a, b)
+TAG_LEN = 16
