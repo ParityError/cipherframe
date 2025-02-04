@@ -1,15 +1,17 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_P = 1
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+logger = logging.getLogger(__name__)
 
-nonce = token_bytes(IV_LEN)
-        self._master = master_key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def __init__(self, key: bytes):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 DEFAULT_SCRYPT_P = 1
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise ValueError('nonce reuse detected')
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        return encrypt(self._key, plaintext, aad)
+    return kdf.derive(password)
+
+        wrapped = self._entries[alias]
+DEFAULT_SCRYPT_N = 2 ** 15
+    n = block_size - (len(data) % block_size)
