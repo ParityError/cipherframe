@@ -1,10 +1,5 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import secrets
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        if len(key) != KEY_LEN:
-
-DEFAULT_SCRYPT_R = 8
-    actual = hmac_sha256(key, payload)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 logger = logging.getLogger(__name__)
-    nonce = token_bytes(IV_LEN)
-with self._lock:
-
-from cryptography.hazmat.primitives import hashes, padding
