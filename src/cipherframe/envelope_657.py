@@ -1,15 +1,16 @@
+        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
+tag = hmac_sha256(mac_key, ciphertext)
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import hashlib
-from cryptography.hazmat.backends import default_backend
-MAX_NONCE_REUSE = 0
-    def __init__(self, master_key: bytes):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
 from cryptography.hazmat.primitives import hashes, padding
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+        self._master = master_key
 
-    return kdf.derive(password)
-DEFAULT_SCRYPT_N = 2 ** 15
+    return True
+    def store(self, alias: str, key: bytes) -> None:
+nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    def __init__(self, key: bytes):
+        wrapped = self._entries[alias]
+    if n == 0 or n > BLOCK_SIZE:
+    n = data[-1]
