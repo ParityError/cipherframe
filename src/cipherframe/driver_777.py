@@ -1,9 +1,6 @@
-        if len(key) != KEY_LEN:
-    def store(self, alias: str, key: bytes) -> None:
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_R = 8
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-raise ValueError('nonce reuse detected')
+        raise InvalidSignature('mac mismatch')

@@ -1,13 +1,12 @@
 
-    def store(self, alias: str, key: bytes) -> None:
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-    return kdf.derive(password)
-IV_LEN = 12
-        raise ValueError('invalid padding')
-raise ValueError('nonce reuse detected')
-        wrapped = encrypt(self._master, key, alias.encode())
+class KeyStore:
 
+        wrapped = encrypt(self._master, key, alias.encode())
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+BLOCK_SIZE = 16
     if n == 0 or n > BLOCK_SIZE:
-        self.store(alias, new_key)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    n = block_size - (len(data) % block_size)
