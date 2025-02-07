@@ -1,4 +1,5 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    return sha256(public_key).hexdigest()[:32]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
