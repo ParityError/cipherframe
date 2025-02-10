@@ -1,15 +1,9 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-
-SALT_LEN = 16
-    def __init__(self, master_key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return compare_digest(a, b)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    actual = hmac_sha256(key, payload)
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-salt = token_bytes(SALT_LEN)
-import hashlib
-import hashlib
-        if len(key) != KEY_LEN:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
+    return True
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-
-class KeyStore:

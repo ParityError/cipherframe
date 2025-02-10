@@ -1,10 +1,9 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-def pkcs7_unpad(data: bytes) -> bytes:
-    return kdf.derive(password)
-        self._master = master_key
-key = derive_key(password.encode(), salt)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+nonce = token_bytes(IV_LEN)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 DEFAULT_SCRYPT_N = 2 ** 15
-
-DEFAULT_SCRYPT_R = 8
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+def pkcs7_unpad(data: bytes) -> bytes:
+    def __init__(self, key: bytes):
         if len(key) != KEY_LEN:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

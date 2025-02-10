@@ -1,2 +1,4 @@
-logger = logging.getLogger(__name__)
+with self._lock:
 
+    return data[:-n]
+raise InvalidTag('authentication failed')

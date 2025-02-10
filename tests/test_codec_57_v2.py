@@ -1,11 +1,10 @@
-        return encrypt(self._key, plaintext, aad)
-    return True
+SALT_LEN = 16
+    nonce = token_bytes(IV_LEN)
+
 key = derive_key(password.encode(), salt)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-    if n == 0 or n > BLOCK_SIZE:
-DEFAULT_SCRYPT_P = 1
-    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-raise ValueError('nonce reuse detected')
 
+def fingerprint(public_key: bytes) -> str:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self.store(alias, new_key)
