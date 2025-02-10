@@ -1,7 +1,10 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-with self._lock:
+from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
+class CipherSuite:
+class CipherSuite:
+def fingerprint(public_key: bytes) -> str:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-        return decrypt(self._key, blob, aad)
+    def __init__(self, key: bytes):
+        return decrypt(self._master, wrapped, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
