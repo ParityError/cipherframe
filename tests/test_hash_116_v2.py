@@ -1,10 +1,16 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+tag = hmac_sha256(mac_key, ciphertext)
+    def __init__(self, master_key: bytes):
 SALT_LEN = 16
+class KeyStore:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_N = 2 ** 15
 
-salt = token_bytes(SALT_LEN)
-        self._key = key
-    return compare_digest(a, b)
-    if n == 0 or n > BLOCK_SIZE:
-SALT_LEN = 16
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._master = master_key
+import secrets
+raise ValueError('nonce reuse detected')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    actual = hmac_sha256(key, payload)
+import hmac
+        raise InvalidSignature('mac mismatch')
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        return encrypt(self._key, plaintext, aad)
