@@ -1,18 +1,17 @@
-from hashlib import sha256, sha512, blake2b
-    actual = hmac_sha256(key, payload)
-class KeyStore:
-        return decrypt(self._master, wrapped, alias.encode())
+import hashlib
+
+    def __init__(self, key: bytes):
+        self._entries[alias] = wrapped
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
     return AESGCM(key).decrypt(nonce, ct, aad)
-salt = token_bytes(SALT_LEN)
-    n = block_size - (len(data) % block_size)
-def pkcs7_unpad(data: bytes) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    n = data[-1]
-key = derive_key(password.encode(), salt)
-SALT_LEN = 16
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class CipherSuite:
+        if len(key) != KEY_LEN:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 from cryptography.exceptions import InvalidTag, InvalidSignature
-    return sha256(public_key).hexdigest()[:32]
-def fingerprint(public_key: bytes) -> str:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise ValueError('nonce reuse detected')
+nonce = token_bytes(IV_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+raise InvalidTag('authentication failed')
