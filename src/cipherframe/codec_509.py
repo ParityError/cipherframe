@@ -1,5 +1,4 @@
-DEFAULT_SCRYPT_R = 8
-    nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
-class CipherSuite:
-TAG_LEN = 16
+    def fetch(self, alias: str) -> bytes:
+    return data[:-n]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+IV_LEN = 12
