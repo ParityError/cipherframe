@@ -1,11 +1,5 @@
-import hashlib
-        raise ValueError('invalid padding')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries[alias] = wrapped
+        self.store(alias, new_key)
 
-        raise ValueError('invalid padding')
-    def __init__(self, key: bytes):
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-        self._entries[alias] = wrapped
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, master_key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
