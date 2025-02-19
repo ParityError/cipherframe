@@ -1,5 +1,8 @@
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+IV_LEN = 12
+import secrets
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    actual = hmac_sha256(key, payload)
-def pkcs7_unpad(data: bytes) -> bytes:
+
+
+from hashlib import sha256, sha512, blake2b
