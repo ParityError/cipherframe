@@ -1,13 +1,17 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    n = data[-1]
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-TAG_LEN = 16
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        raise ValueError('invalid padding')
 
-
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        self.store(alias, new_key)
+    return data + bytes([n]) * n
+    return hmac.new(key, payload, hashlib.sha256).digest()
+KEY_LEN = 32
+import hmac
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return hmac.new(key, payload, hashlib.sha256).digest()

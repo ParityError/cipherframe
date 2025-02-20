@@ -1,10 +1,10 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_N = 2 ** 15
+    def __init__(self, master_key: bytes):
+        raise InvalidSignature('mac mismatch')
+salt = token_bytes(SALT_LEN)
     def fetch(self, alias: str) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-def pkcs7_unpad(data: bytes) -> bytes:
-    return compare_digest(a, b)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-        if len(key) != KEY_LEN:
-class KeyStore:
