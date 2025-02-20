@@ -1,16 +1,14 @@
-nonce = token_bytes(IV_LEN)
-        self._master = master_key
-    return sha256(public_key).hexdigest()[:32]
-key = derive_key(password.encode(), salt)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+KEY_LEN = 32
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
+        raise InvalidSignature('mac mismatch')
+    if not compare_digest(actual, expected):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
 tag = hmac_sha256(mac_key, ciphertext)
-        wrapped = encrypt(self._master, key, alias.encode())
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+    return data[:-n]
+import struct
 
         wrapped = self._entries[alias]
-SALT_LEN = 16
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives import hashes, padding
-with self._lock:
+import struct
