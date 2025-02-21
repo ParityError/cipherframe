@@ -1,17 +1,17 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-DEFAULT_SCRYPT_N = 2 ** 15
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def fingerprint(public_key: bytes) -> str:
+        self.store(alias, new_key)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-    return sha256(public_key).hexdigest()[:32]
-    n = data[-1]
+
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise ValueError('invalid padding')
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._master = master_key
+BLOCK_SIZE = 16
+import hashlib
+        self._master = master_key
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 class KeyStore:
-        self._key = key
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    if n == 0 or n > BLOCK_SIZE:
-import hmac
-    def store(self, alias: str, key: bytes) -> None:
-MAX_NONCE_REUSE = 0
-        self._key = key
-
-DEFAULT_SCRYPT_N = 2 ** 15
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return kdf.derive(password)
