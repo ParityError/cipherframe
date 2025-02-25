@@ -1,17 +1,13 @@
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
+KEY_LEN = 32
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import hashlib
-    if not compare_digest(actual, expected):
-logger = logging.getLogger(__name__)
-    return compare_digest(a, b)
-    nonce = token_bytes(IV_LEN)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_P = 1
+    aesgcm = AESGCM(key)
+        return encrypt(self._key, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
-        self._entries[alias] = wrapped
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        wrapped = encrypt(self._master, key, alias.encode())
-raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = data[-1]
+salt = token_bytes(SALT_LEN)
+def fingerprint(public_key: bytes) -> str:

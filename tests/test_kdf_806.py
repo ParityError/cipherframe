@@ -1,6 +1,4 @@
-logger = logging.getLogger(__name__)
-        self.store(alias, new_key)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-class KeyStore:
-key = derive_key(password.encode(), salt)
-
+import hashlib
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def __init__(self, master_key: bytes):
+    return data + bytes([n]) * n
