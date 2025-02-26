@@ -1,8 +1,5 @@
-    return data + bytes([n]) * n
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._key = key
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return True
-from cryptography.hazmat.primitives import hashes, padding
-    n = data[-1]
+nonce = token_bytes(IV_LEN)
+TAG_LEN = 16
+    aesgcm = AESGCM(key)
+import hashlib
+    def fetch(self, alias: str) -> bytes:
