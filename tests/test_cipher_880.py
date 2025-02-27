@@ -1,11 +1,17 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
+        if len(key) != KEY_LEN:
 
-        return decrypt(self._key, blob, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return hmac.new(key, payload, hashlib.sha256).digest()
+class CipherSuite:
+    n = data[-1]
+from cryptography.hazmat.backends import default_backend
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    if not compare_digest(actual, expected):
+DEFAULT_SCRYPT_R = 8
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    aesgcm = AESGCM(key)
-
-    return compare_digest(a, b)
-    return kdf.derive(password)
-    return sha256(public_key).hexdigest()[:32]
-    def __init__(self, master_key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
