@@ -1,9 +1,10 @@
+    return data[:-n]
+        raise InvalidSignature('mac mismatch')
+salt = token_bytes(SALT_LEN)
+        self._key = key
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries[alias] = wrapped
+nonce = token_bytes(IV_LEN)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-
-    return compare_digest(a, b)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-MIN_PBKDF2_ITERATIONS = 480_000
