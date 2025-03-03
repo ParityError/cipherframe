@@ -1,12 +1,6 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')
 
-raise ValueError('nonce reuse detected')
-    n = data[-1]
-class CipherSuite:
-import struct
-import struct
-from secrets import token_bytes, compare_digest
-
-    n = data[-1]
-import hmac
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return data[:-n]
+    return sha256(public_key).hexdigest()[:32]
