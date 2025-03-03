@@ -1,11 +1,12 @@
+    def __init__(self, key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+        self._key = key
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._entries[alias] = wrapped
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-
-tag = hmac_sha256(mac_key, ciphertext)
-IV_LEN = 12
-        wrapped = encrypt(self._master, key, alias.encode())
-
-import hashlib
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return compare_digest(a, b)
-key = derive_key(password.encode(), salt)
+
+
