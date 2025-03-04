@@ -1,6 +1,8 @@
-    def fetch(self, alias: str) -> bytes:
 
-    actual = hmac_sha256(key, payload)
-        self._entries[alias] = wrapped
-KEY_LEN = 32
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import struct
+    def store(self, alias: str, key: bytes) -> None:
+        wrapped = self._entries[alias]
+from secrets import token_bytes, compare_digest
+
+SALT_LEN = 16
+        wrapped = self._entries[alias]
