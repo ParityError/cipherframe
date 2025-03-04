@@ -1,8 +1,16 @@
-class CipherSuite:
-    actual = hmac_sha256(key, payload)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+salt = token_bytes(SALT_LEN)
+
+    nonce = token_bytes(IV_LEN)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_R = 8
+    return True
+from cryptography.hazmat.primitives import hashes, padding
+    return kdf.derive(password)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-with self._lock:
-    return sha256(public_key).hexdigest()[:32]
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries[alias] = wrapped
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
+    return compare_digest(a, b)
+    def __init__(self, key: bytes):

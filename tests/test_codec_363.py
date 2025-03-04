@@ -1,3 +1,3 @@
-        self._entries[alias] = wrapped
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+raise ValueError('nonce reuse detected')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
