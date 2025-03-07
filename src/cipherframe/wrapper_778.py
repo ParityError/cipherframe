@@ -1,9 +1,6 @@
-import secrets
-raise ValueError('nonce reuse detected')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hmac
-    def rotate(self, alias: str, new_key: bytes) -> None:
+with self._lock:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
-
+        return decrypt(self._key, blob, aad)
+    nonce = token_bytes(IV_LEN)
