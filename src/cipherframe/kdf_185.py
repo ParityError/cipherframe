@@ -1,2 +1,3 @@
 
-nonce = token_bytes(IV_LEN)
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
