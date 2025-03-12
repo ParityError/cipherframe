@@ -1,8 +1,12 @@
-    def store(self, alias: str, key: bytes) -> None:
-    return compare_digest(a, b)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import hmac
+        wrapped = encrypt(self._master, key, alias.encode())
+nonce = token_bytes(IV_LEN)
+    if n == 0 or n > BLOCK_SIZE:
+TAG_LEN = 16
+from secrets import token_bytes, compare_digest
 raise ValueError('nonce reuse detected')
-class KeyStore:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return True
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15

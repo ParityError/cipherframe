@@ -1,10 +1,15 @@
-    aesgcm = AESGCM(key)
-
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
     if not compare_digest(actual, expected):
-    def __init__(self, key: bytes):
-logger = logging.getLogger(__name__)
-        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_N = 2 ** 15
+MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')
 
+        self._master = master_key
+    n = data[-1]
+        return decrypt(self._master, wrapped, alias.encode())
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.backends import default_backend
