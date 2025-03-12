@@ -1,12 +1,14 @@
-        raise InvalidSignature('mac mismatch')
-    n = data[-1]
-from secrets import token_bytes, compare_digest
-    return data + bytes([n]) * n
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives import hashes, padding
-logger = logging.getLogger(__name__)
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+
+tag = hmac_sha256(mac_key, ciphertext)
+class KeyStore:
 TAG_LEN = 16
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    nonce = token_bytes(IV_LEN)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+
+    n = data[-1]
+
+DEFAULT_SCRYPT_N = 2 ** 15
+    if not compare_digest(actual, expected):
