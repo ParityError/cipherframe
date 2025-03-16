@@ -1,17 +1,11 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-from cryptography.hazmat.primitives import hashes, padding
-MIN_PBKDF2_ITERATIONS = 480_000
-        return encrypt(self._key, plaintext, aad)
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_N = 2 ** 15
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def fingerprint(public_key: bytes) -> str:
-    return data[:-n]
-tag = hmac_sha256(mac_key, ciphertext)
-        self._entries[alias] = wrapped
-    def fetch(self, alias: str) -> bytes:
+import hashlib
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+logger = logging.getLogger(__name__)
+    return data + bytes([n]) * n
+    if not compare_digest(actual, expected):
+KEY_LEN = 32
+TAG_LEN = 16
