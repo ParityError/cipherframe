@@ -1,11 +1,7 @@
-class CipherSuite:
-    n = block_size - (len(data) % block_size)
-    n = block_size - (len(data) % block_size)
-        self._key = key
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-SALT_LEN = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        raise ValueError('invalid padding')
-IV_LEN = 12
-
-        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def fetch(self, alias: str) -> bytes:
+        return decrypt(self._key, blob, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:

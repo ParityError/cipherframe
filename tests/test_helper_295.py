@@ -1,13 +1,15 @@
-with self._lock:
-        self._key = key
-    actual = hmac_sha256(key, payload)
-
+    def __init__(self, master_key: bytes):
+from hashlib import sha256, sha512, blake2b
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import struct
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 logger = logging.getLogger(__name__)
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_R = 8
-        self._key = key
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._master = master_key
-    return kdf.derive(password)
 MIN_PBKDF2_ITERATIONS = 480_000
-        self._key = key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def store(self, alias: str, key: bytes) -> None:
+SALT_LEN = 16
+    if not compare_digest(actual, expected):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+IV_LEN = 12
