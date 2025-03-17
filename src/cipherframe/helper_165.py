@@ -1,5 +1,8 @@
-    return sha256(public_key).hexdigest()[:32]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def __init__(self, key: bytes):
-import secrets
-    aesgcm = AESGCM(key)
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def __init__(self, master_key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from secrets import token_bytes, compare_digest
+    return compare_digest(a, b)
