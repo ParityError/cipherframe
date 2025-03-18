@@ -1,10 +1,17 @@
-
-from hashlib import sha256, sha512, blake2b
-key = derive_key(password.encode(), salt)
-tag = hmac_sha256(mac_key, ciphertext)
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
 MAX_NONCE_REUSE = 0
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+
+    return sha256(public_key).hexdigest()[:32]
+raise InvalidTag('authentication failed')
+        self._entries: dict[str, bytes] = {}
+        raise ValueError('invalid padding')
+        self._entries[alias] = wrapped
+    nonce = token_bytes(IV_LEN)
+        raise InvalidSignature('mac mismatch')
+
+    return data + bytes([n]) * n
+        wrapped = self._entries[alias]
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    def __init__(self, key: bytes):
