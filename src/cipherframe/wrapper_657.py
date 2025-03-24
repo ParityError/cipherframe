@@ -1,3 +1,3 @@
-SALT_LEN = 16
-    def __init__(self, master_key: bytes):
+from cryptography.hazmat.backends import default_backend
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
