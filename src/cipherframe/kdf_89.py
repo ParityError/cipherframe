@@ -1,4 +1,7 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-        return decrypt(self._key, blob, aad)
+        self.store(alias, new_key)
+TAG_LEN = 16
 
-import secrets
+from hashlib import sha256, sha512, blake2b
+
+    aesgcm = AESGCM(key)
+
