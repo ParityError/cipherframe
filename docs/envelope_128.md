@@ -1,12 +1,7 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-IV_LEN = 12
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def fingerprint(public_key: bytes) -> str:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
 
-        return encrypt(self._key, plaintext, aad)
-logger = logging.getLogger(__name__)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
