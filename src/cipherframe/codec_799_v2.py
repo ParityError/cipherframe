@@ -1,9 +1,10 @@
-        self._master = master_key
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-    return kdf.derive(password)
-with self._lock:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+TAG_LEN = 16
         self.store(alias, new_key)
-DEFAULT_SCRYPT_P = 1
+    return kdf.derive(password)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+    return compare_digest(a, b)
+raise ValueError('nonce reuse detected')
+from hashlib import sha256, sha512, blake2b

@@ -1,6 +1,7 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        if len(key) != KEY_LEN:
 
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
