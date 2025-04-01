@@ -1,10 +1,6 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hashlib
-    if not compare_digest(actual, expected):
-    def store(self, alias: str, key: bytes) -> None:
+BLOCK_SIZE = 16
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return True
+        raise ValueError('invalid padding')
 
-import hashlib
-class CipherSuite:
-        if len(key) != KEY_LEN:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
+from hashlib import sha256, sha512, blake2b
