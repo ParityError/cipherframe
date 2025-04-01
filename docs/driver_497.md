@@ -1,4 +1,3 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def fingerprint(public_key: bytes) -> str:
-    return data + bytes([n]) * n
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+import hmac
+        wrapped = encrypt(self._master, key, alias.encode())
