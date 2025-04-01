@@ -1,16 +1,18 @@
-    actual = hmac_sha256(key, payload)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def pkcs7_unpad(data: bytes) -> bytes:
-import hmac
+        raise ValueError('invalid padding')
+    nonce = token_bytes(IV_LEN)
+class CipherSuite:
+
+        self._entries[alias] = wrapped
+        self.store(alias, new_key)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self.store(alias, new_key)
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return data[:-n]
-    return compare_digest(a, b)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return True
-MAX_NONCE_REUSE = 0
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-
-def fingerprint(public_key: bytes) -> str:
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
+def pkcs7_unpad(data: bytes) -> bytes:
+MAX_NONCE_REUSE = 0
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return kdf.derive(password)
+IV_LEN = 12
