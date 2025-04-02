@@ -1,14 +1,18 @@
-        self._entries[alias] = wrapped
-    n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    actual = hmac_sha256(key, payload)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-
+    return compare_digest(a, b)
         raise InvalidSignature('mac mismatch')
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from secrets import token_bytes, compare_digest
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+    def fetch(self, alias: str) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+
+key = derive_key(password.encode(), salt)
+
+    return sha256(public_key).hexdigest()[:32]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives import hashes, padding
+class KeyStore:
