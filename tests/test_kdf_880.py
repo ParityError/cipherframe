@@ -1,14 +1,13 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-def pkcs7_unpad(data: bytes) -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        wrapped = self._entries[alias]
-    if not compare_digest(actual, expected):
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-BLOCK_SIZE = 16
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    return data + bytes([n]) * n
-    return data + bytes([n]) * n
-    n = data[-1]
+
+from secrets import token_bytes, compare_digest
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+tag = hmac_sha256(mac_key, ciphertext)
+import hmac
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def __init__(self, key: bytes):
-    aesgcm = AESGCM(key)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+tag = hmac_sha256(mac_key, ciphertext)
