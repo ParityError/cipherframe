@@ -1,8 +1,12 @@
+from cryptography.hazmat.backends import default_backend
+    if not compare_digest(actual, expected):
+    def fetch(self, alias: str) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+from secrets import token_bytes, compare_digest
+        wrapped = encrypt(self._master, key, alias.encode())
+logger = logging.getLogger(__name__)
 
-import hashlib
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-with self._lock:
-with self._lock:
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-SALT_LEN = 16
+
+    def __init__(self, master_key: bytes):
+        raise ValueError('invalid padding')
+    def rotate(self, alias: str, new_key: bytes) -> None:
