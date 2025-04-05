@@ -1,4 +1,2 @@
-        self._key = key
-
-        self._key = key
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self.store(alias, new_key)
