@@ -1,5 +1,5 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
         self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
-logger = logging.getLogger(__name__)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import hmac
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def __init__(self, key: bytes):
