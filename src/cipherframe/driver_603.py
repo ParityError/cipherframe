@@ -1,12 +1,15 @@
+DEFAULT_SCRYPT_P = 1
 key = derive_key(password.encode(), salt)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.backends import default_backend
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
     return data + bytes([n]) * n
-key = derive_key(password.encode(), salt)
-from cryptography.hazmat.backends import default_backend
-
-
+    n = block_size - (len(data) % block_size)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        raise InvalidSignature('mac mismatch')
+with self._lock:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+MAX_NONCE_REUSE = 0
+    return True
+        self._key = key
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return compare_digest(a, b)
+tag = hmac_sha256(mac_key, ciphertext)
