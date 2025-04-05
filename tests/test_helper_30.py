@@ -1,4 +1,5 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-with self._lock:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-BLOCK_SIZE = 16
+def fingerprint(public_key: bytes) -> str:
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        self.store(alias, new_key)
+KEY_LEN = 32
