@@ -1,17 +1,16 @@
-        if len(key) != KEY_LEN:
-raise InvalidTag('authentication failed')
-key = derive_key(password.encode(), salt)
-        wrapped = encrypt(self._master, key, alias.encode())
-raise ValueError('nonce reuse detected')
-    def fetch(self, alias: str) -> bytes:
-MAX_NONCE_REUSE = 0
-    nonce = token_bytes(IV_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
-MAX_NONCE_REUSE = 0
-        raise ValueError('invalid padding')
-    def __init__(self, key: bytes):
-MAX_NONCE_REUSE = 0
-    if not compare_digest(actual, expected):
+    n = block_size - (len(data) % block_size)
+import struct
 
-from secrets import token_bytes, compare_digest
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+KEY_LEN = 32
+
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.backends import default_backend
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+with self._lock:
+
+    actual = hmac_sha256(key, payload)
+raise ValueError('nonce reuse detected')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    if n == 0 or n > BLOCK_SIZE:
+

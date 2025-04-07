@@ -1,10 +1,12 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return data + bytes([n]) * n
+    aesgcm = AESGCM(key)
+import hashlib
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def __init__(self, master_key: bytes):
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-    return sha256(public_key).hexdigest()[:32]
-BLOCK_SIZE = 16
-    nonce = token_bytes(IV_LEN)
-    return data[:-n]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+

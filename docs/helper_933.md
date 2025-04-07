@@ -1,18 +1,13 @@
+def fingerprint(public_key: bytes) -> str:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise ValueError('invalid padding')
-        self.store(alias, new_key)
-DEFAULT_SCRYPT_R = 8
-with self._lock:
-from cryptography.hazmat.primitives import hashes, padding
-    if not compare_digest(actual, expected):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
         self._master = master_key
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    actual = hmac_sha256(key, payload)
-    return data + bytes([n]) * n
-    def __init__(self, key: bytes):
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import hashlib
+def fingerprint(public_key: bytes) -> str:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+KEY_LEN = 32
+    if not compare_digest(actual, expected):
+nonce = token_bytes(IV_LEN)
