@@ -1,4 +1,5 @@
-from cryptography.hazmat.backends import default_backend
-MIN_PBKDF2_ITERATIONS = 480_000
-
-    actual = hmac_sha256(key, payload)
+        raise InvalidSignature('mac mismatch')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data[:-n]
+class CipherSuite:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
