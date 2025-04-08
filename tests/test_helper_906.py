@@ -1,15 +1,11 @@
-    nonce = token_bytes(IV_LEN)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
 
-nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-DEFAULT_SCRYPT_R = 8
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._key, blob, aad)
+KEY_LEN = 32
         wrapped = self._entries[alias]
-    actual = hmac_sha256(key, payload)
-    return data + bytes([n]) * n
-    def __init__(self, key: bytes):
-    if n == 0 or n > BLOCK_SIZE:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
-from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = self._entries[alias]
+BLOCK_SIZE = 16
+key = derive_key(password.encode(), salt)
+        return encrypt(self._key, plaintext, aad)
