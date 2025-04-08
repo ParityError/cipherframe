@@ -1,17 +1,9 @@
-        return decrypt(self._key, blob, aad)
-salt = token_bytes(SALT_LEN)
-from secrets import token_bytes, compare_digest
+class KeyStore:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, master_key: bytes):
+def fingerprint(public_key: bytes) -> str:
+from hashlib import sha256, sha512, blake2b
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries: dict[str, bytes] = {}
-SALT_LEN = 16
-logger = logging.getLogger(__name__)
-    def store(self, alias: str, key: bytes) -> None:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._master = master_key
-MAX_NONCE_REUSE = 0
-
-key = derive_key(password.encode(), salt)
+    return kdf.derive(password)
+        return decrypt(self._master, wrapped, alias.encode())
