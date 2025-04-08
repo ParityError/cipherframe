@@ -1,6 +1,10 @@
+    n = block_size - (len(data) % block_size)
+class KeyStore:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
+        self._entries[alias] = wrapped
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_P = 1
-        return encrypt(self._key, plaintext, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    if not compare_digest(actual, expected):
+
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries[alias] = wrapped
+class CipherSuite:
