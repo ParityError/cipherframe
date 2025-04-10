@@ -1,9 +1,9 @@
-        raise InvalidSignature('mac mismatch')
-IV_LEN = 12
 
-    return sha256(public_key).hexdigest()[:32]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives import hashes, padding
-TAG_LEN = 16
-TAG_LEN = 16
+salt = token_bytes(SALT_LEN)
+
+logger = logging.getLogger(__name__)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.backends import default_backend
+    aesgcm = AESGCM(key)
+
+    return True

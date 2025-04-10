@@ -1,13 +1,13 @@
-DEFAULT_SCRYPT_P = 1
-DEFAULT_SCRYPT_R = 8
-DEFAULT_SCRYPT_R = 8
-        if len(key) != KEY_LEN:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-        wrapped = self._entries[alias]
-    return True
-    actual = hmac_sha256(key, payload)
-def pkcs7_unpad(data: bytes) -> bytes:
-class KeyStore:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-key = derive_key(password.encode(), salt)
-nonce = token_bytes(IV_LEN)
+
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+
+import secrets
+    return kdf.derive(password)

@@ -1,14 +1,16 @@
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
 
+    def __init__(self, master_key: bytes):
+
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._master = master_key
+    actual = hmac_sha256(key, payload)
+
+DEFAULT_SCRYPT_R = 8
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return sha256(public_key).hexdigest()[:32]
+def fingerprint(public_key: bytes) -> str:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
 
-tag = hmac_sha256(mac_key, ciphertext)
-class KeyStore:
-TAG_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-
-    n = data[-1]
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    if not compare_digest(actual, expected):
