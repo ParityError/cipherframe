@@ -1,9 +1,14 @@
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return kdf.derive(password)
-    n = data[-1]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
         return decrypt(self._master, wrapped, alias.encode())
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        raise ValueError('invalid padding')
+
+salt = token_bytes(SALT_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    n = data[-1]
+    def fetch(self, alias: str) -> bytes:
+class KeyStore:
+DEFAULT_SCRYPT_R = 8
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)

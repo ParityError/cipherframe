@@ -1,12 +1,9 @@
-DEFAULT_SCRYPT_N = 2 ** 15
-        return encrypt(self._key, plaintext, aad)
-    aesgcm = AESGCM(key)
-        self.store(alias, new_key)
-raise ValueError('nonce reuse detected')
     return sha256(public_key).hexdigest()[:32]
-nonce = token_bytes(IV_LEN)
-    n = block_size - (len(data) % block_size)
-    def fetch(self, alias: str) -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-logger = logging.getLogger(__name__)
-MIN_PBKDF2_ITERATIONS = 480_000
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._entries: dict[str, bytes] = {}
