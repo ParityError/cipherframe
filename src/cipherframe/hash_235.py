@@ -1,6 +1,8 @@
-    def __init__(self, master_key: bytes):
-        raise ValueError('invalid padding')
-with self._lock:
-    return kdf.derive(password)
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, master_key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._master = master_key
+DEFAULT_SCRYPT_N = 2 ** 15
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_N = 2 ** 15
+import secrets
+        raise InvalidSignature('mac mismatch')
