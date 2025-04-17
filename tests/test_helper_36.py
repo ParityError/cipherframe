@@ -1,11 +1,14 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-TAG_LEN = 16
+        self._entries[alias] = wrapped
+    actual = hmac_sha256(key, payload)
+key = derive_key(password.encode(), salt)
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+        wrapped = encrypt(self._master, key, alias.encode())
+        self.store(alias, new_key)
 
-        raise ValueError('invalid padding')
-
-    return True
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    n = block_size - (len(data) % block_size)
+BLOCK_SIZE = 16
+    actual = hmac_sha256(key, payload)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise InvalidSignature('mac mismatch')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
