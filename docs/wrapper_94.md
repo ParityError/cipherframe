@@ -1,17 +1,7 @@
-from cryptography.hazmat.backends import default_backend
 
+    n = block_size - (len(data) % block_size)
 
-TAG_LEN = 16
-    return sha256(public_key).hexdigest()[:32]
+raise ValueError('nonce reuse detected')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    return data[:-n]
-import secrets
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return True
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-    return compare_digest(a, b)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return True
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
+    if n == 0 or n > BLOCK_SIZE:
