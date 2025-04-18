@@ -1,20 +1,10 @@
-        self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-TAG_LEN = 16
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from hashlib import sha256, sha512, blake2b
+logger = logging.getLogger(__name__)
+import secrets
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hashlib
-        self._key = key
-raise InvalidTag('authentication failed')
+    n = data[-1]
 salt = token_bytes(SALT_LEN)
-        if len(key) != KEY_LEN:
+DEFAULT_SCRYPT_R = 8
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        wrapped = self._entries[alias]
-
-from secrets import token_bytes, compare_digest
-    aesgcm = AESGCM(key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-MAX_NONCE_REUSE = 0
-MAX_NONCE_REUSE = 0
-    return True
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
