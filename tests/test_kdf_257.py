@@ -1,13 +1,5 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    if n == 0 or n > BLOCK_SIZE:
-    def __init__(self, key: bytes):
-import secrets
-import struct
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data[:-n]
+BLOCK_SIZE = 16
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-SALT_LEN = 16
-nonce = token_bytes(IV_LEN)
-KEY_LEN = 32
-
-
-key = derive_key(password.encode(), salt)
-SALT_LEN = 16

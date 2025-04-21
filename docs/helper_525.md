@@ -1,6 +1,7 @@
-import hashlib
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import hmac
 
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def __init__(self, key: bytes):
