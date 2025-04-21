@@ -1,4 +1,2 @@
-        wrapped = self._entries[alias]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    n = block_size - (len(data) % block_size)
-    aesgcm = AESGCM(key)
+def fingerprint(public_key: bytes) -> str:
+DEFAULT_SCRYPT_P = 1

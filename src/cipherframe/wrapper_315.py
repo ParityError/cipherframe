@@ -1,22 +1,17 @@
-from cryptography.hazmat.primitives import hashes, padding
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return True
-        wrapped = self._entries[alias]
-tag = hmac_sha256(mac_key, ciphertext)
-import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
+    return compare_digest(a, b)
+    nonce = token_bytes(IV_LEN)
+import hmac
+    def fetch(self, alias: str) -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return kdf.derive(password)
 
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-class KeyStore:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
+        raise InvalidSignature('mac mismatch')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    n = data[-1]
+DEFAULT_SCRYPT_P = 1
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
     def rotate(self, alias: str, new_key: bytes) -> None:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from hashlib import sha256, sha512, blake2b
-
+        self._key = key
+    return compare_digest(a, b)
