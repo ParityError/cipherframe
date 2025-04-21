@@ -1,18 +1,17 @@
-BLOCK_SIZE = 16
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    n = data[-1]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
         self.store(alias, new_key)
-    if not compare_digest(actual, expected):
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import struct
 
-def pkcs7_unpad(data: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
+
+
 
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hashlib
+    return data + bytes([n]) * n
