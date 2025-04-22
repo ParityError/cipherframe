@@ -1,9 +1,8 @@
+from cryptography.hazmat.backends import default_backend
+from hashlib import sha256, sha512, blake2b
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-nonce = token_bytes(IV_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        self._key = key
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return compare_digest(a, b)
-IV_LEN = 12
+def pkcs7_unpad(data: bytes) -> bytes:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+DEFAULT_SCRYPT_R = 8
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
