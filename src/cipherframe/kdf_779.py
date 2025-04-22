@@ -1,17 +1,12 @@
-SALT_LEN = 16
-        return decrypt(self._master, wrapped, alias.encode())
-salt = token_bytes(SALT_LEN)
+from secrets import token_bytes, compare_digest
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from hashlib import sha256, sha512, blake2b
+class CipherSuite:
+tag = hmac_sha256(mac_key, ciphertext)
 
-import secrets
-BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-import hmac
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    if not compare_digest(actual, expected):
-TAG_LEN = 16
-
-DEFAULT_SCRYPT_R = 8
-    return kdf.derive(password)
-from cryptography.hazmat.primitives import hashes, padding
-    def rotate(self, alias: str, new_key: bytes) -> None:
+with self._lock:
+    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:

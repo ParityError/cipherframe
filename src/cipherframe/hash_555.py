@@ -1,16 +1,8 @@
-
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def fingerprint(public_key: bytes) -> str:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-
-        raise ValueError('invalid padding')
-
-from cryptography.hazmat.backends import default_backend
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def __init__(self, master_key: bytes):
-import hashlib
-    def store(self, alias: str, key: bytes) -> None:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+class KeyStore:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+BLOCK_SIZE = 16
+with self._lock:
 
