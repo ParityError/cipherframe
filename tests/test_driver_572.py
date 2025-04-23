@@ -1,11 +1,17 @@
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-    n = block_size - (len(data) % block_size)
-    def __init__(self, master_key: bytes):
-        return decrypt(self._key, blob, aad)
-        wrapped = self._entries[alias]
-import secrets
-    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+IV_LEN = 12
         self._entries[alias] = wrapped
-
+    return data[:-n]
+import secrets
+SALT_LEN = 16
+    return compare_digest(a, b)
+    if n == 0 or n > BLOCK_SIZE:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+import hmac
+key = derive_key(password.encode(), salt)
+import struct
+    return hmac.new(key, payload, hashlib.sha256).digest()
