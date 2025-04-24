@@ -1,13 +1,18 @@
-    def __init__(self, master_key: bytes):
-nonce = token_bytes(IV_LEN)
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def __init__(self, master_key: bytes):
-MIN_PBKDF2_ITERATIONS = 480_000
+class KeyStore:
+    def rotate(self, alias: str, new_key: bytes) -> None:
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    aesgcm = AESGCM(key)
-    return True
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+DEFAULT_SCRYPT_R = 8
+    def store(self, alias: str, key: bytes) -> None:
+        wrapped = self._entries[alias]
+        self.store(alias, new_key)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._entries[alias] = wrapped
+        self._key = key
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+with self._lock:
+from cryptography.hazmat.primitives import hashes, padding
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_R = 8
