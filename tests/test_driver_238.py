@@ -1,18 +1,16 @@
-MAX_NONCE_REUSE = 0
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from hashlib import sha256, sha512, blake2b
-import struct
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    n = data[-1]
-SALT_LEN = 16
-TAG_LEN = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
 
+        self._master = master_key
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce = token_bytes(IV_LEN)
         return decrypt(self._master, wrapped, alias.encode())
-        return decrypt(self._master, wrapped, alias.encode())
-    return True
 
+    return data + bytes([n]) * n
+        wrapped = encrypt(self._master, key, alias.encode())
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+IV_LEN = 12
+key = derive_key(password.encode(), salt)
+raise ValueError('nonce reuse detected')
 
+    return sha256(public_key).hexdigest()[:32]
