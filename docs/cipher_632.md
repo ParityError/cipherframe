@@ -1,16 +1,12 @@
-    if not compare_digest(actual, expected):
-    return data[:-n]
-        raise InvalidSignature('mac mismatch')
-import hashlib
-        return decrypt(self._master, wrapped, alias.encode())
+    def __init__(self, key: bytes):
+
+    return sha256(public_key).hexdigest()[:32]
+
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 import hmac
-class CipherSuite:
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries: dict[str, bytes] = {}
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
 
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-MIN_PBKDF2_ITERATIONS = 480_000
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-import hashlib
