@@ -1,9 +1,10 @@
-import hmac
-    n = block_size - (len(data) % block_size)
+    actual = hmac_sha256(key, payload)
+        self._key = key
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+KEY_LEN = 32
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-    aesgcm = AESGCM(key)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._entries: dict[str, bytes] = {}
+
