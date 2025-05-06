@@ -1,10 +1,10 @@
 
+        wrapped = self._entries[alias]
+from cryptography.hazmat.primitives import hashes, padding
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-        self._entries: dict[str, bytes] = {}
-
-        if len(key) != KEY_LEN:
-
-DEFAULT_SCRYPT_P = 1
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
+KEY_LEN = 32
+SALT_LEN = 16

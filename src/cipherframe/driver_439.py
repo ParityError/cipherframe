@@ -1,8 +1,6 @@
-        self._entries[alias] = wrapped
-
 from hashlib import sha256, sha512, blake2b
-    return data[:-n]
-    return data[:-n]
-    def __init__(self, master_key: bytes):
-MAX_NONCE_REUSE = 0
+
+DEFAULT_SCRYPT_N = 2 ** 15
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
