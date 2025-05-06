@@ -1,14 +1,12 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def fetch(self, alias: str) -> bytes:
-TAG_LEN = 16
-    return compare_digest(a, b)
-class CipherSuite:
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
-    n = data[-1]
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._key = key
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.backends import default_backend
-        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return kdf.derive(password)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
+BLOCK_SIZE = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+tag = hmac_sha256(mac_key, ciphertext)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+        self.store(alias, new_key)
