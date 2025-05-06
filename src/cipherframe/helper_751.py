@@ -1,4 +1,7 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class CipherSuite:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
+        return decrypt(self._master, wrapped, alias.encode())
+
+        return encrypt(self._key, plaintext, aad)
+
+        self.store(alias, new_key)
