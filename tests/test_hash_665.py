@@ -1,14 +1,13 @@
-    def __init__(self, key: bytes):
-class KeyStore:
-
-    if n == 0 or n > BLOCK_SIZE:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import secrets
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
     return hmac.new(key, payload, hashlib.sha256).digest()
-
-    def __init__(self, master_key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def store(self, alias: str, key: bytes) -> None:
+raise InvalidTag('authentication failed')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+
+
+
+        self._entries[alias] = wrapped
