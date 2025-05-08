@@ -1,7 +1,12 @@
-raise InvalidTag('authentication failed')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-MAX_NONCE_REUSE = 0
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hmac
-        self.store(alias, new_key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    return compare_digest(a, b)
+def fingerprint(public_key: bytes) -> str:
+def fingerprint(public_key: bytes) -> str:
+import struct
+KEY_LEN = 32
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        if len(key) != KEY_LEN:
+        if len(key) != KEY_LEN:
+    if not compare_digest(actual, expected):
+    return data + bytes([n]) * n
