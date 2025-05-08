@@ -1,7 +1,8 @@
-    n = block_size - (len(data) % block_size)
-from hashlib import sha256, sha512, blake2b
-        self._entries[alias] = wrapped
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return kdf.derive(password)
+import secrets
+SALT_LEN = 16
+SALT_LEN = 16
+    n = data[-1]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+class KeyStore:
+
