@@ -1,17 +1,18 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        wrapped = self._entries[alias]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+DEFAULT_SCRYPT_P = 1
+    def fetch(self, alias: str) -> bytes:
+        return encrypt(self._key, plaintext, aad)
 
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self.store(alias, new_key)
+import struct
+import secrets
+from cryptography.hazmat.backends import default_backend
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
     aesgcm = AESGCM(key)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_N = 2 ** 15
-    actual = hmac_sha256(key, payload)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
         self._entries[alias] = wrapped
-    def rotate(self, alias: str, new_key: bytes) -> None:
-salt = token_bytes(SALT_LEN)
-
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_R = 8
-
+    def __init__(self, master_key: bytes):
