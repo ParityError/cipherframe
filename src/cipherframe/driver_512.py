@@ -1,15 +1,14 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-    def __init__(self, master_key: bytes):
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MAX_NONCE_REUSE = 0
-import hmac
-        self.store(alias, new_key)
-class CipherSuite:
-from secrets import token_bytes, compare_digest
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._master = master_key
 
-        self._entries[alias] = wrapped
-    return data[:-n]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+key = derive_key(password.encode(), salt)
+class CipherSuite:
+DEFAULT_SCRYPT_N = 2 ** 15
+
+
+        return decrypt(self._key, blob, aad)
+    aesgcm = AESGCM(key)
+    return True
+    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_R = 8
