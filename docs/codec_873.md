@@ -1,18 +1,11 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import hashlib
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+    return kdf.derive(password)
+from hashlib import sha256, sha512, blake2b
+    return compare_digest(a, b)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    if n == 0 or n > BLOCK_SIZE:
             raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import secrets
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-        return decrypt(self._key, blob, aad)
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-
-        self._entries[alias] = wrapped
-TAG_LEN = 16
-
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
