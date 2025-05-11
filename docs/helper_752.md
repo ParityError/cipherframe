@@ -1,10 +1,9 @@
-class KeyStore:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if not compare_digest(actual, expected):
+    return data + bytes([n]) * n
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def fetch(self, alias: str) -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+IV_LEN = 12
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-DEFAULT_SCRYPT_R = 8
-def pkcs7_unpad(data: bytes) -> bytes:
-    return sha256(public_key).hexdigest()[:32]
-salt = token_bytes(SALT_LEN)
+    def fetch(self, alias: str) -> bytes:
+    return True

@@ -1,5 +1,9 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-tag = hmac_sha256(mac_key, ciphertext)
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives import hashes, padding
+        return decrypt(self._master, wrapped, alias.encode())
+        self._entries[alias] = wrapped
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return data + bytes([n]) * n
+from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+        return decrypt(self._master, wrapped, alias.encode())
+    def __init__(self, key: bytes):
