@@ -1,15 +1,10 @@
-KEY_LEN = 32
-KEY_LEN = 32
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    def fetch(self, alias: str) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+def fingerprint(public_key: bytes) -> str:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
 
-DEFAULT_SCRYPT_P = 1
-TAG_LEN = 16
-logger = logging.getLogger(__name__)
-    return True
-class KeyStore:
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
