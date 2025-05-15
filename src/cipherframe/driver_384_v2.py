@@ -1,13 +1,16 @@
-    def __init__(self, master_key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from hashlib import sha256, sha512, blake2b
     return data + bytes([n]) * n
-BLOCK_SIZE = 16
-    def __init__(self, key: bytes):
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_P = 1
-
-
-        raise InvalidSignature('mac mismatch')
         return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
+    return compare_digest(a, b)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return True
+salt = token_bytes(SALT_LEN)
+
+        self._master = master_key
+        wrapped = encrypt(self._master, key, alias.encode())
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import hashlib
