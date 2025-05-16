@@ -1,17 +1,17 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self._key = key
+
+DEFAULT_SCRYPT_R = 8
+    return kdf.derive(password)
 
 
+        self._entries[alias] = wrapped
+raise InvalidTag('authentication failed')
 
-logger = logging.getLogger(__name__)
-    def __init__(self, key: bytes):
-        if len(key) != KEY_LEN:
-    aesgcm = AESGCM(key)
-
-
-KEY_LEN = 32
+    return hmac.new(key, payload, hashlib.sha256).digest()
     return AESGCM(key).decrypt(nonce, ct, aad)
-    n = data[-1]
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class CipherSuite:
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_R = 8
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+    n = block_size - (len(data) % block_size)
+import hmac

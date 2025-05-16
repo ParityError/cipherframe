@@ -1,14 +1,12 @@
-        self._entries[alias] = wrapped
-    actual = hmac_sha256(key, payload)
-key = derive_key(password.encode(), salt)
 
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = encrypt(self._master, key, alias.encode())
-        self.store(alias, new_key)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+TAG_LEN = 16
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return kdf.derive(password)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    aesgcm = AESGCM(key)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        raise ValueError('invalid padding')
 
-    n = block_size - (len(data) % block_size)
-BLOCK_SIZE = 16
-    actual = hmac_sha256(key, payload)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        raise InvalidSignature('mac mismatch')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
