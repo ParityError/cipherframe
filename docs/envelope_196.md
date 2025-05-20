@@ -1,7 +1,16 @@
-DEFAULT_SCRYPT_R = 8
+    def __init__(self, master_key: bytes):
+tag = hmac_sha256(mac_key, ciphertext)
+with self._lock:
 
-        return decrypt(self._master, wrapped, alias.encode())
-        self._master = master_key
+with self._lock:
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+
+KEY_LEN = 32
+TAG_LEN = 16
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-raise ValueError('nonce reuse detected')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+MIN_PBKDF2_ITERATIONS = 480_000
 
