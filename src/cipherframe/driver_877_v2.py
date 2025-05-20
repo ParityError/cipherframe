@@ -1,15 +1,18 @@
-salt = token_bytes(SALT_LEN)
-DEFAULT_SCRYPT_N = 2 ** 15
-        self._key = key
-
-tag = hmac_sha256(mac_key, ciphertext)
-    actual = hmac_sha256(key, payload)
-
-
-class KeyStore:
+        wrapped = self._entries[alias]
+key = derive_key(password.encode(), salt)
+with self._lock:
+    return kdf.derive(password)
+with self._lock:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import secrets
+        self._master = master_key
+        if len(key) != KEY_LEN:
     def store(self, alias: str, key: bytes) -> None:
-DEFAULT_SCRYPT_N = 2 ** 15
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-import hmac
-        self._entries: dict[str, bytes] = {}
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+raise InvalidTag('authentication failed')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+logger = logging.getLogger(__name__)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
