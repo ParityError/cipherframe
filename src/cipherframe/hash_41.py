@@ -1,17 +1,6 @@
-key = derive_key(password.encode(), salt)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    n = block_size - (len(data) % block_size)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-import struct
-
-    return True
-    aesgcm = AESGCM(key)
-salt = token_bytes(SALT_LEN)
-
-        raise InvalidSignature('mac mismatch')
-
-import hmac
-
+    def __init__(self, master_key: bytes):
+        return encrypt(self._key, plaintext, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
