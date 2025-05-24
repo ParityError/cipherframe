@@ -1,6 +1,18 @@
-    return sha256(public_key).hexdigest()[:32]
-key = derive_key(password.encode(), salt)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-MAX_NONCE_REUSE = 0
-    if not compare_digest(actual, expected):
-        wrapped = self._entries[alias]
+    def __init__(self, key: bytes):
+salt = token_bytes(SALT_LEN)
+    return True
+        raise InvalidSignature('mac mismatch')
+    return data[:-n]
+class CipherSuite:
+        raise InvalidSignature('mac mismatch')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+        return decrypt(self._key, blob, aad)
+import hashlib
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def fingerprint(public_key: bytes) -> str:
+    return data[:-n]

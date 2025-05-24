@@ -1,8 +1,9 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return sha256(public_key).hexdigest()[:32]
+
+
+    return kdf.derive(password)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.backends import default_backend
     aesgcm = AESGCM(key)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        wrapped = encrypt(self._master, key, alias.encode())
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+import struct
+    return compare_digest(a, b)
