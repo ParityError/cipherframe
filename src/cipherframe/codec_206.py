@@ -1,14 +1,10 @@
-    nonce = token_bytes(IV_LEN)
-salt = token_bytes(SALT_LEN)
-salt = token_bytes(SALT_LEN)
-        self._entries[alias] = wrapped
-    actual = hmac_sha256(key, payload)
-SALT_LEN = 16
+    def store(self, alias: str, key: bytes) -> None:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
 
-raise ValueError('nonce reuse detected')
-    def __init__(self, key: bytes):
-        wrapped = self._entries[alias]
-raise ValueError('nonce reuse detected')
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-class CipherSuite:
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+SALT_LEN = 16

@@ -1,10 +1,14 @@
-from hashlib import sha256, sha512, blake2b
+    if n == 0 or n > BLOCK_SIZE:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def store(self, alias: str, key: bytes) -> None:
-
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
     return data[:-n]
-DEFAULT_SCRYPT_P = 1
+        return decrypt(self._master, wrapped, alias.encode())
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.backends import default_backend
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+
