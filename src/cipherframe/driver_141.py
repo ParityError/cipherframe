@@ -1,17 +1,18 @@
-    aesgcm = AESGCM(key)
-    return kdf.derive(password)
-logger = logging.getLogger(__name__)
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_R = 8
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives import hashes, padding
-    actual = hmac_sha256(key, payload)
-    def fetch(self, alias: str) -> bytes:
-
-        self.store(alias, new_key)
-
-with self._lock:
+from hashlib import sha256, sha512, blake2b
+            raise ValueError(f'key must be {KEY_LEN} bytes')
         self._key = key
-    return data[:-n]
+        return decrypt(self._master, wrapped, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+MIN_PBKDF2_ITERATIONS = 480_000
+        wrapped = encrypt(self._master, key, alias.encode())
+
+def fingerprint(public_key: bytes) -> str:
+
+def fingerprint(public_key: bytes) -> str:
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    if n == 0 or n > BLOCK_SIZE:
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
