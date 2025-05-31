@@ -1,13 +1,11 @@
-tag = hmac_sha256(mac_key, ciphertext)
-with self._lock:
-
-        self._entries[alias] = wrapped
-import hmac
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    n = block_size - (len(data) % block_size)
-tag = hmac_sha256(mac_key, ciphertext)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return True
 def fingerprint(public_key: bytes) -> str:
 
-import secrets
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-with self._lock:
+class KeyStore:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
