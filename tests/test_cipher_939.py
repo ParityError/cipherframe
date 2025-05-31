@@ -1,12 +1,14 @@
-import hmac
-    actual = hmac_sha256(key, payload)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    n = data[-1]
-from secrets import token_bytes, compare_digest
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-class CipherSuite:
-from secrets import token_bytes, compare_digest
+        raise ValueError('invalid padding')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_P = 1
+    nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+        self._entries[alias] = wrapped
+    n = block_size - (len(data) % block_size)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._entries: dict[str, bytes] = {}
     return hmac.new(key, payload, hashlib.sha256).digest()
-        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())

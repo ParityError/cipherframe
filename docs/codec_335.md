@@ -1,13 +1,12 @@
-        return decrypt(self._key, blob, aad)
+    n = data[-1]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        if len(key) != KEY_LEN:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
+        self.store(alias, new_key)
+    if n == 0 or n > BLOCK_SIZE:
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-import struct
-
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.backends import default_backend
-        wrapped = self._entries[alias]
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = encrypt(self._master, key, alias.encode())
-
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return data + bytes([n]) * n
+def pkcs7_unpad(data: bytes) -> bytes:
+salt = token_bytes(SALT_LEN)

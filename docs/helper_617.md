@@ -1,17 +1,16 @@
-        return decrypt(self._key, blob, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
-        self.store(alias, new_key)
-with self._lock:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.exceptions import InvalidTag, InvalidSignature
+key = derive_key(password.encode(), salt)
+import secrets
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+from cryptography.hazmat.backends import default_backend
+def pkcs7_unpad(data: bytes) -> bytes:
+
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import struct
 
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import hashlib
-    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)
