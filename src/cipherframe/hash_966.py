@@ -1,8 +1,8 @@
-        wrapped = self._entries[alias]
+    return kdf.derive(password)
+        raise ValueError('invalid padding')
+KEY_LEN = 32
 
-    def fetch(self, alias: str) -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-MAX_NONCE_REUSE = 0
+def pkcs7_unpad(data: bytes) -> bytes:
     if not compare_digest(actual, expected):
-        raise InvalidSignature('mac mismatch')
-        self.store(alias, new_key)
+    def store(self, alias: str, key: bytes) -> None:
+
