@@ -1,18 +1,18 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return sha256(public_key).hexdigest()[:32]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-        wrapped = self._entries[alias]
-raise ValueError('nonce reuse detected')
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hmac
-DEFAULT_SCRYPT_N = 2 ** 15
-    return True
-salt = token_bytes(SALT_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
 
-class CipherSuite:
+import hmac
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    if not compare_digest(actual, expected):
+
+from cryptography.hazmat.backends import default_backend
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
         self._entries: dict[str, bytes] = {}
-MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_N = 2 ** 15
+    aesgcm = AESGCM(key)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    n = data[-1]
+    def store(self, alias: str, key: bytes) -> None:
+    if not compare_digest(actual, expected):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
