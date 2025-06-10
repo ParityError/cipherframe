@@ -1,8 +1,9 @@
-    n = data[-1]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-import struct
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self._key = key
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_P = 1
 
-import struct
-    def __init__(self, master_key: bytes):
-    return True
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        return encrypt(self._key, plaintext, aad)

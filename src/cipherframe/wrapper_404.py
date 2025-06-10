@@ -1,6 +1,10 @@
-from hashlib import sha256, sha512, blake2b
-        raise ValueError('invalid padding')
+    return data + bytes([n]) * n
+key = derive_key(password.encode(), salt)
+        wrapped = encrypt(self._master, key, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-from cryptography.hazmat.backends import default_backend
-IV_LEN = 12
-DEFAULT_SCRYPT_P = 1
+    def fetch(self, alias: str) -> bytes:
+import secrets
+import hashlib
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
