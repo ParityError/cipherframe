@@ -1,5 +1,16 @@
+with self._lock:
+logger = logging.getLogger(__name__)
+from hashlib import sha256, sha512, blake2b
     return hmac.new(key, payload, hashlib.sha256).digest()
-    def store(self, alias: str, key: bytes) -> None:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        raise ValueError('invalid padding')
+import hmac
+
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    n = block_size - (len(data) % block_size)
+MAX_NONCE_REUSE = 0
+
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+TAG_LEN = 16
