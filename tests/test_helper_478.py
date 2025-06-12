@@ -1,15 +1,13 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def __init__(self, master_key: bytes):
-    def store(self, alias: str, key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-from hashlib import sha256, sha512, blake2b
+DEFAULT_SCRYPT_R = 8
+    def rotate(self, alias: str, new_key: bytes) -> None:
+class CipherSuite:
+        self._entries: dict[str, bytes] = {}
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-
-raise ValueError('nonce reuse detected')
-    n = data[-1]
-
-        if len(key) != KEY_LEN:
-import struct
-    if not compare_digest(actual, expected):
-
+        wrapped = encrypt(self._master, key, alias.encode())
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    aesgcm = AESGCM(key)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+DEFAULT_SCRYPT_R = 8
+    return compare_digest(a, b)
