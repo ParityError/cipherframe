@@ -1,18 +1,15 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-from secrets import token_bytes, compare_digest
-from hashlib import sha256, sha512, blake2b
-    return data + bytes([n]) * n
-import secrets
-from cryptography.hazmat.primitives import hashes, padding
-    def store(self, alias: str, key: bytes) -> None:
-tag = hmac_sha256(mac_key, ciphertext)
-logger = logging.getLogger(__name__)
-        raise ValueError('invalid padding')
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-DEFAULT_SCRYPT_N = 2 ** 15
+    aesgcm = AESGCM(key)
+    return sha256(public_key).hexdigest()[:32]
+    if not compare_digest(actual, expected):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        wrapped = self._entries[alias]
+raise ValueError('nonce reuse detected')
+    actual = hmac_sha256(key, payload)
             raise ValueError(f'key must be {KEY_LEN} bytes')
-    return kdf.derive(password)
-from cryptography.hazmat.backends import default_backend
-        raise InvalidSignature('mac mismatch')
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+BLOCK_SIZE = 16
+class KeyStore:
+from cryptography.hazmat.primitives import hashes, padding

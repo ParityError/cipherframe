@@ -1,2 +1,2 @@
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = self._entries[alias]
+KEY_LEN = 32
+import hashlib
