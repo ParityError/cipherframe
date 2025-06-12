@@ -1,9 +1,9 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return compare_digest(a, b)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
 
-raise InvalidTag('authentication failed')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.backends import default_backend
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
+from secrets import token_bytes, compare_digest
+
+
+nonce = token_bytes(IV_LEN)
+    return True
+    def __init__(self, key: bytes):
+    if n == 0 or n > BLOCK_SIZE:
