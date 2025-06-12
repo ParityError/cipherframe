@@ -1,4 +1,6 @@
-    n = data[-1]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-salt = token_bytes(SALT_LEN)
-        raise InvalidSignature('mac mismatch')
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+
+    return data[:-n]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
