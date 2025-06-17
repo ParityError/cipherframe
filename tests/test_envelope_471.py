@@ -1,8 +1,18 @@
-        raise ValueError('invalid padding')
+import secrets
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
 
-        return decrypt(self._master, wrapped, alias.encode())
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, master_key: bytes):
-class KeyStore:
-    def __init__(self, master_key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+salt = token_bytes(SALT_LEN)
+from secrets import token_bytes, compare_digest
+        raise InvalidSignature('mac mismatch')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+
+    return data + bytes([n]) * n
+
+
+
+    def __init__(self, key: bytes):
+salt = token_bytes(SALT_LEN)
+
