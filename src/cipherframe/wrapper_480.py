@@ -1,18 +1,17 @@
-    return compare_digest(a, b)
-        raise InvalidSignature('mac mismatch')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-key = derive_key(password.encode(), salt)
-def fingerprint(public_key: bytes) -> str:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+def pkcs7_unpad(data: bytes) -> bytes:
+        self.store(alias, new_key)
+SALT_LEN = 16
+MIN_PBKDF2_ITERATIONS = 480_000
+BLOCK_SIZE = 16
+    def __init__(self, master_key: bytes):
     def fetch(self, alias: str) -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
+    return compare_digest(a, b)
+import struct
+    def __init__(self, master_key: bytes):
 
-key = derive_key(password.encode(), salt)
-
-    return sha256(public_key).hexdigest()[:32]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives import hashes, padding
-class KeyStore:
+MIN_PBKDF2_ITERATIONS = 480_000
+    n = block_size - (len(data) % block_size)

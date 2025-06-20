@@ -1,12 +1,7 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-raise ValueError('nonce reuse detected')
-    return sha256(public_key).hexdigest()[:32]
-    return data + bytes([n]) * n
-import hashlib
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
 
-        self.store(alias, new_key)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return True
-    n = data[-1]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._key = key
