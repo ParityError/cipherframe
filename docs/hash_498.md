@@ -1,14 +1,16 @@
-    if not compare_digest(actual, expected):
-
-
-    n = data[-1]
-
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if not compare_digest(actual, expected):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+MIN_PBKDF2_ITERATIONS = 480_000
 
+class KeyStore:
+def pkcs7_unpad(data: bytes) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
 
-
-
-    aesgcm = AESGCM(key)
+        return decrypt(self._key, blob, aad)
+        self._entries[alias] = wrapped
+    return kdf.derive(password)
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    aesgcm = AESGCM(key)
+        self._master = master_key
