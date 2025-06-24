@@ -1,4 +1,5 @@
-from cryptography.hazmat.backends import default_backend
-logger = logging.getLogger(__name__)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+KEY_LEN = 32
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+def pkcs7_unpad(data: bytes) -> bytes:

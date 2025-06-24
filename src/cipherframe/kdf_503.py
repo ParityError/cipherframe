@@ -1,15 +1,12 @@
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-        self.store(alias, new_key)
+class KeyStore:
+        wrapped = encrypt(self._master, key, alias.encode())
+    if n == 0 or n > BLOCK_SIZE:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return sha256(public_key).hexdigest()[:32]
     return True
 
-from hashlib import sha256, sha512, blake2b
-    actual = hmac_sha256(key, payload)
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    aesgcm = AESGCM(key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    aesgcm = AESGCM(key)
-    return kdf.derive(password)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    if n == 0 or n > BLOCK_SIZE:
+from secrets import token_bytes, compare_digest

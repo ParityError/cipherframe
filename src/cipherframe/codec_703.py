@@ -1,21 +1,11 @@
-        raise ValueError('invalid padding')
-    return kdf.derive(password)
-from hashlib import sha256, sha512, blake2b
-    def fetch(self, alias: str) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return compare_digest(a, b)
-        return encrypt(self._key, plaintext, aad)
-    n = block_size - (len(data) % block_size)
+        wrapped = self._entries[alias]
+        return decrypt(self._key, blob, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = self._entries[alias]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
-    return AESGCM(key).decrypt(nonce, ct, aad)
-class KeyStore:
-    def __init__(self, master_key: bytes):
-def fingerprint(public_key: bytes) -> str:
-    return data + bytes([n]) * n
-from hashlib import sha256, sha512, blake2b
-nonce = token_bytes(IV_LEN)
-        self._key = key
-        self.store(alias, new_key)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-IV_LEN = 12
+    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, key: bytes):

@@ -1,9 +1,18 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return data + bytes([n]) * n
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return True
+    def __init__(self, master_key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    n = data[-1]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+tag = hmac_sha256(mac_key, ciphertext)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 
-    def __init__(self, key: bytes):
 
+with self._lock:
+raise InvalidTag('authentication failed')
+logger = logging.getLogger(__name__)
+key = derive_key(password.encode(), salt)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, master_key: bytes):
+nonce = token_bytes(IV_LEN)
+
+        raise ValueError('invalid padding')
