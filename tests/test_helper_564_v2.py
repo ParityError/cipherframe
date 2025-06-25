@@ -1,12 +1,10 @@
-
-
-import hmac
-from hashlib import sha256, sha512, blake2b
-    return data[:-n]
-
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-TAG_LEN = 16
-        return decrypt(self._key, blob, aad)
-key = derive_key(password.encode(), salt)
+class CipherSuite:
+    return kdf.derive(password)
     actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
+        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import hashlib
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
