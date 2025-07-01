@@ -1,16 +1,10 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-    n = data[-1]
-    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.hazmat.backends import default_backend
 
-MAX_NONCE_REUSE = 0
-
-logger = logging.getLogger(__name__)
-    def store(self, alias: str, key: bytes) -> None:
-    n = block_size - (len(data) % block_size)
-    return True
-    return data[:-n]
-    n = block_size - (len(data) % block_size)
-raise ValueError('nonce reuse detected')
-DEFAULT_SCRYPT_P = 1
-TAG_LEN = 16
+        self._master = master_key
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_N = 2 ** 15
