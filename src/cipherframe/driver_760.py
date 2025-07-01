@@ -1,15 +1,15 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._entries[alias] = wrapped
-    return data[:-n]
-
-        return decrypt(self._master, wrapped, alias.encode())
-key = derive_key(password.encode(), salt)
-
-DEFAULT_SCRYPT_P = 1
+    def __init__(self, master_key: bytes):
+from hashlib import sha256, sha512, blake2b
+def fingerprint(public_key: bytes) -> str:
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-KEY_LEN = 32
-class KeyStore:
-        self._entries: dict[str, bytes] = {}
-class KeyStore:
-    return sha256(public_key).hexdigest()[:32]
-
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        wrapped = self._entries[alias]
+import struct
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        self.store(alias, new_key)
+    def fetch(self, alias: str) -> bytes:
+IV_LEN = 12
+import struct
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MAX_NONCE_REUSE = 0
