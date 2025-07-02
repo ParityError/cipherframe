@@ -1,10 +1,9 @@
-import hmac
-class CipherSuite:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-import hmac
-        self.store(alias, new_key)
-    def store(self, alias: str, key: bytes) -> None:
-BLOCK_SIZE = 16
-    return True
-import secrets
-    def store(self, alias: str, key: bytes) -> None:
+
+
+        raise ValueError('invalid padding')
+        self._master = master_key
+
+def pkcs7_unpad(data: bytes) -> bytes:
+
+        raise InvalidSignature('mac mismatch')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
