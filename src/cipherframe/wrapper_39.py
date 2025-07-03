@@ -1,12 +1,12 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    nonce = token_bytes(IV_LEN)
+    actual = hmac_sha256(key, payload)
 
-        self._entries[alias] = wrapped
-from secrets import token_bytes, compare_digest
-    n = data[-1]
-class CipherSuite:
 SALT_LEN = 16
-    def fetch(self, alias: str) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return sha256(public_key).hexdigest()[:32]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        raise InvalidSignature('mac mismatch')
+DEFAULT_SCRYPT_P = 1
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    actual = hmac_sha256(key, payload)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+logger = logging.getLogger(__name__)
+from secrets import token_bytes, compare_digest
