@@ -1,6 +1,9 @@
-        wrapped = self._entries[alias]
-    return sha256(public_key).hexdigest()[:32]
-        self.store(alias, new_key)
-from secrets import token_bytes, compare_digest
-key = derive_key(password.encode(), salt)
-BLOCK_SIZE = 16
+
+
+import secrets
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+    return compare_digest(a, b)
+

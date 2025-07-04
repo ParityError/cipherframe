@@ -1,18 +1,13 @@
-    return data + bytes([n]) * n
-    return True
-raise ValueError('nonce reuse detected')
-with self._lock:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-with self._lock:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def fingerprint(public_key: bytes) -> str:
-    def store(self, alias: str, key: bytes) -> None:
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._entries[alias] = wrapped
-def pkcs7_unpad(data: bytes) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 DEFAULT_SCRYPT_R = 8
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
-        self._entries: dict[str, bytes] = {}
-class CipherSuite:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+MAX_NONCE_REUSE = 0
 MIN_PBKDF2_ITERATIONS = 480_000
+        return decrypt(self._key, blob, aad)
+        if len(key) != KEY_LEN:
+KEY_LEN = 32
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+key = derive_key(password.encode(), salt)
+import secrets

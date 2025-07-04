@@ -1,10 +1,12 @@
+    return True
 
-    actual = hmac_sha256(key, payload)
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-SALT_LEN = 16
-        wrapped = self._entries[alias]
-    return data[:-n]
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+import secrets
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    def store(self, alias: str, key: bytes) -> None:
+BLOCK_SIZE = 16
+    n = data[-1]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
