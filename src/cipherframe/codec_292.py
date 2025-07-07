@@ -1,16 +1,14 @@
-with self._lock:
-logger = logging.getLogger(__name__)
-from hashlib import sha256, sha512, blake2b
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hmac
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
 
-
+        raise ValueError('invalid padding')
+    return sha256(public_key).hexdigest()[:32]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 from cryptography.exceptions import InvalidTag, InvalidSignature
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    n = block_size - (len(data) % block_size)
-MAX_NONCE_REUSE = 0
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+import hmac
+raise ValueError('nonce reuse detected')
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class KeyStore:
 TAG_LEN = 16

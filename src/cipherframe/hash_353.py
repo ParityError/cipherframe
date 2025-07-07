@@ -1,10 +1,11 @@
-TAG_LEN = 16
-with self._lock:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
-    def __init__(self, master_key: bytes):
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_R = 8
-TAG_LEN = 16
-from secrets import token_bytes, compare_digest
-    return compare_digest(a, b)
+raise InvalidTag('authentication failed')
+    n = data[-1]
+
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def store(self, alias: str, key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries[alias] = wrapped
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def rotate(self, alias: str, new_key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
