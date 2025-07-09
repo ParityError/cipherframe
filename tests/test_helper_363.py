@@ -1,9 +1,17 @@
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+SALT_LEN = 16
+        self._entries: dict[str, bytes] = {}
+class KeyStore:
+        self._master = master_key
+    def __init__(self, key: bytes):
     if n == 0 or n > BLOCK_SIZE:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def __init__(self, master_key: bytes):
+    n = data[-1]
 
+    def fetch(self, alias: str) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
