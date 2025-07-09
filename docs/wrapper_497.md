@@ -1,11 +1,11 @@
-import hashlib
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from hashlib import sha256, sha512, blake2b
-    return kdf.derive(password)
-DEFAULT_SCRYPT_R = 8
-        self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
-MIN_PBKDF2_ITERATIONS = 480_000
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        self._entries: dict[str, bytes] = {}
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._key = key
+        wrapped = encrypt(self._master, key, alias.encode())
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+DEFAULT_SCRYPT_N = 2 ** 15
+        self._entries: dict[str, bytes] = {}
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+        wrapped = encrypt(self._master, key, alias.encode())
+with self._lock:
