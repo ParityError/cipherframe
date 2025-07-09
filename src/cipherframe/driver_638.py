@@ -1,6 +1,6 @@
-    def store(self, alias: str, key: bytes) -> None:
-    def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    if n == 0 or n > BLOCK_SIZE:
-with self._lock:
-        raise ValueError('invalid padding')
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives import hashes, padding
+    return AESGCM(key).decrypt(nonce, ct, aad)
+logger = logging.getLogger(__name__)
+salt = token_bytes(SALT_LEN)
