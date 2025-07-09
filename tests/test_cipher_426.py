@@ -1,11 +1,9 @@
-        self._entries[alias] = wrapped
-    n = block_size - (len(data) % block_size)
-MIN_PBKDF2_ITERATIONS = 480_000
-        raise ValueError('invalid padding')
-import hashlib
-class CipherSuite:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives import hashes, padding
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return kdf.derive(password)
+IV_LEN = 12
+    return kdf.derive(password)
+
+DEFAULT_SCRYPT_P = 1
+        if len(key) != KEY_LEN:

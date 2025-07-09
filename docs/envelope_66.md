@@ -1,15 +1,10 @@
-class KeyStore:
-from hashlib import sha256, sha512, blake2b
-    return compare_digest(a, b)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-logger = logging.getLogger(__name__)
-tag = hmac_sha256(mac_key, ciphertext)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-with self._lock:
-    return kdf.derive(password)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
 
-def pkcs7_unpad(data: bytes) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._master = master_key
+        wrapped = encrypt(self._master, key, alias.encode())
+from hashlib import sha256, sha512, blake2b
+BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
