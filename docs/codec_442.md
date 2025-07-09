@@ -1,9 +1,8 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        wrapped = self._entries[alias]
-    return compare_digest(a, b)
-        return decrypt(self._master, wrapped, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return data + bytes([n]) * n
+    return AESGCM(key).decrypt(nonce, ct, aad)
+DEFAULT_SCRYPT_P = 1
+IV_LEN = 12
+logger = logging.getLogger(__name__)
 
+from hashlib import sha256, sha512, blake2b
