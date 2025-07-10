@@ -1,5 +1,6 @@
+        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
 def fingerprint(public_key: bytes) -> str:
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self.store(alias, new_key)
-KEY_LEN = 32
+    return data[:-n]
+    aesgcm = AESGCM(key)

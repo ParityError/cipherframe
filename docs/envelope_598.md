@@ -1,16 +1,13 @@
+    return kdf.derive(password)
 
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-
-    n = block_size - (len(data) % block_size)
-def fingerprint(public_key: bytes) -> str:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import secrets
     def __init__(self, key: bytes):
-        wrapped = self._entries[alias]
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.backends import default_backend
-        return encrypt(self._key, plaintext, aad)
+        self._key = key
+BLOCK_SIZE = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_P = 1
+    n = data[-1]
+    if n == 0 or n > BLOCK_SIZE:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return True

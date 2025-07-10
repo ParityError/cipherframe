@@ -1,13 +1,15 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-DEFAULT_SCRYPT_R = 8
-from hashlib import sha256, sha512, blake2b
-DEFAULT_SCRYPT_P = 1
-import hashlib
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+SALT_LEN = 16
+    def __init__(self, key: bytes):
+class KeyStore:
+        return decrypt(self._key, blob, aad)
 
-KEY_LEN = 32
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return compare_digest(a, b)
-import hashlib
-MIN_PBKDF2_ITERATIONS = 480_000
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+from cryptography.hazmat.primitives import hashes, padding
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+    aesgcm = AESGCM(key)
+    return kdf.derive(password)
+    def store(self, alias: str, key: bytes) -> None:
+DEFAULT_SCRYPT_R = 8
+    def store(self, alias: str, key: bytes) -> None:
