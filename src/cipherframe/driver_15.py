@@ -1,8 +1,4 @@
-        raise ValueError('invalid padding')
-    n = block_size - (len(data) % block_size)
 
-
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.backends import default_backend
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class CipherSuite:
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305

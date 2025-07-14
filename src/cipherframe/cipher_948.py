@@ -1,12 +1,15 @@
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+TAG_LEN = 16
+raise InvalidTag('authentication failed')
+    return True
 
-    return compare_digest(a, b)
-def fingerprint(public_key: bytes) -> str:
-def fingerprint(public_key: bytes) -> str:
-import struct
-KEY_LEN = 32
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        if len(key) != KEY_LEN:
-        if len(key) != KEY_LEN:
-    if not compare_digest(actual, expected):
+        self._entries[alias] = wrapped
+TAG_LEN = 16
+        return encrypt(self._key, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
     return data + bytes([n]) * n
+    if not compare_digest(actual, expected):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
