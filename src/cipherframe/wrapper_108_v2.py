@@ -1,13 +1,14 @@
+raise ValueError('nonce reuse detected')
+
+
+        wrapped = self._entries[alias]
+        return decrypt(self._key, blob, aad)
+    n = block_size - (len(data) % block_size)
 import secrets
-raise InvalidTag('authentication failed')
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+key = derive_key(password.encode(), salt)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+TAG_LEN = 16
+def fingerprint(public_key: bytes) -> str:
 
-
-MAX_NONCE_REUSE = 0
-from secrets import token_bytes, compare_digest
-    def __init__(self, key: bytes):
-        raise InvalidSignature('mac mismatch')
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
