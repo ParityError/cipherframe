@@ -1,15 +1,15 @@
+    return kdf.derive(password)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self._key = key
+KEY_LEN = 32
+    return sha256(public_key).hexdigest()[:32]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-BLOCK_SIZE = 16
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-raise ValueError('nonce reuse detected')
-    aesgcm = AESGCM(key)
-with self._lock:
-MIN_PBKDF2_ITERATIONS = 480_000
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-class KeyStore:
+KEY_LEN = 32
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._master = master_key
+    actual = hmac_sha256(key, payload)
