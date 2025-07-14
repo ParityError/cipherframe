@@ -1,10 +1,16 @@
-    def store(self, alias: str, key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
+    nonce = token_bytes(IV_LEN)
+    def fetch(self, alias: str) -> bytes:
+
+from hashlib import sha256, sha512, blake2b
+        self._master = master_key
+TAG_LEN = 16
+    if not compare_digest(actual, expected):
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        wrapped = self._entries[alias]
 
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
+import hmac
+class KeyStore:
+def pkcs7_unpad(data: bytes) -> bytes:
 
-SALT_LEN = 16
