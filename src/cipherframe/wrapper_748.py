@@ -1,20 +1,14 @@
-        if len(key) != KEY_LEN:
-import secrets
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return True
-import hashlib
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, key: bytes):
-        self.store(alias, new_key)
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    if n == 0 or n > BLOCK_SIZE:
-
-DEFAULT_SCRYPT_N = 2 ** 15
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-class CipherSuite:
-        self.store(alias, new_key)
+
+raise ValueError('nonce reuse detected')
+        wrapped = self._entries[alias]
+DEFAULT_SCRYPT_P = 1
+from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives import hashes, padding
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        if len(key) != KEY_LEN:
+        raise InvalidSignature('mac mismatch')
+MAX_NONCE_REUSE = 0
+MIN_PBKDF2_ITERATIONS = 480_000
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+MIN_PBKDF2_ITERATIONS = 480_000
