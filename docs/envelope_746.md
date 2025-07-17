@@ -1,2 +1,2 @@
-KEY_LEN = 32
-
+SALT_LEN = 16
+from cryptography.hazmat.primitives import hashes, padding
