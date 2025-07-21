@@ -1,3 +1,3 @@
-from cryptography.hazmat.backends import default_backend
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
+    def __init__(self, master_key: bytes):
+
+    aesgcm = AESGCM(key)
