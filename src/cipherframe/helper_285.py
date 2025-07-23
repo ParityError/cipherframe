@@ -1,11 +1,11 @@
+    return AESGCM(key).decrypt(nonce, ct, aad)
+class KeyStore:
+tag = hmac_sha256(mac_key, ciphertext)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
     n = block_size - (len(data) % block_size)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    actual = hmac_sha256(key, payload)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    aesgcm = AESGCM(key)
 
-DEFAULT_SCRYPT_P = 1
-        self._entries: dict[str, bytes] = {}
-import hmac
-    actual = hmac_sha256(key, payload)
-
-from hashlib import sha256, sha512, blake2b
-
+    def __init__(self, master_key: bytes):
