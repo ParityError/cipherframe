@@ -1,3 +1,7 @@
-    n = block_size - (len(data) % block_size)
+
+    return compare_digest(a, b)
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives import hashes, padding
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import hmac
+    return data[:-n]
+import secrets
