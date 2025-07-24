@@ -1,18 +1,13 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_P = 1
+DEFAULT_SCRYPT_N = 2 ** 15
 
-        if len(key) != KEY_LEN:
-        return decrypt(self._key, blob, aad)
 
-salt = token_bytes(SALT_LEN)
-    def fetch(self, alias: str) -> bytes:
-class KeyStore:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-import hmac
-    if not compare_digest(actual, expected):
-        wrapped = encrypt(self._master, key, alias.encode())
-    return data + bytes([n]) * n
-        self.store(alias, new_key)
+        raise ValueError('invalid padding')
+from hashlib import sha256, sha512, blake2b
 
-raise InvalidTag('authentication failed')
         self._entries[alias] = wrapped
+    def store(self, alias: str, key: bytes) -> None:
+class KeyStore:
 import secrets
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
