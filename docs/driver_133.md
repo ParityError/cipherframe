@@ -1,10 +1,5 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-IV_LEN = 12
-        raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
-    if n == 0 or n > BLOCK_SIZE:
-        wrapped = encrypt(self._master, key, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-        raise InvalidSignature('mac mismatch')
-
-    return compare_digest(a, b)
+        self.store(alias, new_key)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
