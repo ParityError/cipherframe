@@ -1,7 +1,12 @@
-        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return kdf.derive(password)
+        raise InvalidSignature('mac mismatch')
 DEFAULT_SCRYPT_R = 8
-        self._entries: dict[str, bytes] = {}
-    n = block_size - (len(data) % block_size)
+        raise InvalidSignature('mac mismatch')
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def fetch(self, alias: str) -> bytes:
+key = derive_key(password.encode(), salt)
+        return decrypt(self._master, wrapped, alias.encode())
