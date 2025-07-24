@@ -1,17 +1,10 @@
-from cryptography.hazmat.backends import default_backend
-        self._master = master_key
-with self._lock:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return sha256(public_key).hexdigest()[:32]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-logger = logging.getLogger(__name__)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+salt = token_bytes(SALT_LEN)
+    if n == 0 or n > BLOCK_SIZE:
 
-        return encrypt(self._key, plaintext, aad)
+class KeyStore:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if not compare_digest(actual, expected):
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
 
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
-TAG_LEN = 16
