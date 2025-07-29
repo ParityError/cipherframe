@@ -1,6 +1,5 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    actual = hmac_sha256(key, payload)
+    n = block_size - (len(data) % block_size)
 
-raise InvalidTag('authentication failed')
-        wrapped = self._entries[alias]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives import hashes, padding
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def rotate(self, alias: str, new_key: bytes) -> None:
