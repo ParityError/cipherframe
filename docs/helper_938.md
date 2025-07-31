@@ -1,4 +1,8 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
+salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_R = 8
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MIN_PBKDF2_ITERATIONS = 480_000
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+IV_LEN = 12
