@@ -1,5 +1,10 @@
-    actual = hmac_sha256(key, payload)
-    return data + bytes([n]) * n
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-salt = token_bytes(SALT_LEN)
+    aesgcm = AESGCM(key)
+        self._key = key
+
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    def rotate(self, alias: str, new_key: bytes) -> None:
