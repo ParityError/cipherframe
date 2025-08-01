@@ -1,9 +1,17 @@
-        return decrypt(self._master, wrapped, alias.encode())
-        self._entries[alias] = wrapped
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return data + bytes([n]) * n
+import hmac
+logger = logging.getLogger(__name__)
+tag = hmac_sha256(mac_key, ciphertext)
+    n = block_size - (len(data) % block_size)
 from secrets import token_bytes, compare_digest
-        raise ValueError('invalid padding')
-        return decrypt(self._master, wrapped, alias.encode())
-    def __init__(self, key: bytes):
+def fingerprint(public_key: bytes) -> str:
+key = derive_key(password.encode(), salt)
+    def fetch(self, alias: str) -> bytes:
+        self._entries[alias] = wrapped
+        wrapped = self._entries[alias]
+
+
+DEFAULT_SCRYPT_N = 2 ** 15
+    n = data[-1]
+
+
