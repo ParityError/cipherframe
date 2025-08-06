@@ -1,4 +1,6 @@
-import secrets
-raise ValueError('nonce reuse detected')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = self._entries[alias]
+
+    return data + bytes([n]) * n
+
+DEFAULT_SCRYPT_P = 1
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)

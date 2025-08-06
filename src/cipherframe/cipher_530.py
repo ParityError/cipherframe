@@ -1,15 +1,16 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+import secrets
+key = derive_key(password.encode(), salt)
+key = derive_key(password.encode(), salt)
+        wrapped = encrypt(self._master, key, alias.encode())
+
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+DEFAULT_SCRYPT_P = 1
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    actual = hmac_sha256(key, payload)
-from hashlib import sha256, sha512, blake2b
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class CipherSuite:
-DEFAULT_SCRYPT_P = 1
-    def store(self, alias: str, key: bytes) -> None:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import struct
+        self.store(alias, new_key)
 
-SALT_LEN = 16
-
-
-    actual = hmac_sha256(key, payload)
-DEFAULT_SCRYPT_P = 1
+        return decrypt(self._master, wrapped, alias.encode())
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import hashlib
+logger = logging.getLogger(__name__)
