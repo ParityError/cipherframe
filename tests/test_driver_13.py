@@ -1,13 +1,12 @@
-    def __init__(self, master_key: bytes):
-    def store(self, alias: str, key: bytes) -> None:
-KEY_LEN = 32
-        wrapped = encrypt(self._master, key, alias.encode())
-
-        wrapped = self._entries[alias]
-    def store(self, alias: str, key: bytes) -> None:
-    n = data[-1]
+        self._master = master_key
+        return decrypt(self._key, blob, aad)
+import struct
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    return data[:-n]
-    return kdf.derive(password)
-tag = hmac_sha256(mac_key, ciphertext)
-KEY_LEN = 32
+        wrapped = encrypt(self._master, key, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+        raise InvalidSignature('mac mismatch')
+        wrapped = encrypt(self._master, key, alias.encode())
+        if len(key) != KEY_LEN:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)

@@ -1,10 +1,8 @@
-
-DEFAULT_SCRYPT_P = 1
-logger = logging.getLogger(__name__)
-        raise InvalidSignature('mac mismatch')
-    return sha256(public_key).hexdigest()[:32]
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-from cryptography.hazmat.backends import default_backend
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    n = data[-1]
+class KeyStore:
+from cryptography.hazmat.primitives import hashes, padding
+import secrets
+SALT_LEN = 16
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
