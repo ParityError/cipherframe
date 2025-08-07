@@ -1,14 +1,18 @@
-    aesgcm = AESGCM(key)
-class KeyStore:
+        self._master = master_key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return sha256(public_key).hexdigest()[:32]
+nonce = token_bytes(IV_LEN)
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-BLOCK_SIZE = 16
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self.store(alias, new_key)
+        self._entries: dict[str, bytes] = {}
 
-from hashlib import sha256, sha512, blake2b
-TAG_LEN = 16
-    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return compare_digest(a, b)
+class CipherSuite:
+import struct
+        wrapped = self._entries[alias]
+        self._key = key
+
+    return kdf.derive(password)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
