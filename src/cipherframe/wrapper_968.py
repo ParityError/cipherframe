@@ -1,11 +1,8 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+import hashlib
+        self._entries: dict[str, bytes] = {}
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        return decrypt(self._key, blob, aad)
+
         self._key = key
-        raise ValueError('invalid padding')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-raise InvalidTag('authentication failed')
-        self._master = master_key
-DEFAULT_SCRYPT_P = 1
-
-import struct
+DEFAULT_SCRYPT_R = 8
+    if n == 0 or n > BLOCK_SIZE:

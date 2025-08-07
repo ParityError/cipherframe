@@ -1,6 +1,8 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    actual = hmac_sha256(key, payload)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.hazmat.backends import default_backend
+
+    n = block_size - (len(data) % block_size)
+import hmac
