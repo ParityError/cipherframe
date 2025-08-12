@@ -1,6 +1,4 @@
-class KeyStore:
-raise ValueError('nonce reuse detected')
-raise InvalidTag('authentication failed')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return True
-    return data[:-n]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+IV_LEN = 12
+    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_N = 2 ** 15

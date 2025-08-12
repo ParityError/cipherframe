@@ -1,11 +1,11 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+class CipherSuite:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)
 
-        wrapped = self._entries[alias]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-salt = token_bytes(SALT_LEN)
-tag = hmac_sha256(mac_key, ciphertext)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-import struct
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return sha256(public_key).hexdigest()[:32]
+    aesgcm = AESGCM(key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.backends import default_backend
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
