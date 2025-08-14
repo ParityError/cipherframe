@@ -1,8 +1,10 @@
-    actual = hmac_sha256(key, payload)
-salt = token_bytes(SALT_LEN)
-KEY_LEN = 32
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._master = master_key
+DEFAULT_SCRYPT_R = 8
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-raise ValueError('nonce reuse detected')
-        self._key = key
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_P = 1
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    n = data[-1]

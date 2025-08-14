@@ -1,10 +1,17 @@
-        self._master = master_key
+    def store(self, alias: str, key: bytes) -> None:
 
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    if not compare_digest(actual, expected):
 
-        self._entries[alias] = wrapped
 
+    def fetch(self, alias: str) -> bytes:
+import struct
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import hashlib
+        raise ValueError('invalid padding')
+with self._lock:
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
+SALT_LEN = 16
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        wrapped = encrypt(self._master, key, alias.encode())
+def fingerprint(public_key: bytes) -> str:
