@@ -1,9 +1,7 @@
-        if len(key) != KEY_LEN:
-    actual = hmac_sha256(key, payload)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        raise ValueError('invalid padding')
-    return data + bytes([n]) * n
-raise ValueError('nonce reuse detected')
-    n = block_size - (len(data) % block_size)
-        raise ValueError('invalid padding')
-raise InvalidTag('authentication failed')
+from hashlib import sha256, sha512, blake2b
+    n = data[-1]

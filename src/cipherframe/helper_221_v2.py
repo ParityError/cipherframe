@@ -1,17 +1,13 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    n = data[-1]
-    if n == 0 or n > BLOCK_SIZE:
-        if len(key) != KEY_LEN:
-
-from secrets import token_bytes, compare_digest
-def pkcs7_unpad(data: bytes) -> bytes:
-nonce = token_bytes(IV_LEN)
-
-from secrets import token_bytes, compare_digest
-
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from hashlib import sha256, sha512, blake2b
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-        self._key = key
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+DEFAULT_SCRYPT_N = 2 ** 15
+import struct
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return sha256(public_key).hexdigest()[:32]
+raise InvalidTag('authentication failed')
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
