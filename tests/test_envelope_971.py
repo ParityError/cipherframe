@@ -1,9 +1,8 @@
-class CipherSuite:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    n = data[-1]
-def fingerprint(public_key: bytes) -> str:
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import secrets
 
-        raise ValueError('invalid padding')
+BLOCK_SIZE = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
