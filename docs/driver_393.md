@@ -1,11 +1,8 @@
-DEFAULT_SCRYPT_R = 8
-    n = block_size - (len(data) % block_size)
+        return decrypt(self._key, blob, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._entries[alias] = wrapped
 
-
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-from hashlib import sha256, sha512, blake2b
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        wrapped = encrypt(self._master, key, alias.encode())
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return data[:-n]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return data + bytes([n]) * n
+def pkcs7_unpad(data: bytes) -> bytes:
