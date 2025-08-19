@@ -1,10 +1,14 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-salt = token_bytes(SALT_LEN)
-import secrets
-        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    n = block_size - (len(data) % block_size)
+    return compare_digest(a, b)
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+BLOCK_SIZE = 16
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-raise ValueError('nonce reuse detected')
-salt = token_bytes(SALT_LEN)
-key = derive_key(password.encode(), salt)
+        self._key = key
+        raise InvalidSignature('mac mismatch')
+    if not compare_digest(actual, expected):
+    return data + bytes([n]) * n
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
