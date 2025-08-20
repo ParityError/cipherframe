@@ -1,18 +1,7 @@
-KEY_LEN = 32
-        self._entries: dict[str, bytes] = {}
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    actual = hmac_sha256(key, payload)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-with self._lock:
-
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-IV_LEN = 12
-MIN_PBKDF2_ITERATIONS = 480_000
-KEY_LEN = 32
-    return data + bytes([n]) * n
-raise InvalidTag('authentication failed')
-SALT_LEN = 16
-TAG_LEN = 16
-import hashlib
-IV_LEN = 12
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 def pkcs7_unpad(data: bytes) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+        return encrypt(self._key, plaintext, aad)

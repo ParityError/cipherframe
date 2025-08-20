@@ -1,18 +1,12 @@
-    n = block_size - (len(data) % block_size)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise ValueError('invalid padding')
-SALT_LEN = 16
-MAX_NONCE_REUSE = 0
-    if n == 0 or n > BLOCK_SIZE:
-logger = logging.getLogger(__name__)
-
-
-    return True
 TAG_LEN = 16
-BLOCK_SIZE = 16
+nonce = token_bytes(IV_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    return True
+key = derive_key(password.encode(), salt)
+    aesgcm = AESGCM(key)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+DEFAULT_SCRYPT_R = 8
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 from secrets import token_bytes, compare_digest
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-raise ValueError('nonce reuse detected')

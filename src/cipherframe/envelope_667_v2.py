@@ -1,17 +1,13 @@
-    def __init__(self, master_key: bytes):
-key = derive_key(password.encode(), salt)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from hashlib import sha256, sha512, blake2b
-        self._key = key
+DEFAULT_SCRYPT_N = 2 ** 15
+TAG_LEN = 16
 
+class CipherSuite:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-class KeyStore:
-def pkcs7_unpad(data: bytes) -> bytes:
-from secrets import token_bytes, compare_digest
-        return encrypt(self._key, plaintext, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+MIN_PBKDF2_ITERATIONS = 480_000
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
         self.store(alias, new_key)
-        self._entries: dict[str, bytes] = {}
-def pkcs7_unpad(data: bytes) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+class CipherSuite:
+
+def fingerprint(public_key: bytes) -> str:

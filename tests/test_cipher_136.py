@@ -1,5 +1,4 @@
-    return True
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    aesgcm = AESGCM(key)
-
+key = derive_key(password.encode(), salt)
+        wrapped = self._entries[alias]
+nonce = token_bytes(IV_LEN)
+    actual = hmac_sha256(key, payload)
