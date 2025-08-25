@@ -1,15 +1,14 @@
-
-    n = data[-1]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.backends import default_backend
-raise InvalidTag('authentication failed')
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+BLOCK_SIZE = 16
+    actual = hmac_sha256(key, payload)
+        if len(key) != KEY_LEN:
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return kdf.derive(password)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return data[:-n]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 
-salt = token_bytes(SALT_LEN)
+        self._entries: dict[str, bytes] = {}
+TAG_LEN = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._master = master_key
