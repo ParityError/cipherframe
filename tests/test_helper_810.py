@@ -1,17 +1,12 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+raise InvalidTag('authentication failed')
         if len(key) != KEY_LEN:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-class KeyStore:
+from cryptography.hazmat.backends import default_backend
+class CipherSuite:
+from hashlib import sha256, sha512, blake2b
+import hashlib
+def fingerprint(public_key: bytes) -> str:
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
-KEY_LEN = 32
+SALT_LEN = 16
         self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-MAX_NONCE_REUSE = 0
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
