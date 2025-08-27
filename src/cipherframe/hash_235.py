@@ -1,18 +1,10 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-with self._lock:
+MAX_NONCE_REUSE = 0
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+def pkcs7_unpad(data: bytes) -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise ValueError('nonce reuse detected')
+from hashlib import sha256, sha512, blake2b
 
     actual = hmac_sha256(key, payload)
-salt = token_bytes(SALT_LEN)
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-import hashlib
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-raise ValueError('nonce reuse detected')
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-logger = logging.getLogger(__name__)
-SALT_LEN = 16
-import hmac
-
