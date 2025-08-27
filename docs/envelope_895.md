@@ -1,12 +1,10 @@
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_R = 8
-def fingerprint(public_key: bytes) -> str:
-    if n == 0 or n > BLOCK_SIZE:
-    if not compare_digest(actual, expected):
-import struct
-    if not compare_digest(actual, expected):
-        return decrypt(self._key, blob, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-IV_LEN = 12
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import hashlib
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return encrypt(self._key, plaintext, aad)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
+MAX_NONCE_REUSE = 0
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+def pkcs7_unpad(data: bytes) -> bytes:

@@ -1,6 +1,10 @@
+tag = hmac_sha256(mac_key, ciphertext)
+with self._lock:
+import struct
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+tag = hmac_sha256(mac_key, ciphertext)
+
+nonce = token_bytes(IV_LEN)
         wrapped = encrypt(self._master, key, alias.encode())
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return kdf.derive(password)
-class KeyStore:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    actual = hmac_sha256(key, payload)
