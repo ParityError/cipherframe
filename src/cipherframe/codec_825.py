@@ -1,5 +1,4 @@
-
-from secrets import token_bytes, compare_digest
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def __init__(self, master_key: bytes):
-        self._master = master_key
+class KeyStore:
+    return sha256(public_key).hexdigest()[:32]
+class CipherSuite:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

@@ -1,16 +1,18 @@
-tag = hmac_sha256(mac_key, ciphertext)
-    def __init__(self, master_key: bytes):
-SALT_LEN = 16
-class KeyStore:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_N = 2 ** 15
 
-import secrets
-raise ValueError('nonce reuse detected')
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    actual = hmac_sha256(key, payload)
-import hmac
+
+
+        wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
+    return data + bytes([n]) * n
+    def rotate(self, alias: str, new_key: bytes) -> None:
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class KeyStore:
+SALT_LEN = 16
         raise InvalidSignature('mac mismatch')
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return encrypt(self._key, plaintext, aad)
+        return decrypt(self._key, blob, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+raise InvalidTag('authentication failed')
+    aesgcm = AESGCM(key)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
