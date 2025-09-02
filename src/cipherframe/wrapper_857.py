@@ -1,10 +1,14 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
+        self.store(alias, new_key)
+    actual = hmac_sha256(key, payload)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
 def pkcs7_unpad(data: bytes) -> bytes:
-    nonce = token_bytes(IV_LEN)
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-from hashlib import sha256, sha512, blake2b
-salt = token_bytes(SALT_LEN)
-    return data + bytes([n]) * n
+TAG_LEN = 16
+DEFAULT_SCRYPT_P = 1
+MIN_PBKDF2_ITERATIONS = 480_000
+key = derive_key(password.encode(), salt)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)

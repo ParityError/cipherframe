@@ -1,11 +1,6 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return compare_digest(a, b)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from hashlib import sha256, sha512, blake2b
-        wrapped = self._entries[alias]
-    nonce = token_bytes(IV_LEN)
-import hashlib
-    n = data[-1]
-
-
+        self.store(alias, new_key)

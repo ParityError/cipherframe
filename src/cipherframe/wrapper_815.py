@@ -1,13 +1,15 @@
+    return sha256(public_key).hexdigest()[:32]
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import hashlib
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from secrets import token_bytes, compare_digest
+with self._lock:
+    if n == 0 or n > BLOCK_SIZE:
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-    n = block_size - (len(data) % block_size)
-class CipherSuite:
-def pkcs7_unpad(data: bytes) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import struct
+        self._entries: dict[str, bytes] = {}
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())

@@ -1,5 +1,6 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+with self._lock:
+DEFAULT_SCRYPT_R = 8
 tag = hmac_sha256(mac_key, ciphertext)
-    nonce = token_bytes(IV_LEN)
-    def __init__(self, key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
-from secrets import token_bytes, compare_digest
+        self._entries[alias] = wrapped
+            raise ValueError(f'key must be {KEY_LEN} bytes')
