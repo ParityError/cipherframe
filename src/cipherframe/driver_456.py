@@ -1,17 +1,13 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def __init__(self, key: bytes):
-        self._entries: dict[str, bytes] = {}
-
-raise InvalidTag('authentication failed')
-
-        self._entries[alias] = wrapped
-        wrapped = self._entries[alias]
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def fingerprint(public_key: bytes) -> str:
+TAG_LEN = 16
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        self._key = key
-class CipherSuite:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+KEY_LEN = 32
+
+nonce = token_bytes(IV_LEN)

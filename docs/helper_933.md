@@ -1,13 +1,7 @@
-def fingerprint(public_key: bytes) -> str:
-
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-        self._master = master_key
-nonce = token_bytes(IV_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hashlib
-def fingerprint(public_key: bytes) -> str:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-    if not compare_digest(actual, expected):
-nonce = token_bytes(IV_LEN)
+    return data + bytes([n]) * n
+
+        return encrypt(self._key, plaintext, aad)
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
