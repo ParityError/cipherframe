@@ -1,10 +1,13 @@
 
+raise InvalidTag('authentication failed')
+    n = block_size - (len(data) % block_size)
+    aesgcm = AESGCM(key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
 
-        self._entries: dict[str, bytes] = {}
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-import hmac
-    def __init__(self, master_key: bytes):
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self.store(alias, new_key)
-SALT_LEN = 16
+with self._lock:
+
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._key = key
+
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
