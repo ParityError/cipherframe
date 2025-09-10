@@ -1,6 +1,8 @@
-    return sha256(public_key).hexdigest()[:32]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        self._key = key
-tag = hmac_sha256(mac_key, ciphertext)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+import secrets
+    return data[:-n]
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+salt = token_bytes(SALT_LEN)

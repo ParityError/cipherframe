@@ -1,17 +1,10 @@
-raise ValueError('nonce reuse detected')
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-        wrapped = encrypt(self._master, key, alias.encode())
-    return data + bytes([n]) * n
-SALT_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-class KeyStore:
-
-
-
-
-from hashlib import sha256, sha512, blake2b
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        raise ValueError('invalid padding')
+    if not compare_digest(actual, expected):
+    return data[:-n]
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_N = 2 ** 15
+import hashlib
+    if not compare_digest(actual, expected):
+        self._key = key
+        if len(key) != KEY_LEN:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def pkcs7_unpad(data: bytes) -> bytes:

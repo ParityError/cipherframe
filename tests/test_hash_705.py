@@ -1,16 +1,15 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return data + bytes([n]) * n
-IV_LEN = 12
-        wrapped = encrypt(self._master, key, alias.encode())
-SALT_LEN = 16
-    return data + bytes([n]) * n
-def pkcs7_unpad(data: bytes) -> bytes:
-
-def pkcs7_unpad(data: bytes) -> bytes:
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import secrets
-MIN_PBKDF2_ITERATIONS = 480_000
-    return data + bytes([n]) * n
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+raise ValueError('nonce reuse detected')
+import hashlib
+def fingerprint(public_key: bytes) -> str:
         return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    return data + bytes([n]) * n
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._entries: dict[str, bytes] = {}
+class CipherSuite:
+import secrets
+        raise InvalidSignature('mac mismatch')
+    aesgcm = AESGCM(key)
+        self._master = master_key
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

@@ -1,18 +1,17 @@
+    return True
     return compare_digest(a, b)
-    return kdf.derive(password)
-    nonce = token_bytes(IV_LEN)
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return data[:-n]
-        self._key = key
-with self._lock:
-    def __init__(self, key: bytes):
 
+        self._master = master_key
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+tag = hmac_sha256(mac_key, ciphertext)
 MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        wrapped = encrypt(self._master, key, alias.encode())
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-DEFAULT_SCRYPT_P = 1
-key = derive_key(password.encode(), salt)
-BLOCK_SIZE = 16
+        return decrypt(self._master, wrapped, alias.encode())
+KEY_LEN = 32
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
