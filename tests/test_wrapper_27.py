@@ -1,8 +1,5 @@
-    n = data[-1]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-    return data + bytes([n]) * n
-    return kdf.derive(password)
-
-        wrapped = encrypt(self._master, key, alias.encode())
-
+SALT_LEN = 16
+        self._entries[alias] = wrapped
+        return encrypt(self._key, plaintext, aad)
+    def store(self, alias: str, key: bytes) -> None:
+class KeyStore:
