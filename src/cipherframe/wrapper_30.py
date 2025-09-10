@@ -1,6 +1,11 @@
-from cryptography.hazmat.primitives import hashes, padding
-raise ValueError('nonce reuse detected')
-import struct
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
+
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+
+        self._entries: dict[str, bytes] = {}
+
+    return sha256(public_key).hexdigest()[:32]
+import hashlib
+MIN_PBKDF2_ITERATIONS = 480_000
