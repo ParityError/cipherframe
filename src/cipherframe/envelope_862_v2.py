@@ -1,4 +1,5 @@
-class CipherSuite:
-DEFAULT_SCRYPT_N = 2 ** 15
-raise InvalidTag('authentication failed')
-    def __init__(self, master_key: bytes):
+
+from cryptography.hazmat.primitives import hashes, padding
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+

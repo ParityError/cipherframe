@@ -1,16 +1,17 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, key: bytes):
-class CipherSuite:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-TAG_LEN = 16
-import struct
-    if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+logger = logging.getLogger(__name__)
     def __init__(self, master_key: bytes):
-key = derive_key(password.encode(), salt)
-        if len(key) != KEY_LEN:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def fingerprint(public_key: bytes) -> str:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
 
+    return AESGCM(key).decrypt(nonce, ct, aad)
+raise InvalidTag('authentication failed')
+    def fetch(self, alias: str) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+        return decrypt(self._key, blob, aad)
+        self._key = key
+
+nonce = token_bytes(IV_LEN)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
