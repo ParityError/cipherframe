@@ -1,9 +1,9 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return compare_digest(a, b)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    actual = hmac_sha256(key, payload)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return True
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data[:-n]
+    def __init__(self, key: bytes):
+MAX_NONCE_REUSE = 0
+    nonce = token_bytes(IV_LEN)
+        return decrypt(self._key, blob, aad)
 
+DEFAULT_SCRYPT_P = 1
+import hashlib
+        self._entries[alias] = wrapped
