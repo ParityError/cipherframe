@@ -1,18 +1,13 @@
 
-
-
-        wrapped = self._entries[alias]
-    aesgcm = AESGCM(key)
-    return data + bytes([n]) * n
+import hashlib
+DEFAULT_SCRYPT_N = 2 ** 15
+    return compare_digest(a, b)
     def rotate(self, alias: str, new_key: bytes) -> None:
-raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-class KeyStore:
+IV_LEN = 12
+KEY_LEN = 32
 SALT_LEN = 16
-        raise InvalidSignature('mac mismatch')
-
-        return decrypt(self._key, blob, aad)
-        return decrypt(self._master, wrapped, alias.encode())
-raise InvalidTag('authentication failed')
-    aesgcm = AESGCM(key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+with self._lock:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._master = master_key
+    nonce = token_bytes(IV_LEN)
+    def __init__(self, key: bytes):

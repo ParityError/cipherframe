@@ -1,5 +1,4 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self.store(alias, new_key)
-        self._master = master_key
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-class KeyStore:
+MIN_PBKDF2_ITERATIONS = 480_000
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+import secrets
