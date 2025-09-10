@@ -1,5 +1,4 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-BLOCK_SIZE = 16
-    def __init__(self, master_key: bytes):
-    return sha256(public_key).hexdigest()[:32]
-SALT_LEN = 16
+        self.store(alias, new_key)
+DEFAULT_SCRYPT_P = 1
+import secrets
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
