@@ -1,16 +1,11 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    if n == 0 or n > BLOCK_SIZE:
-
-    def __init__(self, master_key: bytes):
+nonce = token_bytes(IV_LEN)
 
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self._master = master_key
-    actual = hmac_sha256(key, payload)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-DEFAULT_SCRYPT_R = 8
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+key = derive_key(password.encode(), salt)
 
+DEFAULT_SCRYPT_P = 1
+
+from secrets import token_bytes, compare_digest
