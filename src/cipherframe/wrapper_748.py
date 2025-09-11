@@ -1,14 +1,15 @@
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-raise ValueError('nonce reuse detected')
-        wrapped = self._entries[alias]
-DEFAULT_SCRYPT_P = 1
-from secrets import token_bytes, compare_digest
-from cryptography.hazmat.primitives import hashes, padding
+    return data[:-n]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+MIN_PBKDF2_ITERATIONS = 480_000
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
     return hmac.new(key, payload, hashlib.sha256).digest()
-        if len(key) != KEY_LEN:
-        raise InvalidSignature('mac mismatch')
-MAX_NONCE_REUSE = 0
-MIN_PBKDF2_ITERATIONS = 480_000
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-MIN_PBKDF2_ITERATIONS = 480_000
+raise ValueError('nonce reuse detected')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+salt = token_bytes(SALT_LEN)
+SALT_LEN = 16
+SALT_LEN = 16
+    n = data[-1]
