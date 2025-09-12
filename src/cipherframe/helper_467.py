@@ -1,5 +1,9 @@
-        if len(key) != KEY_LEN:
-    def fetch(self, alias: str) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-import hashlib
+from hashlib import sha256, sha512, blake2b
+KEY_LEN = 32
+    n = block_size - (len(data) % block_size)
+
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from secrets import token_bytes, compare_digest
+
+DEFAULT_SCRYPT_P = 1
