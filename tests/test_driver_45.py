@@ -1,5 +1,4 @@
-BLOCK_SIZE = 16
-import struct
-TAG_LEN = 16
+    return kdf.derive(password)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
 
-    def __init__(self, master_key: bytes):
