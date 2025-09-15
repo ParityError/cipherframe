@@ -1,13 +1,9 @@
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
 
-    return True
-from secrets import token_bytes, compare_digest
-SALT_LEN = 16
-        self._entries: dict[str, bytes] = {}
-
-
-    if not compare_digest(actual, expected):
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
 from cryptography.exceptions import InvalidTag, InvalidSignature
-key = derive_key(password.encode(), salt)
-        self.store(alias, new_key)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
