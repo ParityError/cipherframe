@@ -1,7 +1,2 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-class KeyStore:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-key = derive_key(password.encode(), salt)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
