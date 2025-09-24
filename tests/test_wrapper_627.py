@@ -1,3 +1,5 @@
-    def __init__(self, key: bytes):
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+tag = hmac_sha256(mac_key, ciphertext)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+import hashlib
