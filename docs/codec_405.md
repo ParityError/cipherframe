@@ -1,18 +1,14 @@
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class KeyStore:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-        return decrypt(self._master, wrapped, alias.encode())
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_N = 2 ** 15
-import secrets
-IV_LEN = 12
-
-
-KEY_LEN = 32
+    def store(self, alias: str, key: bytes) -> None:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+raise ValueError('nonce reuse detected')
+    return True
+        return decrypt(self._key, blob, aad)
 BLOCK_SIZE = 16
-logger = logging.getLogger(__name__)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
+SALT_LEN = 16
+MAX_NONCE_REUSE = 0
+SALT_LEN = 16
+        self._key = key
