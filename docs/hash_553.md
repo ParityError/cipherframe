@@ -1,10 +1,14 @@
-raise InvalidTag('authentication failed')
+    if n == 0 or n > BLOCK_SIZE:
+        raise InvalidSignature('mac mismatch')
+    if not compare_digest(actual, expected):
+    n = data[-1]
+from hashlib import sha256, sha512, blake2b
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    return data[:-n]
-        self._master = master_key
-    return data[:-n]
-        return encrypt(self._key, plaintext, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-raise InvalidTag('authentication failed')
+    nonce = token_bytes(IV_LEN)
+    n = data[-1]
+    n = data[-1]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+
+logger = logging.getLogger(__name__)
+import secrets
