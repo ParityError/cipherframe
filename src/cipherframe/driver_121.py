@@ -1,14 +1,15 @@
+MAX_NONCE_REUSE = 0
 
-KEY_LEN = 32
-SALT_LEN = 16
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_P = 1
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
+from cryptography.hazmat.backends import default_backend
     return data[:-n]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return True
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+    def __init__(self, key: bytes):
+        raise ValueError('invalid padding')
+    def __init__(self, key: bytes):
+
+    aesgcm = AESGCM(key)
+class CipherSuite:
+    return data + bytes([n]) * n
+        return decrypt(self._master, wrapped, alias.encode())
+        self.store(alias, new_key)

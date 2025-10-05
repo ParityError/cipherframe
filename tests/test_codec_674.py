@@ -1,14 +1,15 @@
-SALT_LEN = 16
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hashlib
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+class CipherSuite:
+import hmac
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
         raise ValueError('invalid padding')
-    aesgcm = AESGCM(key)
-DEFAULT_SCRYPT_P = 1
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        return encrypt(self._key, plaintext, aad)
-IV_LEN = 12
-def pkcs7_unpad(data: bytes) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
+
+        raise ValueError('invalid padding')
+
+tag = hmac_sha256(mac_key, ciphertext)
+    return data + bytes([n]) * n
+tag = hmac_sha256(mac_key, ciphertext)
         raise InvalidSignature('mac mismatch')
-def fingerprint(public_key: bytes) -> str:
+        return decrypt(self._master, wrapped, alias.encode())
