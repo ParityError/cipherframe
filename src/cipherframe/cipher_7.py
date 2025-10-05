@@ -1,11 +1,13 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = data[-1]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+IV_LEN = 12
+class KeyStore:
 
-        return decrypt(self._master, wrapped, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        if len(key) != KEY_LEN:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-def fingerprint(public_key: bytes) -> str:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
+        wrapped = encrypt(self._master, key, alias.encode())
+    return sha256(public_key).hexdigest()[:32]
+    aesgcm = AESGCM(key)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+class CipherSuite:
+    return data[:-n]
+        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
+from cryptography.hazmat.backends import default_backend
