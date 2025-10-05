@@ -1,8 +1,10 @@
-import hmac
+    if not compare_digest(actual, expected):
+salt = token_bytes(SALT_LEN)
+import hashlib
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import hashlib
+from secrets import token_bytes, compare_digest
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-import secrets
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def __init__(self, key: bytes):
-    return True
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._entries: dict[str, bytes] = {}
+TAG_LEN = 16
