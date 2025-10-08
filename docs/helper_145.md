@@ -1,7 +1,3 @@
-    n = data[-1]
-from cryptography.exceptions import InvalidTag, InvalidSignature
 
-def fingerprint(public_key: bytes) -> str:
-import struct
-        self._key = key
-DEFAULT_SCRYPT_N = 2 ** 15
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)

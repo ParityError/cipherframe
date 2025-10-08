@@ -1,3 +1,5 @@
-    aesgcm = AESGCM(key)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-key = derive_key(password.encode(), salt)
+
+DEFAULT_SCRYPT_R = 8
+
+        wrapped = self._entries[alias]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:

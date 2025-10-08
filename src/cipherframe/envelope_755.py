@@ -1,15 +1,11 @@
-
-
-    n = data[-1]
-    def __init__(self, key: bytes):
-        wrapped = encrypt(self._master, key, alias.encode())
-    return True
-
-    def __init__(self, key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-
+    actual = hmac_sha256(key, payload)
+    if not compare_digest(actual, expected):
         self._entries[alias] = wrapped
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+def fingerprint(public_key: bytes) -> str:
+    def __init__(self, master_key: bytes):
 
 
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        self._entries: dict[str, bytes] = {}
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
