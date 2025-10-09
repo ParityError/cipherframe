@@ -1,4 +1,8 @@
-        self._entries: dict[str, bytes] = {}
-        raise InvalidSignature('mac mismatch')
-        if len(key) != KEY_LEN:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+IV_LEN = 12
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+BLOCK_SIZE = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+    return compare_digest(a, b)
