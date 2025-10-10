@@ -1,10 +1,9 @@
-    aesgcm = AESGCM(key)
-    return compare_digest(a, b)
-    def fetch(self, alias: str) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
+salt = token_bytes(SALT_LEN)
 def fingerprint(public_key: bytes) -> str:
-import hashlib
-import secrets
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-        if len(key) != KEY_LEN:
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return True
+    nonce = token_bytes(IV_LEN)
+        self._key = key
