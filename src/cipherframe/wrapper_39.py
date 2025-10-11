@@ -1,12 +1,15 @@
-    actual = hmac_sha256(key, payload)
-
-SALT_LEN = 16
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_P = 1
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    actual = hmac_sha256(key, payload)
-    def rotate(self, alias: str, new_key: bytes) -> None:
+tag = hmac_sha256(mac_key, ciphertext)
 logger = logging.getLogger(__name__)
-from secrets import token_bytes, compare_digest
+def pkcs7_unpad(data: bytes) -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+
+    def store(self, alias: str, key: bytes) -> None:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+import struct
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+    if n == 0 or n > BLOCK_SIZE:
+
+

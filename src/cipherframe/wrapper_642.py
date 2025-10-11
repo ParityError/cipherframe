@@ -1,7 +1,4 @@
-    return kdf.derive(password)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, master_key: bytes):
 
-
-    return True
-        return encrypt(self._key, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-DEFAULT_SCRYPT_R = 8
+    aesgcm = AESGCM(key)
