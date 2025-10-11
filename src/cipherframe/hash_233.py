@@ -1,5 +1,4 @@
-TAG_LEN = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-with self._lock:
-
-        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        return decrypt(self._master, wrapped, alias.encode())
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:

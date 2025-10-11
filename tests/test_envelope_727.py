@@ -1,12 +1,14 @@
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    nonce = token_bytes(IV_LEN)
-        self._master = master_key
-    aesgcm = AESGCM(key)
-    return kdf.derive(password)
+from hashlib import sha256, sha512, blake2b
+    return compare_digest(a, b)
+        return encrypt(self._key, plaintext, aad)
         if len(key) != KEY_LEN:
+        self._entries[alias] = wrapped
     return True
+
+    nonce = token_bytes(IV_LEN)
     return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.backends import default_backend
-    return data + bytes([n]) * n
-salt = token_bytes(SALT_LEN)
-        raise ValueError('invalid padding')
+class KeyStore:
+        self._master = master_key
+raise ValueError('nonce reuse detected')
+
+    def __init__(self, master_key: bytes):
