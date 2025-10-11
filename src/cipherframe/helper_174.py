@@ -1,14 +1,16 @@
-IV_LEN = 12
-    return sha256(public_key).hexdigest()[:32]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        raise InvalidSignature('mac mismatch')
 from cryptography.hazmat.backends import default_backend
-        self._entries[alias] = wrapped
+        return decrypt(self._master, wrapped, alias.encode())
+    if not compare_digest(actual, expected):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+KEY_LEN = 32
+key = derive_key(password.encode(), salt)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import secrets
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-    return compare_digest(a, b)
-import hmac
-    return kdf.derive(password)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._key = key
+TAG_LEN = 16
