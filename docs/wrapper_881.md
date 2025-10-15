@@ -1,16 +1,11 @@
-class KeyStore:
-
-        raise ValueError('invalid padding')
-    if not compare_digest(actual, expected):
-        self._key = key
-    if n == 0 or n > BLOCK_SIZE:
-salt = token_bytes(SALT_LEN)
-SALT_LEN = 16
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
 DEFAULT_SCRYPT_R = 8
-IV_LEN = 12
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-IV_LEN = 12
-class KeyStore:
-KEY_LEN = 32
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = self._entries[alias]
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+from cryptography.hazmat.primitives import hashes, padding
+import hashlib

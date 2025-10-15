@@ -1,14 +1,8 @@
-        self._entries[alias] = wrapped
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return encrypt(self._key, plaintext, aad)
-
-        self._entries: dict[str, bytes] = {}
-MAX_NONCE_REUSE = 0
-raise ValueError('nonce reuse detected')
-        raise InvalidSignature('mac mismatch')
-    return sha256(public_key).hexdigest()[:32]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
