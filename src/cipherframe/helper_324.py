@@ -1,7 +1,9 @@
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return kdf.derive(password)
+    if n == 0 or n > BLOCK_SIZE:
     return data[:-n]
+logger = logging.getLogger(__name__)
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+class CipherSuite:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    def store(self, alias: str, key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+

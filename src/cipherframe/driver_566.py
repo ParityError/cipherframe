@@ -1,12 +1,10 @@
-    return kdf.derive(password)
-    return data[:-n]
-DEFAULT_SCRYPT_R = 8
+        return decrypt(self._master, wrapped, alias.encode())
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return compare_digest(a, b)
+import hmac
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+raise InvalidTag('authentication failed')
+TAG_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 from cryptography.hazmat.backends import default_backend
-BLOCK_SIZE = 16
-class KeyStore:
-
-MAX_NONCE_REUSE = 0
-def pkcs7_unpad(data: bytes) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-    if not compare_digest(actual, expected):
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
