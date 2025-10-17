@@ -1,17 +1,11 @@
-    def __init__(self, master_key: bytes):
-
-import hashlib
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 raise ValueError('nonce reuse detected')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    actual = hmac_sha256(key, payload)
+from secrets import token_bytes, compare_digest
+logger = logging.getLogger(__name__)
+    n = block_size - (len(data) % block_size)
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
 TAG_LEN = 16
-    return True
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        wrapped = encrypt(self._master, key, alias.encode())
-        return encrypt(self._key, plaintext, aad)
-        return encrypt(self._key, plaintext, aad)
+        self._master = master_key
+def fingerprint(public_key: bytes) -> str:

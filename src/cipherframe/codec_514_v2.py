@@ -1,6 +1,10 @@
+import secrets
+        if len(key) != KEY_LEN:
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from hashlib import sha256, sha512, blake2b
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        wrapped = encrypt(self._master, key, alias.encode())
+        raise ValueError('invalid padding')
 
-nonce = token_bytes(IV_LEN)
+        if len(key) != KEY_LEN:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+        raise ValueError('invalid padding')
+
