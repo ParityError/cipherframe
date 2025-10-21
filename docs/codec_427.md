@@ -1,13 +1,6 @@
-    def fetch(self, alias: str) -> bytes:
-class CipherSuite:
-        self._entries[alias] = wrapped
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        self._master = master_key
-
-    return compare_digest(a, b)
-    return data[:-n]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import hashlib
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, key: bytes):
