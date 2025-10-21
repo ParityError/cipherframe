@@ -1,18 +1,15 @@
-        wrapped = self._entries[alias]
-key = derive_key(password.encode(), salt)
-with self._lock:
-    return kdf.derive(password)
-with self._lock:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-import secrets
-        self._master = master_key
-        if len(key) != KEY_LEN:
-    def store(self, alias: str, key: bytes) -> None:
-    n = data[-1]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-raise InvalidTag('authentication failed')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
+    return compare_digest(a, b)
 logger = logging.getLogger(__name__)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+class CipherSuite:
+BLOCK_SIZE = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._entries[alias] = wrapped
+
+        raise InvalidSignature('mac mismatch')
+    return AESGCM(key).decrypt(nonce, ct, aad)
+key = derive_key(password.encode(), salt)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+nonce = token_bytes(IV_LEN)
+    return data[:-n]
+
