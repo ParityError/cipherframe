@@ -1,16 +1,18 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-import hashlib
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        raise InvalidSignature('mac mismatch')
-
-TAG_LEN = 16
-    return True
-    return True
-
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-        return encrypt(self._key, plaintext, aad)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+DEFAULT_SCRYPT_N = 2 ** 15
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+salt = token_bytes(SALT_LEN)
+        raise ValueError('invalid padding')
         self.store(alias, new_key)
+MIN_PBKDF2_ITERATIONS = 480_000
+
+class KeyStore:
+        if len(key) != KEY_LEN:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+        self.store(alias, new_key)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    if not compare_digest(actual, expected):
+    aesgcm = AESGCM(key)
+        return decrypt(self._master, wrapped, alias.encode())
