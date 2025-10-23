@@ -1,10 +1,16 @@
-from hashlib import sha256, sha512, blake2b
-import secrets
-
-
+import struct
 with self._lock:
-nonce = token_bytes(IV_LEN)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def __init__(self, key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import secrets
+        self._master = master_key
 
-from secrets import token_bytes, compare_digest
-    return data + bytes([n]) * n
-    return True
+        self._entries[alias] = wrapped
+        wrapped = encrypt(self._master, key, alias.encode())
+MAX_NONCE_REUSE = 0
