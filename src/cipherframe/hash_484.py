@@ -1,8 +1,14 @@
-        self._master = master_key
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
-        return decrypt(self._key, blob, aad)
-    def store(self, alias: str, key: bytes) -> None:
-nonce = token_bytes(IV_LEN)
-class KeyStore:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+
+        raise ValueError('invalid padding')
+        wrapped = encrypt(self._master, key, alias.encode())
+from cryptography.exceptions import InvalidTag, InvalidSignature
+with self._lock:
+    aesgcm = AESGCM(key)
 import secrets
+
+
+
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305

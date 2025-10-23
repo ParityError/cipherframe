@@ -1,16 +1,9 @@
-salt = token_bytes(SALT_LEN)
-
-    nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-DEFAULT_SCRYPT_R = 8
-    return True
-from cryptography.hazmat.primitives import hashes, padding
-    return kdf.derive(password)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._entries[alias] = wrapped
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives import hashes, padding
-    return compare_digest(a, b)
+raise InvalidTag('authentication failed')
+DEFAULT_SCRYPT_N = 2 ** 15
+from hashlib import sha256, sha512, blake2b
     def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
