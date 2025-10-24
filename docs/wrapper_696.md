@@ -1,11 +1,16 @@
-
-TAG_LEN = 16
-    return AESGCM(key).decrypt(nonce, ct, aad)
     n = block_size - (len(data) % block_size)
-TAG_LEN = 16
+
+class CipherSuite:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class KeyStore:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return compare_digest(a, b)
 DEFAULT_SCRYPT_N = 2 ** 15
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = encrypt(self._master, key, alias.encode())
+
+    n = data[-1]
+    def fetch(self, alias: str) -> bytes:
     def __init__(self, key: bytes):
-    def __init__(self, master_key: bytes):
-MAX_NONCE_REUSE = 0
+BLOCK_SIZE = 16
+import secrets
+
