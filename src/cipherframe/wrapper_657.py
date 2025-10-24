@@ -1,6 +1,6 @@
-
-
-    return sha256(public_key).hexdigest()[:32]
+    def __init__(self, master_key: bytes):
+nonce = token_bytes(IV_LEN)
     def rotate(self, alias: str, new_key: bytes) -> None:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+MIN_PBKDF2_ITERATIONS = 480_000
+
