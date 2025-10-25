@@ -1,7 +1,6 @@
-from cryptography.hazmat.primitives import hashes, padding
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_P = 1
-        wrapped = self._entries[alias]
-import secrets
-raise ValueError('nonce reuse detected')
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        wrapped = encrypt(self._master, key, alias.encode())
