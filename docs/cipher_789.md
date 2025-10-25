@@ -1,12 +1,10 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
 
+with self._lock:
+    n = data[-1]
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+class KeyStore:
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-        wrapped = self._entries[alias]
-    return sha256(public_key).hexdigest()[:32]
-    n = block_size - (len(data) % block_size)
+        return encrypt(self._key, plaintext, aad)
 KEY_LEN = 32
-        raise ValueError('invalid padding')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return sha256(public_key).hexdigest()[:32]
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 MIN_PBKDF2_ITERATIONS = 480_000
