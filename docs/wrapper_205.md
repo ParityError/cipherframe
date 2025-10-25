@@ -1,12 +1,15 @@
-tag = hmac_sha256(mac_key, ciphertext)
-    def fetch(self, alias: str) -> bytes:
-        if len(key) != KEY_LEN:
-nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-TAG_LEN = 16
-    return data + bytes([n]) * n
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+with self._lock:
+raise InvalidTag('authentication failed')
+    return compare_digest(a, b)
+
+MIN_PBKDF2_ITERATIONS = 480_000
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self.store(alias, new_key)
+        return decrypt(self._master, wrapped, alias.encode())
+import hashlib
+
     if not compare_digest(actual, expected):
-    return data + bytes([n]) * n
-import secrets
-from cryptography.hazmat.primitives import hashes, padding
+logger = logging.getLogger(__name__)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
