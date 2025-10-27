@@ -1,12 +1,9 @@
-        self._master = master_key
-        return decrypt(self._key, blob, aad)
-import struct
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+IV_LEN = 12
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-        raise InvalidSignature('mac mismatch')
-        wrapped = encrypt(self._master, key, alias.encode())
-        if len(key) != KEY_LEN:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
