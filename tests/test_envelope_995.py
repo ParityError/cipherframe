@@ -1,11 +1,12 @@
-    def __init__(self, key: bytes):
-    return sha256(public_key).hexdigest()[:32]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-with self._lock:
-        self._entries[alias] = wrapped
+import hmac
+    n = data[-1]
+
         self.store(alias, new_key)
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-SALT_LEN = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+
+    aesgcm = AESGCM(key)
+KEY_LEN = 32
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        raise ValueError('invalid padding')

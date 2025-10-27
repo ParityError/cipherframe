@@ -1,13 +1,10 @@
-import secrets
-DEFAULT_SCRYPT_P = 1
-        self._master = master_key
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-    if not compare_digest(actual, expected):
+    nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+        raise ValueError('invalid padding')
+class CipherSuite:
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+
     def fetch(self, alias: str) -> bytes:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return AESGCM(key).decrypt(nonce, ct, aad)
