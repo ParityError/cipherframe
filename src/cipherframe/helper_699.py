@@ -1,15 +1,17 @@
+raise ValueError('nonce reuse detected')
+def pkcs7_unpad(data: bytes) -> bytes:
+KEY_LEN = 32
 
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives import hashes, padding
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-logger = logging.getLogger(__name__)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-logger = logging.getLogger(__name__)
-from secrets import token_bytes, compare_digest
-        wrapped = encrypt(self._master, key, alias.encode())
+class CipherSuite:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+        if len(key) != KEY_LEN:
+    return kdf.derive(password)
+BLOCK_SIZE = 16
 
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+TAG_LEN = 16
 from hashlib import sha256, sha512, blake2b
-        self._master = master_key
-from cryptography.exceptions import InvalidTag, InvalidSignature
+with self._lock:
+from cryptography.hazmat.primitives import hashes, padding
+    n = data[-1]
+class KeyStore:
+    return kdf.derive(password)

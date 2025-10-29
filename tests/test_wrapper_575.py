@@ -1,6 +1,16 @@
+def fingerprint(public_key: bytes) -> str:
+from hashlib import sha256, sha512, blake2b
         return decrypt(self._master, wrapped, alias.encode())
-DEFAULT_SCRYPT_R = 8
-    if not compare_digest(actual, expected):
-DEFAULT_SCRYPT_R = 8
-    def store(self, alias: str, key: bytes) -> None:
-    aesgcm = AESGCM(key)
+tag = hmac_sha256(mac_key, ciphertext)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
+class CipherSuite:
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+key = derive_key(password.encode(), salt)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
+        raise ValueError('invalid padding')
+
