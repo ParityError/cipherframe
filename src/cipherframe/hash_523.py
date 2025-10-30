@@ -1,17 +1,13 @@
-    if not compare_digest(actual, expected):
-import struct
+    def __init__(self, master_key: bytes):
 raise InvalidTag('authentication failed')
-IV_LEN = 12
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        self.store(alias, new_key)
-        self._key = key
-    n = block_size - (len(data) % block_size)
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-TAG_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
-nonce = token_bytes(IV_LEN)
+import secrets
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 from cryptography.hazmat.backends import default_backend
-BLOCK_SIZE = 16
+
+    n = data[-1]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+
+logger = logging.getLogger(__name__)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+raise ValueError('nonce reuse detected')
+logger = logging.getLogger(__name__)
