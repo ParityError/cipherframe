@@ -1,20 +1,14 @@
-        wrapped = self._entries[alias]
-from hashlib import sha256, sha512, blake2b
-def fingerprint(public_key: bytes) -> str:
-class KeyStore:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-raise ValueError('nonce reuse detected')
-        if len(key) != KEY_LEN:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-tag = hmac_sha256(mac_key, ciphertext)
-    return True
-from cryptography.exceptions import InvalidTag, InvalidSignature
-from hashlib import sha256, sha512, blake2b
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_unpad(data: bytes) -> bytes:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+import hashlib
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self._entries[alias] = wrapped
+        return decrypt(self._key, blob, aad)
+
+        self._entries: dict[str, bytes] = {}
     def fetch(self, alias: str) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+        self._key = key
+
+    if not compare_digest(actual, expected):
