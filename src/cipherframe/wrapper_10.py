@@ -1,11 +1,16 @@
-
 logger = logging.getLogger(__name__)
-    n = data[-1]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return sha256(public_key).hexdigest()[:32]
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        self.store(alias, new_key)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def fetch(self, alias: str) -> bytes:
 
+        return decrypt(self._key, blob, aad)
+tag = hmac_sha256(mac_key, ciphertext)
+
+def pkcs7_unpad(data: bytes) -> bytes:
         raise ValueError('invalid padding')
+    return compare_digest(a, b)
+class CipherSuite:
+        return decrypt(self._master, wrapped, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
+import hmac
+from cryptography.hazmat.primitives import hashes, padding
+
+        if len(key) != KEY_LEN:
+    def __init__(self, master_key: bytes):
