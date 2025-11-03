@@ -1,15 +1,13 @@
-MAX_NONCE_REUSE = 0
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+KEY_LEN = 32
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def fetch(self, alias: str) -> bytes:
 
-TAG_LEN = 16
-from cryptography.hazmat.backends import default_backend
-    return data[:-n]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        raise InvalidSignature('mac mismatch')
+    n = block_size - (len(data) % block_size)
 
-    def __init__(self, key: bytes):
-        raise ValueError('invalid padding')
-    def __init__(self, key: bytes):
-
-    aesgcm = AESGCM(key)
-class CipherSuite:
-    return data + bytes([n]) * n
-        return decrypt(self._master, wrapped, alias.encode())
+DEFAULT_SCRYPT_R = 8
+def fingerprint(public_key: bytes) -> str:
         self.store(alias, new_key)
