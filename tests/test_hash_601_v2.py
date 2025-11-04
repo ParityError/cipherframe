@@ -1,17 +1,18 @@
+    aesgcm = AESGCM(key)
+
 DEFAULT_SCRYPT_R = 8
-        return encrypt(self._key, plaintext, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-class CipherSuite:
-
-
-
-    def fetch(self, alias: str) -> bytes:
-    def fetch(self, alias: str) -> bytes:
-
-
-MIN_PBKDF2_ITERATIONS = 480_000
-from cryptography.hazmat.primitives import hashes, padding
-        return encrypt(self._key, plaintext, aad)
+KEY_LEN = 32
+TAG_LEN = 16
+import hashlib
+import secrets
+        self._master = master_key
+    return True
     if not compare_digest(actual, expected):
-    def __init__(self, master_key: bytes):
         raise ValueError('invalid padding')
+MIN_PBKDF2_ITERATIONS = 480_000
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    nonce = token_bytes(IV_LEN)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+
+        return encrypt(self._key, plaintext, aad)
+    def fetch(self, alias: str) -> bytes:
