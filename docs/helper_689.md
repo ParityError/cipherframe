@@ -1,16 +1,18 @@
-
-    n = block_size - (len(data) % block_size)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-DEFAULT_SCRYPT_P = 1
-import secrets
-        raise ValueError('invalid padding')
-SALT_LEN = 16
-TAG_LEN = 16
-DEFAULT_SCRYPT_R = 8
+    def __init__(self, master_key: bytes):
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._key = key
+tag = hmac_sha256(mac_key, ciphertext)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return kdf.derive(password)
+    def fetch(self, alias: str) -> bytes:
+class KeyStore:
+raise InvalidTag('authentication failed')
+from hashlib import sha256, sha512, blake2b
+    def __init__(self, master_key: bytes):
+    return True
 from cryptography.hazmat.backends import default_backend
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def rotate(self, alias: str, new_key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
+    return compare_digest(a, b)
+
+
+raise ValueError('nonce reuse detected')
