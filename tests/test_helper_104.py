@@ -1,13 +1,16 @@
-IV_LEN = 12
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def __init__(self, master_key: bytes):
-from hashlib import sha256, sha512, blake2b
-import struct
-IV_LEN = 12
-import struct
-    return kdf.derive(password)
-DEFAULT_SCRYPT_R = 8
-    def fetch(self, alias: str) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
     if n == 0 or n > BLOCK_SIZE:
-    def __init__(self, master_key: bytes):
+    return kdf.derive(password)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return data[:-n]
 import hashlib
+        wrapped = encrypt(self._master, key, alias.encode())
+key = derive_key(password.encode(), salt)
+TAG_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+TAG_LEN = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+import struct
