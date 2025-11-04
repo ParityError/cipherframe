@@ -1,17 +1,16 @@
-KEY_LEN = 32
-        self._key = key
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def store(self, alias: str, key: bytes) -> None:
-    def rotate(self, alias: str, new_key: bytes) -> None:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    aesgcm = AESGCM(key)
+
+DEFAULT_SCRYPT_N = 2 ** 15
     def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    def store(self, alias: str, key: bytes) -> None:
 
-
+    return hmac.new(key, payload, hashlib.sha256).digest()
+import hmac
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+salt = token_bytes(SALT_LEN)
+        if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
