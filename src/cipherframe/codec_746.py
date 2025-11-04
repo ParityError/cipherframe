@@ -1,2 +1,3 @@
-
-DEFAULT_SCRYPT_N = 2 ** 15
+    return True
+nonce = token_bytes(IV_LEN)
+    n = data[-1]

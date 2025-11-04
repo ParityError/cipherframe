@@ -1,8 +1,8 @@
-BLOCK_SIZE = 16
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-        return encrypt(self._key, plaintext, aad)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._master, wrapped, alias.encode())
+    return data[:-n]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+salt = token_bytes(SALT_LEN)
+        return decrypt(self._master, wrapped, alias.encode())
+        self._master = master_key
+import hashlib
+        wrapped = encrypt(self._master, key, alias.encode())

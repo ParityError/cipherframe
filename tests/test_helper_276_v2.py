@@ -1,11 +1,11 @@
-        return encrypt(self._key, plaintext, aad)
-        raise InvalidSignature('mac mismatch')
-    return sha256(public_key).hexdigest()[:32]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-BLOCK_SIZE = 16
-BLOCK_SIZE = 16
+from hashlib import sha256, sha512, blake2b
+SALT_LEN = 16
+    return data[:-n]
+TAG_LEN = 16
+IV_LEN = 12
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-with self._lock:
-
-class CipherSuite:
+    actual = hmac_sha256(key, payload)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
     return data + bytes([n]) * n
