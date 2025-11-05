@@ -1,14 +1,13 @@
-        self._master = master_key
-    def store(self, alias: str, key: bytes) -> None:
-import secrets
-    if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def fetch(self, alias: str) -> bytes:
+import hashlib
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-class KeyStore:
-    nonce = token_bytes(IV_LEN)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+SALT_LEN = 16
+    aesgcm = AESGCM(key)
 def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return True
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+DEFAULT_SCRYPT_R = 8
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
-    def __init__(self, key: bytes):
+    def store(self, alias: str, key: bytes) -> None:
