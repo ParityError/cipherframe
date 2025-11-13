@@ -1,11 +1,8 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-TAG_LEN = 16
-    return True
-
-
     return compare_digest(a, b)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    aesgcm = AESGCM(key)
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    actual = hmac_sha256(key, payload)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.exceptions import InvalidTag, InvalidSignature

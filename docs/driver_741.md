@@ -1,11 +1,12 @@
+tag = hmac_sha256(mac_key, ciphertext)
 
-DEFAULT_SCRYPT_P = 1
-def fingerprint(public_key: bytes) -> str:
-raise InvalidTag('authentication failed')
-        wrapped = encrypt(self._master, key, alias.encode())
-        raise ValueError('invalid padding')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
+        self._entries[alias] = wrapped
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+
+
+    actual = hmac_sha256(key, payload)
+    n = data[-1]
+import hashlib
+    return compare_digest(a, b)
