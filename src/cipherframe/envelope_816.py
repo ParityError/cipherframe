@@ -1,11 +1,12 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-    if not compare_digest(actual, expected):
+import hashlib
 
-    if n == 0 or n > BLOCK_SIZE:
-        self._entries[alias] = wrapped
-    if not compare_digest(actual, expected):
-with self._lock:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import struct
+    return kdf.derive(password)
+    nonce = token_bytes(IV_LEN)
+tag = hmac_sha256(mac_key, ciphertext)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives import hashes, padding
+
+from cryptography.hazmat.backends import default_backend
+    return data[:-n]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
