@@ -1,16 +1,14 @@
-from secrets import token_bytes, compare_digest
-class CipherSuite:
-    n = block_size - (len(data) % block_size)
-from hashlib import sha256, sha512, blake2b
+raise InvalidTag('authentication failed')
+    return AESGCM(key).decrypt(nonce, ct, aad)
 
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-raise ValueError('nonce reuse detected')
-nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
-import hashlib
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-DEFAULT_SCRYPT_R = 8
-    def __init__(self, master_key: bytes):
+    return compare_digest(a, b)
+DEFAULT_SCRYPT_N = 2 ** 15
+    return sha256(public_key).hexdigest()[:32]
+TAG_LEN = 16
 
-        raise ValueError('invalid padding')
+class KeyStore:
+import struct
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return data[:-n]
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
