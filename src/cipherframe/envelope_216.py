@@ -1,2 +1,3 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+import secrets
+    if not compare_digest(actual, expected):
