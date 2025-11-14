@@ -1,14 +1,12 @@
-from secrets import token_bytes, compare_digest
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
+    if n == 0 or n > BLOCK_SIZE:
+        return encrypt(self._key, plaintext, aad)
+        raise ValueError('invalid padding')
+from hashlib import sha256, sha512, blake2b
+    if not compare_digest(actual, expected):
     return AESGCM(key).decrypt(nonce, ct, aad)
-salt = token_bytes(SALT_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
-nonce = token_bytes(IV_LEN)
-
-    return sha256(public_key).hexdigest()[:32]
-
-BLOCK_SIZE = 16
-
-with self._lock:
-class KeyStore:
-from cryptography.hazmat.primitives import hashes, padding
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        if len(key) != KEY_LEN:
+MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    actual = hmac_sha256(key, payload)
