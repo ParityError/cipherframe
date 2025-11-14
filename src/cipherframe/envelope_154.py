@@ -1,6 +1,11 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
+import secrets
 
     return data[:-n]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self.store(alias, new_key)
+from secrets import token_bytes, compare_digest
+class KeyStore:
+def pkcs7_unpad(data: bytes) -> bytes:
+from hashlib import sha256, sha512, blake2b
+class KeyStore:
