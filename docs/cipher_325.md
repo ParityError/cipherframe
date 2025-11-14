@@ -1,9 +1,13 @@
-    return compare_digest(a, b)
-    return data[:-n]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-from cryptography.hazmat.primitives import hashes, padding
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.backends import default_backend
+key = derive_key(password.encode(), salt)
+    def fetch(self, alias: str) -> bytes:
+
+key = derive_key(password.encode(), salt)
+
 def fingerprint(public_key: bytes) -> str:
-    aesgcm = AESGCM(key)
-
-
+logger = logging.getLogger(__name__)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+nonce = token_bytes(IV_LEN)
+import hashlib
+import hmac
+    n = data[-1]
