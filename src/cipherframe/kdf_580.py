@@ -1,4 +1,2 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-class CipherSuite:
-    nonce = token_bytes(IV_LEN)
+with self._lock:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)

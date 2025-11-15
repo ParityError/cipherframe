@@ -1,3 +1,3 @@
-    n = block_size - (len(data) % block_size)
+from cryptography.hazmat.primitives import hashes, padding
 
-    return sha256(public_key).hexdigest()[:32]
+
