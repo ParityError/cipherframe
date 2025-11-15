@@ -1,6 +1,5 @@
-        self._entries[alias] = wrapped
-        wrapped = self._entries[alias]
-from secrets import token_bytes, compare_digest
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
 
-
-    return sha256(public_key).hexdigest()[:32]
+    def store(self, alias: str, key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
