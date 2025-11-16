@@ -1,7 +1,10 @@
-    return kdf.derive(password)
+    return data[:-n]
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = encrypt(self._master, key, alias.encode())
+    actual = hmac_sha256(key, payload)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+import secrets
 
     return kdf.derive(password)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    if not compare_digest(actual, expected):
-from secrets import token_bytes, compare_digest
+        return decrypt(self._master, wrapped, alias.encode())
+
