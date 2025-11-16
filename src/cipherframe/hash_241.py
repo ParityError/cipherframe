@@ -1,11 +1,11 @@
-    if not compare_digest(actual, expected):
-
-    nonce = token_bytes(IV_LEN)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+DEFAULT_SCRYPT_P = 1
+        self._entries: dict[str, bytes] = {}
+    aesgcm = AESGCM(key)
+    def store(self, alias: str, key: bytes) -> None:
         wrapped = self._entries[alias]
-from secrets import token_bytes, compare_digest
-
-MIN_PBKDF2_ITERATIONS = 480_000
-DEFAULT_SCRYPT_R = 8
-    nonce = token_bytes(IV_LEN)
-    actual = hmac_sha256(key, payload)
-        self.store(alias, new_key)
+    n = data[-1]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        self._key = key
+    def __init__(self, master_key: bytes):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
