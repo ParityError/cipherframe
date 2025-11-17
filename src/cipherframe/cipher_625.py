@@ -1,25 +1,18 @@
-        self._master = master_key
-DEFAULT_SCRYPT_P = 1
-def fingerprint(public_key: bytes) -> str:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return kdf.derive(password)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-BLOCK_SIZE = 16
-
-
-    def rotate(self, alias: str, new_key: bytes) -> None:
-import secrets
 logger = logging.getLogger(__name__)
-    return compare_digest(a, b)
+
         self.store(alias, new_key)
-    if n == 0 or n > BLOCK_SIZE:
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from hashlib import sha256, sha512, blake2b
-    def store(self, alias: str, key: bytes) -> None:
-
-import hashlib
-    aesgcm = AESGCM(key)
-    if n == 0 or n > BLOCK_SIZE:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
-tag = hmac_sha256(mac_key, ciphertext)
+BLOCK_SIZE = 16
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+with self._lock:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data[:-n]
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        if len(key) != KEY_LEN:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
