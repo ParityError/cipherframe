@@ -1,22 +1,18 @@
-    def __init__(self, master_key: bytes):
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+class KeyStore:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 import hashlib
-class CipherSuite:
-with self._lock:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        wrapped = self._entries[alias]
 IV_LEN = 12
-    return AESGCM(key).decrypt(nonce, ct, aad)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
+from cryptography.hazmat.primitives import hashes, padding
+        wrapped = encrypt(self._master, key, alias.encode())
+class KeyStore:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 logger = logging.getLogger(__name__)
-    if n == 0 or n > BLOCK_SIZE:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-    def fetch(self, alias: str) -> bytes:
 
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
