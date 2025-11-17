@@ -1,13 +1,10 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_P = 1
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return compare_digest(a, b)
+    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data[:-n]
+        if len(key) != KEY_LEN:
+import secrets
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def store(self, alias: str, key: bytes) -> None:
-raise InvalidTag('authentication failed')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-
-
-
-        self._entries[alias] = wrapped
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
