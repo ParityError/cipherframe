@@ -1,10 +1,15 @@
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+class KeyStore:
+        wrapped = encrypt(self._master, key, alias.encode())
+        self._key = key
+    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_P = 1
+from secrets import token_bytes, compare_digest
+    def store(self, alias: str, key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
+        self._entries: dict[str, bytes] = {}
 
-        wrapped = self._entries[alias]
-from cryptography.hazmat.primitives import hashes, padding
-        self.store(alias, new_key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-KEY_LEN = 32
-SALT_LEN = 16
+        self._master = master_key
+salt = token_bytes(SALT_LEN)
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_R = 8

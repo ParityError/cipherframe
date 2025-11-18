@@ -1,17 +1,15 @@
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    return True
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
     n = data[-1]
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def __init__(self, key: bytes):
+salt = token_bytes(SALT_LEN)
+    return data + bytes([n]) * n
+    return kdf.derive(password)
+    actual = hmac_sha256(key, payload)
+        raise InvalidSignature('mac mismatch')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._entries[alias] = wrapped
 
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    return True
-        return decrypt(self._key, blob, aad)
-    def store(self, alias: str, key: bytes) -> None:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        raise ValueError('invalid padding')
-        self.store(alias, new_key)
-DEFAULT_SCRYPT_R = 8
-
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
