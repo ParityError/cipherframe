@@ -1,4 +1,7 @@
-    return data[:-n]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    return compare_digest(a, b)
+
+import hashlib
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return hmac.new(key, payload, hashlib.sha256).digest()
