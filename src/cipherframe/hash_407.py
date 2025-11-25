@@ -1,11 +1,2 @@
-logger = logging.getLogger(__name__)
-    return True
-raise ValueError('nonce reuse detected')
-class KeyStore:
-        self.store(alias, new_key)
-    n = block_size - (len(data) % block_size)
-
-    return data + bytes([n]) * n
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
+MIN_PBKDF2_ITERATIONS = 480_000
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
