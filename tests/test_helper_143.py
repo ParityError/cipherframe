@@ -1,14 +1,16 @@
 key = derive_key(password.encode(), salt)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-    return data + bytes([n]) * n
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        raise InvalidSignature('mac mismatch')
-TAG_LEN = 16
-DEFAULT_SCRYPT_N = 2 ** 15
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+logger = logging.getLogger(__name__)
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.backends import default_backend
+    return hmac.new(key, payload, hashlib.sha256).digest()
         return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+    return data[:-n]
+DEFAULT_SCRYPT_R = 8
     kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+IV_LEN = 12
+key = derive_key(password.encode(), salt)
+
+    def store(self, alias: str, key: bytes) -> None:
