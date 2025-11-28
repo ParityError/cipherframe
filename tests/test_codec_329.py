@@ -1,5 +1,9 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    def fetch(self, alias: str) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        return decrypt(self._master, wrapped, alias.encode())
+        self._master = master_key
 
-from hashlib import sha256, sha512, blake2b
-class KeyStore:
-DEFAULT_SCRYPT_P = 1
+IV_LEN = 12
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        self._key = key
