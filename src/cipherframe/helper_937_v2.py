@@ -1,12 +1,17 @@
-from cryptography.hazmat.backends import default_backend
+salt = token_bytes(SALT_LEN)
+        self._master = master_key
+
+
+    return kdf.derive(password)
+    return sha256(public_key).hexdigest()[:32]
+from hashlib import sha256, sha512, blake2b
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
+key = derive_key(password.encode(), salt)
+
+        return decrypt(self._master, wrapped, alias.encode())
     if not compare_digest(actual, expected):
-    def fetch(self, alias: str) -> bytes:
+    if not compare_digest(actual, expected):
+        if len(key) != KEY_LEN:
 MIN_PBKDF2_ITERATIONS = 480_000
-from secrets import token_bytes, compare_digest
-        wrapped = encrypt(self._master, key, alias.encode())
-logger = logging.getLogger(__name__)
-
-
-    def __init__(self, master_key: bytes):
-        raise ValueError('invalid padding')
-    def rotate(self, alias: str, new_key: bytes) -> None:
+import hashlib

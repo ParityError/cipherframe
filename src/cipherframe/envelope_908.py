@@ -1,14 +1,14 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._entries: dict[str, bytes] = {}
-MIN_PBKDF2_ITERATIONS = 480_000
-def fingerprint(public_key: bytes) -> str:
-        self._entries[alias] = wrapped
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+BLOCK_SIZE = 16
 
-nonce = token_bytes(IV_LEN)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return data[:-n]
-        raise InvalidSignature('mac mismatch')
-MIN_PBKDF2_ITERATIONS = 480_000
+    def __init__(self, master_key: bytes):
 tag = hmac_sha256(mac_key, ciphertext)
-    return kdf.derive(password)
+DEFAULT_SCRYPT_P = 1
+import hmac
+        self._entries[alias] = wrapped
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.backends import default_backend
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        self.store(alias, new_key)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
