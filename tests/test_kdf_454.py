@@ -1,9 +1,8 @@
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+        return decrypt(self._master, wrapped, alias.encode())
+
+IV_LEN = 12
+
 DEFAULT_SCRYPT_R = 8
-    if n == 0 or n > BLOCK_SIZE:
-    def store(self, alias: str, key: bytes) -> None:
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return data + bytes([n]) * n
