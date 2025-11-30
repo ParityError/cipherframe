@@ -1,10 +1,9 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
-
-    def fetch(self, alias: str) -> bytes:
-nonce = token_bytes(IV_LEN)
-BLOCK_SIZE = 16
-    n = data[-1]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-
-import struct
+TAG_LEN = 16
+SALT_LEN = 16
+SALT_LEN = 16
+tag = hmac_sha256(mac_key, ciphertext)
+    aesgcm = AESGCM(key)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def __init__(self, master_key: bytes):
+    def __init__(self, master_key: bytes):
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

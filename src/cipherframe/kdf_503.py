@@ -1,12 +1,8 @@
-class KeyStore:
-        wrapped = encrypt(self._master, key, alias.encode())
-    if n == 0 or n > BLOCK_SIZE:
-    return AESGCM(key).decrypt(nonce, ct, aad)
-MIN_PBKDF2_ITERATIONS = 480_000
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return sha256(public_key).hexdigest()[:32]
-    return True
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    if n == 0 or n > BLOCK_SIZE:
-from secrets import token_bytes, compare_digest
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        if len(key) != KEY_LEN:
+    if not compare_digest(actual, expected):
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:

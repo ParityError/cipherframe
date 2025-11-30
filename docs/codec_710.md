@@ -1,11 +1,16 @@
-def fingerprint(public_key: bytes) -> str:
 
-SALT_LEN = 16
-raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_P = 1
+
+DEFAULT_SCRYPT_R = 8
     return compare_digest(a, b)
-    if n == 0 or n > BLOCK_SIZE:
-    return True
-import hmac
+KEY_LEN = 32
+IV_LEN = 12
+class KeyStore:
+        self.store(alias, new_key)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+class KeyStore:
+class CipherSuite:
+BLOCK_SIZE = 16
+        return encrypt(self._key, plaintext, aad)
 from cryptography.exceptions import InvalidTag, InvalidSignature
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+from secrets import token_bytes, compare_digest
