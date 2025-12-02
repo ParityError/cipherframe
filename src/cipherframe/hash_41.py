@@ -1,10 +1,16 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-salt = token_bytes(SALT_LEN)
-    if n == 0 or n > BLOCK_SIZE:
-
+DEFAULT_SCRYPT_P = 1
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+logger = logging.getLogger(__name__)
 class KeyStore:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
+raise InvalidTag('authentication failed')
+TAG_LEN = 16
+nonce = token_bytes(IV_LEN)
+        return encrypt(self._key, plaintext, aad)
+def pkcs7_unpad(data: bytes) -> bytes:
+import hashlib
+    return kdf.derive(password)
 
+import hmac
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+salt = token_bytes(SALT_LEN)
+import secrets
