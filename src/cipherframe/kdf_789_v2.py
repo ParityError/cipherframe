@@ -1,16 +1,18 @@
-import struct
-with self._lock:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, key: bytes):
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+    return AESGCM(key).decrypt(nonce, ct, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
 raise ValueError('nonce reuse detected')
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-import secrets
-        self._master = master_key
+import struct
+    return data[:-n]
+def fingerprint(public_key: bytes) -> str:
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-        self._entries[alias] = wrapped
-        wrapped = encrypt(self._master, key, alias.encode())
-MAX_NONCE_REUSE = 0
+    def __init__(self, master_key: bytes):
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+raise InvalidTag('authentication failed')
+nonce = token_bytes(IV_LEN)
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+
+nonce = token_bytes(IV_LEN)
+from secrets import token_bytes, compare_digest
