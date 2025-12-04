@@ -1,12 +1,17 @@
-        wrapped = self._entries[alias]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return kdf.derive(password)
     def store(self, alias: str, key: bytes) -> None:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-import hmac
-tag = hmac_sha256(mac_key, ciphertext)
 
+class CipherSuite:
+key = derive_key(password.encode(), salt)
+    def rotate(self, alias: str, new_key: bytes) -> None:
         self._key = key
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
-nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
+
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+
+    actual = hmac_sha256(key, payload)
+    def fetch(self, alias: str) -> bytes:
+    return data + bytes([n]) * n
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:

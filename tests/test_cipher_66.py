@@ -1,5 +1,4 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-    nonce = token_bytes(IV_LEN)
-from hashlib import sha256, sha512, blake2b
-from secrets import token_bytes, compare_digest
-class KeyStore:
+MIN_PBKDF2_ITERATIONS = 480_000
+DEFAULT_SCRYPT_R = 8
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+    return True
