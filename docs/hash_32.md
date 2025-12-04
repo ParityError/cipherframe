@@ -1,14 +1,18 @@
-    def __init__(self, key: bytes):
-import struct
-class KeyStore:
-    return kdf.derive(password)
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    n = data[-1]
-MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
+
+        wrapped = self._entries[alias]
+IV_LEN = 12
+with self._lock:
+
+def pkcs7_unpad(data: bytes) -> bytes:
+from cryptography.hazmat.primitives import hashes, padding
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+tag = hmac_sha256(mac_key, ciphertext)
+
+    if n == 0 or n > BLOCK_SIZE:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    return sha256(public_key).hexdigest()[:32]
     if not compare_digest(actual, expected):
 
-
-        self._entries[alias] = wrapped
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-class CipherSuite:

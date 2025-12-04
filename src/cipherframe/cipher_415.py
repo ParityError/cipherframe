@@ -1,5 +1,4 @@
-IV_LEN = 12
-
-import hashlib
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if n == 0 or n > BLOCK_SIZE:
+    aesgcm = AESGCM(key)
+    n = data[-1]
