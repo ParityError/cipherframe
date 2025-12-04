@@ -1,8 +1,7 @@
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-        self._entries: dict[str, bytes] = {}
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return decrypt(self._master, wrapped, alias.encode())
+with self._lock:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+raise ValueError('nonce reuse detected')
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-BLOCK_SIZE = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        raise InvalidSignature('mac mismatch')
-def pkcs7_unpad(data: bytes) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:

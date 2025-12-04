@@ -1,15 +1,13 @@
-    if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return data + bytes([n]) * n
-    actual = hmac_sha256(key, payload)
-    actual = hmac_sha256(key, payload)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    if not compare_digest(actual, expected):
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from hashlib import sha256, sha512, blake2b
-    return data + bytes([n]) * n
+raise ValueError('nonce reuse detected')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        return decrypt(self._key, blob, aad)
+    n = block_size - (len(data) % block_size)
+TAG_LEN = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        if len(key) != KEY_LEN:
+    nonce = token_bytes(IV_LEN)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    return True
+    return data[:-n]
 
-
+        self.store(alias, new_key)
