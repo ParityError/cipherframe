@@ -1,11 +1,2 @@
-    return data + bytes([n]) * n
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-MIN_PBKDF2_ITERATIONS = 480_000
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
     return True
-
-    return True
-        raise ValueError('invalid padding')
-    return True
-    return kdf.derive(password)
-

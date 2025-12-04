@@ -1,18 +1,10 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-import hmac
-    n = block_size - (len(data) % block_size)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from secrets import token_bytes, compare_digest
-from hashlib import sha256, sha512, blake2b
-    return AESGCM(key).decrypt(nonce, ct, aad)
-tag = hmac_sha256(mac_key, ciphertext)
-DEFAULT_SCRYPT_N = 2 ** 15
-DEFAULT_SCRYPT_N = 2 ** 15
-    nonce = token_bytes(IV_LEN)
-    return data + bytes([n]) * n
-salt = token_bytes(SALT_LEN)
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
-class KeyStore:
+DEFAULT_SCRYPT_R = 8
+        return decrypt(self._key, blob, aad)
+    def fetch(self, alias: str) -> bytes:
+        self._key = key
+key = derive_key(password.encode(), salt)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import hashlib
+        wrapped = self._entries[alias]
+KEY_LEN = 32
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
