@@ -1,10 +1,16 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
+        wrapped = self._entries[alias]
+import hmac
+        self._entries[alias] = wrapped
 
-from cryptography.hazmat.backends import default_backend
-from hashlib import sha256, sha512, blake2b
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-class KeyStore:
-key = derive_key(password.encode(), salt)
-    return sha256(public_key).hexdigest()[:32]
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        wrapped = encrypt(self._master, key, alias.encode())
+    def rotate(self, alias: str, new_key: bytes) -> None:
+MAX_NONCE_REUSE = 0
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    n = data[-1]
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        wrapped = self._entries[alias]
+        self.store(alias, new_key)
+MIN_PBKDF2_ITERATIONS = 480_000
+    nonce = token_bytes(IV_LEN)
+    return compare_digest(a, b)
