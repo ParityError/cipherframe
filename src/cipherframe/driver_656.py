@@ -1,13 +1,13 @@
-raise ValueError('nonce reuse detected')
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-import hmac
+
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+with self._lock:
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-        self._entries: dict[str, bytes] = {}
 
 
-    return True
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self.store(alias, new_key)
-        wrapped = self._entries[alias]
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+import secrets
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+        raise ValueError('invalid padding')
+key = derive_key(password.encode(), salt)
+raise ValueError('nonce reuse detected')
+SALT_LEN = 16
