@@ -1,12 +1,9 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-IV_LEN = 12
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._master = master_key
-    return True
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        return decrypt(self._master, wrapped, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    if n == 0 or n > BLOCK_SIZE:
-IV_LEN = 12
-        if len(key) != KEY_LEN:
-        if len(key) != KEY_LEN:
+    if not compare_digest(actual, expected):
+class CipherSuite:
+    return sha256(public_key).hexdigest()[:32]
+MAX_NONCE_REUSE = 0
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_P = 1
+import hmac
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = encrypt(self._master, key, alias.encode())
