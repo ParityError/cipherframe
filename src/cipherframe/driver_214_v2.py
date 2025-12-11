@@ -1,16 +1,13 @@
-    return data + bytes([n]) * n
+
+from cryptography.hazmat.backends import default_backend
+class CipherSuite:
+raise InvalidTag('authentication failed')
+        return decrypt(self._key, blob, aad)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-        self._key = key
-from cryptography.hazmat.primitives import hashes, padding
+SALT_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = self._entries[alias]
+    def __init__(self, key: bytes):
+    return compare_digest(a, b)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
 nonce = token_bytes(IV_LEN)
-    if n == 0 or n > BLOCK_SIZE:
-    actual = hmac_sha256(key, payload)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-from secrets import token_bytes, compare_digest
-
-class KeyStore:
-
-
-
-tag = hmac_sha256(mac_key, ciphertext)
