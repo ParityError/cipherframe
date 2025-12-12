@@ -1,3 +1,4 @@
-        wrapped = encrypt(self._master, key, alias.encode())
-MIN_PBKDF2_ITERATIONS = 480_000
-MIN_PBKDF2_ITERATIONS = 480_000
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+        self.store(alias, new_key)
+    nonce = token_bytes(IV_LEN)
+with self._lock:

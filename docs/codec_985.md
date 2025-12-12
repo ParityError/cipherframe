@@ -1,3 +1,7 @@
 
-    return sha256(public_key).hexdigest()[:32]
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        self._master = master_key
+
+        raise InvalidSignature('mac mismatch')
