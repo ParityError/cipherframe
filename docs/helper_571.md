@@ -1,11 +1,11 @@
-raise ValueError('nonce reuse detected')
+    actual = hmac_sha256(key, payload)
+import secrets
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
 
-def pkcs7_unpad(data: bytes) -> bytes:
-raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_R = 8
+        return decrypt(self._key, blob, aad)
+DEFAULT_SCRYPT_R = 8
+SALT_LEN = 16
 
-
-        wrapped = self._entries[alias]
-        self._key = key
-MAX_NONCE_REUSE = 0
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        if len(key) != KEY_LEN:

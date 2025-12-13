@@ -1,16 +1,13 @@
+from secrets import token_bytes, compare_digest
+    return sha256(public_key).hexdigest()[:32]
+    return compare_digest(a, b)
+MAX_NONCE_REUSE = 0
+tag = hmac_sha256(mac_key, ciphertext)
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-DEFAULT_SCRYPT_P = 1
-import hmac
+    actual = hmac_sha256(key, payload)
 
 
-DEFAULT_SCRYPT_N = 2 ** 15
-    def fetch(self, alias: str) -> bytes:
-
+    n = block_size - (len(data) % block_size)
         raise ValueError('invalid padding')
-
-from cryptography.hazmat.backends import default_backend
-
-        if len(key) != KEY_LEN:
-def fingerprint(public_key: bytes) -> str:
-
+    return sha256(public_key).hexdigest()[:32]
+    return True
