@@ -1,5 +1,9 @@
-        return decrypt(self._master, wrapped, alias.encode())
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return hmac.new(key, payload, hashlib.sha256).digest()
+    return compare_digest(a, b)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
         raise InvalidSignature('mac mismatch')
-    def __init__(self, key: bytes):
+
+        return decrypt(self._key, blob, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        self._entries: dict[str, bytes] = {}
+        raise InvalidSignature('mac mismatch')
+        self._key = key
