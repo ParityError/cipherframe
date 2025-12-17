@@ -1,12 +1,13 @@
-tag = hmac_sha256(mac_key, ciphertext)
-
-        self._entries[alias] = wrapped
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-
-    actual = hmac_sha256(key, payload)
-    n = data[-1]
-import hashlib
+class KeyStore:
     return compare_digest(a, b)
+
+        self._entries: dict[str, bytes] = {}
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives import hashes, padding
+raise ValueError('nonce reuse detected')
+
+with self._lock:
+from cryptography.hazmat.primitives import hashes, padding
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
