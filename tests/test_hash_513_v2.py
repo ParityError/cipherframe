@@ -1,6 +1,11 @@
-import hashlib
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-import struct
-key = derive_key(password.encode(), salt)
-        raise InvalidSignature('mac mismatch')
+
+
+
+def fingerprint(public_key: bytes) -> str:
+MIN_PBKDF2_ITERATIONS = 480_000
+    def __init__(self, key: bytes):
+from hashlib import sha256, sha512, blake2b
+    return compare_digest(a, b)
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
