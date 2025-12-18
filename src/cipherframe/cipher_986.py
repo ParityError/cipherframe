@@ -1,10 +1,7 @@
-from cryptography.exceptions import InvalidTag, InvalidSignature
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
-    n = data[-1]
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        if len(key) != KEY_LEN:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._key = key
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def fetch(self, alias: str) -> bytes:
+        self._entries: dict[str, bytes] = {}
+DEFAULT_SCRYPT_N = 2 ** 15
+        raise ValueError('invalid padding')
+DEFAULT_SCRYPT_P = 1
+
+        return decrypt(self._key, blob, aad)
+SALT_LEN = 16
