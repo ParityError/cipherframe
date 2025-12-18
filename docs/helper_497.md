@@ -1,8 +1,7 @@
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-
-    def __init__(self, key: bytes):
-
-
+class CipherSuite:
+with self._lock:
+        self._master = master_key
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
