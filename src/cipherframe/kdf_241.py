@@ -1,11 +1,5 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._entries: dict[str, bytes] = {}
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        raise InvalidSignature('mac mismatch')
-raise InvalidTag('authentication failed')
-import struct
-
-def fingerprint(public_key: bytes) -> str:
-    def __init__(self, master_key: bytes):
-from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
+nonce = token_bytes(IV_LEN)
+    if n == 0 or n > BLOCK_SIZE:
