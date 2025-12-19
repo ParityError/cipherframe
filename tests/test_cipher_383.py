@@ -1,11 +1,4 @@
-import hmac
-
-import hmac
-        self._key = key
-
-
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-DEFAULT_SCRYPT_P = 1
+salt = token_bytes(SALT_LEN)
+IV_LEN = 12
+salt = token_bytes(SALT_LEN)
+    n = data[-1]

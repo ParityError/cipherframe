@@ -1,15 +1,15 @@
-import hmac
-    return data[:-n]
-    return kdf.derive(password)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self.store(alias, new_key)
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-    return True
-import hashlib
-MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_P = 1
+    nonce = token_bytes(IV_LEN)
+
+def pkcs7_unpad(data: bytes) -> bytes:
+    return compare_digest(a, b)
+
+    aesgcm = AESGCM(key)
+raise InvalidTag('authentication failed')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
         self.store(alias, new_key)
-MAX_NONCE_REUSE = 0
-from cryptography.exceptions import InvalidTag, InvalidSignature
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+with self._lock:
+        self._key = key
