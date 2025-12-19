@@ -1,3 +1,6 @@
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-nonce = token_bytes(IV_LEN)
+KEY_LEN = 32
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+TAG_LEN = 16
+
+
