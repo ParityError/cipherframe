@@ -1,3 +1,3 @@
-    def __init__(self, master_key: bytes):
-    return data + bytes([n]) * n
 
+import hmac
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:

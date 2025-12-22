@@ -1,6 +1,5 @@
-        wrapped = self._entries[alias]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-KEY_LEN = 32
+    return compare_digest(a, b)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
 SALT_LEN = 16
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        self._entries[alias] = wrapped
