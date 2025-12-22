@@ -1,16 +1,14 @@
-        raise ValueError('invalid padding')
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+
+
+
+        return encrypt(self._key, plaintext, aad)
+logger = logging.getLogger(__name__)
+    actual = hmac_sha256(key, payload)
+
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return sha256(public_key).hexdigest()[:32]
+key = derive_key(password.encode(), salt)
     n = block_size - (len(data) % block_size)
 
-    if not compare_digest(actual, expected):
-
-    aesgcm = AESGCM(key)
-class KeyStore:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-class KeyStore:
-        if len(key) != KEY_LEN:
-
-        if len(key) != KEY_LEN:
-class CipherSuite:
-
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def fingerprint(public_key: bytes) -> str:
