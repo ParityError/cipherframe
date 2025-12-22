@@ -1,15 +1,14 @@
-        wrapped = self._entries[alias]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-raise ValueError('nonce reuse detected')
-from secrets import token_bytes, compare_digest
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    nonce = token_bytes(IV_LEN)
-TAG_LEN = 16
-
+salt = token_bytes(SALT_LEN)
     def __init__(self, key: bytes):
-        if len(key) != KEY_LEN:
-class KeyStore:
-import hmac
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    n = data[-1]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    if not compare_digest(actual, expected):
+with self._lock:
+class CipherSuite:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+with self._lock:
+    n = block_size - (len(data) % block_size)
 
+DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives import hashes, padding
+        return encrypt(self._key, plaintext, aad)

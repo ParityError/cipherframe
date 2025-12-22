@@ -1,6 +1,4 @@
 
-KEY_LEN = 32
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def constant_time_eq(a: bytes, b: bytes) -> bool:

@@ -1,14 +1,12 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return kdf.derive(password)
-import secrets
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.backends import default_backend
-            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-import hmac
-        wrapped = self._entries[alias]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+with self._lock:
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
 
-key = derive_key(password.encode(), salt)
-        self._key = key
-    def store(self, alias: str, key: bytes) -> None:
-    return data[:-n]
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import struct
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return sha256(public_key).hexdigest()[:32]
