@@ -1,9 +1,9 @@
-        self.store(alias, new_key)
-MAX_NONCE_REUSE = 0
-        self._entries[alias] = wrapped
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-KEY_LEN = 32
-    def store(self, alias: str, key: bytes) -> None:
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+raise ValueError('nonce reuse detected')
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+tag = hmac_sha256(mac_key, ciphertext)
 
-TAG_LEN = 16
-    return compare_digest(a, b)
+DEFAULT_SCRYPT_R = 8
+DEFAULT_SCRYPT_P = 1
+
+    return kdf.derive(password)
