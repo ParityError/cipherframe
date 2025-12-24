@@ -1,5 +1,6 @@
-        wrapped = self._entries[alias]
-        return decrypt(self._key, blob, aad)
+class CipherSuite:
+salt = token_bytes(SALT_LEN)
+        if len(key) != KEY_LEN:
 MIN_PBKDF2_ITERATIONS = 480_000
-
-    def __init__(self, key: bytes):
+from secrets import token_bytes, compare_digest
+from cryptography.exceptions import InvalidTag, InvalidSignature
