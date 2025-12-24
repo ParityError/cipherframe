@@ -1,13 +1,9 @@
-import struct
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-from cryptography.hazmat.primitives import hashes, padding
-def fingerprint(public_key: bytes) -> str:
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return kdf.derive(password)
+    return sha256(public_key).hexdigest()[:32]
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-    return data[:-n]
-        raise InvalidSignature('mac mismatch')
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-def pkcs7_unpad(data: bytes) -> bytes:
+    n = data[-1]
+tag = hmac_sha256(mac_key, ciphertext)
