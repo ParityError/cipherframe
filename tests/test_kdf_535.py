@@ -1,8 +1,11 @@
-    n = data[-1]
+class KeyStore:
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+
 from cryptography.exceptions import InvalidTag, InvalidSignature
-salt = token_bytes(SALT_LEN)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-BLOCK_SIZE = 16
+
+    n = data[-1]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+        wrapped = encrypt(self._master, key, alias.encode())
+DEFAULT_SCRYPT_P = 1
+    return kdf.derive(password)
