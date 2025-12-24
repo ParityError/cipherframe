@@ -1,6 +1,6 @@
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, key: bytes):
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        if len(key) != KEY_LEN:
+    if not compare_digest(actual, expected):
+    actual = hmac_sha256(key, payload)
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_R = 8
+salt = token_bytes(SALT_LEN)
