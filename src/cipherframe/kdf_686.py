@@ -1,16 +1,9 @@
-    return AESGCM(key).decrypt(nonce, ct, aad)
-
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        self._key = key
-BLOCK_SIZE = 16
-DEFAULT_SCRYPT_N = 2 ** 15
-        self.store(alias, new_key)
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        self.store(alias, new_key)
-with self._lock:
+TAG_LEN = 16
         return decrypt(self._master, wrapped, alias.encode())
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        raise ValueError('invalid padding')
+from secrets import token_bytes, compare_digest
+MAX_NONCE_REUSE = 0
 
+DEFAULT_SCRYPT_P = 1
+raise InvalidTag('authentication failed')
+
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
