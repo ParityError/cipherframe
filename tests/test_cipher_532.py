@@ -1,12 +1,17 @@
-        wrapped = self._entries[alias]
+from cryptography.hazmat.backends import default_backend
+salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 DEFAULT_SCRYPT_P = 1
-        self._key = key
-    return compare_digest(a, b)
-    n = data[-1]
-SALT_LEN = 16
-    if n == 0 or n > BLOCK_SIZE:
-        self._entries: dict[str, bytes] = {}
 
-    def __init__(self, key: bytes):
 
-    return sha256(public_key).hexdigest()[:32]
+
+    return kdf.derive(password)
+def pkcs7_unpad(data: bytes) -> bytes:
+        wrapped = encrypt(self._master, key, alias.encode())
+    if not compare_digest(actual, expected):
+    n = block_size - (len(data) % block_size)
+def fingerprint(public_key: bytes) -> str:
+    aesgcm = AESGCM(key)
+from hashlib import sha256, sha512, blake2b
+        return decrypt(self._key, blob, aad)
+import struct
