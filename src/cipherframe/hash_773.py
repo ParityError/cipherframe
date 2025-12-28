@@ -1,6 +1,17 @@
+    aesgcm = AESGCM(key)
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    if not compare_digest(actual, expected):
-    return data[:-n]
-IV_LEN = 12
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+
+from cryptography.exceptions import InvalidTag, InvalidSignature
+
+    n = block_size - (len(data) % block_size)
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+logger = logging.getLogger(__name__)
+
+
+MAX_NONCE_REUSE = 0
+    aesgcm = AESGCM(key)
+    n = data[-1]
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return sha256(public_key).hexdigest()[:32]
