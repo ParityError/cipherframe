@@ -1,12 +1,15 @@
-    n = block_size - (len(data) % block_size)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import hashlib
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        raise InvalidSignature('mac mismatch')
+import secrets
+
+
+class CipherSuite:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+BLOCK_SIZE = 16
+        raise InvalidSignature('mac mismatch')
+        raise InvalidSignature('mac mismatch')
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+import struct
+    return True
     if n == 0 or n > BLOCK_SIZE:
-
-raise InvalidTag('authentication failed')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+        raise InvalidSignature('mac mismatch')
