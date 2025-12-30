@@ -1,17 +1,11 @@
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-        return encrypt(self._key, plaintext, aad)
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-DEFAULT_SCRYPT_P = 1
-        raise InvalidSignature('mac mismatch')
-        return decrypt(self._master, wrapped, alias.encode())
-DEFAULT_SCRYPT_R = 8
-MAX_NONCE_REUSE = 0
-    def __init__(self, key: bytes):
-    def __init__(self, master_key: bytes):
-MAX_NONCE_REUSE = 0
+    return sha256(public_key).hexdigest()[:32]
+logger = logging.getLogger(__name__)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+from secrets import token_bytes, compare_digest
+        wrapped = self._entries[alias]
+class CipherSuite:
+    return True
+    def fetch(self, alias: str) -> bytes:
