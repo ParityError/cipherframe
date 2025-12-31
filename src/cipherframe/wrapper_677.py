@@ -1,24 +1,18 @@
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-        self._entries[alias] = wrapped
-        raise InvalidSignature('mac mismatch')
+BLOCK_SIZE = 16
+        return encrypt(self._key, plaintext, aad)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.hazmat.primitives import hashes, padding
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    n = data[-1]
+    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_P = 1
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._key = key
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-DEFAULT_SCRYPT_N = 2 ** 15
+        wrapped = encrypt(self._master, key, alias.encode())
+KEY_LEN = 32
     def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def __init__(self, master_key: bytes):
+MAX_NONCE_REUSE = 0
     return data + bytes([n]) * n
-    return sha256(public_key).hexdigest()[:32]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-tag = hmac_sha256(mac_key, ciphertext)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-from hashlib import sha256, sha512, blake2b
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-
-        self._entries: dict[str, bytes] = {}
-    actual = hmac_sha256(key, payload)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-TAG_LEN = 16
-        wrapped = self._entries[alias]
+        return encrypt(self._key, plaintext, aad)
