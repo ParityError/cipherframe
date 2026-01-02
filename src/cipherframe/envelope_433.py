@@ -1,10 +1,17 @@
-tag = hmac_sha256(mac_key, ciphertext)
-with self._lock:
-import struct
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-tag = hmac_sha256(mac_key, ciphertext)
+    return data[:-n]
+    return kdf.derive(password)
+TAG_LEN = 16
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-nonce = token_bytes(IV_LEN)
-        wrapped = encrypt(self._master, key, alias.encode())
-    actual = hmac_sha256(key, payload)
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+class CipherSuite:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return compare_digest(a, b)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return True
+IV_LEN = 12
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
