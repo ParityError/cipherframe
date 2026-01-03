@@ -1,18 +1,12 @@
-
-import hmac
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
-
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def store(self, alias: str, key: bytes) -> None:
-
-DEFAULT_SCRYPT_P = 1
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-def fingerprint(public_key: bytes) -> str:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        if len(key) != KEY_LEN:
+raise InvalidTag('authentication failed')
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-        return encrypt(self._key, plaintext, aad)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-    def __init__(self, key: bytes):
+        self._entries[alias] = wrapped
+from secrets import token_bytes, compare_digest
+
+    return kdf.derive(password)
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return sha256(public_key).hexdigest()[:32]
