@@ -1,5 +1,4 @@
-    return compare_digest(a, b)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    actual = hmac_sha256(key, payload)
-MAX_NONCE_REUSE = 0
+DEFAULT_SCRYPT_R = 8
+        self._key = key
+class CipherSuite:
+from cryptography.hazmat.primitives import hashes, padding
