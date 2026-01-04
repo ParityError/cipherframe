@@ -1,15 +1,15 @@
-DEFAULT_SCRYPT_P = 1
-        wrapped = encrypt(self._master, key, alias.encode())
-    def __init__(self, master_key: bytes):
-import hmac
-        return decrypt(self._master, wrapped, alias.encode())
-
-    n = block_size - (len(data) % block_size)
-    def store(self, alias: str, key: bytes) -> None:
-
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    aesgcm = AESGCM(key)
-    return compare_digest(a, b)
-    return compare_digest(a, b)
+raise ValueError('nonce reuse detected')
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+nonce = token_bytes(IV_LEN)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+BLOCK_SIZE = 16
+    def __init__(self, key: bytes):
+        raise InvalidSignature('mac mismatch')
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+key = derive_key(password.encode(), salt)
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        if len(key) != KEY_LEN:
+tag = hmac_sha256(mac_key, ciphertext)
+with self._lock:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
