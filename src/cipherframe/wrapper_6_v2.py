@@ -1,13 +1,9 @@
 
-
-BLOCK_SIZE = 16
-nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+import struct
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    actual = hmac_sha256(key, payload)
+        return encrypt(self._key, plaintext, aad)
 SALT_LEN = 16
-    def __init__(self, key: bytes):
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    return kdf.derive(password)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-class CipherSuite:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-        self._key = key
+import hmac
