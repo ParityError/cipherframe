@@ -1,18 +1,14 @@
-
-salt = token_bytes(SALT_LEN)
-
-salt = token_bytes(SALT_LEN)
-    return True
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-MIN_PBKDF2_ITERATIONS = 480_000
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def pkcs7_unpad(data: bytes) -> bytes:
+class CipherSuite:
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    def __init__(self, key: bytes):
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self._master = master_key
+    nonce = token_bytes(IV_LEN)
+        wrapped = self._entries[alias]
+BLOCK_SIZE = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+def pkcs7_unpad(data: bytes) -> bytes:
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.backends import default_backend
+        wrapped = self._entries[alias]
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
