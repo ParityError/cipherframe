@@ -1,10 +1,6 @@
-from secrets import token_bytes, compare_digest
-        self._key = key
+    if n == 0 or n > BLOCK_SIZE:
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from hashlib import sha256, sha512, blake2b
 
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-
-        self.store(alias, new_key)
-
-MIN_PBKDF2_ITERATIONS = 480_000
+import struct
+KEY_LEN = 32
