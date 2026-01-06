@@ -1,15 +1,12 @@
-        if len(key) != KEY_LEN:
-    return data + bytes([n]) * n
-
-MAX_NONCE_REUSE = 0
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
+        return decrypt(self._key, blob, aad)
+from cryptography.hazmat.backends import default_backend
 raise InvalidTag('authentication failed')
-from cryptography.hazmat.primitives import hashes, padding
+MIN_PBKDF2_ITERATIONS = 480_000
+        self._entries[alias] = wrapped
     def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.backends import default_backend
+MIN_PBKDF2_ITERATIONS = 480_000
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-BLOCK_SIZE = 16
-
-DEFAULT_SCRYPT_R = 8

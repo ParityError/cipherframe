@@ -1,5 +1,9 @@
-tag = hmac_sha256(mac_key, ciphertext)
+import secrets
+with self._lock:
 
-    def store(self, alias: str, key: bytes) -> None:
-
-    def __init__(self, master_key: bytes):
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+logger = logging.getLogger(__name__)
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+KEY_LEN = 32
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
