@@ -1,14 +1,7 @@
-
-from hashlib import sha256, sha512, blake2b
-salt = token_bytes(SALT_LEN)
-raise InvalidTag('authentication failed')
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-
-class CipherSuite:
-
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-import hmac
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        self._key = key
+BLOCK_SIZE = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
