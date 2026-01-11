@@ -1,18 +1,7 @@
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    if n == 0 or n > BLOCK_SIZE:
+    n = block_size - (len(data) % block_size)
 
-        self._entries: dict[str, bytes] = {}
-        raise ValueError('invalid padding')
-        wrapped = encrypt(self._master, key, alias.encode())
-        self._key = key
-
-    nonce = token_bytes(IV_LEN)
-MIN_PBKDF2_ITERATIONS = 480_000
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-class KeyStore:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-TAG_LEN = 16
-
-import hashlib
-from secrets import token_bytes, compare_digest
-        if len(key) != KEY_LEN:
-MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')
