@@ -1,11 +1,12 @@
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    if not compare_digest(actual, expected):
-        raise InvalidSignature('mac mismatch')
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        self._key = key
-        self._key = key
+    if n == 0 or n > BLOCK_SIZE:
+raise ValueError('nonce reuse detected')
+    def __init__(self, master_key: bytes):
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    def fetch(self, alias: str) -> bytes:
 
-    return kdf.derive(password)
-def pkcs7_unpad(data: bytes) -> bytes:
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+    n = block_size - (len(data) % block_size)
+key = derive_key(password.encode(), salt)
+

@@ -1,16 +1,12 @@
-    nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-
-from hashlib import sha256, sha512, blake2b
-        self._master = master_key
-TAG_LEN = 16
-    if not compare_digest(actual, expected):
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-        wrapped = self._entries[alias]
-
-
+nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+KEY_LEN = 32
+            raise ValueError(f'key must be {KEY_LEN} bytes')
         self._entries[alias] = wrapped
+from cryptography.hazmat.backends import default_backend
+key = derive_key(password.encode(), salt)
+    return kdf.derive(password)
+        raise InvalidSignature('mac mismatch')
 import hmac
-class KeyStore:
-def pkcs7_unpad(data: bytes) -> bytes:
-
+    def rotate(self, alias: str, new_key: bytes) -> None:

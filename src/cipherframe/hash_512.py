@@ -1,9 +1,10 @@
-IV_LEN = 12
-DEFAULT_SCRYPT_R = 8
-import hmac
+    n = data[-1]
+DEFAULT_SCRYPT_P = 1
+    return sha256(public_key).hexdigest()[:32]
+BLOCK_SIZE = 16
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
+    n = data[-1]
 raise ValueError('nonce reuse detected')
-import hmac
-from cryptography.hazmat.primitives import hashes, padding
-    return kdf.derive(password)
-nonce = token_bytes(IV_LEN)
+from cryptography.hazmat.backends import default_backend
+
