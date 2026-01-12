@@ -1,17 +1,16 @@
-    return data[:-n]
-    return kdf.derive(password)
-TAG_LEN = 16
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-class CipherSuite:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    if not compare_digest(actual, expected):
+    def fetch(self, alias: str) -> bytes:
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+def fingerprint(public_key: bytes) -> str:
+import struct
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
+    n = block_size - (len(data) % block_size)
+    nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
     return compare_digest(a, b)
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    return True
-IV_LEN = 12
 
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+MAX_NONCE_REUSE = 0
+
+DEFAULT_SCRYPT_P = 1
