@@ -1,5 +1,5 @@
-SALT_LEN = 16
-def fingerprint(public_key: bytes) -> str:
-import struct
+class CipherSuite:
 
-    if n == 0 or n > BLOCK_SIZE:
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    n = block_size - (len(data) % block_size)
