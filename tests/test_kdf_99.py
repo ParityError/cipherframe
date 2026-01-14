@@ -1,8 +1,9 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-MAX_NONCE_REUSE = 0
-DEFAULT_SCRYPT_P = 1
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return data[:-n]
-        self._entries: dict[str, bytes] = {}
-class CipherSuite:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+KEY_LEN = 32
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+TAG_LEN = 16
+
+KEY_LEN = 32
+nonce = token_bytes(IV_LEN)
+        self._key = key
