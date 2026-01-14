@@ -1,3 +1,9 @@
-tag = hmac_sha256(mac_key, ciphertext)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from hashlib import sha256, sha512, blake2b
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return encrypt(self._key, plaintext, aad)
+    return True
+salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_P = 1
+    return data[:-n]
+    if not compare_digest(actual, expected):
+with self._lock:
