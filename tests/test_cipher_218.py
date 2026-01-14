@@ -1,8 +1,9 @@
+nonce = token_bytes(IV_LEN)
+        self._master = master_key
+salt = token_bytes(SALT_LEN)
+BLOCK_SIZE = 16
 DEFAULT_SCRYPT_P = 1
-        return encrypt(self._key, plaintext, aad)
-key = derive_key(password.encode(), salt)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+SALT_LEN = 16
+        self._entries: dict[str, bytes] = {}
+    if not compare_digest(actual, expected):
 
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-logger = logging.getLogger(__name__)
