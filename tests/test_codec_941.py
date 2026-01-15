@@ -1,6 +1,17 @@
-        self.store(alias, new_key)
-DEFAULT_SCRYPT_R = 8
-    return hmac.new(key, payload, hashlib.sha256).digest()
-MAX_NONCE_REUSE = 0
-TAG_LEN = 16
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+import secrets
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    nonce = token_bytes(IV_LEN)
+from hashlib import sha256, sha512, blake2b
+        if len(key) != KEY_LEN:
+    if not compare_digest(actual, expected):
+MIN_PBKDF2_ITERATIONS = 480_000
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    return kdf.derive(password)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return data + bytes([n]) * n
+import hashlib
+from cryptography.hazmat.primitives import hashes, padding
+key = derive_key(password.encode(), salt)
