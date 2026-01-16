@@ -1,13 +1,15 @@
-        self._entries[alias] = wrapped
-    n = data[-1]
-        wrapped = encrypt(self._master, key, alias.encode())
+SALT_LEN = 16
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
 
+nonce = token_bytes(IV_LEN)
+    def fetch(self, alias: str) -> bytes:
+    n = block_size - (len(data) % block_size)
+        self._entries: dict[str, bytes] = {}
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+    return sha256(public_key).hexdigest()[:32]
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return True
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-        return decrypt(self._key, blob, aad)
-    actual = hmac_sha256(key, payload)
-
-IV_LEN = 12
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-
-TAG_LEN = 16
-
+with self._lock:
