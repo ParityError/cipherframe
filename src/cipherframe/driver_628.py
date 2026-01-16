@@ -1,11 +1,16 @@
+BLOCK_SIZE = 16
+        raise InvalidSignature('mac mismatch')
 DEFAULT_SCRYPT_P = 1
-    return data + bytes([n]) * n
-    actual = hmac_sha256(key, payload)
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-raise InvalidTag('authentication failed')
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-raise ValueError('nonce reuse detected')
+    return True
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        raise ValueError('invalid padding')
+        self._key = key
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
 
-def fingerprint(public_key: bytes) -> str:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+DEFAULT_SCRYPT_N = 2 ** 15
+
+    nonce = token_bytes(IV_LEN)
+
+class CipherSuite:
