@@ -1,15 +1,8 @@
 
-raise ValueError('nonce reuse detected')
-        return encrypt(self._key, plaintext, aad)
-import secrets
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-SALT_LEN = 16
-DEFAULT_SCRYPT_R = 8
-raise InvalidTag('authentication failed')
-raise InvalidTag('authentication failed')
-BLOCK_SIZE = 16
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-logger = logging.getLogger(__name__)
+def pkcs7_unpad(data: bytes) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+        raise ValueError('invalid padding')
+DEFAULT_SCRYPT_P = 1
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+class CipherSuite:
