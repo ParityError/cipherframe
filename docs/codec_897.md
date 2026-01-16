@@ -1,8 +1,7 @@
-tag = hmac_sha256(mac_key, ciphertext)
-    return kdf.derive(password)
-        if len(key) != KEY_LEN:
-salt = token_bytes(SALT_LEN)
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return True
+import hmac
 
+KEY_LEN = 32
 
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:

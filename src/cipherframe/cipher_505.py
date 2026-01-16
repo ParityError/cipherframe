@@ -1,12 +1,11 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def __init__(self, master_key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    if not compare_digest(actual, expected):
-
-    return sha256(public_key).hexdigest()[:32]
-    def fetch(self, alias: str) -> bytes:
-        self._master = master_key
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        self._key = key
+from cryptography.exceptions import InvalidTag, InvalidSignature
 MAX_NONCE_REUSE = 0
-salt = token_bytes(SALT_LEN)
+        if len(key) != KEY_LEN:
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = block_size - (len(data) % block_size)
+        self._key = key
+key = derive_key(password.encode(), salt)
