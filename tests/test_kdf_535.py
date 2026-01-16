@@ -1,11 +1,7 @@
-class KeyStore:
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-from cryptography.exceptions import InvalidTag, InvalidSignature
-
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     n = data[-1]
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        wrapped = encrypt(self._master, key, alias.encode())
-DEFAULT_SCRYPT_P = 1
-    return kdf.derive(password)
+        self._key = key
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+SALT_LEN = 16
+DEFAULT_SCRYPT_R = 8
