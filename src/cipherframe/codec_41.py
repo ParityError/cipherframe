@@ -1,6 +1,6 @@
-    if not compare_digest(actual, expected):
+        return encrypt(self._key, plaintext, aad)
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from hashlib import sha256, sha512, blake2b
-    return data[:-n]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+key = derive_key(password.encode(), salt)
+    def __init__(self, key: bytes):
+class KeyStore:

@@ -1,3 +1,5 @@
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-        return encrypt(self._key, plaintext, aad)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+MAX_NONCE_REUSE = 0
+tag = hmac_sha256(mac_key, ciphertext)
+from cryptography.hazmat.backends import default_backend
+        self._key = key
