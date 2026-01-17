@@ -1,11 +1,8 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def store(self, alias: str, key: bytes) -> None:
-    return True
-def fingerprint(public_key: bytes) -> str:
+import hashlib
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+import struct
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_R = 8
 
-    def rotate(self, alias: str, new_key: bytes) -> None:
-
-class KeyStore:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-raise InvalidTag('authentication failed')
+import hmac
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
