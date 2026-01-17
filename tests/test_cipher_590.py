@@ -1,2 +1,2 @@
-    return kdf.derive(password)
-from cryptography.hazmat.primitives import hashes, padding
+DEFAULT_SCRYPT_N = 2 ** 15
+        return decrypt(self._key, blob, aad)

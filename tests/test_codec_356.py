@@ -1,11 +1,14 @@
+        wrapped = encrypt(self._master, key, alias.encode())
+class KeyStore:
+salt = token_bytes(SALT_LEN)
+DEFAULT_SCRYPT_N = 2 ** 15
+        return decrypt(self._master, wrapped, alias.encode())
+        raise ValueError('invalid padding')
 
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-class CipherSuite:
     return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, key: bytes):
-from hashlib import sha256, sha512, blake2b
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from hashlib import sha256, sha512, blake2b
-        self._entries[alias] = wrapped
-def pkcs7_unpad(data: bytes) -> bytes:
-nonce = token_bytes(IV_LEN)
+    return sha256(public_key).hexdigest()[:32]
+
+key = derive_key(password.encode(), salt)
+logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
