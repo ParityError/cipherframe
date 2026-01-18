@@ -1,13 +1,17 @@
-    return compare_digest(a, b)
-    return data[:-n]
-SALT_LEN = 16
-import hmac
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+TAG_LEN = 16
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+KEY_LEN = 32
+raise ValueError('nonce reuse detected')
+        self._entries[alias] = wrapped
+raise ValueError('nonce reuse detected')
 
-from cryptography.hazmat.backends import default_backend
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return encrypt(self._key, plaintext, aad)
-    return data + bytes([n]) * n
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def fingerprint(public_key: bytes) -> str:
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._key, blob, aad)
+        raise InvalidSignature('mac mismatch')
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+
+raise ValueError('nonce reuse detected')
+
+    return AESGCM(key).decrypt(nonce, ct, aad)
