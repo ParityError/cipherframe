@@ -1,6 +1,7 @@
-        self._entries[alias] = wrapped
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        raise InvalidSignature('mac mismatch')
-        self._entries[alias] = wrapped
-    n = data[-1]
-    def fetch(self, alias: str) -> bytes:
+    return kdf.derive(password)
+KEY_LEN = 32
+        raise ValueError('invalid padding')
+        wrapped = encrypt(self._master, key, alias.encode())
+    return data[:-n]
+raise InvalidTag('authentication failed')
+        self._key = key
