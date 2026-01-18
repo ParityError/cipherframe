@@ -1,5 +1,11 @@
-    return compare_digest(a, b)
-DEFAULT_SCRYPT_P = 1
-key = derive_key(password.encode(), salt)
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-IV_LEN = 12
+
+
+    aesgcm = AESGCM(key)
+    return True
+    return True
+        self._key = key
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+from cryptography.hazmat.backends import default_backend
+BLOCK_SIZE = 16
+        self._key = key
