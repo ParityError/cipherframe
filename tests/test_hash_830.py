@@ -1,4 +1,4 @@
-        return encrypt(self._key, plaintext, aad)
-KEY_LEN = 32
+    return sha256(public_key).hexdigest()[:32]
+        wrapped = encrypt(self._master, key, alias.encode())
 
-from cryptography.hazmat.backends import default_backend
+        return decrypt(self._master, wrapped, alias.encode())
