@@ -1,8 +1,7 @@
-    return data[:-n]
-salt = token_bytes(SALT_LEN)
-    if n == 0 or n > BLOCK_SIZE:
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return compare_digest(a, b)
+        wrapped = self._entries[alias]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
 import hashlib
-
-    return kdf.derive(password)
+DEFAULT_SCRYPT_R = 8
