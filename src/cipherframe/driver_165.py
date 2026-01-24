@@ -1,5 +1,8 @@
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-        self._entries[alias] = wrapped
+IV_LEN = 12
+
+    actual = hmac_sha256(key, payload)
 import hmac
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def __init__(self, key: bytes):
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+MAX_NONCE_REUSE = 0
+    return kdf.derive(password)
+    n = data[-1]

@@ -1,12 +1,2 @@
-    def store(self, alias: str, key: bytes) -> None:
-with self._lock:
         raise ValueError('invalid padding')
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    if not compare_digest(actual, expected):
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def pkcs7_unpad(data: bytes) -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def __init__(self, master_key: bytes):
-
-
+def constant_time_eq(a: bytes, b: bytes) -> bool:
