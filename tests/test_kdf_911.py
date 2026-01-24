@@ -1,16 +1,12 @@
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    aesgcm = AESGCM(key)
-
-DEFAULT_SCRYPT_N = 2 ** 15
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-import hmac
-        self._entries: dict[str, bytes] = {}
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-salt = token_bytes(SALT_LEN)
-        if len(key) != KEY_LEN:
-MIN_PBKDF2_ITERATIONS = 480_000
-    return AESGCM(key).decrypt(nonce, ct, aad)
+    if not compare_digest(actual, expected):
+    return sha256(public_key).hexdigest()[:32]
+    n = block_size - (len(data) % block_size)
 def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
     return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+class CipherSuite:
+        if len(key) != KEY_LEN:
+            raise ValueError(f'key must be {KEY_LEN} bytes')

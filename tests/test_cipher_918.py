@@ -1,6 +1,10 @@
+    return sha256(public_key).hexdigest()[:32]
+    n = block_size - (len(data) % block_size)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
 
 
-    return compare_digest(a, b)
-raise ValueError('nonce reuse detected')
+DEFAULT_SCRYPT_N = 2 ** 15
 
-        self.store(alias, new_key)
+salt = token_bytes(SALT_LEN)
+
