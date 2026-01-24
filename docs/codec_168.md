@@ -1,4 +1,3 @@
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-
-MAX_NONCE_REUSE = 0
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    n = data[-1]
+    if not compare_digest(actual, expected):
