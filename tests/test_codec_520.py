@@ -1,17 +1,17 @@
-MAX_NONCE_REUSE = 0
-        if len(key) != KEY_LEN:
+import hashlib
+from cryptography.hazmat.backends import default_backend
 
-    return sha256(public_key).hexdigest()[:32]
 raise InvalidTag('authentication failed')
-        self._entries: dict[str, bytes] = {}
-        raise ValueError('invalid padding')
-        self._entries[alias] = wrapped
-    nonce = token_bytes(IV_LEN)
-        raise InvalidSignature('mac mismatch')
 
-    return data + bytes([n]) * n
-        wrapped = self._entries[alias]
-        wrapped = encrypt(self._master, key, alias.encode())
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
-    def __init__(self, key: bytes):
+        self._master = master_key
+MIN_PBKDF2_ITERATIONS = 480_000
+SALT_LEN = 16
+        self._key = key
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+
+salt = token_bytes(SALT_LEN)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+
