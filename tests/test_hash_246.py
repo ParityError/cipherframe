@@ -1,18 +1,13 @@
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    return data[:-n]
-        raise ValueError('invalid padding')
-
-import secrets
-
-import hashlib
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return data + bytes([n]) * n
         wrapped = self._entries[alias]
-TAG_LEN = 16
-raise InvalidTag('authentication failed')
-    n = data[-1]
-    n = block_size - (len(data) % block_size)
+        return decrypt(self._master, wrapped, alias.encode())
+        wrapped = self._entries[alias]
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from hashlib import sha256, sha512, blake2b
+    def fetch(self, alias: str) -> bytes:
+
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-raise InvalidTag('authentication failed')
-        raise ValueError('invalid padding')
-    aesgcm = AESGCM(key)
+tag = hmac_sha256(mac_key, ciphertext)
+    return data + bytes([n]) * n
+        self._entries: dict[str, bytes] = {}
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
