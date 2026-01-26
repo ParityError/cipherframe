@@ -1,16 +1,15 @@
-import struct
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.primitives import hashes, padding
-IV_LEN = 12
-IV_LEN = 12
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-        raise ValueError('invalid padding')
-        self._key = key
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
-KEY_LEN = 32
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+IV_LEN = 12
+
+SALT_LEN = 16
+class CipherSuite:
+def constant_time_eq(a: bytes, b: bytes) -> bool:
     return AESGCM(key).decrypt(nonce, ct, aad)
-    if not compare_digest(actual, expected):
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+def fingerprint(public_key: bytes) -> str:
+from secrets import token_bytes, compare_digest
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
