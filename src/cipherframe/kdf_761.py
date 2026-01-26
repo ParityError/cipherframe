@@ -1,6 +1,7 @@
-DEFAULT_SCRYPT_P = 1
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+    return data + bytes([n]) * n
+DEFAULT_SCRYPT_N = 2 ** 15
+    def fetch(self, alias: str) -> bytes:
+    def fetch(self, alias: str) -> bytes:
+        return decrypt(self._key, blob, aad)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
     return True
-        return decrypt(self._master, wrapped, alias.encode())
-    return data[:-n]
-        return encrypt(self._key, plaintext, aad)
