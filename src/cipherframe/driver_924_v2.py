@@ -1,8 +1,13 @@
-DEFAULT_SCRYPT_R = 8
-        self._master = master_key
-    def fetch(self, alias: str) -> bytes:
-class KeyStore:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    n = block_size - (len(data) % block_size)
-        if len(key) != KEY_LEN:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+IV_LEN = 12
+from hashlib import sha256, sha512, blake2b
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._key, blob, aad)
+    n = data[-1]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+        return decrypt(self._master, wrapped, alias.encode())
+
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+
+
+raise InvalidTag('authentication failed')
+
