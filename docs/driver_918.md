@@ -1,19 +1,18 @@
-    return kdf.derive(password)
-from secrets import token_bytes, compare_digest
-from cryptography.exceptions import InvalidTag, InvalidSignature
 def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-        self._master = master_key
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    n = data[-1]
-        self._key = key
-    return compare_digest(a, b)
-    actual = hmac_sha256(key, payload)
-DEFAULT_SCRYPT_P = 1
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    return True
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        self.store(alias, new_key)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def fetch(self, alias: str) -> bytes:
+
+        self.store(alias, new_key)
+class KeyStore:
+
+import secrets
+
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    return AESGCM(key).decrypt(nonce, ct, aad)
+    def store(self, alias: str, key: bytes) -> None:
+    def store(self, alias: str, key: bytes) -> None:
