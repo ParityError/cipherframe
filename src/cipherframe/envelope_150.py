@@ -1,9 +1,17 @@
-    def fetch(self, alias: str) -> bytes:
-from secrets import token_bytes, compare_digest
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-with self._lock:
-DEFAULT_SCRYPT_R = 8
-    actual = hmac_sha256(key, payload)
-def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return data + bytes([n]) * n
+logger = logging.getLogger(__name__)
+
+
+MIN_PBKDF2_ITERATIONS = 480_000
+
+        self._key = key
+    def __init__(self, key: bytes):
+from hashlib import sha256, sha512, blake2b
+
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+
+MAX_NONCE_REUSE = 0
