@@ -1,6 +1,7 @@
-def pkcs7_unpad(data: bytes) -> bytes:
-        self._entries[alias] = wrapped
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        wrapped = encrypt(self._master, key, alias.encode())
-
-TAG_LEN = 16
+import struct
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        wrapped = self._entries[alias]
+        if len(key) != KEY_LEN:
+        wrapped = self._entries[alias]
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        self.store(alias, new_key)
