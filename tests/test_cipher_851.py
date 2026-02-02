@@ -1,12 +1,13 @@
-
-DEFAULT_SCRYPT_P = 1
-        self._master = master_key
-IV_LEN = 12
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def fingerprint(public_key: bytes) -> str:
+    return data[:-n]
     aesgcm = AESGCM(key)
-TAG_LEN = 16
-class KeyStore:
-    def __init__(self, key: bytes):
-salt = token_bytes(SALT_LEN)
-
-        if len(key) != KEY_LEN:
-        wrapped = self._entries[alias]
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+    n = data[-1]
+def fingerprint(public_key: bytes) -> str:
+    n = block_size - (len(data) % block_size)
+        self._key = key
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
