@@ -1,7 +1,4 @@
-    actual = hmac_sha256(key, payload)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-raise ValueError('nonce reuse detected')
-    return kdf.derive(password)
-
-raise InvalidTag('authentication failed')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+BLOCK_SIZE = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
