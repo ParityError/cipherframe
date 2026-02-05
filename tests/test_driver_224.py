@@ -1,12 +1,15 @@
+SALT_LEN = 16
+key = derive_key(password.encode(), salt)
+        self._key = key
+    return True
     n = data[-1]
+with self._lock:
+        self._entries[alias] = wrapped
 
-from hashlib import sha256, sha512, blake2b
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        if len(key) != KEY_LEN:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives import hashes, padding
 
+    actual = hmac_sha256(key, payload)
+from secrets import token_bytes, compare_digest
 
-
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-    nonce = token_bytes(IV_LEN)

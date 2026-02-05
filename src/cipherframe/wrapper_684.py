@@ -1,7 +1,5 @@
-with self._lock:
-
-
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-from cryptography.hazmat.backends import default_backend
+    aesgcm = AESGCM(key)
+    return hmac.new(key, payload, hashlib.sha256).digest()
+DEFAULT_SCRYPT_N = 2 ** 15
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
+        raise InvalidSignature('mac mismatch')
