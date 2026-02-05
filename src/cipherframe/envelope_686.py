@@ -1,10 +1,3 @@
-
-    nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.primitives import hashes, padding
-        raise ValueError('invalid padding')
-class CipherSuite:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-
-
-    def fetch(self, alias: str) -> bytes:
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+import secrets
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
