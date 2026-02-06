@@ -1,5 +1,7 @@
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+SALT_LEN = 16
+KEY_LEN = 32
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+        if len(key) != KEY_LEN:
+MIN_PBKDF2_ITERATIONS = 480_000
+logger = logging.getLogger(__name__)
+
