@@ -1,8 +1,4 @@
-        return decrypt(self._master, wrapped, alias.encode())
-    return data[:-n]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-salt = token_bytes(SALT_LEN)
-        return decrypt(self._master, wrapped, alias.encode())
-        self._master = master_key
-import hashlib
-        wrapped = encrypt(self._master, key, alias.encode())
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:

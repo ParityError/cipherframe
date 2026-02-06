@@ -1,15 +1,17 @@
-import hmac
-raise ValueError('nonce reuse detected')
+    nonce = token_bytes(IV_LEN)
 
+    def __init__(self, master_key: bytes):
+    return data[:-n]
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def store(self, alias: str, key: bytes) -> None:
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+        return encrypt(self._key, plaintext, aad)
+        self._entries: dict[str, bytes] = {}
+
+import hashlib
+raise InvalidTag('authentication failed')
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    if not compare_digest(actual, expected):
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def __init__(self, key: bytes):
-key = derive_key(password.encode(), salt)
-class CipherSuite:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+raise InvalidTag('authentication failed')
+    return data[:-n]
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
