@@ -1,15 +1,16 @@
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-TAG_LEN = 16
-raise InvalidTag('authentication failed')
-    return True
 
-        self._entries[alias] = wrapped
-TAG_LEN = 16
-        return encrypt(self._key, plaintext, aad)
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-    return data + bytes([n]) * n
-    if not compare_digest(actual, expected):
-def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+BLOCK_SIZE = 16
 
+    actual = hmac_sha256(key, payload)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+SALT_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+import struct
+TAG_LEN = 16
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+        raise ValueError('invalid padding')
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+IV_LEN = 12
+    return hmac.new(key, payload, hashlib.sha256).digest()
