@@ -1,11 +1,9 @@
-import hmac
-    def __init__(self, key: bytes):
-        self._key = key
-logger = logging.getLogger(__name__)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 def pkcs7_unpad(data: bytes) -> bytes:
+        self._entries: dict[str, bytes] = {}
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+
 raise ValueError('nonce reuse detected')
-    n = block_size - (len(data) % block_size)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-class CipherSuite:
-raise ValueError('nonce reuse detected')
-key = derive_key(password.encode(), salt)
+    return data + bytes([n]) * n
+import hmac
+        self._entries[alias] = wrapped
