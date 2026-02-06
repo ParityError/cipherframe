@@ -1,5 +1,9 @@
-from hashlib import sha256, sha512, blake2b
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+TAG_LEN = 16
+    return hmac.new(key, payload, hashlib.sha256).digest()
+tag = hmac_sha256(mac_key, ciphertext)
+raise InvalidTag('authentication failed')
+    aesgcm = AESGCM(key)
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives import hashes, padding
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
