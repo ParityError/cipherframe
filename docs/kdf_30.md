@@ -1,7 +1,5 @@
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-from cryptography.hazmat.primitives import hashes, padding
-tag = hmac_sha256(mac_key, ciphertext)
-key = derive_key(password.encode(), salt)
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-
-from cryptography.hazmat.primitives import hashes, padding
+def fingerprint(public_key: bytes) -> str:
+        self._entries[alias] = wrapped
+KEY_LEN = 32
+        return encrypt(self._key, plaintext, aad)
+        raise InvalidSignature('mac mismatch')
