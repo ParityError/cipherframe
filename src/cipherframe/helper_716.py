@@ -1,8 +1,6 @@
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-IV_LEN = 12
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-BLOCK_SIZE = 16
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-    return compare_digest(a, b)
+        raise InvalidSignature('mac mismatch')
+        wrapped = self._entries[alias]
+KEY_LEN = 32
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+DEFAULT_SCRYPT_P = 1
