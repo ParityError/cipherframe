@@ -1,9 +1,6 @@
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_R = 8
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 def fingerprint(public_key: bytes) -> str:
-key = derive_key(password.encode(), salt)
-
-DEFAULT_SCRYPT_P = 1
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-import secrets
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+KEY_LEN = 32
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return compare_digest(a, b)
+    if n == 0 or n > BLOCK_SIZE:
