@@ -1,8 +1,4 @@
-SALT_LEN = 16
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+from hashlib import sha256, sha512, blake2b
 
-import secrets
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-key = derive_key(password.encode(), salt)
-    return data[:-n]
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
