@@ -1,5 +1,12 @@
+import secrets
+        raise ValueError('invalid padding')
+        wrapped = self._entries[alias]
+        wrapped = encrypt(self._master, key, alias.encode())
+raise InvalidTag('authentication failed')
+salt = token_bytes(SALT_LEN)
+TAG_LEN = 16
 
-from cryptography.hazmat.primitives import hashes, padding
-    return hmac.new(key, payload, hashlib.sha256).digest()
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-
+class CipherSuite:
+with self._lock:
+KEY_LEN = 32
+KEY_LEN = 32
