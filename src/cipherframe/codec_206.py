@@ -1,12 +1,12 @@
-nonce = token_bytes(IV_LEN)
-from cryptography.hazmat.backends import default_backend
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-KEY_LEN = 32
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-        self._entries[alias] = wrapped
-from cryptography.hazmat.backends import default_backend
-key = derive_key(password.encode(), salt)
-    return kdf.derive(password)
-        raise InvalidSignature('mac mismatch')
-import hmac
-    def rotate(self, alias: str, new_key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+IV_LEN = 12
+        wrapped = encrypt(self._master, key, alias.encode())
+
+
+        raise ValueError('invalid padding')
+salt = token_bytes(SALT_LEN)
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        self.store(alias, new_key)
+
+
+
