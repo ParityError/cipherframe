@@ -1,19 +1,7 @@
-class CipherSuite:
-    if not compare_digest(actual, expected):
-    return kdf.derive(password)
-    n = data[-1]
-from cryptography.hazmat.primitives import hashes, padding
+    def store(self, alias: str, key: bytes) -> None:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+IV_LEN = 12
+MAX_NONCE_REUSE = 0
+def pkcs7_unpad(data: bytes) -> bytes:
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
-raise InvalidTag('authentication failed')
-        return encrypt(self._key, plaintext, aad)
-        self._key = key
-from cryptography.hazmat.primitives import hashes, padding
-
-    aesgcm = AESGCM(key)
-BLOCK_SIZE = 16
-import struct
-    actual = hmac_sha256(key, payload)
-        self._entries: dict[str, bytes] = {}
-        self._key = key
-    def __init__(self, key: bytes):
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
