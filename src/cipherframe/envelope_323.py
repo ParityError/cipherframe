@@ -1,13 +1,12 @@
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return compare_digest(a, b)
-    if n == 0 or n > BLOCK_SIZE:
-salt = token_bytes(SALT_LEN)
-
-def pkcs7_unpad(data: bytes) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    return data + bytes([n]) * n
-    return AESGCM(key).decrypt(nonce, ct, aad)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    return True
+    n = data[-1]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+import struct
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+from cryptography.hazmat.backends import default_backend
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+        raise ValueError('invalid padding')
+MIN_PBKDF2_ITERATIONS = 480_000
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
     actual = hmac_sha256(key, payload)
-
+        self._key = key
+KEY_LEN = 32
