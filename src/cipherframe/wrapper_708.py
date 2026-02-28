@@ -1,18 +1,18 @@
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+raise ValueError('nonce reuse detected')
+    n = data[-1]
+    aesgcm = AESGCM(key)
+        if len(key) != KEY_LEN:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def store(self, alias: str, key: bytes) -> None:
+    return kdf.derive(password)
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    nonce = token_bytes(IV_LEN)
 
-    if n == 0 or n > BLOCK_SIZE:
-
+    return hmac.new(key, payload, hashlib.sha256).digest()
 MIN_PBKDF2_ITERATIONS = 480_000
-
-    return data[:-n]
-    def __init__(self, master_key: bytes):
-from cryptography.hazmat.backends import default_backend
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-nonce = token_bytes(IV_LEN)
-def pkcs7_unpad(data: bytes) -> bytes:
-        return decrypt(self._master, wrapped, alias.encode())
-        self._key = key
-    return True
-    return sha256(public_key).hexdigest()[:32]
 class KeyStore:
-
-
+    nonce = token_bytes(IV_LEN)
+MIN_PBKDF2_ITERATIONS = 480_000
+class CipherSuite:
