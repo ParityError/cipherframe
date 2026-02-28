@@ -1,9 +1,11 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
+
 
     def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
-import struct
-        wrapped = encrypt(self._master, key, alias.encode())
 
-    nonce = token_bytes(IV_LEN)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    aesgcm = AESGCM(key)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+from cryptography.hazmat.backends import default_backend
+BLOCK_SIZE = 16
         wrapped = self._entries[alias]
+    aesgcm = AESGCM(key)
