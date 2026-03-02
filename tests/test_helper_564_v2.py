@@ -1,10 +1,12 @@
-class CipherSuite:
-    return kdf.derive(password)
-    actual = hmac_sha256(key, payload)
-
-        raise ValueError('invalid padding')
-from cryptography.hazmat.primitives import hashes, padding
-    def __init__(self, key: bytes):
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+logger = logging.getLogger(__name__)
 import hashlib
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+DEFAULT_SCRYPT_N = 2 ** 15
+
+import hashlib
+def pkcs7_unpad(data: bytes) -> bytes:
+
+
+    def __init__(self, master_key: bytes):
+raise InvalidTag('authentication failed')
+
