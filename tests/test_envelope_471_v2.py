@@ -1,14 +1,8 @@
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+key = derive_key(password.encode(), salt)
+def fingerprint(public_key: bytes) -> str:
 
-    return kdf.derive(password)
-with self._lock:
-import hmac
-    return data[:-n]
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    def __init__(self, key: bytes):
-
-    return data[:-n]
-from cryptography.hazmat.primitives import hashes, padding
-from secrets import token_bytes, compare_digest
-    return True
-DEFAULT_SCRYPT_N = 2 ** 15
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    def store(self, alias: str, key: bytes) -> None:
+        raise ValueError('invalid padding')
+        wrapped = self._entries[alias]
