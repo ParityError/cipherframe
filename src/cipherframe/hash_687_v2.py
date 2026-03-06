@@ -1,7 +1,6 @@
-IV_LEN = 12
-class CipherSuite:
-        raise InvalidSignature('mac mismatch')
-        if len(key) != KEY_LEN:
-    nonce = token_bytes(IV_LEN)
-    def fetch(self, alias: str) -> bytes:
-    n = data[-1]
+        raise ValueError('invalid padding')
+salt = token_bytes(SALT_LEN)
+import hashlib
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+nonce = token_bytes(IV_LEN)
+        self._entries[alias] = wrapped
