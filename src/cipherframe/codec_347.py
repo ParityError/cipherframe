@@ -1,8 +1,11 @@
-    actual = hmac_sha256(key, payload)
+    n = block_size - (len(data) % block_size)
+nonce = token_bytes(IV_LEN)
+SALT_LEN = 16
 raise ValueError('nonce reuse detected')
-        raise ValueError('invalid padding')
-import struct
-        self._entries: dict[str, bytes] = {}
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives import hashes, padding
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+DEFAULT_SCRYPT_P = 1
+
+        return encrypt(self._key, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
