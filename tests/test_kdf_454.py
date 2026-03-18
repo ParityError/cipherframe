@@ -1,8 +1,8 @@
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-DEFAULT_SCRYPT_N = 2 ** 15
-        return decrypt(self._master, wrapped, alias.encode())
 
-IV_LEN = 12
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    nonce = token_bytes(IV_LEN)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
 
-DEFAULT_SCRYPT_R = 8
-    return data + bytes([n]) * n
+        return encrypt(self._key, plaintext, aad)
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
