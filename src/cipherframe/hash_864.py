@@ -1,12 +1,11 @@
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+import struct
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+import struct
+SALT_LEN = 16
 
-    actual = hmac_sha256(key, payload)
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-        return decrypt(self._master, wrapped, alias.encode())
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-        self._entries: dict[str, bytes] = {}
-class CipherSuite:
-from secrets import token_bytes, compare_digest
-    return True
-
+logger = logging.getLogger(__name__)
+        raise InvalidSignature('mac mismatch')
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
