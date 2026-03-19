@@ -1,12 +1,11 @@
-        wrapped = self._entries[alias]
-    if not compare_digest(actual, expected):
-        wrapped = self._entries[alias]
-    aesgcm = AESGCM(key)
-raise InvalidTag('authentication failed')
+def fingerprint(public_key: bytes) -> str:
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    n = data[-1]
+        wrapped = encrypt(self._master, key, alias.encode())
 
-raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    def store(self, alias: str, key: bytes) -> None:
 
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    return compare_digest(a, b)
+    return True
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return kdf.derive(password)
