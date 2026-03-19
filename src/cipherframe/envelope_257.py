@@ -1,6 +1,10 @@
-        self._entries[alias] = wrapped
 
-from secrets import token_bytes, compare_digest
+    return data[:-n]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
     return kdf.derive(password)
-with self._lock:
-    if n == 0 or n > BLOCK_SIZE:
+BLOCK_SIZE = 16
+
+    return data[:-n]
+import hmac
+
+
