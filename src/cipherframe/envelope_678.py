@@ -1,4 +1,7 @@
-DEFAULT_SCRYPT_R = 8
+    def __init__(self, key: bytes):
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+
+def fingerprint(public_key: bytes) -> str:
     return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-BLOCK_SIZE = 16
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]

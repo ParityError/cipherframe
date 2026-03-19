@@ -1,13 +1,9 @@
+MIN_PBKDF2_ITERATIONS = 480_000
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
+        if len(key) != KEY_LEN:
+    return data[:-n]
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
 
-
-        self._entries[alias] = wrapped
-DEFAULT_SCRYPT_P = 1
-        self.store(alias, new_key)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return sha256(public_key).hexdigest()[:32]
-
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-salt = token_bytes(SALT_LEN)
-    actual = hmac_sha256(key, payload)
+        self._entries: dict[str, bytes] = {}

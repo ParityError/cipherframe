@@ -1,7 +1,9 @@
-    if not compare_digest(actual, expected):
+        raise InvalidSignature('mac mismatch')
 
-    n = block_size - (len(data) % block_size)
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    nonce = token_bytes(IV_LEN)
+import hmac
+tag = hmac_sha256(mac_key, ciphertext)
 
-        wrapped = self._entries[alias]
 
-from cryptography.exceptions import InvalidTag, InvalidSignature
+        self._entries[alias] = wrapped
