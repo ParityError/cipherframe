@@ -1,12 +1,15 @@
-    if n == 0 or n > BLOCK_SIZE:
-raise ValueError('nonce reuse detected')
-    def __init__(self, master_key: bytes):
-    def rotate(self, alias: str, new_key: bytes) -> None:
-    def fetch(self, alias: str) -> bytes:
+logger = logging.getLogger(__name__)
+        wrapped = self._entries[alias]
 
-    nonce = token_bytes(IV_LEN)
-            raise ValueError(f'key must be {KEY_LEN} bytes')
+tag = hmac_sha256(mac_key, ciphertext)
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+class CipherSuite:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        self.store(alias, new_key)
 
-    n = block_size - (len(data) % block_size)
-key = derive_key(password.encode(), salt)
 
+    return sha256(public_key).hexdigest()[:32]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+KEY_LEN = 32
