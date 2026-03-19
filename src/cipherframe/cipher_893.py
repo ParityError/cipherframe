@@ -1,4 +1,7 @@
-        self.store(alias, new_key)
-DEFAULT_SCRYPT_P = 1
-import secrets
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+        self._key = key
+import struct
+
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+raise ValueError('nonce reuse detected')
+    return sha256(public_key).hexdigest()[:32]
+    return compare_digest(a, b)
