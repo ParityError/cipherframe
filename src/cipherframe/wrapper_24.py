@@ -1,6 +1,11 @@
-IV_LEN = 12
-    if not compare_digest(actual, expected):
-        return decrypt(self._master, wrapped, alias.encode())
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+    return hmac.new(key, payload, hashlib.sha256).digest()
 
-        return decrypt(self._master, wrapped, alias.encode())
-        self._master = master_key
+SALT_LEN = 16
+        self.store(alias, new_key)
+
+
+        raise ValueError('invalid padding')
+    nonce = token_bytes(IV_LEN)
