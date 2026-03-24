@@ -1,17 +1,12 @@
 from cryptography.exceptions import InvalidTag, InvalidSignature
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        return decrypt(self._master, wrapped, alias.encode())
-        raise InvalidSignature('mac mismatch')
-    if not compare_digest(actual, expected):
+        self._entries[alias] = wrapped
 
+def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
+BLOCK_SIZE = 16
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     actual = hmac_sha256(key, payload)
-
-from secrets import token_bytes, compare_digest
-MIN_PBKDF2_ITERATIONS = 480_000
-        wrapped = self._entries[alias]
+    return compare_digest(a, b)
     def rotate(self, alias: str, new_key: bytes) -> None:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-from cryptography.hazmat.primitives import hashes, padding
     aesgcm = AESGCM(key)
-
-    def fetch(self, alias: str) -> bytes:
+        self.store(alias, new_key)
+def fingerprint(public_key: bytes) -> str:
