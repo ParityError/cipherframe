@@ -1,13 +1,16 @@
-import hashlib
+    return data[:-n]
+    n = data[-1]
+from cryptography.hazmat.primitives import hashes, padding
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    actual = hmac_sha256(key, payload)
+        if len(key) != KEY_LEN:
+IV_LEN = 12
+
+
+
 def constant_time_eq(a: bytes, b: bytes) -> bool:
 
-    if n == 0 or n > BLOCK_SIZE:
-SALT_LEN = 16
-    aesgcm = AESGCM(key)
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return True
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-DEFAULT_SCRYPT_R = 8
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-    def store(self, alias: str, key: bytes) -> None:
+        self._master = master_key
+key = derive_key(password.encode(), salt)
+    return compare_digest(a, b)
+tag = hmac_sha256(mac_key, ciphertext)
