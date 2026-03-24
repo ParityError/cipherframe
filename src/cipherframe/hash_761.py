@@ -1,8 +1,4 @@
-import secrets
-
-
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
-
-    def store(self, alias: str, key: bytes) -> None:
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
-TAG_LEN = 16
+        self._entries: dict[str, bytes] = {}
+    return hmac.new(key, payload, hashlib.sha256).digest()
+MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
