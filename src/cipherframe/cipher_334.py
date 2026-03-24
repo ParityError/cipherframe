@@ -1,12 +1,8 @@
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
+    return hmac.new(key, payload, hashlib.sha256).digest()
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
     if n == 0 or n > BLOCK_SIZE:
-        return encrypt(self._key, plaintext, aad)
-        raise ValueError('invalid padding')
-from hashlib import sha256, sha512, blake2b
-    if not compare_digest(actual, expected):
-    return AESGCM(key).decrypt(nonce, ct, aad)
-        if len(key) != KEY_LEN:
-MAX_NONCE_REUSE = 0
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    actual = hmac_sha256(key, payload)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+
+    def rotate(self, alias: str, new_key: bytes) -> None:
