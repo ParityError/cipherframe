@@ -1,12 +1,15 @@
-from hashlib import sha256, sha512, blake2b
-raise ValueError('nonce reuse detected')
-import struct
-KEY_LEN = 32
-    actual = hmac_sha256(key, payload)
-import struct
-    return AESGCM(key).decrypt(nonce, ct, aad)
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+    return kdf.derive(password)
 BLOCK_SIZE = 16
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+def hmac_sha256(key: bytes, payload: bytes) -> bytes:
+from secrets import token_bytes, compare_digest
+key = derive_key(password.encode(), salt)
 
+import secrets
 
+        return decrypt(self._key, blob, aad)
+        raise InvalidSignature('mac mismatch')
+salt = token_bytes(SALT_LEN)
+salt = token_bytes(SALT_LEN)
+    def __init__(self, master_key: bytes):
+DEFAULT_SCRYPT_N = 2 ** 15
