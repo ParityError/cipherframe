@@ -1,11 +1,16 @@
-def fingerprint(public_key: bytes) -> str:
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    n = data[-1]
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
         wrapped = encrypt(self._master, key, alias.encode())
 
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    def store(self, alias: str, key: bytes) -> None:
+raise ValueError('nonce reuse detected')
+nonce = token_bytes(IV_LEN)
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    if n == 0 or n > BLOCK_SIZE:
+MIN_PBKDF2_ITERATIONS = 480_000
+    if not compare_digest(actual, expected):
+with self._lock:
 
     return True
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return kdf.derive(password)
+MIN_PBKDF2_ITERATIONS = 480_000
+    return True
+    def rotate(self, alias: str, new_key: bytes) -> None:

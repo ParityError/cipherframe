@@ -1,17 +1,12 @@
-
+    def store(self, alias: str, key: bytes) -> None:
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+from cryptography.hazmat.backends import default_backend
+MIN_PBKDF2_ITERATIONS = 480_000
 DEFAULT_SCRYPT_N = 2 ** 15
-    return compare_digest(a, b)
-    nonce = token_bytes(IV_LEN)
-import hmac
-    def fetch(self, alias: str) -> bytes:
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-    return kdf.derive(password)
 
-        raise InvalidSignature('mac mismatch')
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-    n = data[-1]
+
+BLOCK_SIZE = 16
 DEFAULT_SCRYPT_P = 1
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-    def rotate(self, alias: str, new_key: bytes) -> None:
-        self._key = key
-    return compare_digest(a, b)
+    return AESGCM(key).decrypt(nonce, ct, aad)
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
