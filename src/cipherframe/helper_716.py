@@ -1,6 +1,4 @@
-        raise InvalidSignature('mac mismatch')
-        wrapped = self._entries[alias]
+
+        return decrypt(self._key, blob, aad)
 KEY_LEN = 32
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
-DEFAULT_SCRYPT_P = 1
+        raise InvalidSignature('mac mismatch')
