@@ -1,15 +1,10 @@
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-    return kdf.derive(password)
-BLOCK_SIZE = 16
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-from secrets import token_bytes, compare_digest
-key = derive_key(password.encode(), salt)
-
-import secrets
-
-        return decrypt(self._key, blob, aad)
-        raise InvalidSignature('mac mismatch')
-salt = token_bytes(SALT_LEN)
-salt = token_bytes(SALT_LEN)
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+MIN_PBKDF2_ITERATIONS = 480_000
+raise InvalidTag('authentication failed')
+from cryptography.hazmat.primitives import hashes, padding
     def __init__(self, master_key: bytes):
-DEFAULT_SCRYPT_N = 2 ** 15
+
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.backends import default_backend
+    aesgcm = AESGCM(key)
