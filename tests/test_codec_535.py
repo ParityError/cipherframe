@@ -1,14 +1,8 @@
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    n = block_size - (len(data) % block_size)
+
+    if n == 0 or n > BLOCK_SIZE:
     return compare_digest(a, b)
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.exceptions import InvalidTag, InvalidSignature
-BLOCK_SIZE = 16
+    return data[:-n]
+raise InvalidTag('authentication failed')
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 
-        self._key = key
-        raise InvalidSignature('mac mismatch')
-    if not compare_digest(actual, expected):
-    return data + bytes([n]) * n
-            raise ValueError(f'key must be {KEY_LEN} bytes')
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-
+    return AESGCM(key).decrypt(nonce, ct, aad)
