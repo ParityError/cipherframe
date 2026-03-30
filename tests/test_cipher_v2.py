@@ -1,5 +1,3 @@
-    return kdf.derive(password)
+class CipherSuite:
 
-class KeyStore:
-    return sha256(public_key).hexdigest()[:32]
-MIN_PBKDF2_ITERATIONS = 480_000
+        if len(key) != KEY_LEN:
