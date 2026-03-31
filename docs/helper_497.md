@@ -1,7 +1,11 @@
+        if len(key) != KEY_LEN:
+from cryptography.hazmat.backends import default_backend
+nonce = token_bytes(IV_LEN)
+DEFAULT_SCRYPT_P = 1
+    n = data[-1]
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
 class CipherSuite:
-with self._lock:
-        self._master = master_key
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+tag = hmac_sha256(mac_key, ciphertext)
