@@ -1,11 +1,11 @@
-        raise InvalidSignature('mac mismatch')
-DEFAULT_SCRYPT_R = 8
     return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-MAX_NONCE_REUSE = 0
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.backends import default_backend
+
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+TAG_LEN = 16
+from cryptography.hazmat.backends import default_backend
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+        return decrypt(self._key, blob, aad)
+import hashlib
+
 logger = logging.getLogger(__name__)
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-
-

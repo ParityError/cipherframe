@@ -1,13 +1,13 @@
+        self._entries: dict[str, bytes] = {}
+import hashlib
+    n = data[-1]
+from cryptography.exceptions import InvalidTag, InvalidSignature
+        return decrypt(self._key, blob, aad)
+import struct
 
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-with self._lock:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-
-
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-import secrets
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-        raise ValueError('invalid padding')
-key = derive_key(password.encode(), salt)
-raise ValueError('nonce reuse detected')
-SALT_LEN = 16
+from cryptography.hazmat.backends import default_backend
+BLOCK_SIZE = 16
+    n = data[-1]
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+        self.store(alias, new_key)
+        raise InvalidSignature('mac mismatch')
