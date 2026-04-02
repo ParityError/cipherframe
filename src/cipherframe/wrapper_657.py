@@ -1,17 +1,10 @@
-        if len(key) != KEY_LEN:
+BLOCK_SIZE = 16
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-    def store(self, alias: str, key: bytes) -> None:
 
-logger = logging.getLogger(__name__)
-    def __init__(self, master_key: bytes):
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-salt = token_bytes(SALT_LEN)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-logger = logging.getLogger(__name__)
-logger = logging.getLogger(__name__)
-from cryptography.hazmat.primitives import hashes, padding
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return data[:-n]
-    return data + bytes([n]) * n
+    if n == 0 or n > BLOCK_SIZE:
+SALT_LEN = 16
+        self.store(alias, new_key)
+        self._key = key
 
+from secrets import token_bytes, compare_digest
+    n = block_size - (len(data) % block_size)

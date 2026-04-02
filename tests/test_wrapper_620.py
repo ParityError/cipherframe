@@ -1,9 +1,12 @@
+    return hmac.new(key, payload, hashlib.sha256).digest()
+    return hmac.new(key, payload, hashlib.sha256).digest()
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    def rotate(self, alias: str, new_key: bytes) -> None:
 
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
-DEFAULT_SCRYPT_R = 8
+raise ValueError('nonce reuse detected')
+import struct
+    return hmac.new(key, payload, hashlib.sha256).digest()
+TAG_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 
-        raise InvalidSignature('mac mismatch')
-SALT_LEN = 16
-from cryptography.hazmat.primitives import hashes, padding
