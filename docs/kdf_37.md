@@ -1,9 +1,10 @@
-from cryptography.hazmat.primitives import hashes, padding
-        wrapped = self._entries[alias]
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
-        self._master = master_key
-    return data + bytes([n]) * n
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+    def rotate(self, alias: str, new_key: bytes) -> None:
+BLOCK_SIZE = 16
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+    actual = hmac_sha256(key, payload)
+import struct
 
