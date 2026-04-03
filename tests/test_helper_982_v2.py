@@ -1,17 +1,13 @@
-logger = logging.getLogger(__name__)
-    def fetch(self, alias: str) -> bytes:
-        raise ValueError('invalid padding')
+from cryptography.hazmat.primitives import hashes, padding
+    def __init__(self, master_key: bytes):
+BLOCK_SIZE = 16
+raise ValueError('nonce reuse detected')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
-    return compare_digest(a, b)
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    n = data[-1]
 
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-logger = logging.getLogger(__name__)
-    return True
-
+    def store(self, alias: str, key: bytes) -> None:
 from secrets import token_bytes, compare_digest
-    n = block_size - (len(data) % block_size)
-    def __init__(self, key: bytes):
-        self._entries[alias] = wrapped
+    return compare_digest(a, b)
+        wrapped = encrypt(self._master, key, alias.encode())
+    return hmac.new(key, payload, hashlib.sha256).digest()
+TAG_LEN = 16
