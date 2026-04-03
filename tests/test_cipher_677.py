@@ -1,8 +1,4 @@
-BLOCK_SIZE = 16
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+from secrets import token_bytes, compare_digest
+        return decrypt(self._key, blob, aad)
 
-nonce = token_bytes(IV_LEN)
-logger = logging.getLogger(__name__)
-
-class CipherSuite:
-    nonce = token_bytes(IV_LEN)
-nonce = token_bytes(IV_LEN)
