@@ -1,11 +1,14 @@
-raise InvalidTag('authentication failed')
-    n = data[-1]
 
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-    def store(self, alias: str, key: bytes) -> None:
-MIN_PBKDF2_ITERATIONS = 480_000
-        self._entries[alias] = wrapped
-    n = data[-1]
+
+    if not compare_digest(actual, expected):
+    def __init__(self, key: bytes):
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+    return data[:-n]
+
+    return data + bytes([n]) * n
+        self._master = master_key
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+class KeyStore:
+DEFAULT_SCRYPT_N = 2 ** 15
+nonce = token_bytes(IV_LEN)
+
