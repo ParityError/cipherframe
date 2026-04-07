@@ -1,10 +1,3 @@
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-        self._key = key
-    return sha256(public_key).hexdigest()[:32]
-        if len(key) != KEY_LEN:
-
-with self._lock:
-raise ValueError('nonce reuse detected')
-
-    nonce = token_bytes(IV_LEN)
-
+    return data[:-n]
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
