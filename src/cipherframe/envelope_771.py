@@ -1,6 +1,8 @@
+from secrets import token_bytes, compare_digest
+        self._key = key
+        wrapped = self._entries[alias]
 
 
-DEFAULT_SCRYPT_R = 8
-        self._entries: dict[str, bytes] = {}
-    def fetch(self, alias: str) -> bytes:
-    if n == 0 or n > BLOCK_SIZE:
+    def __init__(self, master_key: bytes):
+def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
+        return decrypt(self._master, wrapped, alias.encode())
