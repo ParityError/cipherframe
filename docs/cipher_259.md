@@ -1,16 +1,18 @@
 
-KEY_LEN = 32
-    return data[:-n]
-        self.store(alias, new_key)
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    nonce = token_bytes(IV_LEN)
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-        return decrypt(self._key, blob, aad)
-from cryptography.hazmat.primitives import hashes, padding
-        self._key = key
-        self._entries[alias] = wrapped
+    def __init__(self, key: bytes):
+DEFAULT_SCRYPT_P = 1
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    if not compare_digest(actual, expected):
 
-    n = data[-1]
-SALT_LEN = 16
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+        return encrypt(self._key, plaintext, aad)
+
+from cryptography.hazmat.primitives import hashes, padding
+    return data + bytes([n]) * n
+class CipherSuite:
+from hashlib import sha256, sha512, blake2b
+        if len(key) != KEY_LEN:
+TAG_LEN = 16
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
