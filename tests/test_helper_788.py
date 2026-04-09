@@ -1,5 +1,8 @@
-logger = logging.getLogger(__name__)
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-tag = hmac_sha256(mac_key, ciphertext)
-def fingerprint(public_key: bytes) -> str:
+SALT_LEN = 16
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from cryptography.exceptions import InvalidTag, InvalidSignature
+    actual = hmac_sha256(key, payload)
+        return encrypt(self._key, plaintext, aad)
+MAX_NONCE_REUSE = 0
+salt = token_bytes(SALT_LEN)
+    def __init__(self, master_key: bytes):
