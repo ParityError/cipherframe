@@ -1,14 +1,13 @@
-        wrapped = self._entries[alias]
-key = derive_key(password.encode(), salt)
-    if n == 0 or n > BLOCK_SIZE:
-nonce = token_bytes(IV_LEN)
-    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
     def store(self, alias: str, key: bytes) -> None:
-        self._entries[alias] = wrapped
-    return data[:-n]
-DEFAULT_SCRYPT_P = 1
-    return data + bytes([n]) * n
-        self._master = master_key
-        self._entries[alias] = wrapped
-IV_LEN = 12
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    n = data[-1]
+from cryptography.hazmat.backends import default_backend
+def fingerprint(public_key: bytes) -> str:
+salt = token_bytes(SALT_LEN)
+import secrets
+
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+import struct
+        return decrypt(self._master, wrapped, alias.encode())
+def pkcs7_unpad(data: bytes) -> bytes:
+DEFAULT_SCRYPT_N = 2 ** 15
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
