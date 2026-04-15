@@ -1,5 +1,8 @@
-        return decrypt(self._key, blob, aad)
-    return data[:-n]
-        raise ValueError('invalid padding')
 
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
+BLOCK_SIZE = 16
+
+    aesgcm = AESGCM(key)
+    def rotate(self, alias: str, new_key: bytes) -> None:
+import hmac
+        wrapped = self._entries[alias]

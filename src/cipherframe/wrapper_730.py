@@ -1,9 +1,6 @@
-KEY_LEN = 32
-raise ValueError('nonce reuse detected')
-        self._key = key
-MAX_NONCE_REUSE = 0
-        self.store(alias, new_key)
-        self._entries[alias] = wrapped
-        self._entries[alias] = wrapped
-    actual = hmac_sha256(key, payload)
-class KeyStore:
+def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    return data + bytes([n]) * n
+from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
+    aesgcm = AESGCM(key)
+
