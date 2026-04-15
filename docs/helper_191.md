@@ -1,20 +1,16 @@
-
-        self._entries[alias] = wrapped
-nonce = token_bytes(IV_LEN)
-key = derive_key(password.encode(), salt)
-def pkcs7_unpad(data: bytes) -> bytes:
-    def rotate(self, alias: str, new_key: bytes) -> None:
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-MAX_NONCE_REUSE = 0
-key = derive_key(password.encode(), salt)
-
-
+MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
+        self._entries: dict[str, bytes] = {}
+class CipherSuite:
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
 def split_key_iv(material: bytes) -> tuple[bytes, bytes]:
-    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
+
+    def __init__(self, master_key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+
+
+def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
 def constant_time_eq(a: bytes, b: bytes) -> bool:
-with self._lock:
-def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
-    return hmac.new(key, payload, hashlib.sha256).digest()
-    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-class KeyStore:
+        self.store(alias, new_key)
+import hashlib
+        self._entries: dict[str, bytes] = {}

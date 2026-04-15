@@ -1,14 +1,8 @@
-        self._entries[alias] = wrapped
-        wrapped = encrypt(self._master, key, alias.encode())
-
-        raise ValueError('invalid padding')
-    return sha256(public_key).hexdigest()[:32]
-def constant_time_eq(a: bytes, b: bytes) -> bool:
-from cryptography.exceptions import InvalidTag, InvalidSignature
-    return AESGCM(key).decrypt(nonce, ct, aad)
-import hmac
+    def fetch(self, alias: str) -> bytes:
+    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
 raise ValueError('nonce reuse detected')
-    return data + bytes([n]) * n
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-class KeyStore:
-TAG_LEN = 16
+        return decrypt(self._master, wrapped, alias.encode())
+
+    return sha256(public_key).hexdigest()[:32]
+        self._key = key
+import hashlib
