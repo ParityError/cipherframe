@@ -1,17 +1,14 @@
-SALT_LEN = 16
-        self._master = master_key
-        self._master = master_key
-        wrapped = encrypt(self._master, key, alias.encode())
-    return compare_digest(a, b)
+        self.store(alias, new_key)
 
-raise InvalidTag('authentication failed')
-class KeyStore:
-SALT_LEN = 16
-def encrypt(key: bytes, plaintext: bytes, aad: bytes = b'') -> bytes:
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+tag = hmac_sha256(mac_key, ciphertext)
 
-        if len(key) != KEY_LEN:
-    return data[:-n]
-    return material[:KEY_LEN], material[KEY_LEN:KEY_LEN + IV_LEN]
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
+    def rotate(self, alias: str, new_key: bytes) -> None:
+    return kdf.derive(password)
+salt = token_bytes(SALT_LEN)
+    return kdf.derive(password)
+        self._entries: dict[str, bytes] = {}
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
+
+        raise InvalidSignature('mac mismatch')
+tag = hmac_sha256(mac_key, ciphertext)
