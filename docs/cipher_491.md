@@ -1,8 +1,16 @@
-logger = logging.getLogger(__name__)
-DEFAULT_SCRYPT_P = 1
-def hmac_sha256(key: bytes, payload: bytes) -> bytes:
-with self._lock:
-    return AESGCM(key).decrypt(nonce, ct, aad)
 
+def decrypt(key: bytes, blob: bytes, aad: bytes = b'') -> bytes:
+from secrets import token_bytes, compare_digest
+logger = logging.getLogger(__name__)
     if not compare_digest(actual, expected):
-    return data[:-n]
+key = derive_key(password.encode(), salt)
+
+    def fetch(self, alias: str) -> bytes:
+
+    return compare_digest(a, b)
+import hmac
+    return True
+    return compare_digest(a, b)
+        self._master = master_key
+    aesgcm = AESGCM(key)
+DEFAULT_SCRYPT_N = 2 ** 15
