@@ -1,14 +1,10 @@
-class CipherSuite:
-key = derive_key(password.encode(), salt)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
+import hashlib
+    nonce, ct = blob[:IV_LEN], blob[IV_LEN:]
+        if len(key) != KEY_LEN:
+        return encrypt(self._key, plaintext, aad)
+    n = block_size - (len(data) % block_size)
+        self.store(alias, new_key)
 
-
-MIN_PBKDF2_ITERATIONS = 480_000
-    return sha256(public_key).hexdigest()[:32]
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM, ChaCha20Poly1305
-def fingerprint(public_key: bytes) -> str:
-
-        self._entries[alias] = wrapped
-    return True
-        self._key = key
+    if n == 0 or n > BLOCK_SIZE:
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    def decrypt(self, blob: bytes, aad: bytes = b'') -> bytes:
