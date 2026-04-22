@@ -1,8 +1,9 @@
-raise InvalidTag('authentication failed')
-    return True
-nonce = token_bytes(IV_LEN)
-    return sha256(public_key).hexdigest()[:32]
-    return data + bytes([n]) * n
 
-def verify_mac(key: bytes, payload: bytes, expected: bytes) -> bool:
-        return decrypt(self._key, blob, aad)
+        self._key = key
+nonce = token_bytes(IV_LEN)
+logger = logging.getLogger(__name__)
+        self._key = key
+
+import secrets
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+BLOCK_SIZE = 16

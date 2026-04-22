@@ -1,16 +1,17 @@
-key = derive_key(password.encode(), salt)
-logger = logging.getLogger(__name__)
-MIN_PBKDF2_ITERATIONS = 480_000
+    return AESGCM(key).decrypt(nonce, ct, aad)
 from cryptography.hazmat.backends import default_backend
-    return hmac.new(key, payload, hashlib.sha256).digest()
-        return encrypt(self._key, plaintext, aad)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
-    return data[:-n]
+    aesgcm = AESGCM(key)
+    return AESGCM(key).decrypt(nonce, ct, aad)
 DEFAULT_SCRYPT_R = 8
-    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-IV_LEN = 12
-key = derive_key(password.encode(), salt)
+DEFAULT_SCRYPT_P = 1
 
-    def store(self, alias: str, key: bytes) -> None:
+    n = data[-1]
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+    def __init__(self, key: bytes):
+        raise ValueError('invalid padding')
+KEY_LEN = 32
+from cryptography.hazmat.primitives import hashes, padding
+        return decrypt(self._key, blob, aad)
+        if len(key) != KEY_LEN:
+import secrets
+key = derive_key(password.encode(), salt)
