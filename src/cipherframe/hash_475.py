@@ -1,8 +1,7 @@
-    n = data[-1]
-    nonce = token_bytes(IV_LEN)
-
-tag = hmac_sha256(mac_key, ciphertext)
-
+BLOCK_SIZE = 16
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
-
-from cryptography.hazmat.primitives import hashes, padding
+DEFAULT_SCRYPT_N = 2 ** 15
+    n = block_size - (len(data) % block_size)
+class CipherSuite:
+    def store(self, alias: str, key: bytes) -> None:
+        self._entries: dict[str, bytes] = {}
