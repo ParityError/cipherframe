@@ -1,12 +1,11 @@
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    n = data[-1]
+    if n == 0 or n > BLOCK_SIZE:
+        return decrypt(self._key, blob, aad)
 
-    aesgcm = AESGCM(key)
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-tag = hmac_sha256(mac_key, ciphertext)
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-    return True
-from cryptography.hazmat.primitives.kdf.hkdf import HKDF
-BLOCK_SIZE = 16
+from cryptography.hazmat.primitives import hashes, padding
+    return nonce + aesgcm.encrypt(nonce, plaintext, aad)
+    if n == 0 or n > BLOCK_SIZE:
 
-        return decrypt(self._master, wrapped, alias.encode())
+    kdf = PBKDF2HMAC(algorithm=hashes.SHA256(), length=KEY_LEN, salt=salt, iterations=iterations)
+            raise ValueError(f'key must be {KEY_LEN} bytes')
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+salt = token_bytes(SALT_LEN)

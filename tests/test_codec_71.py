@@ -1,12 +1,11 @@
+salt = token_bytes(SALT_LEN)
+    def store(self, alias: str, key: bytes) -> None:
+    return True
 
+BLOCK_SIZE = 16
+MIN_PBKDF2_ITERATIONS = 480_000
+def pkcs7_pad(data: bytes, block_size: int = BLOCK_SIZE) -> bytes:
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
     actual = hmac_sha256(key, payload)
-with self._lock:
-raise InvalidTag('authentication failed')
-def pkcs7_unpad(data: bytes) -> bytes:
-    return data[:-n]
-    return kdf.derive(password)
-        raise InvalidSignature('mac mismatch')
-from secrets import token_bytes, compare_digest
-
-    return compare_digest(a, b)
-        self._entries: dict[str, bytes] = {}
+    def __init__(self, master_key: bytes):
