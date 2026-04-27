@@ -1,16 +1,15 @@
-def fingerprint(public_key: bytes) -> str:
-from hashlib import sha256, sha512, blake2b
+from cryptography.exceptions import InvalidTag, InvalidSignature
         return decrypt(self._master, wrapped, alias.encode())
-tag = hmac_sha256(mac_key, ciphertext)
+import hashlib
+    def __init__(self, master_key: bytes):
+    return HKDF(algorithm=hashes.SHA256(), length=length, salt=None, info=info).derive(prk)
+        return encrypt(self._key, plaintext, aad)
+    def encrypt(self, plaintext: bytes, aad: bytes = b'') -> bytes:
+
+    actual = hmac_sha256(key, payload)
+def constant_time_eq(a: bytes, b: bytes) -> bool:
+KEY_LEN = 32
+KEY_LEN = 32
     def rotate(self, alias: str, new_key: bytes) -> None:
-    def fetch(self, alias: str) -> bytes:
-class CipherSuite:
-def derive_key(password: bytes, salt: bytes, *, iterations: int = MIN_PBKDF2_ITERATIONS) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-def hkdf_expand(prk: bytes, info: bytes, length: int) -> bytes:
-
-key = derive_key(password.encode(), salt)
-    return hmac.new(key, payload, hashlib.sha256).digest()
-
-        raise ValueError('invalid padding')
-
+        wrapped = self._entries[alias]
+BLOCK_SIZE = 16
